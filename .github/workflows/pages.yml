@@ -35,6 +35,19 @@ jobs:
             done
             rm -rf _site/audio-parts
           fi
+      - name: Assemble new Grade 12 listening audio
+        run: |
+          mkdir -p _site/audio
+          if ls raw-audio/*.001 >/dev/null 2>&1; then
+            for f in raw-audio/*.001; do
+              b="${f%.001}"; n=$(basename "$b" .b64)
+              cat "$b".* | base64 -d > "_site/audio/$n"
+              ls -l "_site/audio/$n"
+            done
+          fi
+      - name: Remove public G12 answer key PDF
+        run: |
+          rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
       - name: Build Grade 8 exam PDFs
         run: |
           pip install -q pypdf
