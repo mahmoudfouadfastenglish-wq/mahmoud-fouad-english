@@ -22,6 +22,7 @@ jobs:
         run: |
           mkdir -p _site
           for z in site-*.zip 1-site-*.zip; do unzip -q -o "$z" -d _site; done
+          for b in patch-*.b64; do base64 -d "$b" > /tmp/patch.zip; unzip -q -o /tmp/patch.zip -d _site; done
           sed -i "s/shell-1796130000/shell-1796130100/" _site/sw.js
           ls _site | head -50
       - uses: actions/configure-pages@v5
