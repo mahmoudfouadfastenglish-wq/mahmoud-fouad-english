@@ -25,6 +25,16 @@ jobs:
           for b in patch-*.b64; do base64 -d "$b" > /tmp/patch.zip; unzip -q -o /tmp/patch.zip -d _site; done
           sed -i "s/shell-1796130000/shell-${GITHUB_RUN_ID}/" _site/sw.js
           ls _site | head -50
+      - name: Assemble Grade 11 listening audio
+        run: |
+          if ls _site/audio-parts/*.part00 >/dev/null 2>&1; then
+            for f in _site/audio-parts/*.part00; do
+              b="${f%.part00}"; n=$(basename "$b")
+              cat "$b".part* > "_site/audio/$n"
+              ls -l "_site/audio/$n"
+            done
+            rm -rf _site/audio-parts
+          fi
       - name: Build Grade 8 exam PDFs
         run: |
           pip install -q pypdf
