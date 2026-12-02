@@ -25,6 +25,17 @@ jobs:
           for b in patch-*.b64; do base64 -d "$b" > /tmp/patch.zip; unzip -q -o /tmp/patch.zip -d _site; done
           sed -i "s/shell-1796130000/shell-1796130100/" _site/sw.js
           ls _site | head -50
+      - name: Build Grade 8 exam PDFs
+        run: |
+          pip install -q pypdf
+          (cd _site && nohup python3 -m http.server 8777 >/dev/null 2>&1 &)
+          sleep 3
+          for i in 1 2 3; do
+            google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/body$i.pdf "http://localhost:8777/test.html?id=g8-s1-test$i&paper=1"
+            python3 -c "from pypdf import PdfWriter; w=PdfWriter(); w.append('_site/covers/g8-s1-test$i-cover.pdf'); w.append('/tmp/body$i.pdf'); w.write('_site/pdfs/g8-s1-test$i.pdf')"
+          done
+          rm -rf _site/covers
+          ls -l _site/pdfs | grep g8-s1
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
