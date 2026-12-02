@@ -36,6 +36,12 @@ jobs:
           done
           rm -rf _site/covers
           ls -l _site/pdfs | grep g8-s1
+      - name: Build Grade 5 exam PDF
+        run: |
+          (cd _site && nohup python3 -m http.server 8775 >/dev/null 2>&1 &)
+          sleep 3
+          google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=_site/pdfs/g5-u4-test1.pdf "http://localhost:8775/test.html?id=g5-u4-test1&paper=1"
+          ls -l _site/pdfs | grep g5-u4
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
