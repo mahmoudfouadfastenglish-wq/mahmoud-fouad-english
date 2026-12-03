@@ -23,6 +23,12 @@ jobs:
           mkdir -p _site
           for z in site-*.zip 1-site-*.zip; do unzip -q -o "$z" -d _site; done
           for b in patch-*.b64; do base64 -d "$b" > /tmp/patch.zip; unzip -q -o /tmp/patch.zip -d _site; done
+          for b in [0-9]*-g10pub-*.b64; do [ -e "$b" ] || continue; case "$b" in *.part*) continue;; esac; base64 -d "$b" > /tmp/patch.zip; unzip -q -o /tmp/patch.zip -d _site; done
+          mkdir -p _site/audio
+          for n in $(ls [0-9]*-g10pub-*.part* 2>/dev/null | sed -E 's/^[0-9]+-g10pub-//; s/\.part[0-9]+$//' | sort -u); do
+            ls [0-9]*-g10pub-$n.part* | awk '{k=$0; sub(/^[0-9]+-/,"",k); print k" "$0}' | sort | cut -d' ' -f2- | xargs cat | base64 -d > "_site/audio/$n"
+            ls -l "_site/audio/$n"
+          done
           sed -i "s/shell-1796130000/shell-${GITHUB_RUN_ID}/" _site/sw.js
           ls _site | head -50
       - name: Assemble Grade 11 listening audio
