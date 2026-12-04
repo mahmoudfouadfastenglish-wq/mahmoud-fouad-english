@@ -104,3 +104,10 @@ jobs:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait for Pages artifact to finalize, then retry deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Retry Pages deploy
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
