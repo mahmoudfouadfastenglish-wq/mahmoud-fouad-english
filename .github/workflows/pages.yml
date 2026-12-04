@@ -52,6 +52,22 @@ jobs:
               ls -l "_site/audio/$n"
             done
           fi
+      - name: Add Grade 7 portal files
+        continue-on-error: true
+        run: |
+          mkdir -p _site/audio
+          curl -fsSL -o /tmp/g7.zip "https://drive.google.com/uc?export=download&id=1xDhLDX1m18H_wUXIFlyh0d_pvgeXi3f-" && unzip -q -o /tmp/g7.zip -d _site
+          curl -fsSL -o _site/audio/g7-s1-test1-l1.mp3 "https://drive.google.com/uc?export=download&id=1yKvdN1a0NLFtEghRJrR4yv9vgCksgMHF"
+          curl -fsSL -o _site/audio/g7-s1-test1-l2.mp3 "https://drive.google.com/uc?export=download&id=1knzjEjfcnmp_5Xe5WZTaHXEuIycS-uXI"
+          curl -fsSL -o _site/audio/g7-s1-test2-l1.mp3 "https://drive.google.com/uc?export=download&id=1p6j2v7GTKoI0-orNaEhQ0obFCgRr7WMx"
+          curl -fsSL -o _site/audio/g7-s1-test2-l2.mp3 "https://drive.google.com/uc?export=download&id=1sTP4yMqz1eDHDxMyDy0XT37xOQ3mNly_"
+          curl -fsSL -o _site/audio/g7-s1-test3-l1.mp3 "https://drive.google.com/uc?export=download&id=1hYjpSQ5JBpj5SFRrRPsl1rujwO2SHNIK"
+          curl -fsSL -o _site/audio/g7-s1-test3-l2.mp3 "https://drive.google.com/uc?export=download&id=1F5VMTqFGft1v0sEfyahM96bMRuxXpTKu"
+          curl -fsSL -o _site/audio/g7-s1-test4-l1.mp3 "https://drive.google.com/uc?export=download&id=11Uv-FEfjxo57CSXnr3iNfNWI2c5_QQvu"
+          curl -fsSL -o _site/audio/g7-s1-test4-l2.mp3 "https://drive.google.com/uc?export=download&id=146HxMlaPs3fwSMiENgu7hB7A98vWUEG9"
+          curl -fsSL -o _site/audio/g7-s1-test5-l1.mp3 "https://drive.google.com/uc?export=download&id=1rHzDbSsouE75gOJFeYi-I9awZTw3kuIx"
+          curl -fsSL -o _site/audio/g7-s1-test5-l2.mp3 "https://drive.google.com/uc?export=download&id=1GwwxVt3VihUN8bMLAOXx-I6aWCbQ-6Wj"
+          ls -l _site/audio | grep g7-s1
       - name: Remove public G12 answer key PDF
         run: |
           rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
