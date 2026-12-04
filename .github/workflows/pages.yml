@@ -103,7 +103,7 @@ jobs:
           json.dump(c,open(p,'w'),ensure_ascii=False,indent=1)
           PY
           ls -l _site/audio | grep -E "g[56]-s1" || true
-      - name: Normalize writing sections without item lists
+      - name: Normalize G5 data and picture grid
         continue-on-error: true
         run: |
           python3 - <<'PY'
@@ -114,6 +114,12 @@ jobs:
                   if 'items' in s and not isinstance(s['items'],list):
                       s['items']=[]; ch=True
               if ch: json.dump(j,open(p,'w'),ensure_ascii=False,indent=1)
+          p='_site/js/test.js'
+          s=open(p,encoding='utf-8').read()
+          old=r'''<div class="e">${emo(p.emoji)}</div><b>${p.id}</b>'''
+          new=r'''<div class="e">${typeof p==='string'?`<img src="${p}" alt="" style="max-width:100%;max-height:120px">`:emo(p.emoji)}</div><b>${typeof p==='string'?String.fromCharCode(65+ps.indexOf(p)):p.id}</b>'''
+          print('picgrid replacements:',s.count(old))
+          open(p,'w',encoding='utf-8').write(s.replace(old,new))
           PY
       - name: Remove public G12 answer key PDF
         run: |
