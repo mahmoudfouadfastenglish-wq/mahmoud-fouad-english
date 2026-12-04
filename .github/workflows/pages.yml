@@ -123,7 +123,15 @@ jobs:
           o2=r'''<a class="btn gold" href="pdfs/${T.id}.pdf" download>${t('pdf')}</a>'''
           n2=r'''${/^g5-s1-/.test(T.id)?'':`<a class="btn gold" href="pdfs/${T.id}.pdf" download>${t('pdf')}</a>`}'''
           print('pdf button replacements:',s.count(o2))
-          open(p,'w',encoding='utf-8').write(s.replace(o2,n2))
+          s=s.replace(o2,n2)
+          o3=r"""${it.star?' <span class="star" title="challenge">★</span>':''}</div><div class="opts">${lab}"""
+          n3=r"""${it.star?' <span class="star" title="challenge">★</span>':''}</div>${/^g5-s1-/.test(T.id)&&it.img?`<div class="qimg"><img src="${it.img}" alt="" style="max-width:100%;max-height:170px;display:block;margin:6px 0"></div>`:''}<div class="opts">${lab}"""
+          print('vocab img screen replacements:',s.count(o3))
+          s=s.replace(o3,n3)
+          o4=r"""esc(it.stem)}${it.star&&key?' ★':''}`;"""
+          n4=r"""esc(it.stem)}${it.star&&key?' ★':''}${/^g5-s1-/.test(T.id)&&it.img?`<br><img src="${it.img}" alt="" style="max-height:110px">`:''}`;"""
+          print('vocab img print replacements:',s.count(o4))
+          open(p,'w',encoding='utf-8').write(s.replace(o4,n4))
           PY
       - name: Remove public G12 answer key PDF
         run: |
