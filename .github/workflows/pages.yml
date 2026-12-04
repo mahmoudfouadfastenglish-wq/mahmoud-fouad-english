@@ -103,6 +103,31 @@ jobs:
           json.dump(c,open(p,'w'),ensure_ascii=False,indent=1)
           PY
           ls -l _site/audio | grep -E "g[56]-s1" || true
+      - name: Add Grade 5 and 6 portal files
+        continue-on-error: true
+        run: |
+          if ls raw-parts/*.b64.001 >/dev/null 2>&1; then
+            for f in raw-parts/*.b64.001; do
+              b="${f%.001}"; n=$(basename "$b" .b64)
+              cat "$b".[0-9][0-9][0-9] | base64 -d > "/tmp/$n.zip"
+              unzip -q -o "/tmp/$n.zip" -d _site
+            done
+          fi
+          mkdir -p _site/audio
+          python3 - <<'PY'
+          import json,os
+          p='_site/data/catalog.json'
+          c=json.load(open(p))
+          have={t['id'] for t in c['tests']}
+          for q in ('_site/g5-catalog-entries.json','_site/g6-catalog-entries.json'):
+              if os.path.exists(q):
+                  for t in json.load(open(q)):
+                      if t['id'] not in have:
+                          c['tests'].append(t); have.add(t['id'])
+                  os.remove(q)
+          json.dump(c,open(p,'w'),ensure_ascii=False,indent=1)
+          PY
+          ls -l _site/audio | grep -E "g[56]-s1" || true
       - name: Remove public G12 answer key PDF
         run: |
           rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
