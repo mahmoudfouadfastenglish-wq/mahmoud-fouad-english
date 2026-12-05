@@ -263,7 +263,7 @@ jobs:
           s=open(p,encoding='utf-8').read()
           o="${/^g5-s1-/.test(T.id)?'':`<a class=\"btn gold\" href=\"pdfs/"
           print('pdf gate matches:',s.count(o))
-          s=s.replace(o,"${!/^(g8|g9|g10|g11)-s1-test[123]$|^g12-s1-mock\\d+$|^g5-u4-test1$/.test(T.id)?'':`<a class=\"btn gold\" href=\"pdfs/")
+          s=s.replace(o,"${!/^(g8|g9|g11)-s1-test[123]$|^g10-s1-test[1-8]$|^g12-s1-mock\\d+$|^g5-u4-test1$/.test(T.id)?'':`<a class=\"btn gold\" href=\"pdfs/")
           open(p,'w',encoding='utf-8').write(s)
           p=root+'/js/common.js'
           s=open(p,encoding='utf-8').read()
@@ -335,8 +335,8 @@ jobs:
         run: |
           (cd _site && nohup python3 -m http.server 8779 >/dev/null 2>&1 &)
           sleep 3
-          for f in _site/pdfs/g9-s1-*.pdf _site/pdfs/g10-s1-*.pdf _site/pdfs/g11-s1-*.pdf _site/pdfs/g12-s1-*.pdf; do
-            [ -f "$f" ] || continue
+          for f in _site/pdfs/g9-s1-*.pdf _site/pdfs/g10-s1-test1.pdf _site/pdfs/g10-s1-test2.pdf _site/pdfs/g10-s1-test3.pdf _site/pdfs/g10-s1-test4.pdf _site/pdfs/g10-s1-test5.pdf _site/pdfs/g10-s1-test6.pdf _site/pdfs/g10-s1-test7.pdf _site/pdfs/g10-s1-test8.pdf _site/pdfs/g11-s1-*.pdf _site/pdfs/g12-s1-*.pdf; do
+            case "$f" in *g10-s1-test[1-8].pdf) ;; *) [ -f "$f" ] || continue;; esac
             i=$(basename "$f" .pdf)
             google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/new_$i.pdf "http://localhost:8779/test.html?id=$i&paper=1" && [ $(stat -c %s /tmp/new_$i.pdf) -gt 20000 ] && cp /tmp/new_$i.pdf "$f"
           done
