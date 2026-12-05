@@ -290,6 +290,7 @@ jobs:
           for t in ('g11-s1-test2','g11-s1-test3','g11-s1-test7'): css+=P(t,add=['listening2'])
           css+=P('g9-s1-test1',rem=['reading1'])
           css+=P('g11-s1-test5',add=['listening2','grammar'],rem=['reading1','reading2','reading3'])
+          css+=sel(' .sec[data-sid^="writing"]')+'{break-inside:avoid}'
           css+='}\n'
           p=root+'/css/print.css'
           s=open(p,encoding='utf-8').read()
@@ -306,7 +307,7 @@ jobs:
           p=root+'/cover.html'
           s=open(p,encoding='utf-8').read()
           print('cover pages:',s.count('(٨)'))
-          open(p,'w',encoding='utf-8').write(s.replace('(٨)','(٦)'))
+          open(p,'w',encoding='utf-8').write(s.replace('(٨)','(٧)'))
           PY
       - name: Remove public G12 answer key PDF
         run: |
