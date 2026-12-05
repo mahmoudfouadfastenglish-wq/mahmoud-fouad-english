@@ -271,6 +271,42 @@ jobs:
               print(o[:20],s.count(o)); s=s.replace(o,n)
           open(p,'w',encoding='utf-8').write(s)
           PY
+      - name: Fit print page counts, cover page count
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          root='_site'
+          g=['8','9','10','11']
+          sel=lambda suf,gs=g: ','.join('body[data-g="%s"] .paper%s'%(x,suf) for x in gs)
+          css='\n/*pagefit*/\n@media print{'+sel(' .sec')+'{break-before:auto}'+sel(' .pagebreak')+'{break-before:auto}'+sel(' .passage')+'{break-inside:auto;font-size:10.5pt;line-height:1.35}'+sel(' .sec>p')+'{break-after:avoid}'+sel(' .q')+'{padding:2px 0}'
+          forced={'9':['reading1','reading2','writing1','writing2'],'10':['listening2','reading1','reading2','writing1','writing2'],'11':['reading1','reading2','reading3','writing1','writing2']}
+          css+=','.join('body[data-g="%s"] .paper .sec[data-sid="%s"]'%(x,s) for x,ss in forced.items() for s in ss)+'{break-before:page}'
+          def P(t,add=(),rem=()):
+              o=''
+              for s in rem: o+='body[data-t="%s"] .paper .sec[data-sid="%s"]{break-before:auto}'%(t,s)
+              for s in add: o+='body[data-t="%s"] .paper .sec[data-sid="%s"]{break-before:page}'%(t,s)
+              return o
+          for t in ('g9-s1-test3','g9-s1-test8'): css+=P(t,rem=['reading1','writing2'])
+          for t in ('g11-s1-test2','g11-s1-test3','g11-s1-test7'): css+=P(t,add=['listening2'])
+          css+=P('g11-s1-test5',add=['listening2','grammar'],rem=['reading1','reading2','reading3'])
+          css+='}\n'
+          p=root+'/css/print.css'
+          s=open(p,encoding='utf-8').read()
+          if 'pagefit' not in s: open(p,'w',encoding='utf-8').write(s+css)
+          p=root+'/js/test.js'
+          s=open(p,encoding='utf-8').read()
+          o="document.getElementById('paperbox').innerHTML=paperHTML("
+          print('setter matches:',s.count(o))
+          s=s.replace(o,"document.body.setAttribute('data-g',(T.id.match(/^g(\\d+)/)||[])[1]),document.body.setAttribute('data-t',T.id),"+o)
+          o='h+=`<div class="sec ${T.pageBreaks'
+          print('sid matches:',s.count(o))
+          s=s.replace(o,'h+=`<div data-sid="${s.id}" class="sec ${T.pageBreaks')
+          open(p,'w',encoding='utf-8').write(s)
+          p=root+'/cover.html'
+          s=open(p,encoding='utf-8').read()
+          print('cover pages:',s.count('(٨)'))
+          open(p,'w',encoding='utf-8').write(s.replace('(٨)','(٦)'))
+          PY
       - name: Remove public G12 answer key PDF
         run: |
           rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
