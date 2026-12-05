@@ -286,8 +286,9 @@ jobs:
               for s in rem: o+='body[data-t="%s"] .paper .sec[data-sid="%s"]{break-before:auto}'%(t,s)
               for s in add: o+='body[data-t="%s"] .paper .sec[data-sid="%s"]{break-before:page}'%(t,s)
               return o
-          for t in ('g9-s1-test1','g9-s1-test3','g9-s1-test8'): css+=P(t,rem=['reading1','writing2'])
+          for t in ('g9-s1-test3','g9-s1-test8'): css+=P(t,rem=['reading1','writing2'])
           for t in ('g11-s1-test2','g11-s1-test3','g11-s1-test7'): css+=P(t,add=['listening2'])
+          css+=P('g9-s1-test1',rem=['reading1'])
           css+=P('g11-s1-test5',add=['listening2','grammar'],rem=['reading1','reading2','reading3'])
           css+='}\n'
           p=root+'/css/print.css'
