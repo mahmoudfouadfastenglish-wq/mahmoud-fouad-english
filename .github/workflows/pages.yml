@@ -173,6 +173,32 @@ jobs:
               print(tid,'option edits',done)
               json.dump(j,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
           PY
+      - name: Install Verdana fonts
+        continue-on-error: true
+        run: |
+          echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
+          sudo apt-get update -q
+          sudo apt-get install -y -q ttf-mscorefonts-installer
+          sudo fc-cache -f
+          fc-list | grep -i verdana || echo "verdana not installed"
+      - name: Verdana and black bold print CSS
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          root='_site'
+          F='Verdana,"DejaVu Sans","Segoe UI",Tahoma,sans-serif'
+          pc=root+'/css/print.css'
+          s=open(pc,encoding='utf-8').read()
+          if 'verdana-print' not in s:
+              s+='\n/*verdana-print*/\n@media print{.paper,.paper *,.paper table,.paper th,.paper td{font-family:%s!important;color:#000!important}.paper .wm{color:rgba(0,0,0,.07)!important}.paper .opts,.paper .opts *,.paper .gapo,.paper .gapo *,.paper .q .opt,.paper .tf,.paper .tf *{font-weight:bold!important}body{font-family:%s!important}}\n'%(F,F)
+              open(pc,'w',encoding='utf-8').write(s)
+          sc=root+'/css/style.css'
+          s=open(sc,encoding='utf-8').read()
+          if 'verdana-screen' not in s:
+              s+='\n/*verdana-screen*/\nbody,button,input,select,textarea{font-family:%s}\n'%F
+              open(sc,'w',encoding='utf-8').write(s)
+          print('css done')
+          PY
       - name: Remove public G12 answer key PDF
         run: |
           rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
@@ -193,6 +219,18 @@ jobs:
           sleep 3
           google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=_site/pdfs/g5-u4-test1.pdf "http://localhost:8775/test.html?id=g5-u4-test1&paper=1"
           ls -l _site/pdfs | grep g5-u4
+      - name: Rebuild Grade 9 to 12 exam PDFs
+        continue-on-error: true
+        run: |
+          (cd _site && nohup python3 -m http.server 8779 >/dev/null 2>&1 &)
+          sleep 3
+          for f in _site/pdfs/g9-s1-*.pdf _site/pdfs/g10-s1-*.pdf _site/pdfs/g11-s1-*.pdf _site/pdfs/g12-s1-*.pdf; do
+            [ -f "$f" ] || continue
+            i=$(basename "$f" .pdf)
+            google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/new_$i.pdf "http://localhost:8779/test.html?id=$i&paper=1" && [ $(stat -c %s /tmp/new_$i.pdf) -gt 20000 ] && cp /tmp/new_$i.pdf "$f"
+          done
+          ls -l _site/pdfs | grep -E "g(9|10|11|12)-s1" | head -40
+          fc-list | grep -ci verdana || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
