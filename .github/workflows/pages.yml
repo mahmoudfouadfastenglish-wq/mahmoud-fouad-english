@@ -133,6 +133,46 @@ jobs:
           print('vocab img print replacements:',s.count(o4))
           open(p,'w',encoding='utf-8').write(s.replace(o4,n4))
           PY
+      - name: Fix print crash, header, G6 options, G5 grid
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json,re
+          def rep(s,old,new,label,exp=None):
+              n=s.count(old)
+              print(label,'matches:',n)
+              return s.replace(old,new)
+          p='_site/js/test.js'
+          s=open(p,encoding='utf-8').read()
+          s=rep(s,r"""if(s.type==='writing'){h+=`<p>${s.intro""",r"""if(s.type==='writing'){const N=key?3:(s.marks>5?12:8);h+=`<p>${s.intro""",'N fix')
+          s=rep(s,r"""<div>Sultanate of Oman<br>Ministry of Education<br>Abdullah bin Omar School</div>""",r"""<div>Abdullah bin Omar School</div>""",'header school')
+          s=rep(s,"سلطنة عمان<br>وزارة التعليم<br>","",'header ar plain')
+          s=rep(s,r"\u0633\u0644\u0637\u0646\u0629 \u0639\u0645\u0627\u0646<br>\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u062a\u0639\u0644\u064a\u0645<br>","",'header ar escaped')
+          s=rep(s,r"""<div class="c">Mr. Mahmoud Fouad<br>English Language</div>""",r"""<div class="c">Mr. Mahmoud Fouad<br>English Language</div><div style="grid-row:2;grid-column:1/-1;text-align:center;font-size:8.5pt;color:#000">Interactive test: <a href="https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/test.html?id=${T.id}" style="color:#000;text-decoration:none"><b>mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/test.html?id=${T.id}</b></a></div>""",'header link')
+          s=rep(s,r"""else if(it.imgOptions)h+=`<div class="opts imgs">""",r"""else if(it.imgOptions&&/^g5-s1-/.test(T.id)&&s.pictures&&s.pictures.length===it.imgOptions.length)h+=`<div class="opts">${it.imgOptions.map((src,k)=>`<span class="${key&&it.answer===k?'key':''}">${mark(k)} ${esc(it.options?it.options[k]:'')}</span>`).join('')}</div>`;else if(it.imgOptions)h+=`<div class="opts imgs">""",'g5 imgopts')
+          open(p,'w',encoding='utf-8').write(s)
+          p='_site/js/common.js'
+          s=open(p,encoding='utf-8').read()
+          s=rep(s,"بوابة أ. محمود فؤاد للإنجليزية","بوابة Fast English للغة الإنجليزية",'ar title')
+          open(p,'w',encoding='utf-8').write(s)
+          E={'g6-s1-test1':[(8,'Moving fast in the water.','Moving fast in water.',1),(10,'Train harder and sleep earlier.','Train harder, sleep earlier.',2)],
+             'g6-s1-test2':[(10,'Bright pictures and a funny voice.','Bright pictures, funny voice.',0),(10,'A long list of games.','A long game list.',None)],
+             'g6-s1-test4':[(6,'In old boxes on the roof.','In old roof boxes.',0),(8,'They taste better than shop ones.','They taste better.',2)]}
+          for tid,lst in E.items():
+              p='_site/data/tests/%s.json'%tid
+              j=json.load(open(p,encoding='utf-8')); done=0
+              for sec in j['sections']:
+                  for it in sec['items'] if isinstance(sec.get('items'),list) else []:
+                      for (n,old,new,ans) in lst:
+                          if it.get('n')==n and old in (it.get('options') or []):
+                              k=it['options'].index(old); it['options'][k]=new; done+=1
+                              if it.get('answer')==k:
+                                  if it.get('answerText')==old: it['answerText']=new
+                                  ex=it.get('explanation') or ''
+                                  if ex.endswith(old.rstrip('.')): it['explanation']=ex[:-len(old.rstrip('.'))]+new.rstrip('.')
+              print(tid,'option edits',done)
+              json.dump(j,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+          PY
       - name: Remove public G12 answer key PDF
         run: |
           rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
