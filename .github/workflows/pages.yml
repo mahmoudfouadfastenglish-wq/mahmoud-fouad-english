@@ -199,6 +199,78 @@ jobs:
               open(sc,'w',encoding='utf-8').write(s)
           print('css done')
           PY
+      - name: Cover page, QR spacing, PDF button, hero wording
+        continue-on-error: true
+        run: |
+          cat > _site/cover.html <<'COVERHTML'
+          <!doctype html><html lang="en"><head><meta charset="utf-8"><title>Cover</title>
+          <style>
+          @page{size:A4;margin:14mm}
+          *{box-sizing:border-box}
+          body{margin:0;font-family:Verdana,"DejaVu Sans",Tahoma,sans-serif;color:#000;font-size:11pt;line-height:1.5}
+          .head{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:6px;font-size:11pt}
+          .head .c{text-align:center;font-weight:bold}.head .r{text-align:right;direction:rtl}
+          .lk{text-align:center;font-size:8.5pt;margin-bottom:16px}
+          h1{text-align:center;font-size:17pt;margin:14px 0 4px}
+          .sub{text-align:center;font-weight:bold;margin:4px 0}
+          .ar{direction:rtl;text-align:center;font-weight:bold}
+          .box{border:1.5px solid #000;padding:10px 16px;margin:18px 0}
+          .box.rtl{direction:rtl;text-align:right}
+          .box h2{margin:0 0 6px;font-size:12pt}
+          .box p{margin:4px 0}
+          .opts{direction:rtl;display:flex;gap:26px;justify-content:center;font-weight:bold;margin:6px 0}
+          </style></head><body>
+          <div class="head"><div>Abdullah bin Omar School</div><div class="c">Mr. Mahmoud Fouad<br>English Language</div><div class="r">مدرسة عبدالله بن عمر</div></div>
+          <div class="lk" id="lk"></div>
+          <div class="ar" id="art"></div>
+          <h1 id="h1"></h1>
+          <p class="sub">2026/2027</p>
+          <p class="sub">Abdullah bin Omar School</p>
+          <p class="sub">Mr. Mahmoud Fouad</p>
+          <div class="box rtl"><h2>تنبيه:</h2>
+          <p>• زمن الإجابة: <span id="tm"></span></p>
+          <p>• الأسئلة في (٨) صفحات.</p>
+          <p>• الإجابة في الورقة نفسها.</p>
+          <p>• المادة: English Language</p></div>
+          <div class="box rtl"><h2>تعليمات مهمة:</h2>
+          <p>- يجب الحضور إلى قاعة الاختبار قبل عشر دقائق على الأقل من بدء زمن الاختبار.</p>
+          <p>- يحظر على الممتحنين اصطحاب الهواتف النقالة والساعات الذكية والآلات الحاسبة والكتب الدراسية والدفاتر والمذكرات.</p>
+          <p>- يقوم المتقدم بالإجابة عن الأسئلة المقالية بقلم الحبر (الأزرق أو الأسود).</p>
+          <p>- يقوم المتقدم بالإجابة عن أسئلة الاختيار من متعدد بتظليل الشكل وفق النموذج الآتي:</p>
+          <p>س - عاصمة سلطنة عمان هي:</p>
+          <div class="opts"><span>○ الدوحة</span><span>○ القاهرة</span><span>○ أبوظبي</span><span>● مسقط</span></div>
+          <p><b>ملاحظة:</b> يتم تظليل الشكل باستخدام القلم الرصاص وعند الخطأ، امسح بعناية لإجراء التغيير.</p></div>
+          <script>
+          var id=new URLSearchParams(location.search).get('id')||'g8-s1-test1';
+          var n=+(id.match(/(\d+)$/)||[0,1])[1], g=+(id.match(/^g(\d+)/)||[0,8])[1];
+          var ad=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'], an=String(n).split('').map(function(c){return ad[+c]}).join('');
+          var gn={5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};
+          document.getElementById('art').innerHTML='الصف '+gn[g]+' - الفصل الأول - اختبار تدريبي '+an;
+          document.getElementById('h1').textContent='Grade '+g+' · Semester 1 · Practice Test '+n;
+          document.getElementById('tm').textContent='ساعتان.';
+          var u='mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/test.html?id='+id;
+          document.getElementById('lk').innerHTML='Interactive test: <b>'+u+'</b>';
+          </script></body></html>
+          COVERHTML
+          python3 - <<'PY'
+          root='_site'
+          p=root+'/css/print.css'
+          s=open(p,encoding='utf-8').read()
+          if 'qrfix' not in s:
+              s+='\n/*qrfix*/\n@media print{.paper .qr{width:28mm;margin-left:10px;white-space:nowrap;font-size:7pt}.paper .qr img{width:22mm;height:22mm}.paper .qr~.pics{margin-right:32mm}}\n'
+              open(p,'w',encoding='utf-8').write(s)
+          p=root+'/js/test.js'
+          s=open(p,encoding='utf-8').read()
+          o="${/^g5-s1-/.test(T.id)?'':`<a class=\"btn gold\" href=\"pdfs/"
+          print('pdf gate matches:',s.count(o))
+          s=s.replace(o,"${!/^(g8|g9|g10|g11)-s1-test[123]$|^g12-s1-mock\\d+$|^g5-u4-test1$/.test(T.id)?'':`<a class=\"btn gold\" href=\"pdfs/")
+          open(p,'w',encoding='utf-8').write(s)
+          p=root+'/js/common.js'
+          s=open(p,encoding='utf-8').read()
+          for o,n in [('print a test like the ministry exam paper.','print a test on paper.'),('أو اطبع الاختبار بتنسيق ورقة الوزارة.','أو اطبع الاختبار على ورق.'),('Download PDF (Exam Paper)','Download PDF (test paper)')]:
+              print(o[:20],s.count(o)); s=s.replace(o,n)
+          open(p,'w',encoding='utf-8').write(s)
+          PY
       - name: Remove public G12 answer key PDF
         run: |
           rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
@@ -209,7 +281,8 @@ jobs:
           sleep 3
           for i in 1 2 3; do
             google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/body$i.pdf "http://localhost:8777/test.html?id=g8-s1-test$i&paper=1"
-            python3 -c "from pypdf import PdfWriter; w=PdfWriter(); w.append('_site/covers/g8-s1-test$i-cover.pdf'); w.append('/tmp/body$i.pdf'); w.write('_site/pdfs/g8-s1-test$i.pdf')"
+            google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=8000 --no-pdf-header-footer --print-to-pdf=/tmp/cover$i.pdf "http://localhost:8777/cover.html?id=g8-s1-test$i"
+            python3 -c "from pypdf import PdfWriter; w=PdfWriter(); w.append('/tmp/cover$i.pdf'); w.append('/tmp/body$i.pdf'); w.write('_site/pdfs/g8-s1-test$i.pdf')"
           done
           rm -rf _site/covers
           ls -l _site/pdfs | grep g8-s1
