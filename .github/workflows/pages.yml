@@ -365,7 +365,7 @@ jobs:
             if ! perms_ok "$pdf"; then
               owner=$(openssl rand -hex 32)
               temp=$(mktemp -- "${pdf}.tmp.XXXXXXXX")
-              /usr/bin/qpdf --warning-exit-0 --encrypt '' "$owner" 256 --modify=none --extract=n --print=full -- "$pdf" "$temp"
+              /usr/bin/qpdf --warning-exit-0 --encrypt '' "$owner" 256 --modify=none --extract=n --print=full -- "$pdf" - > "$temp"
               perms_ok "$temp"
               chmod --reference="$pdf" "$temp"
               mv -- "$temp" "$pdf"
