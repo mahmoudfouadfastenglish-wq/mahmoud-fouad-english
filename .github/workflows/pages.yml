@@ -346,13 +346,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if ! command -v qpdf >/dev/null 2>&1; then
+          if [ ! -x /usr/bin/qpdf ]; then
             sudo apt-get update -q
             sudo apt-get install -y -q qpdf
           fi
           perms_ok() {
             local flags
-            flags=$(LC_ALL=C qpdf --show-encryption "$1") || return 1
+            flags=$(LC_ALL=C /usr/bin/qpdf --show-encryption "$1") || return 1
             grep -Fq 'print high resolution: allowed' <<< "$flags" &&
             grep -Fq 'extract for any purpose: not allowed' <<< "$flags" &&
             grep -Fq 'modify annotations: not allowed' <<< "$flags" &&
@@ -364,8 +364,8 @@ jobs:
           while IFS= read -r -d '' pdf; do
             if ! perms_ok "$pdf"; then
               owner=$(openssl rand -hex 32)
-              temp=$(mktemp)
-              qpdf --warning-exit-0 --encrypt '' "$owner" 256 --modify=none --extract=n --print=full -- "$pdf" "$temp"
+              temp=$(mktemp -- "${pdf}.tmp.XXXXXXXX")
+              /usr/bin/qpdf --warning-exit-0 --encrypt '' "$owner" 256 --modify=none --extract=n --print=full -- "$pdf" "$temp"
               perms_ok "$temp"
               chmod --reference="$pdf" "$temp"
               mv -- "$temp" "$pdf"
