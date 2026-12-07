@@ -346,34 +346,36 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [ ! -x /usr/bin/qpdf ]; then
-            sudo apt-get update -q
-            sudo apt-get install -y -q qpdf
-          fi
-          perms_ok() {
-            local flags
-            flags=$(LC_ALL=C /usr/bin/qpdf --show-encryption "$1") || return 1
-            grep -Fq 'print high resolution: allowed' <<< "$flags" &&
-            grep -Fq 'extract for any purpose: not allowed' <<< "$flags" &&
-            grep -Fq 'modify annotations: not allowed' <<< "$flags" &&
-            grep -Fq 'modify forms: not allowed' <<< "$flags" &&
-            grep -Fq 'modify document assembly: not allowed' <<< "$flags" &&
-            grep -Fq 'modify other: not allowed' <<< "$flags"
-          }
-          count=0
-          while IFS= read -r -d '' pdf; do
-            if ! perms_ok "$pdf"; then
-              owner=$(openssl rand -hex 32)
-              temp=$(mktemp -- "${pdf}.tmp.XXXXXXXX")
-              /usr/bin/qpdf --warning-exit-0 --encrypt '' "$owner" 256 --modify=none --extract=n --print=full -- "$pdf" - > "$temp"
-              perms_ok "$temp"
-              chmod --reference="$pdf" "$temp"
-              mv -- "$temp" "$pdf"
-            fi
-            count=$(( count + 1 ))
-          done < <(find _site -type f -iname '*.pdf' -print0)
-          test "$count" -gt 0
-          printf 'Verified print allowed and editing restricted for %s PDFs.\n' "$count"
+          python3 -m pip install -q 'pypdf[crypto]'
+          python3 - <<'PY'
+          from io import BytesIO
+          from pathlib import Path
+          import secrets
+          from pypdf import PdfReader, PdfWriter
+          from pypdf.constants import UserAccessPermissions as P
+          denied = P.MODIFY | P.EXTRACT | P.ADD_OR_MODIFY | P.FILL_FORM_FIELDS | P.ASSEMBLE_DOC
+          allowed = P.PRINT | P.PRINT_TO_REPRESENTATION
+          mask = P(0xFFFFFFFC & ~int(denied))
+          def protected(reader):
+              if not reader.is_encrypted or not reader.decrypt(''):
+                  return False
+              perms = reader.user_access_permissions
+              return bool(perms is not None and perms & allowed == allowed and not perms & denied)
+          files = sorted(p for p in Path('_site').rglob('*') if p.is_file() and p.suffix.lower() == '.pdf')
+          assert files, 'No PDFs in site output'
+          for path in files:
+              original = PdfReader(BytesIO(path.read_bytes()))
+              if protected(original):
+                  continue
+              writer = PdfWriter(clone_from=original)
+              writer.encrypt('', secrets.token_hex(32), permissions_flag=mask, algorithm='AES-256')
+              result = BytesIO()
+              writer.write(result)
+              locked = PdfReader(result)
+              assert protected(locked) and len(locked.pages) == len(original.pages), path
+              path.write_bytes(result.getvalue())
+          print(f'Verified {len(files)} published PDFs: printing allowed; editing restricted.')
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
