@@ -53,8 +53,9 @@ jobs:
             done
           fi
       - name: Add Grade 7 portal files
-        continue-on-error: true
+        shell: bash
         run: |
+          set -euo pipefail
           mkdir -p _site/audio
           python3 - <<'PY'
           import json
@@ -77,15 +78,38 @@ jobs:
           curl -fsSL -o _site/audio/g7-s1-test4-l2.mp3 "https://drive.google.com/uc?export=download&id=146HxMlaPs3fwSMiENgu7hB7A98vWUEG9"
           curl -fsSL -o _site/audio/g7-s1-test5-l1.mp3 "https://drive.google.com/uc?export=download&id=1rHzDbSsouE75gOJFeYi-I9awZTw3kuIx"
           curl -fsSL -o _site/audio/g7-s1-test5-l2.mp3 "https://drive.google.com/uc?export=download&id=1GwwxVt3VihUN8bMLAOXx-I6aWCbQ-6Wj"
+          for f in _site/audio/g7-s1-test*-l*.mp3; do
+            sz=$(stat -c %s "$f")
+            if [ "$sz" -lt 100000 ]; then
+              echo "::error::Grade 7 audio $f is only $sz bytes - the Drive download failed"
+              exit 1
+            fi
+          done
           ls -l _site/audio | grep g7-s1
       - name: Add Grade 5 and 6 portal files
-        continue-on-error: true
+        shell: bash
         run: |
+          set -euo pipefail
           if ls raw-parts/*.b64.001 >/dev/null 2>&1; then
             for f in raw-parts/*.b64.001; do
               b="${f%.001}"; n=$(basename "$b" .b64)
-              cat "$b".[0-9][0-9][0-9] | base64 -d > "/tmp/$n.zip"
-              unzip -q -o "/tmp/$n.zip" -d _site
+              echo "::group::bundle $n"
+              cat "$b".[0-9][0-9][0-9] > "/tmp/$n.b64"
+              if ! base64 -d "/tmp/$n.b64" > "/tmp/$n.zip" 2>"/tmp/$n.b64err"; then
+                echo "::error::bundle $n: base64 decode failed - a part is not base64. $(head -c 200 "/tmp/$n.b64err")"
+                exit 1
+              fi
+              if ! unzip -tq "/tmp/$n.zip" >/dev/null; then
+                echo "::error::bundle $n: zip integrity check failed"
+                exit 1
+              fi
+              mkdir -p archive/raw-parts
+              cp -f "/tmp/$n.zip" "archive/raw-parts/$(date -u +%Y%m%dT%H%M%SZ)-$n.zip"
+              if ! unzip -q -o "/tmp/$n.zip" -d _site; then
+                echo "::error::bundle $n: unzip into _site failed"
+                exit 1
+              fi
+              echo "::endgroup::"
             done
           fi
           mkdir -p _site/audio
@@ -375,6 +399,22 @@ jobs:
               assert protected(locked) and len(locked.pages) == len(original.pages), path
               path.write_bytes(result.getvalue())
           print(f'Verified {len(files)} published PDFs: printing allowed; editing restricted.')
+          PY
+      - name: Verify site content is complete
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json,glob,os
+          c=json.load(open('_site/data/catalog.json'))
+          ids=[t['id'] for t in c['tests']]
+          print('catalog tests:',len(ids))
+          assert len(ids)>=90, 'catalog lost tests (%d)'%len(ids)
+          missing=[i for i in ids if not os.path.exists('_site/data/tests/%s.json'%i)]
+          assert not missing, 'missing test JSON: %s'%missing[:8]
+          n=0
+          for f in glob.glob('_site/data/tests/*.json'):
+              json.load(open(f)); n+=1
+          print('test files present and valid:',n)
           PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
