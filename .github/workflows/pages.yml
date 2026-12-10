@@ -68,16 +68,16 @@ jobs:
               c['tests'].append({'id':i,'grade':7,'sem':1,'group':'g7s1u','groupEn':'Semester 1 \u00b7 Practice tests','groupAr':'\u0627\u0644\u0641\u0635\u0644 1 \u00b7 \u0627\u062e\u062a\u0628\u0627\u0631\u0627\u062a \u062a\u062f\u0631\u064a\u0628\u064a\u0629','title':'Grade 7 - Semester 1 - Practice Test %d'%n,'titleAr':'\u0627\u0644\u0635\u0641 \u0627\u0644\u0633\u0627\u0628\u0639 - \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 - \u0627\u062e\u062a\u0628\u0627\u0631 \u062a\u062f\u0631\u064a\u0628\u064a %d'%n,'items':'30 items','marks':40,'audio':True})
           json.dump(c,open(p,'w'),ensure_ascii=False,indent=1)
           PY
-          curl -fsSL -o _site/audio/g7-s1-test1-l1.mp3 "https://drive.google.com/uc?export=download&id=1yKvdN1a0NLFtEghRJrR4yv9vgCksgMHF"
-          curl -fsSL -o _site/audio/g7-s1-test1-l2.mp3 "https://drive.google.com/uc?export=download&id=1knzjEjfcnmp_5Xe5WZTaHXEuIycS-uXI"
-          curl -fsSL -o _site/audio/g7-s1-test2-l1.mp3 "https://drive.google.com/uc?export=download&id=1p6j2v7GTKoI0-orNaEhQ0obFCgRr7WMx"
-          curl -fsSL -o _site/audio/g7-s1-test2-l2.mp3 "https://drive.google.com/uc?export=download&id=1sTP4yMqz1eDHDxMyDy0XT37xOQ3mNly_"
-          curl -fsSL -o _site/audio/g7-s1-test3-l1.mp3 "https://drive.google.com/uc?export=download&id=1hYjpSQ5JBpj5SFRrRPsl1rujwO2SHNIK"
-          curl -fsSL -o _site/audio/g7-s1-test3-l2.mp3 "https://drive.google.com/uc?export=download&id=1F5VMTqFGft1v0sEfyahM96bMRuxXpTKu"
-          curl -fsSL -o _site/audio/g7-s1-test4-l1.mp3 "https://drive.google.com/uc?export=download&id=11Uv-FEfjxo57CSXnr3iNfNWI2c5_QQvu"
-          curl -fsSL -o _site/audio/g7-s1-test4-l2.mp3 "https://drive.google.com/uc?export=download&id=146HxMlaPs3fwSMiENgu7hB7A98vWUEG9"
-          curl -fsSL -o _site/audio/g7-s1-test5-l1.mp3 "https://drive.google.com/uc?export=download&id=1rHzDbSsouE75gOJFeYi-I9awZTw3kuIx"
-          curl -fsSL -o _site/audio/g7-s1-test5-l2.mp3 "https://drive.google.com/uc?export=download&id=1GwwxVt3VihUN8bMLAOXx-I6aWCbQ-6Wj"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test1-l1.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test1-l1.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test1-l2.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test1-l2.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test2-l1.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test2-l1.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test2-l2.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test2-l2.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test3-l1.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test3-l1.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test3-l2.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test3-l2.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test4-l1.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test4-l1.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test4-l2.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test4-l2.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test5-l1.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test5-l1.mp3"
+          curl -fsSL --retry 3 -o _site/audio/g7-s1-test5-l2.mp3 "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/audio/g7-s1-test5-l2.mp3"
           for f in _site/audio/g7-s1-test*-l*.mp3; do
             sz=$(stat -c %s "$f")
             if [ "$sz" -lt 100000 ]; then
