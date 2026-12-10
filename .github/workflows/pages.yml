@@ -416,8 +416,6 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
         continue-on-error: true
-        with:
-          timeout: 1
       - name: Wait for Pages artifact to finalize, then retry deploy
         if: steps.deployment.outcome == 'failure'
         run: sleep 45
@@ -426,8 +424,6 @@ jobs:
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
         continue-on-error: true
-        with:
-          timeout: 1
       - name: Fail the build if the Pages deploy failed
         if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
         run: |
