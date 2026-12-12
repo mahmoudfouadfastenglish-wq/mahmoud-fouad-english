@@ -557,6 +557,9 @@ jobs:
               open(p, 'w', encoding='utf-8').write(s)
           print('portal hero present:', 'bwhero' in open(p, encoding='utf-8').read())
           PY
+      - name: Portal desktop layout pass
+        run: |
+          for f in css/home.css css/dark.css; do cat desktop-pass.css >> "_site/$f"; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
