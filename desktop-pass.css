@@ -1,0 +1,21 @@
+@media (min-width:1024px){
+body{--dw:1240px}
+.wrap#app{max-width:var(--dw)!important;padding-left:24px!important;padding-right:24px!important}
+.topbar .in{max-width:var(--dw)!important;padding-left:24px!important;padding-right:24px!important}
+body #app>.hero.hero-img{margin:18px auto 0!important;width:fit-content!important;max-width:100%!important;padding:10px!important}
+#app>.hero.hero-img img.cover{width:auto!important;max-width:100%!important;height:auto!important;max-height:min(42vh,400px)!important;display:block!important;margin:0 auto!important}
+body #app>.grades{max-width:100%!important;margin:18px auto 0!important}
+body #app>.grades>.gcard{padding:24px 14px!important}
+body:has(#app>a.card.gcard) #app{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:14px;align-items:start}
+body:has(#app>a.card.gcard) #app>h1,body:has(#app>a.card.gcard) #app>h2,body:has(#app>a.card.gcard) #app>p{grid-column:1/-1}
+body:has(#app>a.card.gcard) #app>a.card{margin:0!important}
+body:has(#app>.screen) .wrap#app{max-width:1080px!important}
+body:has(#app>.screen) .hero h1{font-size:clamp(26px,2.2vw,34px)!important;line-height:1.2!important}
+body:has(#app>.screen) .hero .actions{justify-content:center!important}
+body:has(#app>.stats) .wrap#app{max-width:1200px!important}
+body:has(#app>.stats) #app:has(>.tcard){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+body:has(#app>.stats) #app:has(>.tcard)>.hero,body:has(#app>.stats) #app:has(>.tcard)>.stats,body:has(#app>.stats) #app:has(>.tcard)>p.tag,body:has(#app>.stats) #app:has(>.tcard)>h2.ph{grid-column:1/-1}
+body:has(#app>.stats) #app:has(>.tcard)>.tcard{margin:0!important;flex-wrap:nowrap!important;align-items:center!important}
+body:has(#app>.stats) #app:has(>.tcard)>.tcard>div:first-child{min-width:0}
+body:has(#app>.step) .wrap#app{max-width:1160px!important}
+}
