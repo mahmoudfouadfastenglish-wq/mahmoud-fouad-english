@@ -1,0 +1,834 @@
+{
+ "id": "g12-s1-test4",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 Semester 1 - Mock Exam 4",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار تجريبي 4",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between a student, Salma, and the manager of a clothes shop, Mr Yaqoub. Listen, and choose the correct option. You will hear the recording twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Salma saw the notice ______.",
+     "options": [
+      "in the window",
+      "on a website",
+      "in a newspaper"
+     ],
+     "answer": 0,
+     "answerText": "in the window",
+     "explanation": "Salma says: \"I saw the notice in your window about a Saturday job.\"",
+     "type": "mcq"
+    },
+    {
+     "n": 2,
+     "stem": "Salma wants to save money for ______.",
+     "options": [
+      "a phone",
+      "a laptop",
+      "a jacket"
+     ],
+     "answer": 1,
+     "answerText": "a laptop",
+     "explanation": "Salma says she wants to save money for a laptop before she goes to college.",
+     "type": "mcq"
+    },
+    {
+     "n": 3,
+     "stem": "Last summer, Salma worked in ______.",
+     "options": [
+      "a clothes shop",
+      "a bookshop",
+      "a cafe"
+     ],
+     "answer": 1,
+     "answerText": "a bookshop",
+     "explanation": "She helped her uncle in his bookshop last summer, for two weeks.",
+     "type": "mcq"
+    },
+    {
+     "n": 4,
+     "stem": "In the bookshop, Salma ______.",
+     "options": [
+      "answered the phone",
+      "cleaned the windows",
+      "put books on shelves"
+     ],
+     "answer": 2,
+     "answerText": "put books on shelves",
+     "explanation": "She says: \"I put the new books on the shelves and carried the heavy boxes.\"",
+     "type": "mcq"
+    },
+    {
+     "n": 5,
+     "stem": "On Saturday, Salma starts work at ______.",
+     "options": [
+      "eleven",
+      "two",
+      "ten"
+     ],
+     "answer": 2,
+     "answerText": "ten",
+     "explanation": "Mr Yaqoub says the shop is busiest between eleven and two, and asks her to start at ten.",
+     "type": "mcq"
+    },
+    {
+     "n": 6,
+     "stem": "Salma will get a discount of ______.",
+     "options": [
+      "twenty per cent",
+      "ten per cent",
+      "fifty per cent"
+     ],
+     "answer": 0,
+     "answerText": "twenty per cent",
+     "explanation": "Mr Yaqoub says: \"You also get a discount of twenty per cent on our clothes.\"",
+     "type": "mcq"
+    },
+    {
+     "n": 7,
+     "stem": "During the school exams, Salma can ______.",
+     "options": [
+      "work fewer hours",
+      "take two weeks off",
+      "study in the shop"
+     ],
+     "answer": 1,
+     "answerText": "take two weeks off",
+     "explanation": "He tells her: \"during your school exams you can take two weeks off.\"",
+     "type": "mcq"
+    }
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test4-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a young man called Khalid talking about his first month in a hotel. Listen carefully. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "Where did Khalid's uncle find the job for him?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "at the hotel",
+      "at a hotel",
+      "in a hotel",
+      "the hotel",
+      "hotel"
+     ],
+     "answerText": "at the hotel",
+     "explanation": "Khalid says his uncle found the job for him at the hotel in Salalah."
+    },
+    {
+     "n": 9,
+     "stem": "How old was Khalid when he started at the hotel?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "nineteen",
+      "19",
+      "nineteen years old",
+      "19 years old"
+     ],
+     "answerText": "nineteen",
+     "explanation": "He says: \"I was nineteen when I started at the hotel in Salalah.\""
+    },
+    {
+     "n": 10,
+     "stem": "Which part of the hotel did Khalid work in first?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "the restaurant",
+      "restaurant",
+      "in the restaurant"
+     ],
+     "answerText": "the restaurant",
+     "explanation": "He says: \"For the first two weeks I worked in the restaurant.\""
+    },
+    {
+     "n": 11,
+     "stem": "What was the hardest thing for Khalid at first?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "the guests' accents",
+      "the guests accents",
+      "guests' accents",
+      "guest accents",
+      "the accents",
+      "accents",
+      "the guests' accent"
+     ],
+     "answerText": "the guests' accents",
+     "explanation": "He says the hardest thing was not the work; it was the guests' accents."
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "Khalid's room was ______.",
+     "options": [
+      "small and hot",
+      "large and quiet",
+      "near the beach"
+     ],
+     "answer": 0,
+     "answerText": "small and hot",
+     "explanation": "He says: \"It was hot and the window looked at a wall.\"",
+     "type": "mcq"
+    },
+    {
+     "n": 13,
+     "stem": "In the busy season, Khalid worked ______.",
+     "options": [
+      "five days a week",
+      "every night",
+      "six days a week"
+     ],
+     "answer": 2,
+     "answerText": "six days a week",
+     "explanation": "He says: \"In the busy season we worked six days a week, from ten in the morning until eleven at night.\"",
+     "type": "mcq"
+    },
+    {
+     "n": 14,
+     "stem": "His best moment was when a guest ______.",
+     "options": [
+      "gave him a present",
+      "wrote to the manager",
+      "invited him to dinner"
+     ],
+     "answer": 1,
+     "answerText": "wrote to the manager",
+     "explanation": "An old English couple wrote a letter to the manager to say that he had been kind to them.",
+     "type": "mcq"
+    },
+    {
+     "n": 15,
+     "stem": "Next year, Khalid will ______.",
+     "options": [
+      "study in Muscat",
+      "open a restaurant",
+      "train new waiters"
+     ],
+     "answer": 2,
+     "answerText": "train new waiters",
+     "explanation": "The hotel will open a new restaurant and the manager has asked him to train the new waiters.",
+     "type": "mcq"
+    }
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test4-l2.mp3"
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "did",
+      "do"
+     ],
+     "answer": 0,
+     "answerText": "did",
+     "explanation": "The question is about a past action (that bag was bought last week), so the past simple question is: Where did you buy that bag?",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "buy",
+      "bought"
+     ],
+     "answer": 1,
+     "answerText": "bought",
+     "explanation": "\"Last week\" needs the past simple, so the answer is: I bought it online last week.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "did",
+      "does"
+     ],
+     "answer": 0,
+     "answerText": "did",
+     "explanation": "The dialogue is in the past, so the question is: How much did it cost?",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "am",
+      "have been"
+     ],
+     "answer": 1,
+     "answerText": "have been",
+     "explanation": "The action started in the past and continues now, so we use the present perfect continuous: I have been looking for one for months.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "Can",
+      "Are"
+     ],
+     "answer": 0,
+     "answerText": "Can",
+     "explanation": "We ask for something with Can: Can you show me the website?",
+     "type": "mcq"
+    }
+   ],
+   "passage": "Nadia: Where (16) ______ you buy that bag?\nHuda: I (17) ______ it online last week.\nNadia: It looks very nice. How much (18) ______ it cost?\nHuda: Only eight rials.\nNadia: Eight rials? That is very cheap. My sister paid twenty for the same bag in the market.\nHuda: I (19) ______ looking for one for months.\nNadia: (20) ______ you show me the website?\nHuda: Of course, I will send it to you this evening.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "arrive",
+      "leave",
+      "refuse"
+     ],
+     "answer": 0,
+     "answerText": "arrive",
+     "explanation": "Visitors come to Salalah, so they arrive there to see the green hills.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "run",
+      "close",
+      "sell"
+     ],
+     "answer": 0,
+     "answerText": "run",
+     "explanation": "A family that owns a guest house runs it; \"close\" and \"sell\" do not fit the meaning.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "built",
+      "broken",
+      "forgotten"
+     ],
+     "answer": 0,
+     "answerText": "built",
+     "explanation": "The government has built new roads and a bigger airport; \"broken\" and \"forgotten\" are negative and do not fit.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "damage",
+      "protect",
+      "clean"
+     ],
+     "answer": 0,
+     "answerText": "damage",
+     "explanation": "People worry that too many hotels will damage the beaches; \"protect\" and \"clean\" are the opposite worry.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "careful",
+      "cheap",
+      "famous"
+     ],
+     "answer": 0,
+     "answerText": "careful",
+     "explanation": "They want growth that does not harm the beaches, so it should be careful.",
+     "type": "mcq"
+    }
+   ],
+   "passage": "Tourism is an important part of our economy, and it grows every year. Every winter, thousands of visitors (21) ______ in Salalah to see the green hills. Local families (22) ______ small guest houses, and many young people find work as guides. The government has (23) ______ new roads and a bigger airport near the city. However, some people worry that too many hotels will (24) ______ the beaches. They want the growth to be (25) ______, so that the next generation can enjoy the same views.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. Are the statements which follow each text TRUE or FALSE? For each item, choose the correct option."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "passage": "The new shopping centre in Sohar opens on Sunday. It has ninety shops, a cinema and a large free car park. The owners say most of the shops will stay open until eleven at night, an hour later than the old market.",
+     "stem": "The new shopping centre has a car park that costs nothing.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The text says the centre has \"a large free car park\", so the car park costs nothing.",
+     "type": "tf"
+    },
+    {
+     "n": 27,
+     "passage": "Our college library opens at seven in the morning during exam weeks. Students must bring their own water because the cafe is closed before eight. The quiet room on the second floor cannot be booked; students simply take an empty seat.",
+     "stem": "During exam weeks, students can book a seat in the quiet room.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The text says the quiet room \"cannot be booked\"; students simply take an empty seat.",
+     "type": "tf"
+    },
+    {
+     "n": 28,
+     "passage": "The fort in Nizwa receives more than two thousand visitors every week. Foreign visitors pay five rials, and a family pays eight rials together. On Fridays the fort closes at noon so that the guides can attend prayers.",
+     "stem": "A family pays less than one foreign visitor.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "A family pays eight rials and one foreign visitor pays five, so a family pays more, not less.",
+     "type": "tf"
+    },
+    {
+     "n": 29,
+     "passage": "The new bus from the airport to the city centre leaves every twenty minutes and takes about thirty-five minutes. Tickets can be bought on the bus with a card, but not with cash. A taxi for the same journey costs about ten rials.",
+     "stem": "Passengers can pay for the airport bus in cash.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Tickets can be bought with a card \"but not with cash\".",
+     "type": "tf"
+    },
+    {
+     "n": 30,
+     "passage": "My sister sells her old clothes online. She photographs each piece on the balcony in the morning light, because the pictures look better then. She says buyers ask fewer questions when the photograph is clear, and she has never had a parcel returned.",
+     "stem": "My sister takes her photographs in the morning.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "She photographs each piece \"in the morning light\".",
+     "type": "tf"
+    },
+    {
+     "n": 31,
+     "passage": "The hotel where my cousin works gives every new employee a week of training before they meet guests. The manager says a receptionist who knows the city can answer half of the guests' questions without asking anyone.",
+     "stem": "New employees work with guests during their first week.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "They have a week of training before they meet guests, so they do not work with guests in that first week.",
+     "type": "tf"
+    },
+    {
+     "n": 32,
+     "passage": "Our flight to Salalah was delayed by three hours because of strong winds. The airline gave every passenger a meal and a phone call, and the cabin crew apologised twice. We arrived after midnight, and the airport bus had already stopped.",
+     "stem": "The passengers received a meal from the airline.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The text says the airline gave every passenger a meal and a phone call.",
+     "type": "tf"
+    }
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email. For each item, choose the correct option."
+   ],
+   "items": [
+    {
+     "n": 33,
+     "stem": "Mr Al Harthy wants the room for ______.",
+     "options": [
+      "three nights",
+      "two nights",
+      "one week"
+     ],
+     "answer": 0,
+     "answerText": "three nights",
+     "explanation": "The hotel confirms a room for the three nights Mr Al Harthy requested.",
+     "type": "mcq"
+    },
+    {
+     "n": 34,
+     "stem": "The family will travel to the hotel ______.",
+     "options": [
+      "by car",
+      "by bus",
+      "by plane"
+     ],
+     "answer": 0,
+     "answerText": "by car",
+     "explanation": "The hotel says Mr Al Harthy is driving from Nizwa.",
+     "type": "mcq"
+    },
+    {
+     "n": 35,
+     "stem": "The price of the room is ______.",
+     "options": [
+      "45 rials a night",
+      "50 rials a night",
+      "40 rials a night"
+     ],
+     "answer": 0,
+     "answerText": "45 rials a night",
+     "explanation": "The room costs forty-five rials per night.",
+     "type": "mcq"
+    },
+    {
+     "n": 36,
+     "stem": "The cot for the youngest child costs ______.",
+     "options": [
+      "nothing",
+      "ten rials",
+      "five rials"
+     ],
+     "answer": 0,
+     "answerText": "nothing",
+     "explanation": "There is no charge for the cot.",
+     "type": "mcq"
+    },
+    {
+     "n": 37,
+     "stem": "The hotel's car park ______.",
+     "options": [
+      "is free for guests",
+      "closes at nine",
+      "costs five rials"
+     ],
+     "answer": 0,
+     "answerText": "is free for guests",
+     "explanation": "The email says that parking is free for guests.",
+     "type": "mcq"
+    },
+    {
+     "n": 38,
+     "stem": "If guests arrive after nine, the hotel can ______.",
+     "options": [
+      "leave a cold plate",
+      "open the restaurant",
+      "cook a hot meal"
+     ],
+     "answer": 0,
+     "answerText": "leave a cold plate",
+     "explanation": "The restaurant closes at nine, but the hotel can leave a cold plate in the room.",
+     "type": "mcq"
+    },
+    {
+     "n": 39,
+     "stem": "The deposit is ______.",
+     "options": [
+      "fifty rials",
+      "forty-five rials",
+      "one hundred rials"
+     ],
+     "answer": 0,
+     "answerText": "fifty rials",
+     "explanation": "The hotel asks for a deposit of fifty rials.",
+     "type": "mcq"
+    },
+    {
+     "n": 40,
+     "stem": "Mr Al Harthy also asked about ______.",
+     "options": [
+      "an early breakfast",
+      "the sea view",
+      "a bigger room"
+     ],
+     "answer": 0,
+     "answerText": "an early breakfast",
+     "explanation": "He asked whether breakfast starts before seven.",
+     "type": "mcq"
+    }
+   ],
+   "passage": "Dear Mr Al Harthy,\n\nThank you for asking about a family room at the Blue Bay Hotel. We can offer you a sea-view room for the three nights you requested, from Thursday to Sunday. It has space for two adults and two children. The room is forty-five rials per night, and breakfast for all four of you is included. We can put a cot in the room for your youngest child, who is eighteen months old. There is no charge for the cot, but please tell us if you need it so that we can have it ready when you arrive.\n\nAs you are driving from Nizwa and expect to arrive at about ten in the evening, you can park behind the hotel. Parking is free for guests, and the gate stays open all night. Our restaurant closes at nine, so you will not be able to order a hot meal when you arrive. If you would like something to eat, we can leave a cold plate in your room. Please request one at least a day before your arrival and tell us if anyone in your family cannot eat a particular food.\n\nYou also asked whether breakfast starts before seven because your children wake early. We start serving it at half past six. There is a quieter area at the back of the restaurant, which you may find useful if you are coming down with small children. On the first morning, please give your room number to the member of staff at the door.\n\nThe beach in front of the hotel is shallow for about thirty metres, and a lifeguard is on duty every day from eight in the morning until six in the evening. Children should still stay close to an adult when they are in the water. You can borrow beach towels from the front desk and return them there when you come back.\n\nTo reserve the room, we ask for a deposit of fifty rials. You can pay by bank transfer or at the front desk when you arrive. Please reply to confirm that you would like the room and tell us whether to arrange the cot and the cold plate.\n\nYours sincerely,\nMariam Al Balushi\nReservations, Blue Bay Hotel",
+   "passageTitle": "Email from the Blue Bay Hotel",
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text. Then complete the two tasks."
+   ],
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "What do shops want customers to do first?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "stay",
+      "to stay",
+      "stay in the shop",
+      "to stay longer"
+     ],
+     "answerText": "stay",
+     "explanation": "The text says: \"A shop wants you to stay.\""
+    },
+    {
+     "n": 42,
+     "stem": "Why do large stores put milk at the back?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "to walk past products",
+      "walk past products",
+      "to walk past other products",
+      "so you walk past products",
+      "to walk past hundreds of products"
+     ],
+     "answerText": "to walk past products",
+     "explanation": "They put milk at the back so that you walk past hundreds of other products to reach it."
+    },
+    {
+     "n": 43,
+     "stem": "Where do clothes shops put the cheap items?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "near the door",
+      "at the door",
+      "by the door"
+     ],
+     "answerText": "near the door",
+     "explanation": "The text says: \"Clothes shops place the cheap items near the door.\""
+    },
+    {
+     "n": 44,
+     "stem": "What kind of music makes shoppers spend more?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "slow music",
+      "slow",
+      "slow songs"
+     ],
+     "answerText": "slow music",
+     "explanation": "Slow music makes people walk more slowly, and shoppers who walk slowly spend more."
+    },
+    {
+     "n": 45,
+     "stem": "What did shoppers say about the jacket with the higher price?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "better quality",
+      "it was better quality",
+      "better",
+      "it had better quality"
+     ],
+     "answerText": "better quality",
+     "explanation": "Most of the group described the jacket with the higher price tag as better quality."
+    },
+    {
+     "n": 46,
+     "stem": "What should a shopper write before going out?",
+     "options": null,
+     "type": "short",
+     "accept": [
+      "a list",
+      "list",
+      "a shopping list",
+      "shopping list"
+     ],
+     "answerText": "a list",
+     "explanation": "The writer says: \"Write a list before you go out and take it with you.\""
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "The writer says people often buy things ______.",
+     "options": [
+      "they cannot explain",
+      "for their family",
+      "on the internet"
+     ],
+     "answer": 0,
+     "answerText": "they cannot explain",
+     "explanation": "The text says people come out with three things and \"cannot explain why\".",
+     "type": "mcq"
+    },
+    {
+     "n": 48,
+     "stem": "Slow music makes shoppers ______.",
+     "options": [
+      "walk more slowly",
+      "leave the shop",
+      "pay by card"
+     ],
+     "answer": 0,
+     "answerText": "walk more slowly",
+     "explanation": "The text says slow music makes people walk more slowly.",
+     "type": "mcq"
+    },
+    {
+     "n": 49,
+     "stem": "In the study, the two jackets were ______.",
+     "options": [
+      "the same",
+      "different sizes",
+      "different colours"
+     ],
+     "answer": 0,
+     "answerText": "the same",
+     "explanation": "The researchers showed two identical jackets: \"the two jackets were the same\".",
+     "type": "mcq"
+    },
+    {
+     "n": 50,
+     "stem": "The writer's advice is to ______.",
+     "options": [
+      "shop with a plan",
+      "stop shopping",
+      "never pay in cash"
+     ],
+     "answer": 0,
+     "answerText": "shop with a plan",
+     "explanation": "The writer says the answer is not to stop shopping, but \"to shop with a plan\".",
+     "type": "mcq"
+    }
+   ],
+   "passage": "Most people have bought something they did not need. They go into a shop for one thing and come out with three, and on the way home they cannot explain why. Shops and websites are designed by people who understand this very well, and the science behind it has a name: retail psychology.\n\nThe first idea is simple. A shop wants you to stay. The longer you stay, the more you see, and the more you see, the more you buy. This is why large stores put milk and bread at the back: you walk past hundreds of other products to reach them. Clothes shops place the cheap items near the door, so that the first price you see is a small one. Music is played slowly in the evening, because slow music makes people walk more slowly, and shoppers who walk slowly spend more.\n\nThe second idea is about the number on the label. A shirt that costs twenty rials looks expensive next to one that costs eight, but cheap next to one that costs sixty. The same shirt, in a different shop, can feel like a bargain or a mistake. Researchers in one study showed shoppers two identical jackets. The one with the higher price tag was described as better quality by most of the group, although the two jackets were the same.\n\nOnline shops use a version of the same tricks. A message that says \"only three left\" creates a feeling of hurry. Free delivery above a certain amount makes a customer add one more item to the basket. A countdown clock on the screen does the same job as slow music in a shop: it changes how you feel, and then you decide.\n\nDoes this mean that shoppers are helpless? Not at all. The answer is not to stop shopping, but to shop with a plan. Write a list before you go out and take it with you. Wait one day before you buy anything that costs more than ten rials. Pay with cash when you can, because notes are easier to count than a card. And ask one question about every item: would I buy this if it were the same price but I could not see it in a photograph?\n\nSome companies have understood that this works both ways. A shop that helps a customer choose well, and says honestly when a cheaper product is better, often keeps that customer for years. The short sale is forgotten; the honest shop is remembered.",
+   "passageTitle": null,
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write an evaluative text of at least 100 words on the following topic:",
+    "\"Online shopping is better than shopping in a shop.\" Do you agree?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I do not agree that online shopping is better than shopping in a shop, although it is often easier. The clearest advantage of the internet is choice. A student in a small town can find a book or a pair of shoes that no shop near her sells, and she can compare prices in a few minutes. Online shops are also open at midnight, which helps people who work long hours. However, shopping in a shop has things that a website cannot give. You can touch the cloth, try the shoes and see the real colour, so you return fewer things. You also speak to a person who knows the product, and you keep money in your own town. In my opinion, the best answer is to use both: the internet for things that are hard to find, and the shop for anything you must see and feel before you pay.",
+   "type": "writing"
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Write a narrative text of at least 100 words.",
+    "Situation: Your story must begin with these words: \"The shop was closing, and I was still inside.\"",
+    "Task: Continue the story. Your story should have a beginning, a middle and an end, and should include what you saw, what you did and how you felt.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "The shop was closing, and I was still inside. The lights above the shelves were already half off, and a man in a blue shirt was counting the money in the till. I had come in for a birthday card, but I was standing in front of the watches with my hands in my pockets, and I had forgotten the time.\n\nMy mother's birthday was the next day, and I had exactly twelve rials. The watch I wanted cost sixty. I looked at the card, then at the watch, and then at the door, where the man was waiting with his keys.\n\n\"We close in two minutes,\" he said, but he did not sound angry. I told him about the birthday and the twelve rials, and he laughed. He took a small card from the counter and wrote on it: \"One watch, to be paid for when you are rich.\" Then he gave me the card and wrapped nothing at all, because there was nothing to wrap.\n\nI gave my mother that card the next morning. She still keeps it in her purse.",
+   "type": "writing"
+  }
+ ]
+}

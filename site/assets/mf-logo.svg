@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96" role="img" aria-label="Fast English  — Mr. Mahmoud Fouad">
+  <rect x="4" y="8" width="80" height="80" rx="20" fill="#0a1a30" stroke="#e8c777" stroke-width="3"/>
+  <path d="M28 30h30c4 0 7 3 7 7v30H35c-4 0-7-3-7-7z" fill="none" stroke="#e8c777" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M56 26 44 50h12l-8 22 22-28H56z" fill="#f5c542" stroke="#0a1a30" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="102" y="45" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="0.5">FAST ENGLISH</text>
+  <text x="102" y="72" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#e8c777">with Mr. Mahmoud Fouad</text>
+</svg>

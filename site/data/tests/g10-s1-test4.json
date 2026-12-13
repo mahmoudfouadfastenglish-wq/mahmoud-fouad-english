@@ -1,0 +1,797 @@
+{
+ "id": "g10-s1-test4",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 4",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 4",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between two students about a school project. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What topic has Mona chosen for the project?",
+     "explanation": "Mona says she would like to make a video about fake news.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "football news",
+      "a school newspaper",
+      "fake news"
+     ],
+     "answer": 2,
+     "answerText": "fake news"
+    },
+    {
+     "n": 2,
+     "stem": "How long will the video be?",
+     "explanation": "The teacher said five to seven minutes, and Mona chooses six.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "six minutes",
+      "five minutes",
+      "seven minutes"
+     ],
+     "answer": 0,
+     "answerText": "six minutes"
+    },
+    {
+     "n": 3,
+     "stem": "Who will they interview?",
+     "explanation": "They decide to ask Mr Said, the librarian, because the journalist may be busy.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "a journalist",
+      "the librarian",
+      "their teacher"
+     ],
+     "answer": 1,
+     "answerText": "the librarian"
+    },
+    {
+     "n": 4,
+     "stem": "When can the interview be filmed?",
+     "explanation": "Mr Said is free on Wednesdays after school.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "on Mondays",
+      "on Wednesdays",
+      "on Tuesdays"
+     ],
+     "answer": 1,
+     "answerText": "on Wednesdays"
+    },
+    {
+     "n": 5,
+     "stem": "Why will Mona ask her brother for help?",
+     "explanation": "Mona's own camera has a broken screen, so her brother will lend one.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "to edit the video",
+      "to write the questions",
+      "to lend a camera"
+     ],
+     "answer": 2,
+     "answerText": "to lend a camera"
+    },
+    {
+     "n": 6,
+     "stem": "What will they put the camera on?",
+     "explanation": "They do not need a tripod. They will use a pile of books.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "a pile of books",
+      "a tripod",
+      "a chair"
+     ],
+     "answer": 0,
+     "answerText": "a pile of books"
+    },
+    {
+     "n": 7,
+     "stem": "When will the two students practise the questions?",
+     "explanation": "Mona cannot meet at lunch, so they agree to meet on Tuesday at four o'clock.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "on Tuesday",
+      "at lunch tomorrow",
+      "on Friday"
+     ],
+     "answer": 0,
+     "answerText": "on Tuesday"
+    }
+   ],
+   "audio": "audio/g10-s1-test4-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about the history of the telephone.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "Who made the first successful telephone call? (name)",
+     "explanation": "The speaker says the first successful call was made by Alexander Graham Bell.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "Alexander Graham Bell",
+      "Graham Bell",
+      "Bell",
+      "Alexander Bell"
+     ],
+     "answerText": "Alexander Graham Bell"
+    },
+    {
+     "n": 9,
+     "stem": "What was Thomas Watson's job? (one word)",
+     "explanation": "Watson was Bell's assistant.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "assistant",
+      "Bell's assistant",
+      "his assistant"
+     ],
+     "answerText": "assistant"
+    },
+    {
+     "n": 10,
+     "stem": "How many telephones were there in the United States by 1900? (number)",
+     "explanation": "By 1900 there were about six hundred thousand telephones.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "six hundred thousand",
+      "600,000",
+      "600000",
+      "about 600,000"
+     ],
+     "answerText": "six hundred thousand"
+    },
+    {
+     "n": 11,
+     "stem": "What did the first smartphone have?",
+     "explanation": "The first smartphone, sold in 2007, had a touch screen.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "a touch screen",
+      "touch screen"
+     ],
+     "answerText": "a touch screen"
+    },
+    {
+     "divider": "Task Two: Listen again. For each item, shade in the bubble next to True or False."
+    },
+    {
+     "n": 12,
+     "stem": "Letters could take weeks to arrive before the telephone.",
+     "explanation": "True. The speaker says a letter could take weeks.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True"
+    },
+    {
+     "n": 13,
+     "stem": "At first, everybody thought the telephone was very useful.",
+     "explanation": "False. Many people thought it was only a toy.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False"
+    },
+    {
+     "n": 14,
+     "stem": "The first mobile phones were small and cheap.",
+     "explanation": "False. They were big, heavy and expensive.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False"
+    },
+    {
+     "n": 15,
+     "stem": "Experts advise people to switch off their phones before bed.",
+     "explanation": "True. Experts advise one hour without phones before bed.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True"
+    }
+   ],
+   "audio": "audio/g10-s1-test4-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Scientists say that the Earth's (16) ______ is rising because of the greenhouse effect. When we burn fossil fuels, we release carbon dioxide, which stays in the (17) ______ and traps heat. As a result, the polar ice caps (18) ______ and the sea level rises. In some countries, a long (19) ______ destroys crops, while in others, a sudden flood destroys homes. To protect our planet, everyone should try to (20) ______ their carbon footprint by walking more and wasting less energy every day.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "slogan",
+      "habit",
+      "image",
+      "temperature"
+     ],
+     "answer": 3,
+     "answerText": "temperature",
+     "explanation": "The Earth's temperature rises because greenhouse gases trap heat.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "ocean",
+      "atmosphere",
+      "habitat",
+      "planet"
+     ],
+     "answer": 1,
+     "answerText": "atmosphere",
+     "explanation": "Carbon dioxide stays in the atmosphere, the layer of gases around Earth.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "survive",
+      "regulate",
+      "melt",
+      "debate"
+     ],
+     "answer": 2,
+     "answerText": "melt",
+     "explanation": "Warmer temperatures make the polar ice caps melt into the sea.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "koala",
+      "litter",
+      "policy",
+      "drought"
+     ],
+     "answer": 3,
+     "answerText": "drought",
+     "explanation": "A drought is a long dry period that destroys the crops.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "release",
+      "design",
+      "contribute",
+      "reduce"
+     ],
+     "answer": 3,
+     "answerText": "reduce",
+     "explanation": "Walking more and wasting less energy reduces our carbon footprint.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  If we (21) ______ (install / installed) solar panels, the school will save a lot of money.\nSpeaker B:  I agree. The new system (22) ______ (would / will) produce clean electricity every day, even in winter.\nSpeaker A:  Yes, and fewer greenhouse gases (23) ______ (is / will be) released into the air.\nSpeaker B:  (24) ______ (However, / Therefore,) the students will learn about renewable energy from a real example.\nSpeaker A:  (25) ______ (Would / Will) you like to help me with the presentation?\nSpeaker B:  Of course! I'd love to. We can show the graphs and photos together, and the headmaster will see how useful the project is for all of us.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "install",
+      "installed"
+     ],
+     "answer": 0,
+     "answerText": "install",
+     "explanation": "The first conditional uses the present simple in the if clause.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "would",
+      "will"
+     ],
+     "answer": 1,
+     "answerText": "will",
+     "explanation": "The result clause of this real condition takes will produce.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "is",
+      "will be"
+     ],
+     "answer": 1,
+     "answerText": "will be",
+     "explanation": "The future passive will be released agrees with the plural gases.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "However,",
+      "Therefore,"
+     ],
+     "answer": 1,
+     "answerText": "Therefore,",
+     "explanation": "Therefore introduces the result that students will learn from a real example.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "Would",
+      "Will"
+     ],
+     "answer": 0,
+     "answerText": "Would",
+     "explanation": "Would you like is the polite way to offer or invite.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Howard Carter and the Golden Tomb\nHoward Carter was born in London in 1874. His father was an artist who painted animals, and Howard learned to draw by watching him. As a boy, he often visited a big house near his home, where there was a collection of Egyptian objects, and he became very interested in the history of ancient Egypt.\nIn 1891, when he was only seventeen, Howard travelled to Egypt to work with a team of archaeologists. His job was to copy the paintings on the walls of old temples and tombs. He worked hard, and he learned a lot about how to dig carefully without damaging the objects that were hidden in the sand.\nIn 1907, Howard met a rich Englishman called Lord Carnarvon, who loved ancient history and was ready to pay for new excavations. In 1917, they began to search for the tomb of a young pharaoh named Tutankhamun in the Valley of the Kings. Tutankhamun had become king at the age of nine and had died when he was about eighteen, and nobody had ever found his tomb.\nFor five years, the team found almost nothing, and Lord Carnarvon was ready to stop paying. Howard asked for one more season. In November 1922, a worker discovered a step in the sand, and soon the team had uncovered a whole staircase that led to a sealed door.\nHoward made a small hole in the door and looked inside with a candle. Lord Carnarvon asked him whether he could see anything, and Howard answered, \"Yes, wonderful things.\" The room was full of golden statues, chairs, jewellery and even a chariot. In all, there were more than five thousand objects in the tomb, and the famous golden mask of the young king was among them.\nIt took Howard and his team about ten years to clean, photograph and record everything. The treasures were taken to a museum in Cairo, where millions of visitors have seen them since then. Howard Carter died in 1939, but his discovery taught the world a great deal about the way that the ancient Egyptians lived and believed.\nHis story shows that patience and hard work can lead to a great success, even after many years of failure.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Howard's father was a/an ______.",
+     "options": [
+      "teacher",
+      "farmer",
+      "artist"
+     ],
+     "answer": 2,
+     "answerText": "artist",
+     "explanation": "The first paragraph says Howard's father painted animals as an artist.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "Howard went to Egypt at the age of ______.",
+     "options": [
+      "twenty",
+      "twenty-five",
+      "seventeen"
+     ],
+     "answer": 2,
+     "answerText": "seventeen",
+     "explanation": "Howard travelled to Egypt in 1891, when he was seventeen.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "Lord Carnarvon was ready to ______.",
+     "options": [
+      "build a museum",
+      "write a book",
+      "pay for excavations"
+     ],
+     "answer": 2,
+     "answerText": "pay for excavations",
+     "explanation": "Lord Carnarvon loved ancient history and paid for new excavations.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "Tutankhamun became king at the age of ______.",
+     "options": [
+      "nine",
+      "five",
+      "eighteen"
+     ],
+     "answer": 0,
+     "answerText": "nine",
+     "explanation": "Tutankhamun became king at the age of nine, the text says.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "The team found the staircase in ______.",
+     "options": [
+      "1907",
+      "1922",
+      "1917"
+     ],
+     "answer": 1,
+     "answerText": "1922",
+     "explanation": "A worker found the first step in November 1922.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "In the tomb there were more than ______ objects.",
+     "options": [
+      "five thousand",
+      "one thousand",
+      "ten thousand"
+     ],
+     "answer": 0,
+     "answerText": "five thousand",
+     "explanation": "The tomb held more than five thousand objects, including the golden mask.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "Howard's job in Egypt was to copy the ______ on the walls.",
+     "type": "short",
+     "accept": [
+      "paintings",
+      "pictures"
+     ],
+     "answerText": "paintings",
+     "explanation": "His job was copying the paintings on temple and tomb walls.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "Howard looked inside the room with a ______.",
+     "type": "short",
+     "accept": [
+      "candle"
+     ],
+     "answerText": "candle",
+     "explanation": "Howard made a hole and looked inside with a candle.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "The treasures were taken to a museum in ______.",
+     "type": "short",
+     "accept": [
+      "Cairo"
+     ],
+     "answerText": "Cairo",
+     "explanation": "The treasures went to a museum in Cairo, where visitors see them.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Howard Carter died in ______. (year)",
+     "type": "short",
+     "accept": [
+      "1939"
+     ],
+     "answerText": "1939",
+     "explanation": "Howard Carter died in 1939, after teaching the world about Egypt.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Our school pays a high electricity bill every month, and most of this energy comes from burning natural gas. In my opinion, the school should install solar panels on its roof, and I would like to explain why this is a good decision.\nThe first reason is the cost. Although the panels are expensive at the beginning, they produce electricity for twenty-five years or more, and the sun is free. According to the engineer who visited us, the school would pay back the cost in about eight years and then save money every month. These savings could be used to buy books, computers and sports equipment.\nThe second reason is the environment. Burning fossil fuels releases carbon dioxide, a greenhouse gas that contributes to global warming. Unlike fossil fuels, solar panels generate clean electricity and release no gases while they work. In this way, the school would reduce its carbon footprint and show that it takes the problem seriously.\nA third reason is education. Students could learn about renewable energy from a real system in their school. For instance, they could read the electricity meter, compare the results every week and make graphs in mathematics lessons. Science teachers would have a perfect example for their lessons about energy and the Sun.\nHowever, there are some disadvantages. First, the panels need regular cleaning because of the dust in our country, and cleaning needs time and care. Second, they produce no electricity at night, so the school would still need the national grid. Finally, some people worry about the large amount of money at the start.\nDespite these problems, I believe that the advantages are greater. The cleaning could be done by a student club every month. At night, the school is nearly empty, so it needs very little electricity. As for the cost, the government and some companies offer help to schools that want to use clean energy.\nAnother advantage is the good image of the school. Visitors and parents would see the panels and understand that our school cares about the future. Other schools in the region might follow our example, and this would multiply the benefit for the whole country. Some companies may even offer to sponsor a part of the system, because they like to support projects that help the environment and young people.\nTherefore, I recommend that the headmaster should approve the project. It would save money, protect the environment and teach students an important lesson about the future. To conclude, solar panels are a wise investment for our school.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "Where does most of the school's electricity come from?",
+     "type": "short",
+     "accept": [
+      "natural gas",
+      "burning natural gas",
+      "gas"
+     ],
+     "answerText": "natural gas",
+     "explanation": "Most of the school's electricity comes from burning natural gas.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "How long can solar panels produce electricity?",
+     "type": "short",
+     "accept": [
+      "twenty-five years",
+      "25 years",
+      "twenty-five years or more",
+      "25 years or more"
+     ],
+     "answerText": "twenty-five years or more",
+     "explanation": "Panels keep producing electricity for twenty-five years or more.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "Who visited the school and gave information about the cost?",
+     "type": "short",
+     "accept": [
+      "an engineer",
+      "the engineer",
+      "engineer"
+     ],
+     "answerText": "an engineer",
+     "explanation": "An engineer visited the school and explained the payback time.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "What could students read to compare the results every week?",
+     "type": "short",
+     "accept": [
+      "the electricity meter",
+      "electricity meter",
+      "meter"
+     ],
+     "answerText": "the electricity meter",
+     "explanation": "Students could read the electricity meter weekly and draw graphs.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "Why do the panels need regular cleaning?",
+     "type": "short",
+     "accept": [
+      "dust",
+      "because of the dust",
+      "the dust"
+     ],
+     "answerText": "because of the dust",
+     "explanation": "Dust in the country makes regular cleaning necessary for the panels.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "Who could clean the panels every month?",
+     "type": "short",
+     "accept": [
+      "a student club",
+      "student club",
+      "the students"
+     ],
+     "answerText": "a student club",
+     "explanation": "A student club could clean the panels once every month.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The writer thinks the school should install solar panels.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The writer recommends installing solar panels.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "The panels produce electricity at night.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The panels produce no electricity at night.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "The writer says the school is nearly empty at night.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The school is nearly empty at night.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer believes the disadvantages are greater than the advantages.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The writer believes the advantages are greater.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The pie chart shows the sources of electricity in a country in 2025.\n\nNatural gas is the largest source, and it produces 60% of the electricity, which is more than half of the total. Solar energy comes second with 20%, so it is one third of the size of gas. Wind provides 10% of the electricity. Hydropower and other sources are the smallest, and each of them provides only 5%.\n\nIt is interesting that renewable sources, which are solar, wind and hydropower, produce 35% of the total electricity together, while gas still produces the biggest share.\n\nIn conclusion, the chart shows that the country depends mainly on natural gas, but renewable energy is already an important source.",
+   "img": "img/g10-s1-test4-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Sources of electricity in a country in 2025 (%). Electricity: Natural gas 60, Solar 20, Wind 10, Hydropower 5, Other 5"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. You are the leader of your school's Science Club.",
+    "Task: Write a formal email to the headmaster asking for permission to use the school roof for a solar panel project.",
+    "You can include the following details.",
+    "- Why the project is useful.",
+    "- Who will do the work.",
+    "- When you would like to start.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Mr. Hilal,\n\nI am writing as the leader of the Science Club to ask for your permission to use the roof of the new building for a solar panel project.\n\nThe project would be very useful because the panels would produce clean electricity and reduce the school's bills. In addition, students would learn about renewable energy from a real system. The members of the Science Club will clean and check the panels every month, and a qualified engineer will install them. We would like to start next month, after the examinations, so that the work does not disturb the lessons.\n\nI would be very grateful if you could consider our request. Thank you for your time and support.\n\nYours sincerely,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Formal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "id": "g9-s1-print2",
+ "grade": 9,
+ "semester": 1,
+ "title": "Mock Exams G 9 Sem.1 - Mock 2",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار شامل 2",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What will the weather be like tomorrow?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'Tomorrow will be clear and warm.' Fog is today.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print2-l1-q1-a.png",
+      "img/g9-s1-print2-l1-q1-b.png",
+      "img/g9-s1-print2-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What is the speaker's father going to buy?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: He is going to buy an electric car next year.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print2-l1-q2-a.png",
+      "img/g9-s1-print2-l1-q2-b.png",
+      "img/g9-s1-print2-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What time does the coach leave?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'The coach leaves at half past eight' = 8:30.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print2-l1-q3-a.png",
+      "img/g9-s1-print2-l1-q3-b.png",
+      "img/g9-s1-print2-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What goes in the green bin?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'Green for glass.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print2-l1-q4-a.png",
+      "img/g9-s1-print2-l1-q4-b.png",
+      "img/g9-s1-print2-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What does the satellite take?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'A small satellite that takes photographs of the Earth.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print2-l1-q5-a.png",
+      "img/g9-s1-print2-l1-q5-b.png",
+      "img/g9-s1-print2-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-print2-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear a talk show in which Dr Said, a space engineer, answers questions from a presenter.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "What did Dr Said's uncle give him?",
+     "options": [
+      "a telescope",
+      "a book",
+      "a rocket"
+     ],
+     "answer": 0,
+     "answerText": "a telescope",
+     "explanation": "'My uncle gave me a small telescope.'",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "How long did he study mathematics each day?",
+     "options": [
+      "six hours",
+      "two hours",
+      "four hours"
+     ],
+     "answer": 0,
+     "answerText": "six hours",
+     "explanation": "'Six hours every day.'",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "What is his team building?",
+     "options": [
+      "a rocket engine",
+      "a dust collector",
+      "a satellite"
+     ],
+     "answer": 1,
+     "answerText": "a dust collector",
+     "explanation": "'A tool that will collect dust from Mars.'",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Why do they test every part?",
+     "options": [
+      "it is cheap",
+      "it is fun",
+      "it is dangerous"
+     ],
+     "answer": 2,
+     "answerText": "it is dangerous",
+     "explanation": "Space travel can be dangerous.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Which skill does he NOT mention?",
+     "options": [
+      "curiosity",
+      "patience",
+      "cooking"
+     ],
+     "answer": 2,
+     "answerText": "cooking",
+     "explanation": "He mentions curiosity, patience and teamwork.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-print2-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "will use",
+      "use",
+      "saves",
+      "using"
+     ],
+     "answer": 1,
+     "answerText": "use",
+     "explanation": "First conditional if-clause: present simple use.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "throws",
+      "throwing",
+      "throw",
+      "thrown"
+     ],
+     "answer": 2,
+     "answerText": "throw",
+     "explanation": "Present simple with 'many people': throw.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "is going",
+      "going",
+      "goes",
+      "went"
+     ],
+     "answer": 0,
+     "answerText": "is going",
+     "explanation": "A plan: is going to plant.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "planted",
+      "plants",
+      "plant",
+      "will plant"
+     ],
+     "answer": 0,
+     "answerText": "planted",
+     "explanation": "'Last year' needs the past simple: planted.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "be",
+      "was",
+      "will be",
+      "are"
+     ],
+     "answer": 2,
+     "answerText": "will be",
+     "explanation": "A prediction: will be higher.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "danger",
+      "dangerous",
+      "dangerously",
+      "endangered"
+     ],
+     "answer": 0,
+     "answerText": "danger",
+     "explanation": "The sentence needs a noun after 'in': danger.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "up",
+      "down",
+      "over",
+      "in"
+     ],
+     "answer": 1,
+     "answerText": "down",
+     "explanation": "Phrasal verb 'cut down on'.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "on",
+      "off",
+      "up",
+      "at"
+     ],
+     "answer": 1,
+     "answerText": "off",
+     "explanation": "Phrasal verb 'switch off'.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "join",
+      "joins",
+      "will join",
+      "joined"
+     ],
+     "answer": 3,
+     "answerText": "joined",
+     "explanation": "Past simple with 'last month': joined.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "was helping",
+      "helps",
+      "helping",
+      "has helped"
+     ],
+     "answer": 3,
+     "answerText": "has helped",
+     "explanation": "Present perfect for something that started and still continues: has helped.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Our planet is in danger. If we (11) ______ less electricity, we will save energy. Many people (12) ______ old phones away, but we should recycle them. My sister (13) ______ to plant a tree next week. Last year she (14) ______ twenty trees. Scientists say the sea (15) ______ higher. If nobody acts, many islands face (16) ______ . We must cut (17) ______ on plastic, and switch (18) ______ the lights when we leave. I (19) ______ the green club last month. It (20) ______ me learn more since then.\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Reem is fascinated by planets and would like to see them through a big telescope. She is free on Friday evening and does not mind staying out late. She will wear warm clothes.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Reem: planets, telescope, Friday night, warm clothes = Text B.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Talib enjoys cars and wants to learn how they work. He is free on Sunday morning and would like to question an engineer. He does not want to spend any money.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Talib: cars, Sunday morning, engineers, free = Text D.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Layan loves sewing and has lots of creative ideas. She would like to make something from rubbish that other people can admire. She hopes that her design may win something for her school.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Layan: sewing, recycled materials, design, prize for the school = Text C.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Jassim cares about nature, and he is willing to plant seeds. He would like to hear from an expert from the government, and he would be happy to take a plant home afterwards.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Jassim: nature, seeds, expert from Environment Authority, plant = Text A.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Planet Week\nJoin our Planet Week at school! Every day has a different theme, such as water, energy and recycling. Students make posters, plant seeds and bring old books for a book swap. A visitor from the Environment Authority will give a short talk on Wednesday. Everyone who takes part receives a small plant."
+    },
+    {
+     "id": "B",
+     "text": "B.  Star Gazing Night\nHave you ever looked at the planets through a telescope? Come to the desert camp on Friday night. Members of the astronomy society bring large telescopes and explain what you see. Hot drinks are provided, but please bring warm clothes and a blanket. The event starts at nine and finishes after midnight."
+    },
+    {
+     "id": "C",
+     "text": "C.  Eco Fashion Show\nCan old clothes become new? In our eco fashion show, students design outfits from recycled materials such as paper, plastic and cloth. Models are the students themselves, and the audience is welcome to watch. A panel of teachers chooses the most creative design, and the winner receives a sewing machine for the school."
+    },
+    {
+     "id": "D",
+     "text": "D.  Electric Car Demo\nSee the cars of the future! A local company is bringing six electric cars to the school car park on Sunday morning. Students can sit inside the cars, ask engineers questions and watch a charging demonstration. Entrance is free. A short film about battery technology is also shown in the hall."
+    },
+    {
+     "id": "E",
+     "text": "E.  Science Quiz\nTest your knowledge of science! Teams of four compete in a quiz about space and nature on Tuesday afternoon. There are five rounds, and each round lasts ten minutes. The winning team gets a trip to the science museum. Teams must register by Sunday, and all questions are in English."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "What is the most likely planet to colonise?",
+     "type": "short",
+     "accept": [
+      "Mars"
+     ],
+     "answerText": "Mars",
+     "explanation": "Paragraph 1: Mars is the most likely choice.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "What did moon research lead to?",
+     "type": "short",
+     "accept": [
+      "memory foam and water filters",
+      "memory foam",
+      "water filters",
+      "everyday products"
+     ],
+     "answerText": "memory foam and filters",
+     "explanation": "Paragraph 2: memory foam and water filters.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "How long is the journey to Mars?",
+     "type": "short",
+     "accept": [
+      "seven months",
+      "about seven months",
+      "7 months"
+     ],
+     "answerText": "about seven months",
+     "explanation": "Paragraph 3: about seven months.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What is missing on Mars?",
+     "type": "short",
+     "accept": [
+      "oxygen"
+     ],
+     "answerText": "oxygen",
+     "explanation": "Paragraph 3: there is no oxygen.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Who is Dr Salma?",
+     "type": "short",
+     "accept": [
+      "a scientist from Oman",
+      "an Omani scientist",
+      "a scientist"
+     ],
+     "answerText": "a scientist from Oman",
+     "explanation": "Paragraph 3: a scientist from Oman.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What could money solve at home?",
+     "type": "short",
+     "accept": [
+      "hunger, disease and climate change",
+      "hunger",
+      "disease",
+      "climate change",
+      "hunger and disease"
+     ],
+     "answerText": "hunger, disease, climate",
+     "explanation": "Paragraph 4: hunger, disease and climate change.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Should We Colonise Mars?",
+   "passage": "For decades, scientists have dreamed about living on another planet. Mars, our red neighbour, is the most likely choice. Several companies now plan to send humans there within the next twenty years. But is it a good idea to leave the Earth?\nThe supporters of Mars colonies give several reasons. First, our planet has limited resources, and the population is growing quickly. A second home would give humanity more space. Second, the technology needed for Mars will probably create new inventions. For example, the research for the first moon landing led to many everyday products, such as memory foam and water filters. Finally, some experts think that a colony on Mars would protect the human race if a disaster happened on Earth.\nHowever, there are strong arguments against it. A journey to Mars takes about seven months, and the astronauts would have to live in a tiny space. There is no oxygen on the planet, so people would need special suits all the time. The temperature drops to minus sixty degrees, and the radiation is dangerous. A scientist from Oman, Dr Salma, says that even a small accident could be fatal.\nMoreover, the cost is enormous. One estimate suggests that sending a single person to Mars would cost over a billion rials. Many people say that this money should be used to solve problems at home, such as hunger, disease and climate change. After all, nobody has found a better planet than the one we already live on.\nIn my opinion, we should continue to explore Mars, but we should not give up on Earth. Research can teach us useful lessons, and we will need them in order to protect our own planet. Living on Mars should be a dream for the future, not an excuse to ignore today's problems.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'It was the most exciting night of my life, and it began with a strange light in the sky.'",
+    "- Where were you and who was with you?",
+    "- What did you see and do?",
+    "- How did the night end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "It was the most exciting night of my life, and it began with a strange light in the sky. I was camping in the desert with my cousins, and we were lying on the sand, looking at the stars. Suddenly, a bright light crossed the sky very slowly.\n\nWe jumped up and shouted. My older cousin took out his phone and began to film, but the light disappeared behind the dunes. We were all frightened and excited at the same time. We ran back to the tent and woke up my uncle.\n\nHe listened to our story and smiled. 'That was probably the space station,' he explained. 'It passes over Oman every month.' We stayed awake until dawn, and I decided to become an astronomer.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Salim (subject: A trip to the science museum). Write a reply of at least 100 words.",
+    "Email: Hi! Our school is organising a trip to the science museum next month. I can invite one friend from another school, and I'd like to invite you. The trip is on a Thursday and finishes at four. Can you come? What would you like to see there? Could you also tell me what we should bring? Thanks! Salim",
+    "In your reply, you must:",
+    "- thank him for the invitation",
+    "- say if you can come",
+    "- say what you want to see",
+    "- say what to bring",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Salim,\n\nThank you very much for inviting me. It sounds like a wonderful trip, and I am really looking forward to it!\n\nI would love to come. Luckily, I do not have exams on that day, and my teacher says that I can ask for permission. I will ask my parents tonight.\n\nI am very interested in space, so I would like to see the planetarium. I would also like to try the robot exhibition because I have never seen one.\n\nWe should bring a bottle of water, a notebook and a small bag with lunch. I will also bring my camera. If it is hot, a hat will be useful.\n\nSee you soon!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

@@ -1,0 +1,698 @@
+{
+ "id": "g5-u4-test1",
+ "grade": 5,
+ "semester": 1,
+ "unit": 4,
+ "title": "Grade 5 · Unit 4 \"Off to the shops\" · Test 1",
+ "titleAr": "الصف الخامس · الوحدة 4 \"Off to the shops\" · اختبار 1",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "paperInstructions": "Answer ALL questions. Listen carefully to the recordings. For multiple-choice items, shade the bubble (○) under or next to the correct option. In Writing, write at least 40 words.",
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5)  (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues about shops. Match the dialogues with the pictures. There is one extra picture. For each dialogue, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "passage": null,
+   "pictures": [
+    {
+     "id": "A",
+     "emoji": "👟",
+     "label": "shoe shop"
+    },
+    {
+     "id": "B",
+     "emoji": "📰",
+     "label": "kiosk"
+    },
+    {
+     "id": "C",
+     "emoji": "💊",
+     "label": "pharmacy"
+    },
+    {
+     "id": "D",
+     "emoji": "🧸",
+     "label": "toy shop"
+    },
+    {
+     "id": "E",
+     "emoji": "🥩",
+     "label": "butcher's"
+    },
+    {
+     "id": "F",
+     "emoji": "💍",
+     "label": "jeweller's"
+    }
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Dialogue 1",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Dialogue 1 takes place at the butcher's, where people buy meat, so picture E is the match.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Dialogue 2",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Dialogue 2 takes place at the pharmacy, where people buy medicine, so picture C is the match.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Dialogue 3",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Dialogue 3 takes place at a kiosk, where people buy newspapers and drinks, so picture B is the match.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Dialogue 4",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Dialogue 4 takes place at a shoe shop, so picture A is the match.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Dialogue 5",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "In dialogue 5 the girl wants a silver ring, so the jeweller's in picture F is the match.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "audio": "audio/g5-u4-test1-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10)  (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between a brother and his sister about shopping. Listen, and shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "passage": null,
+   "items": [
+    {
+     "n": 6,
+     "stem": "Last week, the boy saw a watch at the ____.",
+     "options": [
+      "bookshop",
+      "jeweller's",
+      "kiosk"
+     ],
+     "answer": 1,
+     "answerText": "jeweller's",
+     "explanation": "The boy says he saw a nice watch at the jeweller's last week.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "The girl thinks they should buy Dad a ____.",
+     "options": [
+      "new watch",
+      "big book",
+      "blue shirt"
+     ],
+     "answer": 2,
+     "answerText": "blue shirt",
+     "explanation": "His sister suggests that they buy Dad a blue shirt.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "The bookshop is next to the ____.",
+     "options": [
+      "bank",
+      "bus station",
+      "greengrocer's"
+     ],
+     "answer": 0,
+     "answerText": "bank",
+     "explanation": "They say the bookshop is next to the bank.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "The boy and his sister have ____ rials altogether.",
+     "options": [
+      "twelve",
+      "ten",
+      "twenty-two"
+     ],
+     "answer": 2,
+     "answerText": "twenty-two",
+     "explanation": "They have twelve rials and ten rials, so they have twenty-two rials altogether.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "After the bookshop, they will buy ____ for Mum.",
+     "options": [
+      "flowers",
+      "fruit",
+      "a necklace"
+     ],
+     "answer": 1,
+     "answerText": "fruit",
+     "explanation": "They will buy some fruit at the greengrocer's for Mum.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g5-u4-test1-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5)  (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. There is one extra word. For each picture, shade in the bubble under the correct option."
+   ],
+   "passage": null,
+   "items": [
+    {
+     "n": 11,
+     "stem": "🥩",
+     "options": [
+      "money box",
+      "butcher's",
+      "fishmonger's",
+      "necklace",
+      "pharmacy",
+      "kiosk"
+     ],
+     "answer": 1,
+     "answerText": "butcher's",
+     "explanation": "A butcher's sells meat, so the word is butcher's.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "💊",
+     "options": [
+      "money box",
+      "butcher's",
+      "fishmonger's",
+      "necklace",
+      "pharmacy",
+      "kiosk"
+     ],
+     "answer": 4,
+     "answerText": "pharmacy",
+     "explanation": "You buy medicine at the pharmacy, so the word is pharmacy.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "📰",
+     "options": [
+      "money box",
+      "butcher's",
+      "fishmonger's",
+      "necklace",
+      "pharmacy",
+      "kiosk"
+     ],
+     "answer": 5,
+     "answerText": "kiosk",
+     "explanation": "A kiosk sells comics and newspapers, so the word is kiosk.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "📿",
+     "options": [
+      "money box",
+      "butcher's",
+      "fishmonger's",
+      "necklace",
+      "pharmacy",
+      "kiosk"
+     ],
+     "answer": 3,
+     "answerText": "necklace",
+     "explanation": "A necklace is jewellery for your neck, so the word is necklace.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "🐷",
+     "options": [
+      "money box",
+      "butcher's",
+      "fishmonger's",
+      "necklace",
+      "pharmacy",
+      "kiosk"
+     ],
+     "answer": 0,
+     "answerText": "money box",
+     "explanation": "You keep coins in a money box, so the word is money box.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10)  (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": null,
+   "items": [
+    {
+     "n": 16,
+     "stem": "She ____ to buy a new notebook.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "answer": 1,
+     "answerText": "has",
+     "explanation": "With she we say has to, so has is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "That is the woman ____ works in the shop.",
+     "options": [
+      "who",
+      "where"
+     ],
+     "answer": 0,
+     "answerText": "who",
+     "explanation": "We use who for a person, so who is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "It is the shop ____ I buy all my shoes.",
+     "options": [
+      "where",
+      "which"
+     ],
+     "answer": 0,
+     "answerText": "where",
+     "explanation": "We use where for a place, so where is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "The necklace ____ is in the window is nice.",
+     "options": [
+      "which",
+      "who"
+     ],
+     "answer": 0,
+     "answerText": "which",
+     "explanation": "We use which for a thing, so which is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "Yesterday, we ____ apples at our shop.",
+     "options": [
+      "sell",
+      "sold"
+     ],
+     "answer": 1,
+     "answerText": "sold",
+     "explanation": "Yesterday is in the past, so we use the past form sold.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5)  (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "passage": null,
+   "pictures": [
+    {
+     "id": "A",
+     "emoji": "🐷",
+     "label": "money box"
+    },
+    {
+     "id": "B",
+     "emoji": "🐟",
+     "label": "fishmonger's"
+    },
+    {
+     "id": "C",
+     "emoji": "🧸",
+     "label": "toy shop"
+    },
+    {
+     "id": "D",
+     "emoji": "📰",
+     "label": "kiosk"
+    },
+    {
+     "id": "E",
+     "emoji": "💊",
+     "label": "pharmacy"
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Come to our friendly shop! We sell fresh fish every morning. Buy two kilos today and get one fish free.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text is about a shop that sells fresh fish, so it matches the fishmonger's in picture B.",
+     "type": "mcq",
+     "star": false,
+     "textStem": true,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "I have to go to the pharmacy after school. My little brother is ill, and he needs some medicine.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text is about buying medicine for a little brother, so it matches the pharmacy in picture E.",
+     "type": "mcq",
+     "star": false,
+     "textStem": true,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Welcome to the toy shop. We have robots, dolls and games. Children under ten get a small gift today.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text is about a shop with robots, dolls and games, so it matches the toy shop in picture C.",
+     "type": "mcq",
+     "star": false,
+     "textStem": true,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "This kiosk is on the corner of my street. I buy a comic there every Friday with my pocket money.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text is about buying a comic at a kiosk, so it matches picture D.",
+     "type": "mcq",
+     "star": false,
+     "textStem": true,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "My money box is full! I saved ten rials, and now I can spend it on a present for Mum.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text is about a full money box with ten rials saved, so it matches picture A.",
+     "type": "mcq",
+     "star": false,
+     "textStem": true,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10)  (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "A Birthday Present",
+   "passage": "Last Saturday, Noor went to the shopping mall with her cousin Maryam. They wanted to buy a birthday present for Noor's grandmother. First, they went to the jeweller's, but the necklaces were too expensive. Then they visited the kiosk where Maryam bought a magazine. At last, they found a small shop which sold nice scarves. Noor chose a red scarf. It was only eight rials, and she had ten, so she was happy. The shop assistant was polite and put the scarf in a pretty bag. On the way home, they had juice at a cafe. Noor's grandmother loved her present.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Noor went to the mall alone.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "type": "tf",
+     "star": false,
+     "explanation": "Noor went to the mall with her cousin Maryam.",
+     "num": 6,
+     "answerText": "False"
+    },
+    {
+     "n": 27,
+     "stem": "The necklaces at the jeweller's were too expensive.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "type": "tf",
+     "star": false,
+     "explanation": "The necklaces at the jeweller's were too expensive.",
+     "num": 7,
+     "answerText": "True"
+    },
+    {
+     "n": 28,
+     "stem": "Maryam bought a magazine at the kiosk.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "type": "tf",
+     "star": false,
+     "explanation": "Maryam bought a magazine at the kiosk.",
+     "num": 8,
+     "answerText": "True"
+    },
+    {
+     "n": 29,
+     "stem": "The red scarf cost ten rials.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "type": "tf",
+     "star": false,
+     "explanation": "The red scarf cost eight rials.",
+     "num": 9,
+     "answerText": "False"
+    },
+    {
+     "n": 30,
+     "stem": "The shop assistant was rude.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "type": "tf",
+     "star": false,
+     "explanation": "The shop assistant was polite.",
+     "num": 10,
+     "answerText": "False"
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (5 marks)",
+   "marks": 5,
+   "type": "writing",
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "“My favourite shop”",
+    "Use these questions to plan your writing:",
+    "•  Where is the shop?",
+    "•  What does it look like?",
+    "•  What can you buy there?",
+    "•  Why do you like it?",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "model": "My favourite shop is the toy shop near my house. It is called Happy Toys. It is big and colourful, and it has a red door. You can buy robots, games and dolls there. I go there with my father on Fridays. The shop assistant is very friendly and polite. I like the shop because I always find a nice present for my little brother.",
+   "passage": null
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (5 marks)",
+   "marks": 5,
+   "type": "writing",
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: Your friend wants some information about shops.",
+    "Write an email to your friend Ali/Aisha telling him/her about a shop that you visited last weekend.",
+    "Use these questions to plan your writing:",
+    "•  What did you buy?",
+    "•  Where is the shop?",
+    "•  Who did you go with?",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "model": "Hi Aisha,\nThank you for your message. Last weekend I visited the Gift Shop in the shopping mall. It is next to the bank. I went there with my cousin Maryam. I bought a blue scarf for my grandmother. It cost eight rials. The shop assistant was polite and put the scarf in a pretty bag. I hope you can visit the shop soon!\nBest wishes,\nSalim",
+   "passage": null
+  }
+ ],
+ "pageBreaks": true,
+ "inlineGaps": true
+}

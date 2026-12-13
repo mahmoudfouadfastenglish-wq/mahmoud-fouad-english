@@ -1,0 +1,720 @@
+{
+ "id": "g5-s1-test5",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 5",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 5",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test5-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Dialogue 1",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Dialogue 1 is about a girl with short straight dark hair holding a birthday cake, so picture A is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-l1-a.png",
+      "img/g5-s1-test5-l1-b.png",
+      "img/g5-s1-test5-l1-c.png",
+      "img/g5-s1-test5-l1-d.png",
+      "img/g5-s1-test5-l1-e.png",
+      "img/g5-s1-test5-l1-f.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Dialogue 2",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Dialogue 2 is about a man giving a boy a gold medal at a school race, so picture B is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-l1-a.png",
+      "img/g5-s1-test5-l1-b.png",
+      "img/g5-s1-test5-l1-c.png",
+      "img/g5-s1-test5-l1-d.png",
+      "img/g5-s1-test5-l1-e.png",
+      "img/g5-s1-test5-l1-f.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Dialogue 3",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Dialogue 3 is about a boy typing on a laptop with a mouse, so picture C is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-l1-a.png",
+      "img/g5-s1-test5-l1-b.png",
+      "img/g5-s1-test5-l1-c.png",
+      "img/g5-s1-test5-l1-d.png",
+      "img/g5-s1-test5-l1-e.png",
+      "img/g5-s1-test5-l1-f.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Dialogue 4",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Dialogue 4 is about a girl paying with a wallet in a gift shop, so picture F is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-l1-a.png",
+      "img/g5-s1-test5-l1-b.png",
+      "img/g5-s1-test5-l1-c.png",
+      "img/g5-s1-test5-l1-d.png",
+      "img/g5-s1-test5-l1-e.png",
+      "img/g5-s1-test5-l1-f.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Dialogue 5",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Dialogue 5 is about a girl looking at the moon through a telescope, so picture D is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-l1-a.png",
+      "img/g5-s1-test5-l1-b.png",
+      "img/g5-s1-test5-l1-c.png",
+      "img/g5-s1-test5-l1-d.png",
+      "img/g5-s1-test5-l1-e.png",
+      "img/g5-s1-test5-l1-f.png"
+     ],
+     "num": 5
+    }
+   ],
+   "pictures": [
+    "img/g5-s1-test5-l1-a.png",
+    "img/g5-s1-test5-l1-b.png",
+    "img/g5-s1-test5-l1-c.png",
+    "img/g5-s1-test5-l1-d.png",
+    "img/g5-s1-test5-l1-e.png",
+    "img/g5-s1-test5-l1-f.png"
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Mrs Huda and her son Rashid. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test5-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "Rashid wants to go to the ____ on Saturday.",
+     "options": [
+      "museum",
+      "school",
+      "shopping centre"
+     ],
+     "answer": 2,
+     "answerText": "shopping centre",
+     "explanation": "Rashid asks his mum if he can go to the shopping centre with Salim on Saturday.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Salim's ____ will take them there.",
+     "options": [
+      "uncle",
+      "teacher",
+      "father"
+     ],
+     "answer": 2,
+     "answerText": "father",
+     "explanation": "Salim's father will take them in his car and wait for them.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Rashid has ____ rials in his wallet.",
+     "options": [
+      "five",
+      "seven",
+      "nine"
+     ],
+     "answer": 1,
+     "answerText": "seven",
+     "explanation": "Rashid says he has seven rials in his wallet.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Rashid has to be back before six because his ____ are coming for dinner.",
+     "options": [
+      "teachers",
+      "cousins",
+      "uncles"
+     ],
+     "answer": 1,
+     "answerText": "cousins",
+     "explanation": "His cousins are coming for dinner, so he has to be back before six.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Rashid will be back at ____.",
+     "options": [
+      "half past five",
+      "six o'clock",
+      "half past six"
+     ],
+     "answer": 0,
+     "answerText": "half past five",
+     "explanation": "Rashid says he will be back at half past five.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "img": "img/g5-s1-test5-vcb-1.png",
+     "options": [
+      "telephone",
+      "curly hair",
+      "letter",
+      "moustache",
+      "shoe shop",
+      "mouse"
+     ],
+     "answer": 1,
+     "answerText": "curly hair",
+     "explanation": "The picture shows a girl with long curly hair, so the word is curly hair.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "img": "img/g5-s1-test5-vcb-2.png",
+     "options": [
+      "telephone",
+      "curly hair",
+      "letter",
+      "moustache",
+      "shoe shop",
+      "mouse"
+     ],
+     "answer": 3,
+     "answerText": "moustache",
+     "explanation": "The picture shows a man with a big moustache, so the word is moustache.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "img": "img/g5-s1-test5-vcb-3.png",
+     "options": [
+      "telephone",
+      "curly hair",
+      "letter",
+      "moustache",
+      "shoe shop",
+      "mouse"
+     ],
+     "answer": 5,
+     "answerText": "mouse",
+     "explanation": "The picture shows a girl holding a computer mouse, so the word is mouse.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "img": "img/g5-s1-test5-vcb-4.png",
+     "options": [
+      "telephone",
+      "curly hair",
+      "letter",
+      "moustache",
+      "shoe shop",
+      "mouse"
+     ],
+     "answer": 2,
+     "answerText": "letter",
+     "explanation": "The picture shows a letter in an envelope with a stamp, so the word is letter.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "img": "img/g5-s1-test5-vcb-5.png",
+     "options": [
+      "telephone",
+      "curly hair",
+      "letter",
+      "moustache",
+      "shoe shop",
+      "mouse"
+     ],
+     "answer": 4,
+     "answerText": "shoe shop",
+     "explanation": "The picture shows a shop that sells shoes, so the word is shoe shop.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "My brother is ____ than me, but I am faster.",
+     "options": [
+      "taller",
+      "tallest"
+     ],
+     "answer": 0,
+     "answerText": "taller",
+     "explanation": "We compare two people, my brother and me, so we use the comparative taller.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "We ____ a mobile phone five years ago.",
+     "options": [
+      "don't have",
+      "didn't have"
+     ],
+     "answer": 1,
+     "answerText": "didn't have",
+     "explanation": "Five years ago is in the past, so the negative is didn't have.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "I ____ get a new jacket tomorrow. I'll ask Dad.",
+     "options": [
+      "will",
+      "did"
+     ],
+     "answer": 0,
+     "answerText": "will",
+     "explanation": "Tomorrow is in the future, so we use will.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "This is the girl ____ won the race.",
+     "options": [
+      "who",
+      "where"
+     ],
+     "answer": 0,
+     "answerText": "who",
+     "explanation": "We use who for a person, so who is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "You ____ have to hurry. The bus is late.",
+     "options": [
+      "don't",
+      "didn't"
+     ],
+     "answer": 0,
+     "answerText": "don't",
+     "explanation": "This sentence is about now, so the negative is don't have to.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test5-rdg1-a.png",
+    "img/g5-s1-test5-rdg1-b.png",
+    "img/g5-s1-test5-rdg1-c.png",
+    "img/g5-s1-test5-rdg1-d.png",
+    "img/g5-s1-test5-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Hanan has curly hair and is very quiet. At break, she sits under a tree and reads her favourite book.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text is about a girl with curly hair reading under a tree, so it matches picture C.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-rdg1-a.png",
+      "img/g5-s1-test5-rdg1-b.png",
+      "img/g5-s1-test5-rdg1-c.png",
+      "img/g5-s1-test5-rdg1-d.png",
+      "img/g5-s1-test5-rdg1-e.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Taha sends a message to his grandmother every evening. He types on his tablet and tells her about school.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text is about a boy sending a message on his tablet, so it matches picture D.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-rdg1-a.png",
+      "img/g5-s1-test5-rdg1-b.png",
+      "img/g5-s1-test5-rdg1-c.png",
+      "img/g5-s1-test5-rdg1-d.png",
+      "img/g5-s1-test5-rdg1-e.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "It is a clear night. Ibtisam opens her window and looks at the stars. She wants to be an astronaut.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text is about a girl looking at the stars from her window, so it matches picture B.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-rdg1-a.png",
+      "img/g5-s1-test5-rdg1-b.png",
+      "img/g5-s1-test5-rdg1-c.png",
+      "img/g5-s1-test5-rdg1-d.png",
+      "img/g5-s1-test5-rdg1-e.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Sulaiman wants a notebook. He gives two rials to the seller, who gives him the notebook and change.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text is about a boy giving coins to a seller, so it matches picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-rdg1-a.png",
+      "img/g5-s1-test5-rdg1-b.png",
+      "img/g5-s1-test5-rdg1-c.png",
+      "img/g5-s1-test5-rdg1-d.png",
+      "img/g5-s1-test5-rdg1-e.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Ghada is learning to juggle. She uses three oranges, but they keep falling, so she laughs and starts again.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text is about a girl juggling oranges in the kitchen, so it matches picture E.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test5-rdg1-a.png",
+      "img/g5-s1-test5-rdg1-b.png",
+      "img/g5-s1-test5-rdg1-c.png",
+      "img/g5-s1-test5-rdg1-d.png",
+      "img/g5-s1-test5-rdg1-e.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "",
+   "passage": "Ahmed is eleven and he loves science. He practised for two weeks at home on a cold, sunny weekend. Last month, his teacher chose him for the school talent show because he can do very interesting experiments. On the day of the show, Ahmed was nervous, but his mother said, \"You will be fine.\" He made a small volcano from sand, soap and water. When the volcano started to bubble, everyone said, \"Wow!\" After the show, the headmaster gave Ahmed a certificate. Ahmed's best friend, Said, was proud of him. After that, they went to the sweet shop and bought some cold juice to celebrate. Ahmed said, \"Next year, I will make a small rocket and launch it.\"",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Ahmed's teacher chose him for the talent show.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "His teacher chose him for the school talent show.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "Ahmed was not nervous on the day of the show.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Ahmed was nervous on the day of the show.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "He made a volcano from sand, soap and water.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "He made a small volcano from sand, soap and water.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "The headmaster gave him a certificate.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The headmaster gave Ahmed a certificate.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "Ahmed and Said bought some ice cream after the show.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "They went to the sweet shop and bought cold juice.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe a person in your family",
+    "Use these questions to plan your writing:",
+    "who the person is",
+    "what he or she looks like",
+    "what he or she is like",
+    "what he or she can do well"
+   ],
+   "type": "writing",
+   "model": "My uncle Said is my favourite person in my family. He is tall and he has a moustache. He is very kind and funny, and he is never rude. He is good at fixing cars and he can cook delicious food. I like visiting his house every weekend. On Fridays, he tells us funny stories after lunch and everybody laughs a lot. He is hard-working and he helps my father at his shop. I am proud of my uncle and I want to be like him. He is also a generous man who gives presents to every child in the family.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: Your cousin Ali lives in another city. He asked you about your last weekend.",
+    "Task: Write an email to Ali. Say where you went, who you went with and what you did."
+   ],
+   "type": "writing",
+   "model": "Hi Ali,\nHow are you? Last weekend, I went to the beach with my family. My cousins came too. We played football, swam in the sea and ate sandwiches. In the evening, we looked at the stars. It was a wonderful day. I hope you can come with us next time. My dad made a big fire and cooked fish for us. The water was warm and clear, and my little cousin found a beautiful shell. Next time, we will go to the beach with your family too.\nBest wishes,\nKhalid",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

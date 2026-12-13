@@ -1,0 +1,720 @@
+{
+ "id": "g5-s1-test2",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 2",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 2",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test2-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Dialogue 1",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Dialogue 1 is about a boy sending an email on a tablet, so picture C is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-l1-a.png",
+      "img/g5-s1-test2-l1-b.png",
+      "img/g5-s1-test2-l1-c.png",
+      "img/g5-s1-test2-l1-d.png",
+      "img/g5-s1-test2-l1-e.png",
+      "img/g5-s1-test2-l1-f.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Dialogue 2",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Dialogue 2 is about a girl posting a letter in a red postbox, so picture A is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-l1-a.png",
+      "img/g5-s1-test2-l1-b.png",
+      "img/g5-s1-test2-l1-c.png",
+      "img/g5-s1-test2-l1-d.png",
+      "img/g5-s1-test2-l1-e.png",
+      "img/g5-s1-test2-l1-f.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Dialogue 3",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Dialogue 3 is about a boy winning a running race and getting a medal, so picture B is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-l1-a.png",
+      "img/g5-s1-test2-l1-b.png",
+      "img/g5-s1-test2-l1-c.png",
+      "img/g5-s1-test2-l1-d.png",
+      "img/g5-s1-test2-l1-e.png",
+      "img/g5-s1-test2-l1-f.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Dialogue 4",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Dialogue 4 is about an old telephone on a table, so picture D is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-l1-a.png",
+      "img/g5-s1-test2-l1-b.png",
+      "img/g5-s1-test2-l1-c.png",
+      "img/g5-s1-test2-l1-d.png",
+      "img/g5-s1-test2-l1-e.png",
+      "img/g5-s1-test2-l1-f.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Dialogue 5",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Dialogue 5 is about a girl making a sandwich in a kitchen, so picture F is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-l1-a.png",
+      "img/g5-s1-test2-l1-b.png",
+      "img/g5-s1-test2-l1-c.png",
+      "img/g5-s1-test2-l1-d.png",
+      "img/g5-s1-test2-l1-e.png",
+      "img/g5-s1-test2-l1-f.png"
+     ],
+     "num": 5
+    }
+   ],
+   "pictures": [
+    "img/g5-s1-test2-l1-a.png",
+    "img/g5-s1-test2-l1-b.png",
+    "img/g5-s1-test2-l1-c.png",
+    "img/g5-s1-test2-l1-d.png",
+    "img/g5-s1-test2-l1-e.png",
+    "img/g5-s1-test2-l1-f.png"
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Mr Saif and his granddaughter Laila. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test2-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "When Grandpa was a boy, computers were very ____.",
+     "options": [
+      "new",
+      "big",
+      "cheap"
+     ],
+     "answer": 1,
+     "answerText": "big",
+     "explanation": "Grandpa says computers were very big and very expensive when he was a boy.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "He did his homework with a pen and ____.",
+     "options": [
+      "a tablet",
+      "a computer",
+      "paper"
+     ],
+     "answer": 2,
+     "answerText": "paper",
+     "explanation": "Grandpa used a pen and paper to do his homework.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "To talk to his friends, he wrote ____.",
+     "options": [
+      "letters",
+      "emails",
+      "messages"
+     ],
+     "answer": 0,
+     "answerText": "letters",
+     "explanation": "He wrote letters to talk to his friends.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "He could ride his bike to his friend's house in ____ minutes.",
+     "options": [
+      "five",
+      "ten",
+      "twenty"
+     ],
+     "answer": 1,
+     "answerText": "ten",
+     "explanation": "He could ride his bike to his friend's house in ten minutes.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Now, Grandpa sends messages to his ____ in Egypt.",
+     "options": [
+      "brother",
+      "cousin",
+      "sister"
+     ],
+     "answer": 2,
+     "answerText": "sister",
+     "explanation": "Now Grandpa sends messages to his sister in Egypt every day.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "img": "img/g5-s1-test2-vcb-1.png",
+     "options": [
+      "keyboard",
+      "telephone",
+      "mouse",
+      "tablet",
+      "CD player",
+      "mobile phone"
+     ],
+     "answer": 2,
+     "answerText": "mouse",
+     "explanation": "The picture shows a computer mouse, so the word is mouse.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "img": "img/g5-s1-test2-vcb-2.png",
+     "options": [
+      "keyboard",
+      "telephone",
+      "mouse",
+      "tablet",
+      "CD player",
+      "mobile phone"
+     ],
+     "answer": 5,
+     "answerText": "mobile phone",
+     "explanation": "The picture shows a mobile phone, so the word is mobile phone.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "img": "img/g5-s1-test2-vcb-3.png",
+     "options": [
+      "keyboard",
+      "telephone",
+      "mouse",
+      "tablet",
+      "CD player",
+      "mobile phone"
+     ],
+     "answer": 4,
+     "answerText": "CD player",
+     "explanation": "The picture shows a CD player, so the word is CD player.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "img": "img/g5-s1-test2-vcb-4.png",
+     "options": [
+      "keyboard",
+      "telephone",
+      "mouse",
+      "tablet",
+      "CD player",
+      "mobile phone"
+     ],
+     "answer": 3,
+     "answerText": "tablet",
+     "explanation": "The picture shows a tablet, so the word is tablet.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "img": "img/g5-s1-test2-vcb-5.png",
+     "options": [
+      "keyboard",
+      "telephone",
+      "mouse",
+      "tablet",
+      "CD player",
+      "mobile phone"
+     ],
+     "answer": 1,
+     "answerText": "telephone",
+     "explanation": "The picture shows a telephone with a cord, so the word is telephone.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "We ____ a phone in the house ten years ago.",
+     "options": [
+      "had",
+      "have"
+     ],
+     "answer": 0,
+     "answerText": "had",
+     "explanation": "Ten years ago is in the past, so we use had.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "Yesterday, I ____ my homework on the computer.",
+     "options": [
+      "do",
+      "did"
+     ],
+     "answer": 1,
+     "answerText": "did",
+     "explanation": "Yesterday is in the past, so we use did.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "When I was one, I ____ walk, but I couldn't talk.",
+     "options": [
+      "can",
+      "could"
+     ],
+     "answer": 1,
+     "answerText": "could",
+     "explanation": "This sentence is about ability in the past, so we use could.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "They ____ have a mobile phone last year.",
+     "options": [
+      "don't",
+      "didn't"
+     ],
+     "answer": 1,
+     "answerText": "didn't",
+     "explanation": "Last year is in the past, so the negative is didn't.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "____ you study English at school last week?",
+     "options": [
+      "Did",
+      "Do"
+     ],
+     "answer": 0,
+     "answerText": "Did",
+     "explanation": "The question is about last week, so it starts with Did.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test2-rdg1-a.png",
+    "img/g5-s1-test2-rdg1-b.png",
+    "img/g5-s1-test2-rdg1-c.png",
+    "img/g5-s1-test2-rdg1-d.png",
+    "img/g5-s1-test2-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Faisal wrote on his blog last night. He told readers about the first computers, which filled a whole room.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text is about a boy reading a blog about the first computers, so it matches picture B.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-rdg1-a.png",
+      "img/g5-s1-test2-rdg1-b.png",
+      "img/g5-s1-test2-rdg1-c.png",
+      "img/g5-s1-test2-rdg1-d.png",
+      "img/g5-s1-test2-rdg1-e.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Last week, Maha's class visited the National Museum. She bought a postcard of an old fort.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text is about a girl holding a postcard from a museum, so it matches picture E.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-rdg1-a.png",
+      "img/g5-s1-test2-rdg1-b.png",
+      "img/g5-s1-test2-rdg1-c.png",
+      "img/g5-s1-test2-rdg1-d.png",
+      "img/g5-s1-test2-rdg1-e.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Hilal won the school race on Sunday. The headmaster gave him a big cup, and his friends clapped for him.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text is about a boy who won a race and got a big cup, so it matches picture C.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-rdg1-a.png",
+      "img/g5-s1-test2-rdg1-b.png",
+      "img/g5-s1-test2-rdg1-c.png",
+      "img/g5-s1-test2-rdg1-d.png",
+      "img/g5-s1-test2-rdg1-e.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Every Thursday, Amna tells a story to the younger children in the library. They listen quietly.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text is about a girl telling a story to small children, so it matches picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-rdg1-a.png",
+      "img/g5-s1-test2-rdg1-b.png",
+      "img/g5-s1-test2-rdg1-c.png",
+      "img/g5-s1-test2-rdg1-d.png",
+      "img/g5-s1-test2-rdg1-e.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "My great-grandfather could write beautiful letters. He held a pen in his hand and wrote slowly on thick paper.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text is about an old man writing with a pen on paper, so it matches picture D.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test2-rdg1-a.png",
+      "img/g5-s1-test2-rdg1-b.png",
+      "img/g5-s1-test2-rdg1-c.png",
+      "img/g5-s1-test2-rdg1-d.png",
+      "img/g5-s1-test2-rdg1-e.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "",
+   "passage": "Last Saturday, Yaqoob and his sister Buthaina cleaned the storeroom at home. They found an old box under a table. Inside the box, there was a CD player, some CDs and a very old camera. Yaqoob picked up the camera. \"Whose is this?\" he asked. \"It was Dad's,\" said Buthaina. \"He used it when he was a student.\" They took the box to their father. He smiled and said, \"I had these things twenty years ago. I listened to music every night on that CD player.\" Then he put a CD in the player, and the room filled with music. The children laughed and danced. In the evening, their father took photos of them with the old camera.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Yaqoob and Buthaina cleaned the storeroom on Sunday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "They cleaned the storeroom last Saturday.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "They found the box under a table.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "They found the old box under a table.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "There was a CD player in the box.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "There was a CD player in the box.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Their father had the things thirty years ago.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Their father says he had these things twenty years ago.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "The father took photos with the old camera in the evening.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Their father took photos with the old camera in the evening.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe a gadget you like",
+    "Use these questions to plan your writing:",
+    "what it is",
+    "what it looks like",
+    "what you can do with it",
+    "why you like it"
+   ],
+   "type": "writing",
+   "model": "My favourite gadget is my tablet. It is small and light, and it is blue. I can read stories, watch videos and play games on it. I also send emails to my cousin in Sohar. I like my tablet because it helps me with my homework, and I can take it to my grandmother's house. It has a big screen and a good camera, so I can take photos of my family. My brother also uses it, but he has to ask me first. It is the best gadget in our house.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: You visited a museum last weekend with your family. Your friend Tom could not come.",
+    "Task: Write an email to Tom. Say where you went, what you saw and what you liked."
+   ],
+   "type": "writing",
+   "model": "Hi Tom,\nHow are you? Last Saturday, I went to the National Museum with my family. We saw old coins, big swords and a model of an old ship. I took a lot of photos. I liked the old ship best. It was beautiful. You can come with us next time. We also had lunch in the museum cafe and I drank orange juice. My little sister liked the colourful boats and she bought a postcard for her room. We went home at four o'clock.\nBest wishes,\nAhmed",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,795 @@
+{
+ "id": "g10-s1-test7",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 7",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 7",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between two students about starting a school blog. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What will the school blog have?",
+     "explanation": "It will have school news, interviews with teachers and book reviews.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "only sports news",
+      "news, interviews, book reviews",
+      "only photographs"
+     ],
+     "answer": 1,
+     "answerText": "news, interviews, book reviews"
+    },
+    {
+     "n": 2,
+     "stem": "How often will they publish new posts?",
+     "explanation": "They will publish on Monday and Thursday, so twice a week.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "once a week",
+      "every day",
+      "twice a week"
+     ],
+     "answer": 2,
+     "answerText": "twice a week"
+    },
+    {
+     "n": 3,
+     "stem": "What will Reem write?",
+     "explanation": "Reem says she can write the book reviews.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "book reviews",
+      "school news",
+      "interviews"
+     ],
+     "answer": 0,
+     "answerText": "book reviews"
+    },
+    {
+     "n": 4,
+     "stem": "Who will take the photographs?",
+     "explanation": "Sultan has a good camera and will take the photos.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "Sultan",
+      "Majid",
+      "Mr Hamdan"
+     ],
+     "answer": 0,
+     "answerText": "Sultan"
+    },
+    {
+     "n": 5,
+     "stem": "Where will they meet?",
+     "explanation": "They will meet in the library during the first break.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "in the computer room",
+      "in the canteen",
+      "in the library"
+     ],
+     "answer": 2,
+     "answerText": "in the library"
+    },
+    {
+     "n": 6,
+     "stem": "Which name do both students like?",
+     "explanation": "Both prefer Student Voice.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "School Times",
+      "Student Voice",
+      "Our Corner"
+     ],
+     "answer": 1,
+     "answerText": "Student Voice"
+    },
+    {
+     "n": 7,
+     "stem": "What must a teacher do before a post is published?",
+     "explanation": "Every post must be checked by a teacher.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "write it",
+      "print it",
+      "check it"
+     ],
+     "answer": 2,
+     "answerText": "check it"
+    }
+   ],
+   "audio": "audio/g10-s1-test7-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about the history of the newspaper.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "What was the name of the Roman newspaper? (two words)",
+     "explanation": "The Romans had a kind of newspaper called the Acta Diurna.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "Acta Diurna",
+      "the Acta Diurna"
+     ],
+     "answerText": "Acta Diurna"
+    },
+    {
+     "n": 9,
+     "stem": "Who invented the printing press? (name)",
+     "explanation": "The speaker says Johannes Gutenberg invented it.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "Johannes Gutenberg",
+      "Gutenberg"
+     ],
+     "answerText": "Johannes Gutenberg"
+    },
+    {
+     "n": 10,
+     "stem": "In which year did the first regular printed newspaper appear? (year)",
+     "explanation": "The first regular printed newspaper appeared in 1605.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "1605"
+     ],
+     "answerText": "1605"
+    },
+    {
+     "n": 11,
+     "stem": "What should readers check before sharing a story? (List one)",
+     "explanation": "Readers should check the source and the date.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "the source",
+      "the date",
+      "the source and the date"
+     ],
+     "answerText": "the source"
+    },
+    {
+     "divider": "Task Two: Listen again. For each item, shade in the bubble next to True or False."
+    },
+    {
+     "n": 12,
+     "stem": "The Romans fixed news sheets to walls.",
+     "explanation": "True. News sheets were fixed to walls in public places.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True"
+    },
+    {
+     "n": 13,
+     "stem": "Gutenberg's invention made books more expensive.",
+     "explanation": "False. Books and news became cheaper.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False"
+    },
+    {
+     "n": 14,
+     "stem": "Television arrived before radio.",
+     "explanation": "False. Radio arrived in the 1920s and television in the 1950s.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False"
+    },
+    {
+     "n": 15,
+     "stem": "Some online stories are false.",
+     "explanation": "True. Anybody can publish a story online, and some are false.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True"
+    }
+   ],
+   "audio": "audio/g10-s1-test7-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Many teenagers are (16) ______ for several hours every day. They log in to their accounts, (17) ______ videos, and click on links that they find. Some of them are (18) ______ social media and cannot stop checking their phones. Parents often tell them to (19) ______ the screen and go outside. Experts say that too much screen time reduces the (20) ______ of young people, so it becomes difficult for them to concentrate on a long task such as reading a book.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "logging out",
+      "hanging up",
+      "making up",
+      "going online"
+     ],
+     "answer": 3,
+     "answerText": "going online",
+     "explanation": "Going online means connecting to the Internet, which teenagers do daily.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "deal with",
+      "scroll through",
+      "log out of",
+      "give up"
+     ],
+     "answer": 1,
+     "answerText": "scroll through",
+     "explanation": "Scroll through means moving down the screen to see more videos.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "addicted to",
+      "reluctant to",
+      "responsible for",
+      "due to"
+     ],
+     "answer": 0,
+     "answerText": "addicted to",
+     "explanation": "Addicted to means unable to stop, which explains the constant checking.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "plug in",
+      "bring up",
+      "look up",
+      "turn off"
+     ],
+     "answer": 3,
+     "answerText": "turn off",
+     "explanation": "Turn off means stopping the screen so the teenagers go outside.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "gender",
+      "homepage",
+      "layout",
+      "attention span"
+     ],
+     "answer": 3,
+     "answerText": "attention span",
+     "explanation": "Attention span is the time you can concentrate on one task.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  The Earth's temperature (21) ______ (are rising / is rising) every year.\nSpeaker B:  Yes. Many trees (22) ______ (were cut / was cut) down last year, (23) ______ (because / so) there is more carbon dioxide in the air.\nSpeaker A:  That's terrible. Is the situation (24) ______ (as bad as / as bad than) it was ten years ago?\nSpeaker B:  It's worse, I think. Many scientists (25) ______ (would / will) give a talk at our school next week.\nSpeaker A:  I will go, and I will take notes for my project.\nSpeaker B:  Good idea. I will also come with you and bring my camera, so that we can take photos for the project.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "are rising",
+      "is rising"
+     ],
+     "answer": 1,
+     "answerText": "is rising",
+     "explanation": "Temperature is singular, so the present continuous needs is rising.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "were cut",
+      "was cut"
+     ],
+     "answer": 0,
+     "answerText": "were cut",
+     "explanation": "Trees is plural, so the past passive requires were cut.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "because",
+      "so"
+     ],
+     "answer": 1,
+     "answerText": "so",
+     "explanation": "So introduces the result of fewer trees and more carbon dioxide.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "as bad as",
+      "as bad than"
+     ],
+     "answer": 0,
+     "answerText": "as bad as",
+     "explanation": "The comparison as bad as needs as in both positions.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "would",
+      "will"
+     ],
+     "answer": 1,
+     "answerText": "will",
+     "explanation": "Next week is a future plan, so will give is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "The Summer I Visited a Wind Farm\nMy name is Yousef, and I am sixteen. Last July, my uncle Salim, who is an engineer, invited me to spend three days at the wind farm where he works in Dhofar. I was delighted, because I had always wanted to see a real wind turbine, and my school project that year was about renewable energy.\nWe left at six o'clock in the morning and drove for two hours across the desert. When I first saw the turbines, I could not believe how big they were. Each tower was almost eighty metres tall, and the blades were longer than a school bus. They turned slowly but powerfully in the strong wind.\nMy uncle explained that the wind turns the blades, the blades turn a machine called a generator, and the generator produces electricity. He took me inside one of the towers. We climbed a long staircase, and at the top I could see the whole farm, with its thirty turbines in straight lines.\nIn the control room, engineers watched screens that showed how much electricity each turbine produced. My uncle told me that the farm gave power to about sixteen thousand homes, and that it saved thousands of tonnes of carbon dioxide every year compared with a gas power station. I wrote all these numbers in my notebook.\nI also learned about some difficulties. The wind does not blow every day, so the farm cannot always produce the same amount of electricity. Sand can damage the blades, and workers must clean and check them regularly. Another problem is the cost: building a wind farm is expensive, although the wind itself is free.\nOn the last day, I helped the team to measure the speed of the wind with a small instrument, and I wrote a short report with my uncle. I felt very proud when the manager read it and said that it was good. I decided that I wanted to become an engineer too.\nWhen I returned to school, I presented my project to the class with photographs. My teacher gave me the highest mark, and several friends asked whether they could visit the farm next year. That summer taught me that science becomes much more exciting when we see it with our own eyes.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Yousef's uncle works at a wind farm in ______.",
+     "options": [
+      "Musandam",
+      "Sohar",
+      "Dhofar"
+     ],
+     "answer": 2,
+     "answerText": "Dhofar",
+     "explanation": "His uncle Salim works at a wind farm in Dhofar.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "The journey took about ______.",
+     "options": [
+      "one hour",
+      "five hours",
+      "two hours"
+     ],
+     "answer": 2,
+     "answerText": "two hours",
+     "explanation": "The drive across the desert took about two hours.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "Each tower was almost ______ metres tall.",
+     "options": [
+      "fifty",
+      "one hundred",
+      "eighty"
+     ],
+     "answer": 2,
+     "answerText": "eighty",
+     "explanation": "Each tower was almost eighty metres tall, Yousef noticed.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "The farm had ______ turbines.",
+     "options": [
+      "thirty",
+      "thirteen",
+      "three hundred"
+     ],
+     "answer": 0,
+     "answerText": "thirty",
+     "explanation": "The farm had thirty turbines standing in straight lines.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "The farm gave power to about ______ homes.",
+     "options": [
+      "sixty thousand",
+      "sixteen thousand",
+      "six million"
+     ],
+     "answer": 1,
+     "answerText": "sixteen thousand",
+     "explanation": "The farm supplied power to about sixteen thousand homes.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "Building a wind farm is ______.",
+     "options": [
+      "expensive",
+      "cheap",
+      "quick"
+     ],
+     "answer": 0,
+     "answerText": "expensive",
+     "explanation": "Building a wind farm costs a lot, although the wind is free.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "The generator produces ______.",
+     "type": "short",
+     "accept": [
+      "electricity",
+      "power"
+     ],
+     "answerText": "electricity",
+     "explanation": "The generator turns the movement of the blades into electricity.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "Sand can damage the ______.",
+     "type": "short",
+     "accept": [
+      "blades",
+      "turbine blades"
+     ],
+     "answerText": "blades",
+     "explanation": "Sand can damage the blades, so workers clean and check them.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "Yousef measured the speed of the ______ with a small instrument.",
+     "type": "short",
+     "accept": [
+      "wind"
+     ],
+     "answerText": "wind",
+     "explanation": "Yousef measured the speed of the wind with a small instrument.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Yousef's teacher gave him the ______ mark.",
+     "type": "short",
+     "accept": [
+      "highest",
+      "best"
+     ],
+     "answerText": "highest",
+     "explanation": "His teacher gave him the highest mark for the project.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "In many schools, there is a rule that students must switch off their phones during the school day. Some people think that this rule is necessary, while others believe that phones should be allowed in class. In this essay, I will discuss both sides and give my opinion.\nLet us start with the arguments against phones. First, phones distract students. A message or a notification can take a student's attention away from the lesson, and it may take several minutes to return to the topic. Second, phones can be used to cheat in exams. A student can take a photo of the questions or search for the answers in seconds. Third, phones may cause cyber bullying, because students can send hurtful messages to others very easily.\nOn the other hand, there are also strong arguments in favour of phones. They are powerful learning tools. A student can use a dictionary app, translate a word, look up a fact or record the teacher's explanation. Many teachers use educational apps and quizzes that make lessons more interactive. In addition, phones help in emergencies, because a student can call a parent quickly if there is a problem.\nSome schools that have banned phones report positive results. In one school in the UK, for example, test scores became a little higher, especially for weaker students, after the school removed phones from the classrooms. Other schools that allow phones with clear rules say that students use them responsibly and learn digital skills.\nIn my opinion, the best solution is to allow phones only for learning. Students should keep their phones in their bags during lessons, and they can take them out only when the teacher asks them to use an app or look up information. During breaks, they should be free to use them to talk to their families. Teachers must also explain the dangers of cyber bullying and fake news.\nI believe that this solution is better than a complete ban, because it teaches self-control. When students learn to use phones wisely at school, they will use them wisely in life. Moreover, a complete ban is difficult to enforce, since many students hide their phones.\nFinally, parents also have a role. They should talk to their children about safe use and agree on clear times for phones at home, because rules at school work better when families support them.\nIn conclusion, phones are neither completely good nor completely bad. If schools and families set clear rules, phones can become a useful tool for learning.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "What can take a student's attention away from the lesson?",
+     "type": "short",
+     "accept": [
+      "a message",
+      "a notification",
+      "a message or a notification",
+      "messages"
+     ],
+     "answerText": "a message or notification",
+     "explanation": "A message or notification can pull attention away from the lesson.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "What can a student take a photo of to cheat?",
+     "type": "short",
+     "accept": [
+      "the questions",
+      "the exam questions",
+      "exam questions"
+     ],
+     "answerText": "the exam questions",
+     "explanation": "A student can photograph the questions and search for answers.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "What can students record with a phone?",
+     "type": "short",
+     "accept": [
+      "the teacher's explanation",
+      "teacher's explanation",
+      "the explanation",
+      "the teacher explanation"
+     ],
+     "answerText": "the teacher's explanation",
+     "explanation": "Phones can record the teacher's explanation for later study.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "Who can students call quickly in an emergency?",
+     "type": "short",
+     "accept": [
+      "a parent",
+      "parent",
+      "parents"
+     ],
+     "answerText": "a parent",
+     "explanation": "In an emergency a student can call a parent quickly.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "Which country is mentioned as having a school that removed phones?",
+     "type": "short",
+     "accept": [
+      "the UK",
+      "UK",
+      "the United Kingdom"
+     ],
+     "answerText": "the UK",
+     "explanation": "The essay mentions a school in the UK that removed phones.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "Where should students keep their phones during lessons?",
+     "type": "short",
+     "accept": [
+      "in their bags",
+      "bags",
+      "in bags"
+     ],
+     "answerText": "in their bags",
+     "explanation": "Students should keep their phones in their bags during lessons.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The writer thinks that phones are always bad for students.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The writer calls phones neither completely good nor bad.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "Some teachers use educational apps and quizzes.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Some teachers use educational apps and quizzes.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "The writer prefers a complete ban on phones.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The writer prefers allowing phones for learning only.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "A complete ban is difficult to enforce.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Many students hide their phones, so a ban is hard, and.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The pie chart shows how teenagers spend their time online.\n\nSocial media takes the biggest share, at 40% of the total time, which is almost half. Watching videos comes second with 25%, so it is about one quarter. Games and homework take the same amount of time, and each of them represents 15%. The smallest share is for other activities, with only 5%.\n\nIt is worth noting that social media and videos together make 65% of the time, whereas homework takes only 15%.\n\nIn conclusion, the chart shows that teenagers use the Internet mainly for entertainment, and they spend relatively little time on homework.",
+   "img": "img/g10-s1-test7-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: How teenagers spend their time online (%). Online time: Social media 40, Videos 25, Games 15, Homework 15, Other 5"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. There has been a very hot summer in your town, and your friend Sam in the UK has asked about it.",
+    "Task: Write an informal email to Sam about the hot weather.",
+    "You can include the following details.",
+    "- What the weather has been like.",
+    "- How it affects your daily life.",
+    "- What you think about global warming.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Sam,\n\nThanks for your email! I'm sorry it took me so long to reply. It's been so hot here that I haven't felt like doing anything!\n\nThis summer has been the hottest that I can remember. Last week, the temperature reached 47 degrees, so we stayed at home most of the day with the air conditioning on. We only went out in the evening. It has also affected school, because the sports lessons have been moved inside. I think that global warming is the reason for this, and I'm a bit worried about the future. We should use less electricity and plant more trees.\n\nWhat is the weather like in your town? Write soon!\n\nBest wishes,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Informal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

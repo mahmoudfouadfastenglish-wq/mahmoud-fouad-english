@@ -1,0 +1,851 @@
+{
+ "id": "g11-s1-test7",
+ "grade": 11,
+ "semester": 1,
+ "title": "Grade 11 Semester 1 - Practice Test 7",
+ "titleAr": "الصف الحادي عشر - الفصل الأول - اختبار تدريبي 7",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "audio": "audio/g11-s1-test7-l1.mp3",
+   "intro": [
+    "You are going to hear a conversation between two students, Khalid and Noor, at the school Innovation Fair. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "This year, the Innovation Fair has ____________ projects.",
+     "options": [
+      "thirty",
+      "forty",
+      "fourteen"
+     ],
+     "answer": 1,
+     "answerText": "forty",
+     "explanation": "Khalid says the fair has forty projects this year.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Noor wants to visit the ____________ first.",
+     "options": [
+      "water-cleaning robot",
+      "solar car",
+      "smart bin"
+     ],
+     "answer": 0,
+     "answerText": "water-cleaning robot",
+     "explanation": "Noor wants to see the water-cleaning robot first.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "Last year's winner was ____________.",
+     "options": [
+      "a Grade 10 girl",
+      "a Grade 12 boy",
+      "a teacher"
+     ],
+     "answer": 0,
+     "answerText": "a Grade 10 girl",
+     "explanation": "A Grade 10 girl won last year with a smart alarm.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "The robot show starts at ____________.",
+     "options": [
+      "10:00",
+      "11:00",
+      "10:30"
+     ],
+     "answer": 2,
+     "answerText": "10:30",
+     "explanation": "The robot show begins at half past ten in the morning.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "The smart bin can ____________ rubbish.",
+     "options": [
+      "burn",
+      "sort",
+      "hide"
+     ],
+     "answer": 1,
+     "answerText": "sort",
+     "explanation": "The smart bin sorts rubbish into plastic and metal.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Noor agrees to take ____ for the school magazine.",
+     "options": [
+      "photos",
+      "notes",
+      "videos"
+     ],
+     "answer": 0,
+     "answerText": "photos",
+     "explanation": "Noor agrees to take photos for the school magazine.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "They will write the report in the ____________.",
+     "options": [
+      "library",
+      "computer lab",
+      "canteen"
+     ],
+     "answer": 1,
+     "answerText": "computer lab",
+     "explanation": "They will write the report in the computer lab after twelve.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "audio": "audio/g11-s1-test7-l2.mp3",
+   "intro": [
+    "You are going to hear a talk about robots in our lives.",
+    "Part One: Listen and for each item, write a short answer (not more than FOUR words or a number).",
+    "Part Two: Listen again. For each item, shade in the bubble next to the correct option.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "When did the first industrial robot start work? (number)",
+     "type": "short",
+     "accept": [
+      "1961",
+      "in 1961"
+     ],
+     "answerText": "1961",
+     "explanation": "The first industrial robot started work in 1961.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "What was the first robot's name?",
+     "type": "short",
+     "accept": [
+      "Unimate",
+      "unimate"
+     ],
+     "answerText": "Unimate",
+     "explanation": "Its name was Unimate, a big mechanical arm.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "How many industrial robots are in the world today?",
+     "type": "short",
+     "accept": [
+      "more than three million",
+      "three million",
+      "3 million",
+      "more than 3 million",
+      "over three million"
+     ],
+     "answerText": "more than three million",
+     "explanation": "Today there are more than three million industrial robots.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "num": 11,
+     "stem": "What do hospital robots carry to the rooms?",
+     "type": "short",
+     "accept": [
+      "medicine",
+      "the medicine",
+      "medicines"
+     ],
+     "answerText": "medicine",
+     "explanation": "Hospital robots carry medicine to the right rooms.",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 12,
+     "num": 12,
+     "stem": "The cafe in Muscat uses a robot ____________.",
+     "options": [
+      "cook",
+      "cleaner",
+      "waiter"
+     ],
+     "answer": 2,
+     "answerText": "waiter",
+     "explanation": "A Muscat cafe uses a robot waiter to carry coffee.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 13,
+     "stem": "Flying robots check the health of ____________.",
+     "options": [
+      "farmers",
+      "palm trees",
+      "animals"
+     ],
+     "answer": 1,
+     "answerText": "palm trees",
+     "explanation": "Flying robots check the health of palm trees from above.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 14,
+     "stem": "The speaker believes robots will ____________.",
+     "options": [
+      "take all our jobs",
+      "stop factories working",
+      "create new jobs too"
+     ],
+     "answer": 2,
+     "answerText": "create new jobs too",
+     "explanation": "New technology removes jobs but also creates new ones.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 15,
+     "stem": "At the end, the speaker says the most important skills are the ____ ones.",
+     "options": [
+      "human",
+      "computer",
+      "factory"
+     ],
+     "answer": 0,
+     "answerText": "human",
+     "explanation": "Human skills matter most in the future.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read the dialogue. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "A: Could you tell me when the museum (1) ______ ?\nB: It closes at six, so you have two hours.\nA: Are these old machines real?\nB: This astrolabe (2) ______ by sailors hundreds of years ago.\nA: Amazing. People (3) ______ travel long distances using the stars.\nB: That clock (4) ______ in 1890.\nA: I (5) ______ seeing such clever things!\nB: Enjoy your visit!",
+   "items": [
+    {
+     "n": 16,
+     "num": 1,
+     "stem": "",
+     "options": [
+      "does it close",
+      "closes"
+     ],
+     "answer": 1,
+     "answerText": "closes",
+     "explanation": "An indirect question keeps statement order, so closes follows the subject.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 2,
+     "stem": "",
+     "options": [
+      "was used",
+      "used"
+     ],
+     "answer": 0,
+     "answerText": "was used",
+     "explanation": "The astrolabe received the action, so the past passive form fits.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 3,
+     "stem": "",
+     "options": [
+      "are used to",
+      "used to"
+     ],
+     "answer": 1,
+     "answerText": "used to",
+     "explanation": "Used to describes a past habit that has now ended.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 4,
+     "stem": "",
+     "options": [
+      "was made",
+      "made"
+     ],
+     "answer": 0,
+     "answerText": "was made",
+     "explanation": "The clock received the action, so the past passive is needed.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 5,
+     "stem": "",
+     "options": [
+      "didn't use to",
+      "am not used to"
+     ],
+     "answer": 1,
+     "answerText": "am not used to",
+     "explanation": "Am not used to means the experience is still unfamiliar.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Fifteen-year-old Huda won first prize in the National (6) ______ Competition for schools last week. Her invention is a small solar (7) ______ that cleans water in villages. Huda says the idea came to her when she saw people carrying heavy water (8) ______ from a far well. Her science teacher helped her build the first model in the school (9) ______. Next month, Huda will show her invention at an international (10) ______ in Dubai. The judges said it could help many families.",
+   "items": [
+    {
+     "n": 21,
+     "num": 6,
+     "stem": "",
+     "options": [
+      "Scientist",
+      "Scientists",
+      "Science"
+     ],
+     "answer": 2,
+     "answerText": "Science",
+     "explanation": "The name needs the noun science, not the person word.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 7,
+     "stem": "",
+     "options": [
+      "engine",
+      "bicycle",
+      "device"
+     ],
+     "answer": 2,
+     "answerText": "device",
+     "explanation": "A small solar device is the machine that cleans water.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 8,
+     "stem": "",
+     "options": [
+      "bottles",
+      "books",
+      "baskets"
+     ],
+     "answer": 0,
+     "answerText": "bottles",
+     "explanation": "People carry water from the well in heavy bottles.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 9,
+     "stem": "",
+     "options": [
+      "library",
+      "playground",
+      "laboratory"
+     ],
+     "answer": 2,
+     "answerText": "laboratory",
+     "explanation": "The teacher built the first model in the school laboratory.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 10,
+     "stem": "",
+     "options": [
+      "concert",
+      "match",
+      "exhibition"
+     ],
+     "answer": 2,
+     "answerText": "exhibition",
+     "explanation": "Inventions are shown to visitors at an exhibition.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read each text. Then shade in the bubble next to True or False.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "Notice - Science Museum Trip\nThe Grade 11 trip to the Science Museum is on 14 January. Buses leave at 8:00 a.m., return 1:30 p.m. Students must wear uniform and bring ID. The entrance fee is two rials. Pay Mr. Yaqoob by Sunday."
+    },
+    {
+     "id": "B",
+     "text": "Robotics Club\nDear members, our Thursday meeting is moved to Room 14 because the hall is closed this week. We will test our line-following robot. New members are welcome, but they must register with Ms. Dalal before Thursday. Remember to bring your design notebooks."
+    },
+    {
+     "id": "C",
+     "text": "Computer Lab 3\nFrom next week, Computer Lab 3 opens during the lunch break for project work only. Games and social media are not allowed. Students must book a computer at the library desk one day before. Food and drinks must stay outside the lab."
+    },
+    {
+     "id": "D",
+     "text": "YOUNG INVENTORS 2026\nDesign something that helps your school or neighbourhood. Send your idea with a drawing to the Science Department by 1 March. The best three ideas win prizes, and the winners will build their inventions with our engineers."
+    },
+    {
+     "id": "E",
+     "text": "School E-Library News\nThe school e-library now has 500 new science and technology e-books. Students can borrow three e-books at a time for two weeks. Use your school email to log in. Forgot your password? The librarian can help."
+    }
+   ],
+   "items": [
+    {
+     "n": 26,
+     "num": 1,
+     "stem": "Students will return to school in the afternoon.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The buses return at 1:30 p.m.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 2,
+     "stem": "Any student can join Thursday's meeting without registering.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "New members must register first.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 3,
+     "stem": "Students can play games in Lab 3 at lunch time.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Games are not allowed in Lab 3.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 4,
+     "stem": "The winners will build their inventions on their own.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The winners build with engineers.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 5,
+     "stem": "Students can keep an e-book for a month.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "E-books are borrowed for two weeks.",
+     "type": "tf",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 6-12) (7 marks)",
+   "marks": 7,
+   "range": [
+    6,
+    12
+   ],
+   "intro": [
+    "Read the text. Then for each item, shade in the bubble next to the correct option.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "Will Robots Take Our Jobs?\nWalk into a modern factory today and you will see more robots than people. In shops, machines take your money; in banks, apps answer your questions. It is natural to ask: will robots take all our jobs one day?\nThe fear is understandable. A recent invented report says that machines now do twenty percent of the world's factory work, and the number is rising every year. Jobs with repeated actions are the first to go. A robot can pack boxes, weld cars or count money all day without a break, and it never asks for a holiday.\nBut history tells a different story. Two hundred years ago, most people worked on farms. Machines replaced nearly all of those jobs, yet people did not stop working. They moved to new jobs that nobody had imagined: engineers, pilots, computer programmers. The same thing is happening now. An invented study of five hundred companies found that for every job a robot took, the companies created two new ones, such as robot trainers and data checkers.\nThere is another reason not to worry. Robots are excellent at following rules, but they are bad at understanding feelings. A robot cannot comfort a sick child, encourage a shy student or calm an angry customer. Jobs that need a human heart, like nursing, teaching and social work, are the safest of all. Even doctors are safer than we think: a robot can read an X-ray quickly, but patients still want a human doctor to explain what it means.\nSo what should a young person do? The experts agree: learn to work WITH robots, not against them. Study technology, but also practise the human skills that machines cannot copy: creativity, communication and care for others.\nThe future does not belong to robots. It belongs to the people who know how to use them.",
+   "items": [
+    {
+     "n": 31,
+     "num": 6,
+     "stem": "The main purpose of the text is to ____________.",
+     "options": [
+      "warn about robots",
+      "discuss robots and jobs",
+      "explain building robots"
+     ],
+     "answer": 1,
+     "answerText": "discuss robots and jobs",
+     "explanation": "The text discusses whether robots will take people's jobs.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 32,
+     "num": 7,
+     "stem": "The invented report says machines now do ____________ of the world's factory work.",
+     "options": [
+      "twenty percent",
+      "ten percent",
+      "fifty percent"
+     ],
+     "answer": 0,
+     "answerText": "twenty percent",
+     "explanation": "The report says machines do twenty percent of factory work.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 33,
+     "num": 8,
+     "stem": "According to the text, the first jobs to go are jobs with ____________.",
+     "options": [
+      "high salaries",
+      "long holidays",
+      "repeated actions"
+     ],
+     "answer": 2,
+     "answerText": "repeated actions",
+     "explanation": "Jobs with repeated actions are the first to disappear.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 34,
+     "num": 9,
+     "stem": "Two hundred years ago, most people worked ____________.",
+     "options": [
+      "on farms",
+      "in factories",
+      "in banks"
+     ],
+     "answer": 0,
+     "answerText": "on farms",
+     "explanation": "Two hundred years ago most people worked on farms.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 35,
+     "num": 10,
+     "stem": "The invented study of five hundred companies found that robots ____________.",
+     "options": [
+      "destroyed all jobs",
+      "created more jobs",
+      "made work slower"
+     ],
+     "answer": 1,
+     "answerText": "created more jobs",
+     "explanation": "The study found companies created two jobs for each robot.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 36,
+     "num": 11,
+     "stem": "Robots are bad at ____________.",
+     "options": [
+      "following rules",
+      "counting money",
+      "understanding feelings"
+     ],
+     "answer": 2,
+     "answerText": "understanding feelings",
+     "explanation": "Robots are bad at understanding feelings, unlike people.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 37,
+     "num": 12,
+     "stem": "The writer advises young people to ____________.",
+     "options": [
+      "work with robots",
+      "stop studying technology",
+      "stay away from factories"
+     ],
+     "answer": 0,
+     "answerText": "work with robots",
+     "explanation": "The writer advises learning to work with robots.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "READING 3",
+   "header": "READING 3 (Items 13-20) (8 marks)",
+   "marks": 8,
+   "range": [
+    13,
+    20
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "Rashid and the Solar Pump\nRashid lived with his grandfather on a small farm near Ibri, where they grew dates and lemons. Every morning, Grandfather started the old diesel pump that pulled water from the well to the trees. The pump was older than Rashid's father, and it coughed like a sick old man.\nOne hot morning in May, the pump coughed for the last time and stopped. Grandfather called the repair shop in town, but the engineer said the parts were no longer made. 'We must buy a new pump,' Grandfather said sadly, 'and the new ones cost six hundred rials.' That night Rashid could not sleep. He kept thinking about the sun that burned his back every afternoon. Why carry diesel when the sun is free?\nRashid found old solar panels behind his uncle's shop, broken but repairable. For three weeks, he worked every evening in the small room behind the house. He read library books about electricity and watched lessons on his phone. Twice the wires burned. Once the whole thing made a loud bang, and his mother begged him to stop. The neighbours laughed at the boy who played with rubbish, but Rashid did not listen to them.\nOn the twenty-second evening, Rashid connected his machine to the well. Grandfather stood with his arms crossed, saying nothing. Rashid pressed the switch. For a moment, nothing happened. Then water came out of the pipe, slowly at first, then strongly, shining gold in the sunset. Grandfather did not speak. He just put his hand on Rashid's head and left it there for a long time.\nThe news travelled fast. Soon farmers from the next village came to see the strange machine, and two of them asked Rashid to build pumps for their farms too.\nIn October, Rashid's science teacher entered the solar pump in the National School Science Competition. Rashid won first prize: a gold medal, a certificate and a new laptop. Many farmers in the village now ask Rashid to help them build the same pump. But the best prize, he says, is the sound of water running to the trees every afternoon, powered by the sun that used to burn his back.",
+   "items": [
+    {
+     "divider": "Task One: Answer the questions with a short answer (not more than FOUR words)."
+    },
+    {
+     "n": 38,
+     "num": 13,
+     "stem": "Where is the farm?",
+     "type": "short",
+     "accept": [
+      "near Ibri",
+      "Ibri"
+     ],
+     "answerText": "near Ibri",
+     "explanation": "The farm lies near Ibri, where they grow dates.",
+     "star": false
+    },
+    {
+     "n": 39,
+     "num": 14,
+     "stem": "How much did a new pump cost?",
+     "type": "short",
+     "accept": [
+      "six hundred rials",
+      "600 rials",
+      "six hundred"
+     ],
+     "answerText": "six hundred rials",
+     "explanation": "A new pump would cost six hundred rials.",
+     "star": false
+    },
+    {
+     "n": 40,
+     "num": 15,
+     "stem": "How long did Rashid work on his machine?",
+     "type": "short",
+     "accept": [
+      "three weeks",
+      "for three weeks",
+      "3 weeks"
+     ],
+     "answerText": "three weeks",
+     "explanation": "Rashid worked on his machine for three weeks.",
+     "star": false
+    },
+    {
+     "n": 41,
+     "num": 16,
+     "stem": "What did Rashid win besides a medal and a certificate?",
+     "type": "short",
+     "accept": [
+      "a laptop",
+      "a new laptop",
+      "laptop"
+     ],
+     "answerText": "a (new) laptop",
+     "explanation": "He also won a new laptop with the medal.",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 42,
+     "num": 17,
+     "stem": "The old pump stopped working in ____________.",
+     "options": [
+      "October",
+      "May",
+      "December"
+     ],
+     "answer": 1,
+     "answerText": "May",
+     "explanation": "The old pump stopped on a hot morning in May.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 43,
+     "num": 18,
+     "stem": "Rashid found the solar panels ____________.",
+     "options": [
+      "in a town shop",
+      "at the school",
+      "behind his uncle's shop"
+     ],
+     "answer": 2,
+     "answerText": "behind his uncle's shop",
+     "explanation": "He found the panels behind his uncle's shop.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 44,
+     "num": 19,
+     "stem": "When the machine first worked, Grandfather ____________.",
+     "options": [
+      "shouted with joy",
+      "touched Rashid's head",
+      "called the neighbours"
+     ],
+     "answer": 1,
+     "answerText": "touched Rashid's head",
+     "explanation": "Grandfather put his hand on Rashid's head silently.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 45,
+     "num": 20,
+     "stem": "The best title for the text is ____________.",
+     "options": [
+      "Free Solar Power",
+      "The Broken Farm",
+      "A Trip to Ibri"
+     ],
+     "answer": 0,
+     "answerText": "Free Solar Power",
+     "explanation": "How free solar power changed the farm.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write an informative text of at least 85 words on the following topic:",
+    "\"An invention I would like to create\"",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "An invention I would like to create is a smart school bag. Many students carry heavy bags every day, and this hurts their backs. My smart bag would have small wheels and a quiet motor, so it could follow its owner like a friendly dog. It would also have a small screen that shows the student's timetable, so nobody would forget their books. If the bag got lost, it would send a message to the student's phone with its location. The bag would use solar power, so it would never need new batteries. I believe this invention would make school life easier and healthier for students everywhere. Of course, a real bag like this would need strong materials and a good battery, but engineers already make similar machines for factories. I hope someone builds one before I finish school, because I would be the first student to buy it.",
+   "teacherNote": "Mark on the SAH writing levels. Look for: topic covered with relevant details, clear topic sentence, linking words, correct spelling and punctuation."
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: You are Marwan/Mariam. Your friend Adnan/Afra wants to enter the school science fair but cannot think of a project idea.",
+    "Task: Write an email to your friend. Suggest two project ideas, and give him/her advice about planning his/her time before the fair.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Adnan,\nThank you for your email. I am very happy that you want to enter the school science fair! Do not worry about ideas; I have two good ones for you.\nFirst, you could build a small solar phone charger. It is easy to make, and you can test it with our classmates at break time. Second, you could make a project about saving water at home: measure how much water your family wastes in one week and show the results on a poster with photos.\nMy advice is to choose your idea this week and write a simple plan. Work on your project for one hour every day, and finish it a week before the fair, so you have time to practise your presentation.\nGood luck! Tell me which idea you choose.\nBest wishes,\nMarwan",
+   "teacherNote": "Mark on the SAH writing levels. Look for: email format (greeting, paragraphs, closing), two project ideas and time-planning advice covered, linking words, register."
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "id": "g8-s1-test10",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 10",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 10",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "audio": "audio/g8-s1-test10-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "How did the boy feel at the end of the race?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'When I crossed the line, I was so happy ... My father took a photo of me with the medal.' He was proud. Options: A) scared; B) tired; C) proud. The answer is C.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test10-l1-q1-b.png",
+      "img/g8-s1-test10-l1-q1-c.png",
+      "img/g8-s1-test10-l1-q1-a.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "What did the boy order online?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'Finally I ordered a watch with a black strap.' Options: A) a pair of trainers; B) a school bag; C) a watch. The answer is C.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test10-l1-q2-a.png",
+      "img/g8-s1-test10-l1-q2-b.png",
+      "img/g8-s1-test10-l1-q2-c.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "What does the girl do to help her mother?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'I cut the vegetables and cook the rice, and my mother makes the fish when she comes back.' Options: A) She cooks the meal; B) She goes to the hospital; C) She cleans the car. The answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test10-l1-q3-a.png",
+      "img/g8-s1-test10-l1-q3-b.png",
+      "img/g8-s1-test10-l1-q3-c.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "What did the boy do after he finished his homework?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'I was very tired after that ... I brushed my teeth, put my books in my bag for the next day, and went to bed early.' Options: A) He ate breakfast; B) He slept early; C) He went for a walk. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test10-l1-q4-a.png",
+      "img/g8-s1-test10-l1-q4-c.png",
+      "img/g8-s1-test10-l1-q4-b.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "What does the girl's class bring every Monday?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'My class is responsible for old paper, and we collect magazines and newspapers from the teachers.' Options: A) metal cans; B) old paper; C) plastic bottles. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test10-l1-q5-b.png",
+      "img/g8-s1-test10-l1-q5-a.png",
+      "img/g8-s1-test10-l1-q5-c.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Hamda and Yacoub. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "audio": "audio/g8-s1-test10-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "The competition closes on Sunday.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Yacoub says \"The competition closes on Sunday, and my camera is broken.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Students may not use a phone camera.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Hamda says \"The rules say any camera is fine, as long as the photo is your own work.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "The subject this year is different from last year.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Hamda says \"'Life in my town'. Last year it was 'Animals', so it is different this time.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "Each student can send three photos.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Hamda says \"Only one photo for each student.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "The photos will be shown in the school hall.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Hamda says \"All the photos will be shown in the school hall for two weeks.\" The sentence is true.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Last month, we (1) ______ at a farm at eight. The farmer showed us how he (2) ______ water from the well. He said his family (3) ______ on this farm for fifty years. His dates are (4) ______ than the ones in shops. We saw three (5) ______ that carry boxes. I had never (6) ______ a machine work like that. If I (7) ______ a farm, I would plant lemon trees. He gave each of us a small (8) ______ of honey. We (9) ______ leave before the rain started. Next term, our teacher (10) ______ take us to a factory.",
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "arrived",
+      "arrive",
+      "arriving"
+     ],
+     "answer": 0,
+     "answerText": "arrived",
+     "explanation": "The visit was last month, so the past simple is needed: \"We arrived there by bus\". The answer is arrived.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "carry",
+      "carried",
+      "carries"
+     ],
+     "answer": 1,
+     "answerText": "carried",
+     "explanation": "The sentence reports what the farmer did, so the past simple is needed: \"how he carried water from the well\". The answer is carried.",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "have worked",
+      "worked",
+      "has worked"
+     ],
+     "answer": 2,
+     "answerText": "has worked",
+     "explanation": "The action started in the past and continues, and \"his family\" takes a singular verb: \"his family has worked on this farm for more than fifty years\". The answer is has worked.",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "sweet",
+      "sweetest",
+      "sweeter"
+     ],
+     "answer": 2,
+     "answerText": "sweeter",
+     "explanation": "\"than\" shows a comparison, so the comparative is needed: \"sweeter than the dates in the shops\". The answer is sweeter.",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "machine",
+      "machines",
+      "machine's"
+     ],
+     "answer": 1,
+     "answerText": "machines",
+     "explanation": "After \"three\" we need a plural noun: \"three machines that help him\". The answer is machines.",
+     "star": false
+    },
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "watched",
+      "watch",
+      "watching"
+     ],
+     "answer": 0,
+     "answerText": "watched",
+     "explanation": "After \"had never\" we use the past participle: \"I had never watched a machine like that\". The answer is watched.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "have",
+      "had",
+      "having"
+     ],
+     "answer": 1,
+     "answerText": "had",
+     "explanation": "This is the second conditional: \"If I had a farm, I would plant lemon trees\". The answer is had.",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "jug",
+      "jar",
+      "cup"
+     ],
+     "answer": 1,
+     "answerText": "jar",
+     "explanation": "Honey is sold in a glass jar. The answer is jar.",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "must",
+      "have to",
+      "had to"
+     ],
+     "answer": 2,
+     "answerText": "had to",
+     "explanation": "The sentence is about the past, so we use had to for obligation: \"We had to leave before the rain started\". The answer is had to.",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "going to",
+      "is go to",
+      "is going to"
+     ],
+     "answer": 2,
+     "answerText": "is going to",
+     "explanation": "For a plan we use \"be going to\": \"our teacher is going to take us to a factory\". The answer is is going to.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. The match will now start at four, not at three, because the other team is arriving late."
+    },
+    {
+     "id": "B",
+     "text": "B. She has bought the paint and the brushes, but she still needs a long ladder for the high wall."
+    },
+    {
+     "id": "C",
+     "text": "C. Please put your name on the list in the office if you want to come, because there are only twenty places on the bus."
+    },
+    {
+     "id": "D",
+     "text": "D. He forgot his glasses at home, so he could not read the small numbers on the board."
+    },
+    {
+     "id": "E",
+     "text": "E. We will meet at the beach at six in the morning and finish before the sun gets strong."
+    },
+    {
+     "id": "F",
+     "text": "F. The dentist told her not to eat sweets for a week and to brush her teeth three times a day."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Our football match will begin one hour later than the plan. Our coach sent a message this morning. We need to tell the parents who are coming to watch.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says the match \"will now start at four, not at three\". The answer is A.",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Students who want to join the trip must write their names in the office. Ask your friends to sign up early.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says \"Please put your name on the list in the office if you want to come\". The answer is C.",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "We are going to clean the beach early in the morning. Our school is organising this as part of a project about looking after the coast.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Text E says \"We will meet at the beach at six in the morning\". The answer is E.",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "My sister must not eat sweets this week. She had a sore tooth on Monday and went for a check after school.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Text F says \"The dentist told her not to eat sweets for a week\". The answer is F.",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "My brother could not see the numbers on the board clearly. It was hard for him to copy the examples during the maths lesson.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Text D says \"He forgot his glasses at home, so he could not read the small numbers on the board.\" The answer is D.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "The lost parrot",
+   "passage": "On Saturday morning, Salma opened the door of the cage to give her parrot some water. In one second, the green bird flew past her head and out of the window. His name was Koko, and he had lived with the family for six years.\n\nSalma ran into the street, but Koko was already high above the houses. Her father told her to stay calm. \"Parrots always come back for food,\" he said. They put Koko's cage in the garden with his favourite seeds inside, and they left the gate open.\n\nFor three days, there was no Koko. Salma put a photo of him on a school website, and she wrote her phone number under it. On Monday evening, a man telephoned. He lived two streets away, and a green parrot had been sitting in his mango tree since Saturday. He had given it water and some apple.\n\nSalma and her father drove to the house with the cage. Koko was tired and hungry, but he was not hurt. When he saw Salma, he said \"Hello, Salma\" in his strange voice, and everybody laughed. He ate seeds for ten minutes without stopping.\n\nNow the family closes the window before they open the cage, and Koko has a small ring on his leg with the family's phone number. Salma says she will never forget the three days when the house was too quiet.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "How old was Koko? (number)",
+     "type": "short",
+     "accept": [
+      "six",
+      "6",
+      "six years",
+      "6 years"
+     ],
+     "answerText": "six",
+     "explanation": "\"he had lived with the family for six years.\"",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "What did the family put in the garden?",
+     "type": "short",
+     "accept": [
+      "his cage",
+      "the cage",
+      "a cage",
+      "cage"
+     ],
+     "answerText": "his cage",
+     "explanation": "\"They put Koko's cage in the garden with his favourite seeds inside.\"",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "Which tree was the parrot sitting in?",
+     "type": "short",
+     "accept": [
+      "a mango tree",
+      "mango tree"
+     ],
+     "answerText": "a mango tree",
+     "explanation": "\"a green parrot had been sitting in his mango tree since Saturday.\"",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "What did the man give the parrot?",
+     "type": "short",
+     "accept": [
+      "water and an apple",
+      "water and apple",
+      "water",
+      "apple"
+     ],
+     "answerText": "water and an apple",
+     "explanation": "\"He had given it water and some apple.\"",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "What is on Koko's leg now?",
+     "type": "short",
+     "accept": [
+      "a small ring",
+      "small ring",
+      "a ring",
+      "ring"
+     ],
+     "answerText": "a small ring",
+     "explanation": "\"Koko has a small ring on his leg with the family's phone number.\"",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "type": "writing",
+   "model": "The two diagrams show what one hundred and fifty students, aged thirteen and fourteen, think about shopping online.\n\nThe bar chart asks if they like shopping online. Sixty per cent of the students said yes, so most of them enjoy it. Thirty per cent said no, and only ten per cent did not know.\n\nThe donut chart shows what the students buy online most. Clothes are the most popular, with forty per cent. Games come next, at thirty per cent, and books are twenty per cent. Trainers are the least popular, with only ten per cent.\n\nIn conclusion, most of the students like shopping online, and clothes are the thing they buy most. I think shops in our town should also sell online, because many young people prefer to buy from home.",
+   "img": "img/g8-s1-test10-w1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of vocabulary; accuracy). The model is about 140 words; the student needs at least 80.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Salma/Salim. Write an email to your friend Maryam/Yousuf telling her/him about a day you spent with your family.",
+    "Say",
+    "• where you went and who was with you.",
+    "• what you did there.",
+    "• why you enjoyed the day.",
+    "Your writing should be clear and well-organised."
+   ],
+   "type": "writing",
+   "model": "Hi Yousuf,\n\nHow are you? I want to tell you about last Friday, because it was a really good day.\n\nMy father, my two sisters and I went to Wadi Shab. We left home at seven in the morning and drove for about two hours. First, we walked along the water for half an hour, and then we swam in the cold water. My father carried the bags because my little sister was tired. After that, we sat under the trees and ate rice and chicken. My mother stayed at home because she was not well, but she made the food for us before we left.\n\nI enjoyed the day because the place was beautiful and quiet, and we laughed a lot. Next time, you should come with us.\n\nBest wishes,\nSalma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. Look for: a greeting and ending, the three points covered, and at least 80 words.",
+   "items": []
+  }
+ ]
+}

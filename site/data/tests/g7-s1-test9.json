@@ -1,0 +1,634 @@
+{
+ "id": "g7-s1-test9",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 9",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 9",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer."
+   ],
+   "audio": "audio/g7-s1-test9-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Where did the first speaker's class go?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The class walked round a hall with machines and models and watched a rocket, which is a science museum. The answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test9-l1-q1-a.png",
+      "img/g7-s1-test9-l1-q1-b.png",
+      "img/g7-s1-test9-l1-q1-c.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Which animal did the second speaker see in the garden?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The animal is small, brown and covered in sharp points and rolls into a ball, so it is a hedgehog. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test9-l1-q2-a.png",
+      "img/g7-s1-test9-l1-q2-c.png",
+      "img/g7-s1-test9-l1-q2-b.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "What did the third speaker buy at the museum shop?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The speaker bought a book with maps of every country, which is an atlas. The answer is C.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test9-l1-q3-a.png",
+      "img/g7-s1-test9-l1-q3-b.png",
+      "img/g7-s1-test9-l1-q3-c.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "What time did the cousin arrive?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "He planned to arrive at quarter past four, but the bus was late and he arrived at half past four. The answer is C, 4:30.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test9-l1-q4-a.png",
+      "img/g7-s1-test9-l1-q4-b.png",
+      "img/g7-s1-test9-l1-q4-c.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "What is the fifth speaker's class preparing for the fun day?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "A man with a red nose and big shoes who makes balloon animals is a clown. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test9-l1-q5-a.png",
+      "img/g7-s1-test9-l1-q5-b.png",
+      "img/g7-s1-test9-l1-q5-c.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Salim and his mother. Listen, and for each item, shade in the bubble to show whether the sentence is True or False."
+   ],
+   "audio": "audio/g7-s1-test9-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Salim's school team is playing against a team from Ibri.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Salim says: \"Our school team is playing against the team from Ibri.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "The bus leaves at half past two.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Salim says: \"The bus leaves at two o'clock.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "Salim has already finished his homework.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Salim says: \"Not yet.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "His mother tells him to take a hat and water.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "His mother says: \"you must take a hat and a bottle of water.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "His mother gives him four rials.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "His mother says: \"Here are four rials.\" The sentence is true.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "My sister Mona is eighteen, and next month she (1) ______ to university. She has wanted to study medicine (2) ______ she was a small girl. She (3) ______ for six months. She is one of the (4) ______ students. She received a letter (5) ______ offered her a place. My father (6) ______ the neighbours to eat with us. Mona will live with our aunt, because the university is (7) ______ from our town. \"You (8) ______ work hard,\" our aunt said. \"The course is difficult, but you are clever (9) ______ to finish it.\" She is ready (10) ______.",
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "is going",
+      "goes",
+      "went"
+     ],
+     "answer": 0,
+     "answerText": "is going",
+     "explanation": "\"Next month\" is the future, so \"is going\" is correct.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "during",
+      "for",
+      "since"
+     ],
+     "answer": 2,
+     "answerText": "since",
+     "explanation": "With a point in the past we use \"since\": \"since she was a small girl\".",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "studies",
+      "studied",
+      "has studied"
+     ],
+     "answer": 2,
+     "answerText": "has studied",
+     "explanation": "The action started in the past and continues, so we use the present perfect \"has studied\".",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "good",
+      "best",
+      "better"
+     ],
+     "answer": 1,
+     "answerText": "best",
+     "explanation": "We compare her with all the students, so we use the superlative \"the best\".",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "which",
+      "who",
+      "whose"
+     ],
+     "answer": 0,
+     "answerText": "which",
+     "explanation": "We use \"which\" for a thing: \"a letter which told her\".",
+     "star": false
+    },
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "inviting",
+      "invites",
+      "invited"
+     ],
+     "answer": 2,
+     "answerText": "invited",
+     "explanation": "The story is in the past, so we use the past simple \"invited\".",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "farther",
+      "farthest",
+      "far"
+     ],
+     "answer": 2,
+     "answerText": "far",
+     "explanation": "We need the adjective after \"is\": \"the university is far from our town\".",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "mustn't",
+      "needn't",
+      "must"
+     ],
+     "answer": 2,
+     "answerText": "must",
+     "explanation": "\"must\" shows a strong obligation: \"You must work hard\".",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "too",
+      "enough",
+      "very"
+     ],
+     "answer": 1,
+     "answerText": "enough",
+     "explanation": "The adjective comes before \"enough\": \"clever enough to finish it\".",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "to start",
+      "start",
+      "starting"
+     ],
+     "answer": 0,
+     "answerText": "to start",
+     "explanation": "After \"ready\" we use the infinitive: \"ready to start\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. She should go to the sports shop in the mall. They sell shoes for running and they can measure your feet in five minutes."
+    },
+    {
+     "id": "B",
+     "text": "B. He could ask the man at the desk. He keeps a box of things that people leave on the bus, and he will ask you to describe your bag."
+    },
+    {
+     "id": "C",
+     "text": "C. They need to write their names on the list in the office before Thursday. There are only twenty places on the trip."
+    },
+    {
+     "id": "D",
+     "text": "D. You ought to take the small road behind the mosque. It is longer, but there is no traffic and you can walk safely."
+    },
+    {
+     "id": "E",
+     "text": "E. She should bring her notebook and a pencil. The teacher will explain the experiment and then the students will do it in pairs."
+    },
+    {
+     "id": "F",
+     "text": "F. He needs to speak to the doctor before he travels. Some medicine must be taken every day, and he needs enough for three weeks."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Fatma wants to start running in the morning but her old shoes hurt her feet. She needs a comfortable new pair.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Fatma needs running shoes measured properly, which is text A.",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Nasser left his school bag on the bus and does not know where to look for it.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Nasser should ask the man with the box of lost things, which is text B.",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Class seven wants to go to the science museum, but only a few students can go. They need to book their places soon.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The class must put their names on the list because there are only twenty places, which is text C.",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "Amal's grandfather is flying to Cairo and takes tablets for his heart. He wants to take enough medicine with him.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "He must speak to the doctor about his medicine, which is text F.",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "Huda has to walk to the market alone and the main road is very busy. She wants a quieter way to get there.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Huda should use the quiet road behind the mosque, which is text D.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "Three days without water",
+   "passage": "In the village where my grandmother lives, there is a well, but in the summer it becomes dry. Two years ago, the water stopped in June and did not come back until September. The families had to buy water from a lorry that came twice a week. Every house had four or five large containers, and the children carried them home on their heads or on bicycles. My grandmother's neighbour, who is eighty, could not carry anything, so my uncle filled her containers every time the lorry came. The school closed for two weeks, because there was not enough water for the toilets. In October, the people of the village met and decided to build a big new tank under the ground. Each family gave money, and a company from the city did the work in three months. Now the village has water all summer, and the lorry comes only when there is a real problem. My grandmother says the old well is still there, but nobody uses it. The children have more time for their homework, and the school never closes in the summer. The village also planted twenty small trees around the tank. The children also carry water to the trees in the afternoon.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "In which month did the water stop two years ago?",
+     "type": "short",
+     "accept": [
+      "june",
+      "in june"
+     ],
+     "answerText": "June",
+     "explanation": "The text says: \"the water stopped in June\".",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "How often did the water lorry come?",
+     "type": "short",
+     "accept": [
+      "twice a week",
+      "two times a week"
+     ],
+     "answerText": "twice a week",
+     "explanation": "The text says the lorry \"came twice a week\".",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "How old is the neighbour who could not carry water?",
+     "type": "short",
+     "accept": [
+      "eighty",
+      "80",
+      "eighty years old"
+     ],
+     "answerText": "eighty",
+     "explanation": "The text says: \"My grandmother's neighbour, who is eighty\".",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "How long was the school closed?",
+     "type": "short",
+     "accept": [
+      "two weeks",
+      "2 weeks"
+     ],
+     "answerText": "two weeks",
+     "explanation": "The text says: \"The school closed for two weeks\".",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "How long did the work on the new tank take?",
+     "type": "short",
+     "accept": [
+      "three months",
+      "3 months"
+     ],
+     "answerText": "three months",
+     "explanation": "The text says the company \"did the work in three months\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Ras Al Jinz, near Sur:",
+    "place / beach / east coast",
+    "turtles / come out of the sea / at night",
+    "visitors / wait / centre / guide / talk",
+    "then / walk / beach / quiet / no lights",
+    "green turtles / lay eggs / sand / one metre deep",
+    "baby turtles / run to the sea / morning / dangerous / birds and crabs",
+    "rules / no photos with light / no touching / keep your distance"
+   ],
+   "type": "writing",
+   "model": "Ras Al Jinz is a beach on the east coast of Oman, and green turtles come out of the sea there at night. Visitors wait in the centre, and a guide talks to them about the turtles before they walk down to the beach. The beach must be quiet and there are no lights, so the animals are not afraid. The females dig a hole in the sand about one metre deep and lay their eggs in it. In the morning the baby turtles run to the sea, but the journey is dangerous because of birds and crabs. The rules are clear: no photos with light, no touching and keep your distance.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "You have a new neighbour from another country. Write an email to your English friend about him or her. Say where the neighbour comes from, how you met, what you have done together and what you have learned."
+   ],
+   "type": "writing",
+   "model": "Dear Emma,\n\nI hope you are well. Something interesting has happened in our street: a family from Japan has moved into the house next to ours.\n\nThe father works at the port, and he has a son called Ken who is the same age as me. I met him on the first day, when he was trying to find the shop, and I walked there with him. Since then we have played football twice and he has shown me some Japanese words. Last Friday his mother cooked rice and fish for us, and my mother made Omani coffee for them.\n\nI have learned that people do things differently, but they are friendly in every country.\n\nWrite soon,\nAli",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  }
+ ]
+}

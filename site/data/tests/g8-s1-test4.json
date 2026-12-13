@@ -1,0 +1,640 @@
+{
+ "id": "g8-s1-test4",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 4",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 4",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What did the boy buy for his brother?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The boy says he finally chose a toy robot, because the other gifts cost too much.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test4-l1-q1-a.png",
+      "img/g8-s1-test4-l1-q1-c.png",
+      "img/g8-s1-test4-l1-q1-b.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What was the weather like in the evening?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "A very strong storm hit the village in the evening, so picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test4-l1-q2-a.png",
+      "img/g8-s1-test4-l1-q2-b.png",
+      "img/g8-s1-test4-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "How did the family travel to Dhofar?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The family went to Dhofar by car, even though they first wanted to fly, so picture B.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test4-l1-q3-a.png",
+      "img/g8-s1-test4-l1-q3-c.png",
+      "img/g8-s1-test4-l1-q3-b.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What do the students bring to school every Sunday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Every Sunday the students bring empty plastic bottles, and other items are for next month.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test4-l1-q4-a.png",
+      "img/g8-s1-test4-l1-q4-c.png",
+      "img/g8-s1-test4-l1-q4-b.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Which extreme sport does the boy do every Thursday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The boy says he climbs every Thursday after school, so rock climbing in picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test4-l1-q5-a.png",
+      "img/g8-s1-test4-l1-q5-c.png",
+      "img/g8-s1-test4-l1-q5-b.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g8-s1-test4-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Nasser and Layla. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Nasser went to the book fair yesterday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Nasser says he had to help his father at the shop, so he did not go; False.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Layla and her mother arrived at the fair in the afternoon.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Layla says they arrived at four in the afternoon.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Layla bought two story books and a dictionary.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Layla says she bought two story books and a dictionary.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Nasser usually buys his books in a shop because he likes queues.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Nasser buys books online because he does not like queues.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "The fair closes on Sunday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The fair closes on Saturday, not Sunday.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g8-s1-test4-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "went",
+      "go",
+      "gone"
+     ],
+     "answer": 0,
+     "answerText": "went",
+     "explanation": "Last Saturday shows a finished past time, so the past simple went is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "queue",
+      "receipt",
+      "tide"
+     ],
+     "answer": 0,
+     "answerText": "queue",
+     "explanation": "In a busy shop, people wait in a long line, which is called a queue.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "cheap",
+      "expensive",
+      "free"
+     ],
+     "answer": 1,
+     "answerText": "expensive",
+     "explanation": "The sentence says he did not buy it, so the reason is that it was too expensive.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "flood",
+      "helmet",
+      "discount"
+     ],
+     "answer": 2,
+     "answerText": "discount",
+     "explanation": "A lower price in a shop is called a discount.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "has",
+      "did",
+      "have"
+     ],
+     "answer": 2,
+     "answerText": "have",
+     "explanation": "I have never seen is the present perfect for experience, so have is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "card",
+      "cliff",
+      "tent"
+     ],
+     "answer": 0,
+     "answerText": "card",
+     "explanation": "People pay in a shop with a card, so card is the word that fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "campsite",
+      "receipt",
+      "storm"
+     ],
+     "answer": 1,
+     "answerText": "receipt",
+     "explanation": "After paying, you keep the paper that proves it, which is a receipt.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "yourself",
+      "ourselves",
+      "themselves"
+     ],
+     "answer": 1,
+     "answerText": "ourselves",
+     "explanation": "The subject is we, so the reflexive pronoun ourselves completes enjoyed ourselves.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "have",
+      "will have",
+      "had"
+     ],
+     "answer": 2,
+     "answerText": "had",
+     "explanation": "If I had more money is a second conditional, so the if clause uses the past form had.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "buy",
+      "borrow",
+      "sell"
+     ],
+     "answer": 0,
+     "answerText": "buy",
+     "explanation": "He would buy the trainers if he had more money, so buy fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last Saturday, my friends and I (1) ______ to the new mall in Muscat. The shops were very busy, so we stood in a long (2) ______. I saw a beautiful shirt, but it was too (3) ______, so I did not buy it. Then a shop assistant told me about a big (4) ______ in the sports shop. I (5) ______ never seen such low prices before! I paid with my (6) ______ and kept the (7) ______. We enjoyed (8) ______. If I (9) ______ more money, I would (10) ______ the blue trainers as well. Next week, I will go back to the mall."
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Huda is making a list of things to buy for her sister's wedding. She is going to visit the big market in Nizwa on Friday.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Huda lists things for a wedding, and text C says the dress must be blue with gold shoes.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Plastic bottles stay in the ground for hundreds of years, so many countries are starting to ban plastic bags in shops.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Plastic bags are being banned, and text D offers cloth bags that are strong, cheap and washable.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Khalid was very nervous before his first diving lesson in the sea. He listened to the instructor and checked his equipment twice.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Khalid was nervous before diving, and text F says he felt calm and saw colourful fish underwater.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Last night, the wind was so strong that many trees fell down in our street. The electricity went off at nine o'clock.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Strong wind and a power cut came at night, and text A says workers cleared roads next morning.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "My cousin wants to be a pilot. He reads about aeroplanes every day and watches videos about famous airports.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The cousin wants to be a pilot, and text B says he will join the flight school.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. The workers came the next morning with big trucks, and they cleared the roads. By noon, the lights were working again."
+    },
+    {
+     "id": "B",
+     "text": "B. He says that if he studies hard, he will join the flight school in Muscat and fly to different countries one day."
+    },
+    {
+     "id": "C",
+     "text": "C. Her sister says that the dress must be blue, and she would also like some gold shoes for the party."
+    },
+    {
+     "id": "D",
+     "text": "D. Instead, we can use cloth bags, which are strong, cheap and easy to wash again and again at home."
+    },
+    {
+     "id": "E",
+     "text": "E. Last year, my family visited the souq in Mutrah and tried the delicious halwa in the old shops."
+    },
+    {
+     "id": "F",
+     "text": "F. Once he was under the water, he felt calm, and he saw many colourful fish swimming near the rocks."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "Where did Class 8B go on Tuesday?",
+     "type": "short",
+     "accept": [
+      "The National Museum",
+      "The National Museum in Muscat",
+      "To the National Museum"
+     ],
+     "answerText": "The National Museum",
+     "explanation": "Class 8B went to the National Museum in Muscat.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What did the teacher give each student?",
+     "type": "short",
+     "accept": [
+      "notebook and pencil",
+      "A (small) notebook and a pencil",
+      "A notebook and pencil"
+     ],
+     "answerText": "notebook and pencil",
+     "explanation": "The teacher gave each student a small notebook and a pencil.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Why did the guide ask Hamad to put his phone away?",
+     "type": "short",
+     "accept": [
+      "forgot to ask permission",
+      "He forgot to ask permission",
+      "He did not ask permission",
+      "No permission"
+     ],
+     "answerText": "forgot to ask permission",
+     "explanation": "Hamad forgot to ask permission to use his phone, so that is the reason.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "How long did the real ship take to reach India?",
+     "type": "short",
+     "accept": [
+      "About twenty days",
+      "Twenty days",
+      "20 days",
+      "About 20 days"
+     ],
+     "answerText": "About twenty days",
+     "explanation": "The guide answered that the real ship took about twenty days to reach India.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What did every student get in the last room?",
+     "type": "short",
+     "accept": [
+      "A (small) silver coin",
+      "A silver coin"
+     ],
+     "answerText": "A (small) silver coin",
+     "explanation": "In the last room, the guide gave every student a small silver coin as a souvenir.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "The school trip to the museum",
+   "passage": "On Tuesday morning, Class 8B went on a school trip to the National Museum in Muscat. The students were very excited, and they arrived at the museum at nine o'clock. Their teacher, Mr Salim, gave each student a small notebook and a pencil.\n\nFirst, the guide showed them a room with old coins, swords and traditional clothes. She told them that Oman has traded with many countries for thousands of years. Hamad took a lot of photos, but he forgot to ask permission, and the guide asked him to put his phone away.\n\nAfter that, the class watched a short film about the old ships of Oman. Then they entered a big hall where a model of an old ship stood in the middle. Maryam asked the guide how long the real ship took to reach India. \"About twenty days,\" the guide answered.\n\nAt twelve o'clock, the students had lunch in the garden. They ate sandwiches and drank orange juice under the palm trees. Some students were tired, but Mr Salim told them that there was one more surprise. In the last room, the guide gave every student a small silver coin as a souvenir. Everybody smiled and said thank you.\n\nOn the bus, the students wrote about their day in their notebooks. It was the best trip of the year."
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The diagrams show the results of a survey about reading habits at school. One hundred and twenty students aged 13 and 14 answered the questions.\n\nThe bar chart shows that most students enjoy reading books. Sixty-five per cent of the students said yes, while twenty-five per cent said no and only ten per cent did not know.\n\nThe donut chart shows which type of book the students like most. Adventure books are the most popular, with forty per cent. Twenty-five per cent of the students prefer science books and twenty per cent prefer comedy. History books are the least popular, at only fifteen per cent.\n\nIn conclusion, the majority of students enjoy reading, and adventure stories are their favourite. I think the school library should buy more adventure books so that more students can enjoy reading.",
+   "img": "img/g8-s1-test4-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Writing 1 data: Yes 65%; No 25%; Don't know 10%; Adventure 40%; Science 25%; Comedy 20%; History 15%. Survey of 120 students."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Sami/Samia. Write an email to your friend Fahad/Farah telling him/her about a school trip that you went on.",
+    "Describe",
+    "• where you went.",
+    "• what you saw and did.",
+    "• how you felt.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Fahad,\n\nHow are you? I am writing to tell you about my school trip last Tuesday. My class went to the National Museum in Muscat by bus, and we arrived at nine o'clock.\n\nFirst, the guide showed us old coins, swords and traditional clothes. Then we watched a short film about the old ships of Oman. After that, we had lunch in the garden under the palm trees. At the end of the day, the guide gave every student a small silver coin as a souvenir.\n\nI felt really excited and proud because I learned so much about the history of my country. I took many photos, and I will show them to you at school.\n\nNext time, you should come with us. I am sure you would love it!\n\nBest wishes,\nSami",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks."
+  }
+ ]
+}

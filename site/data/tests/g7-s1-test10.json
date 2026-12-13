@@ -1,0 +1,638 @@
+{
+ "id": "g7-s1-test10",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 10",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 10",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer."
+   ],
+   "audio": "audio/g7-s1-test10-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "What job does the first speaker want to do?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The speaker draws pictures and makes them move on a computer to create cartoons, which is the work of an animator. The answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test10-l1-q1-a.png",
+      "img/g7-s1-test10-l1-q1-b.png",
+      "img/g7-s1-test10-l1-q1-c.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Which insect is the second speaker talking about?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The insect has four coloured wings and drinks from flowers, so it is a butterfly. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test10-l1-q2-a.png",
+      "img/g7-s1-test10-l1-q2-b.png",
+      "img/g7-s1-test10-l1-q2-c.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "What time does the film start?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The sister says the film starts at quarter past seven, not at seven o'clock. The answer is C, 7:15.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test10-l1-q3-a.png",
+      "img/g7-s1-test10-l1-q3-b.png",
+      "img/g7-s1-test10-l1-q3-c.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "What does the fourth speaker's father do?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "He carries a heavy machine on his shoulder and films events for a television company, so he is a camera operator. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test10-l1-q4-a.png",
+      "img/g7-s1-test10-l1-q4-b.png",
+      "img/g7-s1-test10-l1-q4-c.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "Where does the fifth speaker's mother work?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "She sells tickets at the front of the science museum and gives visitors a map. The answer is A, the science museum.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test10-l1-q5-a.png",
+      "img/g7-s1-test10-l1-q5-b.png",
+      "img/g7-s1-test10-l1-q5-c.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Aisha and her mother. Listen, and for each item, shade in the bubble to show whether the sentence is True or False."
+   ],
+   "audio": "audio/g7-s1-test10-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "The lessons are on Sunday and Wednesday.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Aisha says: \"Ten lessons, twice a week, on Sunday and Wednesday.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Each lesson is one hour long.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Aisha says each lesson is forty-five minutes, not one hour. The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "The school pays half of the cost of the course.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Aisha says: \"the school pays half, so we pay six.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "Beginners start their lessons in the big pool.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Aisha says: \"the beginners start in the small pool.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "Aisha's uncle will take her to the sports centre on Wednesday.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Her mother says: \"you will go with your uncle\" on Wednesday. The sentence is true.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Last month our class (1) ______ a trip to the desert. We left at six in the morning, (2) ______ the sun became hot. The teacher told us (3) ______ we must stay near the camp. It was (4) ______ beautiful place I have visited. The guide has lived in the desert (5) ______ twenty years, and he knows (6) ______ to find water under the sand. I have never seen so (7) ______ stars. \"You (8) ______ bring a torch next time,\" the guide said. We were so tired (9) ______ we fell asleep immediately. Next time I will take (10) ______ warm clothes.",
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "take",
+      "takes",
+      "took"
+     ],
+     "answer": 2,
+     "answerText": "took",
+     "explanation": "\"Last month\" is a finished time in the past, so we use the past simple \"took\".",
+     "star": false
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "after",
+      "until",
+      "before"
+     ],
+     "answer": 2,
+     "answerText": "before",
+     "explanation": "They left early so that they would arrive before the heat: \"before the sun became hot\".",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "what",
+      "if",
+      "that"
+     ],
+     "answer": 2,
+     "answerText": "that",
+     "explanation": "After \"told us\" we report a statement with \"that\": \"told us that we must stay\".",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "a most",
+      "the most",
+      "most"
+     ],
+     "answer": 1,
+     "answerText": "the most",
+     "explanation": "We compare one place with all the others, so we use the superlative \"the most beautiful place\".",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "for",
+      "since",
+      "from"
+     ],
+     "answer": 0,
+     "answerText": "for",
+     "explanation": "With a length of time we use \"for\": \"for twenty years\".",
+     "star": false
+    },
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "what",
+      "which",
+      "how"
+     ],
+     "answer": 2,
+     "answerText": "how",
+     "explanation": "We ask about the way to do something with \"how\": \"how to find water\".",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "many",
+      "much",
+      "more"
+     ],
+     "answer": 0,
+     "answerText": "many",
+     "explanation": "\"Stars\" is a plural countable noun, so we use \"many\".",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "would",
+      "should",
+      "could"
+     ],
+     "answer": 1,
+     "answerText": "should",
+     "explanation": "The guide gives advice about the future, so we use \"should\": \"You should bring a torch\".",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "as",
+      "than",
+      "that"
+     ],
+     "answer": 2,
+     "answerText": "that",
+     "explanation": "The pattern is \"so + adjective + that\": \"so tired that we fell asleep\".",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "any",
+      "some",
+      "much"
+     ],
+     "answer": 1,
+     "answerText": "some",
+     "explanation": "In an offer or a plan we use \"some\" with a plural noun: \"some warm clothes\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. He should take the bus at half past three. The last one leaves at four, and after that there is nothing until seven."
+    },
+    {
+     "id": "B",
+     "text": "B. She must cover the food and put it in the fridge. Rice that stays in the sun all day is not good to eat."
+    },
+    {
+     "id": "C",
+     "text": "C. They ought to practise the song every evening this week. The teacher will listen to every group on Sunday."
+    },
+    {
+     "id": "D",
+     "text": "D. You should write your name and phone number on it with a pen. Then the person who finds it can call you."
+    },
+    {
+     "id": "E",
+     "text": "E. He needs to see a doctor today. If the pain is still there after three days, he must not wait any longer."
+    },
+    {
+     "id": "F",
+     "text": "F. She could borrow a book about Oman from the library. There are many maps and photographs in it."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Ali has had a bad pain in his leg for three days and it is getting worse. It hurts when he walks to school.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Ali should see a doctor and not wait, which is text E.",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Mariam often leaves her school bag on the bus and it has no name on it. She would like to make it easier to get back.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "She should write her name and phone number on the bag, which is text D.",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Salma's class is singing a song in the school show next week. They know the words but still need to sing together.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "They ought to practise the song every evening, which is text C.",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "Hamad's football match finishes at three and he lives in the next town. He cannot get a lift home.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "He should catch the half past three bus before the last one leaves, which is text A.",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "Fatma cooked a lot of rice for lunch and half of it is still in the pot.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "She must cover the food and put it in the fridge, which is text B.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "A garden on the roof",
+   "passage": "Our school is in the middle of the city, and there is no garden, only a small square of concrete where the buses stop. Two years ago, a science teacher called Mr Yaqoob asked the head teacher if the class could use the roof. At first everybody laughed, because the roof was hot and dirty and the door was locked. In the summer holidays, twelve students and three teachers carried ninety bags of soil up the stairs. The school paid for the soil, and a shop in the market gave the plants for free. Today there are tomatoes, beans and mint on the roof, and two classes come every week to water them. The tomatoes go to the school kitchen, and the cook uses them for lunch on Sunday. Last year the garden won a prize from the city, and Mr Yaqoob bought a small tent with the money so that the students can sit in the shade. The biggest problem is the wind in June, which breaks the young plants. Next year the students want to grow strawberries, but they must first build a wall of old wood to stop the wind. Mr Yaqoob says the garden is the best classroom in the school.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "Where did the teacher want to make the garden?",
+     "type": "short",
+     "accept": [
+      "on the roof",
+      "the roof",
+      "roof"
+     ],
+     "answerText": "on the roof",
+     "explanation": "The text says Mr Yaqoob asked if the class could use the roof.",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "How many bags of soil did they carry up the stairs?",
+     "type": "short",
+     "accept": [
+      "ninety",
+      "90",
+      "ninety bags"
+     ],
+     "answerText": "ninety",
+     "explanation": "The text says they carried \"ninety bags of soil up the stairs\".",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "How much did the school pay for the plants?",
+     "type": "short",
+     "accept": [
+      "nothing",
+      "for free",
+      "free",
+      "they were free"
+     ],
+     "answerText": "nothing",
+     "explanation": "A shop in the market gave the plants for free, so the school paid nothing for them.",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "When does the cook use the tomatoes?",
+     "type": "short",
+     "accept": [
+      "on sunday",
+      "sunday"
+     ],
+     "answerText": "on Sunday",
+     "explanation": "The text says the cook uses them \"for lunch on Sunday\".",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "What did Mr Yaqoob buy with the prize money?",
+     "type": "short",
+     "accept": [
+      "a small tent",
+      "a tent",
+      "tent"
+     ],
+     "answerText": "a small tent",
+     "explanation": "The text says he \"bought a small tent with the money\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Bahla Fort, in the interior of Oman:",
+    "old fort / walls / seven kilometres long",
+    "built / hundreds of years ago / mud and stones",
+    "visitors / enter / big wooden door / walk through empty rooms",
+    "from the top / view / palm trees / mountains",
+    "Friday / families / picnic / shade of the walls",
+    "take / hat / water / good shoes",
+    "not / climb / the broken walls"
+   ],
+   "type": "writing",
+   "model": "Bahla Fort is an old fort in the interior of Oman, and its walls are about seven kilometres long. It was built hundreds of years ago with mud and stones, and it is one of the oldest buildings in the country. Visitors enter through a big wooden door and walk through many empty rooms, and from the top there is a view of palm trees and mountains. On Friday many families come with food and have a picnic in the shade of the walls. People who visit must take a hat, water and good shoes, because the ground is hot and rough. Visitors must not climb the broken walls, because they are dangerous.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "A student from another country is going to spend a week at your school. Write an email to him or her. Say when he or she will arrive, what you will do at school, what you will show in your town and what he or she should bring."
+   ],
+   "type": "writing",
+   "model": "Dear Daniel,\n\nI am very happy that you are coming to our school. You will arrive on Sunday morning, and my family will meet you at the airport.\n\nIn the first three days you will sit with my class. The lessons finish at two o'clock, and after that we will play football and I will show you the school library. On Thursday my father will drive us to Muttrah, where you can see the old souq and the ships in the port.\n\nPlease bring light clothes, because it is hot here, and a hat for the sun. Do not bring many books, because I have two for you.\n\nSee you soon,\nYousef",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  }
+ ]
+}

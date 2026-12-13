@@ -1,0 +1,646 @@
+{
+ "id": "g9-s1-test4-v2",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 4 (new recordings)",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 4 (تسجيلات جديدة)",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What was the speaker doing when the lights went out?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "He was doing his homework when the lights went out.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test4-l1-q1-a.png",
+      "img/g9-s1-test4-l1-q1-b.png",
+      "img/g9-s1-test4-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "How did Waleed feel at school?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Waleed felt really embarrassed at school.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test4-l1-q2-a.png",
+      "img/g9-s1-test4-l1-q2-b.png",
+      "img/g9-s1-test4-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Where did the family have lunch?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The family had lunch under a tree, so picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test4-l1-q3-a.png",
+      "img/g9-s1-test4-l1-q3-b.png",
+      "img/g9-s1-test4-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What animal was in the garden?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Long ears and carrots point to a rabbit, so picture B shows the animal.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test4-l1-q4-a.png",
+      "img/g9-s1-test4-l1-q4-b.png",
+      "img/g9-s1-test4-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What time did the bus arrive at the museum?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Ten past nine means 9:10, which is the time the bus arrived at the museum.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test4-l1-q5-a.png",
+      "img/g9-s1-test4-l1-q5-b.png",
+      "img/g9-s1-test4-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test4-l1-v2.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear an interview with Faisal, a young photographer, about an unusual experience.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Where did Faisal take the winning photo?",
+     "options": [
+      "in Muscat",
+      "in Sur",
+      "in Salalah"
+     ],
+     "answer": 1,
+     "answerText": "in Sur",
+     "explanation": "Faisal says the winning photo shows a fisherman at sunrise in Sur.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "What did the fisherman do?",
+     "options": [
+      "smiled and waved",
+      "ran away",
+      "shouted angrily"
+     ],
+     "answer": 0,
+     "answerText": "smiled and waved",
+     "explanation": "The fisherman looked up, smiled and waved.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Why were his hands shaking?",
+     "options": [
+      "the cold wind",
+      "he was afraid",
+      "he was hungry"
+     ],
+     "answer": 0,
+     "answerText": "the cold wind",
+     "explanation": "Faisal says his hands were shaking because of the cold wind.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Who told him to enter the competition?",
+     "options": [
+      "his mother",
+      "his art teacher",
+      "his friend"
+     ],
+     "answer": 1,
+     "answerText": "his art teacher",
+     "explanation": "His art teacher advised him to enter the competition.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What does he plan to do next?",
+     "options": [
+      "study abroad",
+      "sell his camera",
+      "visit villages"
+     ],
+     "answer": 2,
+     "answerText": "visit villages",
+     "explanation": "Faisal plans to travel around Oman and take pictures of the villages.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-test4-l2-v2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "walked",
+      "am walking",
+      "was walking",
+      "walk"
+     ],
+     "answer": 2,
+     "answerText": "was walking",
+     "explanation": "A longer background action in the past uses the past continuous, so was walking is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "held",
+      "holds",
+      "is holding",
+      "was holding"
+     ],
+     "answer": 3,
+     "answerText": "was holding",
+     "explanation": "A scene in the past uses the past continuous, so was holding is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "excitedly",
+      "excited",
+      "exciting",
+      "excite"
+     ],
+     "answer": 0,
+     "answerText": "excitedly",
+     "explanation": "An adverb of manner describes the verb looking, so excitedly is the right form.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "ask",
+      "asked",
+      "was asking",
+      "asks"
+     ],
+     "answer": 1,
+     "answerText": "asked",
+     "explanation": "A short finished action in the past uses the past simple, so asked is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "made",
+      "were making",
+      "are making",
+      "make"
+     ],
+     "answer": 1,
+     "answerText": "were making",
+     "explanation": "They were making a film is a past continuous action, so were making fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "stood",
+      "stand",
+      "was standing",
+      "am standing"
+     ],
+     "answer": 2,
+     "answerText": "was standing",
+     "explanation": "While is followed by the past continuous, so was standing is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "surprised",
+      "surprise",
+      "surprising",
+      "surprisingly"
+     ],
+     "answer": 0,
+     "answerText": "surprised",
+     "explanation": "A feeling adjective for a person is surprised, as in he was surprised.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "told",
+      "says",
+      "said",
+      "tell"
+     ],
+     "answer": 0,
+     "answerText": "told",
+     "explanation": "Told us to be quiet needs the verb told followed by an object.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "waited",
+      "waiting",
+      "wait",
+      "were waiting"
+     ],
+     "answer": 3,
+     "answerText": "were waiting",
+     "explanation": "A continuing past action uses the past continuous, so were waiting is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "quick",
+      "quickly",
+      "quicker",
+      "quickness"
+     ],
+     "answer": 1,
+     "answerText": "quickly",
+     "explanation": "An adverb of manner describes the verb, so quickly follows the verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last Friday something strange happened. I (11) ______ home from school when I saw a crowd in the street. A man (12) ______ a camera, and everybody looked (13) ______ at him. I (14) ______ him what was happening. He said that they (15) ______ a film. While I (16) ______ there, an actor walked past. I was too (17) ______ to speak! The director (18) ______ us to be quiet. We (19) ______ for an hour. I walked home (20) ______ because it was getting dark.\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Saif is thirteen and wants to try acting. He is free during the spring holidays, and wants lessons from professionals. His parents would like to watch him perform on a stage at the end.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Saif wants acting lessons from professionals in the spring holidays, and Drama Camp ends with a parents' show.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Noor has too many novels in her bedroom. She has little pocket money, so she wants different books without paying. She is happy to visit the school library once every month.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Noor wants free books and can visit the library monthly, and Book Swap is monthly and free.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Badr enjoys drawing and has funny ideas about his teachers. He would like to see his work in print, and hopes to win some art equipment. He can finish before the middle of next month.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Badr draws funny stories for print and art equipment before a deadline, so Comic Contest fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Sara loves listening to old traditional stories and sitting by a fire. She is free on Thursday evenings, but she does not speak much Arabic, so she needs someone who can help her understand.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Sara wants old tales by a fire on Thursdays with help in English, so Story Night fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Story Night\nCome and listen to traditional Omani tales at the old fort! Every Thursday at eight, a professional storyteller performs for young audiences. Children sit around a real fire, and tea is served. The stories are told in Arabic, but a translator is available. Tickets cost one rial, and families get a discount."
+    },
+    {
+     "id": "B",
+     "text": "B.  Book Swap\nDo you have books at home that you no longer read? Bring them to our monthly book swap at the school library and exchange them for new ones. There is no charge, and you can take home as many books as you bring. Please make sure that your books are clean and not damaged."
+    },
+    {
+     "id": "C",
+     "text": "C.  Drama Camp\nDo you dream of acting on a stage? Join our five-day drama camp during the spring holidays! Professional actors teach voice, movement and improvisation, and on the last day participants perform a short play. Parents are invited to the show. The camp costs forty rials, with lunch included for every single participant."
+    },
+    {
+     "id": "D",
+     "text": "D.  Comic Contest\nCan you draw funny stories? Send us a one-page comic about school life. The winner receives a set of professional markers, and the best comics are printed in our school magazine. Entries must be your own work. The deadline is the fifteenth of next month, and judges will be teachers."
+    },
+    {
+     "id": "E",
+     "text": "E.  Film Club\nLove movies? Our film club meets every Wednesday after school to watch and discuss a different film. Members choose the next title by voting. We provide popcorn, and everyone writes a short review that goes on the club noticeboard. New members are always welcome, and membership is completely free of charge."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "Who listened to stories long ago?",
+     "type": "short",
+     "accept": [
+      "families",
+      "families at night",
+      "older relatives"
+     ],
+     "answerText": "families at night",
+     "explanation": "Families sat together at night to listen to stories long ago.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "What do psychologists call understanding feelings?",
+     "type": "short",
+     "accept": [
+      "empathy"
+     ],
+     "answerText": "empathy",
+     "explanation": "Psychologists call understanding other people's feelings empathy.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What does Mr Saeed ask students to read?",
+     "type": "short",
+     "accept": [
+      "one novel",
+      "a novel from a different culture",
+      "a novel from another culture",
+      "a novel"
+     ],
+     "answerText": "one novel a term",
+     "explanation": "Mr Saeed asks students to read one novel from a different culture every term.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "How much better do we remember facts in stories?",
+     "type": "short",
+     "accept": [
+      "twenty times",
+      "20 times",
+      "twenty times better"
+     ],
+     "answerText": "twenty times better",
+     "explanation": "We remember facts in stories twenty times better.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What showed the cruelty of slavery?",
+     "type": "short",
+     "accept": [
+      "Uncle Tom's Cabin",
+      "the novel Uncle Tom's Cabin",
+      "a novel"
+     ],
+     "answerText": "Uncle Tom's Cabin",
+     "explanation": "The novel Uncle Tom's Cabin showed the cruelty of slavery.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What did the plastic documentary change?",
+     "type": "short",
+     "accept": [
+      "plastic bags",
+      "families stopped using plastic bags",
+      "families stopped using plastic",
+      "use of plastic bags",
+      "families' plastic bag use"
+     ],
+     "answerText": "families' plastic bag use",
+     "explanation": "Thousands of families stopped using plastic bags after the documentary.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Can Stories Change the World?",
+   "passage": "People have told stories for thousands of years. Long before books or television existed, families sat together at night and listened to older relatives. Today, stories are everywhere: in films, games, songs and even advertisements. But are they only entertainment, or can they really change the world?\nFirst, stories teach us about other people. When we read about a girl in another country, we begin to understand her problems and feelings. Psychologists call this empathy, and they say that readers of fiction are often kinder than other people. A teacher at my school, Mr Saeed, asks his students to read one novel from a different culture every term.\nSecond, stories help us to remember. Scientists have discovered that we remember facts about twenty times better when they are part of a story. That is why history teachers often tell the lives of kings and explorers instead of just giving dates. A good story can turn a difficult lesson into an exciting adventure.\nFinally, stories can inspire action. In 1852, the novel Uncle Tom's Cabin showed millions of readers the cruelty of slavery, and many of them demanded change. More recently, a documentary about plastic in the sea made thousands of families stop using plastic bags.\nOf course, not every story is positive. Some tales spread fear or false ideas, so we should think carefully about what we read and watch. Even so, I am sure that stories are among the most powerful tools we have. They connect us, teach us and sometimes even change history.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'It was a dark night, and I was walking home alone.'",
+    "- Why were you alone, and what did you hear or see?",
+    "- What happened next?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "It was a dark night, and I was walking home alone. I had stayed late at the library to finish a project, and now the streets were quiet. Suddenly I heard footsteps behind me. I walked faster, but the footsteps became faster too.\n\nI was feeling very frightened when I turned round. A small boy was standing there, holding a book. 'Excuse me,' he said, 'you dropped this in the library.' It was my notebook! I was so relieved that I started to laugh.\n\nThe boy walked with me to my street, and we talked about our favourite books. When I reached my house, I thanked him warmly. That night I learnt that fear can make us imagine terrible things that are not real.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Hessa (subject: A story for the school magazine). Write a reply of at least 100 words.",
+    "Email: Hi! Our school magazine wants true stories about a day that changed something for us. I'd like to write about the day I moved to a new city, but I'm not sure. Can you tell me about a day that changed your life? How did you feel? Could you suggest a good title for my story? Thanks! Hessa",
+    "In your reply, you must:",
+    "- say hello and thank her",
+    "- describe a day that changed your life",
+    "- say how you felt",
+    "- suggest a title",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Hessa,\n\nThanks for your message. Your idea for the magazine sounds great!\n\nA day that changed my life was the day I joined the swimming club. I was ten years old, and I was afraid of deep water. My brother took me to the pool, and a kind coach taught me to float. By the end of the day, I was swimming across the pool.\n\nI felt nervous at first, but then I felt proud and very happy. Since then, I have trained three times a week.\n\nFor your story, I suggest the title 'My New City, My New Life'. It is short and interesting.\n\nGood luck, and send me your story when it is ready!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "id": "g9-s1-test6-v2",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 6 (new recordings)",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 6 (تسجيلات جديدة)",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What should Rana bring to the mountains?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The speaker tells Rana to bring a jacket, since the tent is not needed.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test6-l1-q1-b.png",
+      "img/g9-s1-test6-l1-q1-a.png",
+      "img/g9-s1-test6-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What does the doctor say the boy should do?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The doctor says the boy should rest for two days and avoid the computer.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test6-l1-q2-a.png",
+      "img/g9-s1-test6-l1-q2-b.png",
+      "img/g9-s1-test6-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What colour will they paint the walls?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "They will probably paint the walls blue.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test6-l1-q3-b.png",
+      "img/g9-s1-test6-l1-q3-a.png",
+      "img/g9-s1-test6-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What time will the plane take off?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The plane will take off at five o'clock.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test6-l1-q4-a.png",
+      "img/g9-s1-test6-l1-q4-c.png",
+      "img/g9-s1-test6-l1-q4-b.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What does the girl want to be?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The girl says she wants to become a vet, even though her father suggests engineering.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test6-l1-q5-c.png",
+      "img/g9-s1-test6-l1-q5-a.png",
+      "img/g9-s1-test6-l1-q5-b.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test6-l1-v2.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear a radio interview with Huda, a student who is planning a gap year.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "What will Huda do first?",
+     "options": [
+      "start university",
+      "travel and volunteer",
+      "work in a bank"
+     ],
+     "answer": 1,
+     "answerText": "travel and volunteer",
+     "explanation": "Huda says her first plan is a year travelling and doing volunteer work.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "What will she do in Kenya?",
+     "options": [
+      "build a school",
+      "teach English",
+      "visit a museum"
+     ],
+     "answer": 0,
+     "answerText": "build a school",
+     "explanation": "Huda says she will help to build a school in Kenya.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "How has she saved money?",
+     "options": [
+      "by winning a prize",
+      "working in a shop",
+      "by selling her car"
+     ],
+     "answer": 1,
+     "answerText": "working in a shop",
+     "explanation": "Huda says she has worked in a bookshop for two years, so that is how she saved money.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "What does her mother want her to do?",
+     "options": [
+      "stay at home",
+      "write a letter",
+      "call every day"
+     ],
+     "answer": 2,
+     "answerText": "call every day",
+     "explanation": "Huda says she should call her mother every day.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What does she hope to learn?",
+     "options": [
+      "to cook well",
+      "to be independent",
+      "to speak Hindi"
+     ],
+     "answer": 1,
+     "answerText": "to be independent",
+     "explanation": "Huda says she hopes to become more independent.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-test6-l2-v2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "must to",
+      "can",
+      "are",
+      "should"
+     ],
+     "answer": 3,
+     "answerText": "should",
+     "explanation": "Advice uses should plus a base verb, so you should start early is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "don't",
+      "can't",
+      "won't",
+      "shouldn't"
+     ],
+     "answer": 3,
+     "answerText": "shouldn't",
+     "explanation": "Strong advice not to do something uses shouldn't plus a base verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "ought",
+      "are",
+      "would",
+      "should"
+     ],
+     "answer": 3,
+     "answerText": "should",
+     "explanation": "I think you should make a timetable is the usual way to give advice.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "revise",
+      "will revise",
+      "revised",
+      "are revising"
+     ],
+     "answer": 0,
+     "answerText": "revise",
+     "explanation": "A first conditional uses if plus the present simple, so revise is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "needn't",
+      "mustn't",
+      "aren't",
+      "don't have"
+     ],
+     "answer": 3,
+     "answerText": "don't have",
+     "explanation": "The gap is followed by to be perfect, so the correct phrase is don't have: You don't have to be perfect.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "doesn't",
+      "didn't",
+      "don't",
+      "won't"
+     ],
+     "answer": 2,
+     "answerText": "don't",
+     "explanation": "If you don't understand uses the present simple negative, so don't is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "could",
+      "did",
+      "are",
+      "do"
+     ],
+     "answer": 0,
+     "answerText": "could",
+     "explanation": "A suggestion uses could plus a base verb, so could also practise fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "shouldn't",
+      "mustn't",
+      "can",
+      "won't"
+     ],
+     "answer": 3,
+     "answerText": "won't",
+     "explanation": "A prediction about the exam uses will not, so won't completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "does",
+      "may",
+      "is",
+      "has"
+     ],
+     "answer": 1,
+     "answerText": "may",
+     "explanation": "Possibility is shown with may, so it may rain tomorrow is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "staying",
+      "stayed",
+      "stay",
+      "to stay"
+     ],
+     "answer": 2,
+     "answerText": "stay",
+     "explanation": "After will, we use the base verb, so stay completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Dear Fatma, you asked for advice about exams. You (11) ______ start revising early. You (12) ______ stay up all night, because tired students make mistakes. I think you (13) ______ make a timetable. If you (14) ______ regularly, you will remember more. You (15) ______ to be perfect. Ask your teacher if you (16) ______ understand a topic. You (17) ______ also practise with old papers. Exams (18) ______ be stressful if you are ready. It (19) ______ rain tomorrow, so I will (20) ______ at home. Reem\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Aws is sixteen and wants to know what a doctor's day is like. He would like to spend a week in a hospital in July, and he is ready to write a letter.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Aws wants a week in a hospital in July and will write a letter, so Work Experience fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Lubna is very shy and worries about presentations. She would like practice in front of a group, plus kind advice, in the evening. She can attend for a month and has little money.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Lubna is shy and wants evening speaking practice for a month, so Public Speaking Course fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Yazan wants to learn how to look after friends if they have an accident. He is free on Saturday morning, and he needs a document at the end to show his teacher.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Yazan wants first aid on Saturday morning with a certificate, so First Aid Class fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Maha has not decided what to study. She wants to speak to people from different companies and universities, and she is free next Thursday. She has no ticket or money.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Maha has not decided, is free next Thursday and needs no ticket, so Careers Fair fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Careers Fair\nDo you know what you want to do after school? Come to our careers fair in the hall next Thursday. Representatives from twenty companies will answer questions about jobs, and universities will explain courses. Wear smart clothes and bring your school card. Refreshments are available, and nobody needs a ticket or any money at all."
+    },
+    {
+     "id": "B",
+     "text": "B.  Work Experience\nWould you like to try a real job for one week? Our programme offers places in hospitals, banks, schools and offices to students aged fifteen and over. You must write a short letter to apply, and you will receive a certificate. The programme runs during the first week of July."
+    },
+    {
+     "id": "C",
+     "text": "C.  Public Speaking Course\nDo you get nervous when people look at you? Our evening course teaches you how to speak clearly and confidently. Every session includes a short talk in front of the group, followed by friendly advice from the teacher. The course lasts four weeks, and the total price for all the sessions is only twenty-five rials."
+    },
+    {
+     "id": "D",
+     "text": "D.  Money Skills Talk\nHow can you save money and avoid debt? A banker visits our school on Monday to explain budgets, bank accounts and online payments. The talk is suitable for students aged fourteen to eighteen, and it lasts about one hour. There will be time for questions, and every student will take home a useful savings chart."
+    },
+    {
+     "id": "E",
+     "text": "E.  First Aid Class\nWhat would you do if a friend was hurt? Our Red Crescent teacher shows you how to help in an emergency. You will learn to stop bleeding, treat burns and call for help. The class lasts three hours on Saturday morning, and students receive an official certificate at the very end."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "Where is the gap year idea very common?",
+     "type": "short",
+     "accept": [
+      "Britain and Australia",
+      "in Britain and Australia"
+     ],
+     "answerText": "in Britain and Australia",
+     "explanation": "The gap year idea is very common in Britain and Australia.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "What does travelling teach?",
+     "type": "short",
+     "accept": [
+      "independence",
+      "to be independent"
+     ],
+     "answerText": "independence",
+     "explanation": "Travelling teaches independence, because you make your own decisions and solve your own problems.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "How much did Badriya earn?",
+     "type": "short",
+     "accept": [
+      "4000 rials",
+      "four thousand rials",
+      "four thousand"
+     ],
+     "answerText": "four thousand rials",
+     "explanation": "Badriya earned four thousand rials working in a hotel.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Where did Badriya work?",
+     "type": "short",
+     "accept": [
+      "a hotel",
+      "in a hotel",
+      "in a hotel in Salalah",
+      "in Salalah"
+     ],
+     "answerText": "in a hotel",
+     "explanation": "Badriya worked in a hotel in Salalah.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What should students keep during the year?",
+     "type": "short",
+     "accept": [
+      "a diary",
+      "diary"
+     ],
+     "answerText": "a diary",
+     "explanation": "Students should keep a diary during the year.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "When should students apply for university?",
+     "type": "short",
+     "accept": [
+      "before you go",
+      "before they leave",
+      "before leaving",
+      "before the gap year"
+     ],
+     "answerText": "before they leave",
+     "explanation": "Students should apply for university before they leave.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Should Students Take a Gap Year?",
+   "passage": "Every year, thousands of students finish school and go straight to university. Others decide to take a gap year, which means a year of travel, work or volunteering before they continue their studies. This idea is very common in Britain and Australia, and it is becoming more popular in the Gulf. Is it a good decision?\nThe advantages are clear. First, a gap year gives young people time to think about their future. Many eighteen-year-olds are not sure what to study, and a wrong choice is expensive. Second, travelling teaches independence. When you travel alone, you must make your own decisions, find your own food and solve your own problems. Third, working for a year can pay for university fees. A student I know, Badriya, earned four thousand rials in a hotel in Salalah.\nOn the other hand, there are some risks. Some students enjoy their freedom so much that they never go back to study. Others spend their money quickly and return with nothing. In addition, friends who go to university directly finish earlier and start earning sooner. Parents are often worried about this.\nHow can you make a gap year successful? You should make a plan before you leave. Decide what you want to learn, set a budget and choose useful activities, such as language courses or volunteer projects. Keep a diary of your experiences, because it will help you remember what you learned. Finally, apply for university before you go, so that your place will be waiting.\nIn conclusion, a gap year can be an excellent experience for students who are serious and organised. For students without a plan, it may be a waste of time. The key is to prepare carefully.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'That was the moment when I realised that my life was going to change.'",
+    "- What happened just before this moment?",
+    "- How did you react?",
+    "- How did your life change?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "That was the moment when I realised that my life was going to change. I was standing in the school hall, and the principal was reading the names of the winners of the science competition. I was not expecting anything, because my project was very simple.\n\nThen I heard my name. My legs were shaking as I walked onto the stage. I received a golden medal and a letter from a famous university. My mother was crying, and my friends were shouting happily.\n\nThe next year, I travelled to the university for a summer course. I met brilliant students from all over the world and discovered my passion for chemistry. Now I know exactly what I want to study, and I will never forget that day.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Ahmed (subject: Advice about my future). Write a reply of at least 100 words.",
+    "Email: Hi! I'm in grade nine and everyone keeps asking what I want to be in the future. Honestly, I have no idea! What job do you want to do, and why? What should I do to find the right career? Could you also tell me about a person who inspires you? Thanks! Ahmed",
+    "In your reply, you must:",
+    "- thank him for his email",
+    "- say what job you want and why",
+    "- give him advice on finding a career",
+    "- describe a person who inspires you",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Ahmed,\n\nThanks for your email. Don't worry, many students feel the same!\n\nI want to become an engineer, because I love building things and solving problems. Last year, I made a small solar car with my cousin, and I enjoyed it a lot.\n\nMy advice is to try different activities. You should join clubs, talk to people at the careers fair and read about jobs on the internet. If you enjoy something, you will probably be good at it.\n\nA person who inspires me is my uncle, who is a pilot. He studied very hard and never gave up. He always says that dreams come true for people who work hard.\n\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

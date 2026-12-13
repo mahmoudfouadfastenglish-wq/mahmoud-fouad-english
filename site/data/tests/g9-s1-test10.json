@@ -1,0 +1,646 @@
+{
+ "id": "g9-s1-test10",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 10",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 10",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What will they do on Friday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "They will cook a traditional dish for him on Friday.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test10-l1-q1-a.png",
+      "img/g9-s1-test10-l1-q1-b.png",
+      "img/g9-s1-test10-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Which subject does the girl like most?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The girl says maths is her favourite subject.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test10-l1-q2-a.png",
+      "img/g9-s1-test10-l1-q2-b.png",
+      "img/g9-s1-test10-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "When will the wi-fi be fixed?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "By ten past one means 1:10, which is when the wi-fi will be fixed.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test10-l1-q3-a.png",
+      "img/g9-s1-test10-l1-q3-b.png",
+      "img/g9-s1-test10-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What do the houses have on the roof?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The houses have solar panels on the roof, so picture C.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test10-l1-q4-a.png",
+      "img/g9-s1-test10-l1-q4-b.png",
+      "img/g9-s1-test10-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Where did they put up the tent?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "They put up the tent near a river, so picture B is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test10-l1-q5-a.png",
+      "img/g9-s1-test10-l1-q5-b.png",
+      "img/g9-s1-test10-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test10-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear a school radio programme in which Ahmed talks about a project at his school.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "What does the school kitchen do with the vegetables?",
+     "options": [
+      "sells them",
+      "uses them",
+      "gives them away"
+     ],
+     "answer": 1,
+     "answerText": "uses them",
+     "explanation": "The school kitchen uses the vegetables in school lunches.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "What made Ahmed start the project?",
+     "options": [
+      "a film",
+      "a book",
+      "a trip"
+     ],
+     "answer": 0,
+     "answerText": "a film",
+     "explanation": "The science teacher showed a film about food waste, which started the project.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "How did they solve the weather problem?",
+     "options": [
+      "with a fan",
+      "with a roof",
+      "with water"
+     ],
+     "answer": 1,
+     "answerText": "with a roof",
+     "explanation": "They built a roof from old plastic bottles to solve the weather problem.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "How often does the group meet?",
+     "options": [
+      "every day",
+      "once a month",
+      "twice a week"
+     ],
+     "answer": 2,
+     "answerText": "twice a week",
+     "explanation": "The group meets twice a week.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What will they build next year?",
+     "options": [
+      "a greenhouse",
+      "a library",
+      "a pond"
+     ],
+     "answer": 0,
+     "answerText": "a greenhouse",
+     "explanation": "Next year they will build a small greenhouse.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-test10-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "meet",
+      "met",
+      "meeting",
+      "meets"
+     ],
+     "answer": 1,
+     "answerText": "met",
+     "explanation": "On Monday shows a finished past time, so the past simple met is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "tallest",
+      "more tall",
+      "tall",
+      "taller"
+     ],
+     "answer": 3,
+     "answerText": "taller",
+     "explanation": "Than shows a comparison, so the comparative taller is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "speak",
+      "speaks",
+      "spoke",
+      "is speaking"
+     ],
+     "answer": 1,
+     "answerText": "speaks",
+     "explanation": "A general fact about a person uses the present simple, so speaks fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "is helping",
+      "helps",
+      "helped",
+      "help"
+     ],
+     "answer": 0,
+     "answerText": "is helping",
+     "explanation": "At the moment shows an action happening now, so the present continuous is helping is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "have",
+      "has",
+      "having",
+      "had"
+     ],
+     "answer": 3,
+     "answerText": "had",
+     "explanation": "Yesterday shows a finished past time, so the past simple had is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "does",
+      "did",
+      "will do",
+      "done"
+     ],
+     "answer": 0,
+     "answerText": "does",
+     "explanation": "The if clause of a first conditional uses the present simple, so does is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "am going",
+      "go",
+      "went",
+      "goes"
+     ],
+     "answer": 0,
+     "answerText": "am going",
+     "explanation": "A plan uses am going to plus a base verb, so am going fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "joined",
+      "joins",
+      "will join",
+      "joining"
+     ],
+     "answer": 2,
+     "answerText": "will join",
+     "explanation": "A future intention uses will plus a base verb, so will join is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "good",
+      "best",
+      "better",
+      "well"
+     ],
+     "answer": 2,
+     "answerText": "better",
+     "explanation": "Than shows a comparison, and the comparative of good is better.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "do",
+      "are",
+      "did",
+      "have"
+     ],
+     "answer": 1,
+     "answerText": "are",
+     "explanation": "Now shows an action in progress, so the present continuous question uses are.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Dear Hind, on Monday I (11) ______ a new student from Turkey. She is (12) ______ than me, but very friendly. She (13) ______ three languages, and at the moment she (14) ______ me with my Turkish. Yesterday we (15) ______ a video call with her grandmother. If she (16) ______ well in the exams, she will visit Turkey. I (17) ______ to study harder, too. Next year I (18) ______ a science club. It will be (19) ______ than my old club. What (20) ______ you doing now? Maha\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Hazim loves helping the planet and getting up early on Saturdays. He needs equipment, and would like to eat something before work. He is happy to see a tree grow in his name.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Hazim likes helping the planet early on Saturdays and wants breakfast and a tree, so Green Day.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Latifa is good at singing, but she is nervous alone. She would like to perform with her friends in front of an audience, and she hopes that she may win a prize connected with reading.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Latifa wants to sing with friends for an audience and win a book voucher, so Talent Show.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Nasser enjoys technology and building things. He wants to work with two classmates and does not want to pay for materials. He can prepare for a month and would love an official document.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Nasser wants to build with two classmates for free with a month to prepare, so Robot Contest fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Rahma loves history and talking to her grandmother. She would like her work kept in a library for other students, and she is happy to ask her teacher for ideas.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Rahma likes history and her grandmother and wants a library book, so Old Stories Project fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Green Day\nClean up your neighbourhood! On the last Saturday of the month, volunteers meet at the town park at eight in the morning. We provide gloves, bags and a free breakfast. Children under twelve must come with an adult. After the work, we plant a tree in the name of every volunteer who took part."
+    },
+    {
+     "id": "B",
+     "text": "B.  Talent Show\nCan you sing, dance or do magic tricks? Our school talent show takes place on the last Thursday of the term. Each act can last up to five minutes. Judges are teachers and parents, and the winner receives a trophy and a book voucher. You can enter alone or with friends."
+    },
+    {
+     "id": "C",
+     "text": "C.  Robot Contest\nHave you ever built a robot? In this contest, teams of three students make a robot that can carry a small ball across a table. Materials are given free of charge. Teams have one month to prepare, and the final takes place in the main hall. All finalists get a certificate."
+    },
+    {
+     "id": "D",
+     "text": "D.  Old Stories Project\nDo you know a great-grandparent with an interesting story? Interview an older person from your family and write down what they say. The best stories will be published in a book that the school library will keep. Teachers will help with questions, and the deadline is the end of the month."
+    },
+    {
+     "id": "E",
+     "text": "E.  English Day\nCome and enjoy English Day on Wednesday! There will be games, quizzes, short plays and a spelling competition for every grade. Students can bring a friend from another school. The day starts at nine and finishes at noon. Snacks are free, but you need a ticket from your class teacher."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "What is the first quality of a good friend?",
+     "type": "short",
+     "accept": [
+      "honesty",
+      "being honest",
+      "honest"
+     ],
+     "answerText": "honesty",
+     "explanation": "The first quality of a good friend is being honest.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "Who forgot to study for a test?",
+     "type": "short",
+     "accept": [
+      "Zahra"
+     ],
+     "answerText": "Zahra",
+     "explanation": "Zahra forgot to study for a test.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What happened to Zahra in the next test?",
+     "type": "short",
+     "accept": [
+      "she passed it",
+      "she passed",
+      "passed"
+     ],
+     "answerText": "she passed it",
+     "explanation": "Zahra passed the next test.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What can small kind actions include?",
+     "type": "short",
+     "accept": [
+      "sharing your lunch",
+      "sharing lunch",
+      "listening to a problem",
+      "sending a message"
+     ],
+     "answerText": "sharing lunch",
+     "explanation": "Small kind actions can include sharing your lunch.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Where was the research done?",
+     "type": "short",
+     "accept": [
+      "Australia",
+      "a university in Australia",
+      "in Australia",
+      "an Australian university"
+     ],
+     "answerText": "at an Australian university",
+     "explanation": "The research was done at a university in Australia.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "How can you stay in touch with a friend abroad?",
+     "type": "short",
+     "accept": [
+      "by phone or video call",
+      "phone or video call",
+      "by phone",
+      "video call"
+     ],
+     "answerText": "phone or video call",
+     "explanation": "You can stay in touch with a friend abroad by phone or video call.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "What Makes a Good Friend?",
+   "passage": "Everyone needs friends, but what exactly makes a good one? Psychologists have studied friendship for many years, and their answers are surprisingly similar. They say that friends improve our health, our confidence and even our school results. In my opinion, three qualities matter most: honesty, kindness and loyalty.\nFirst, a good friend is honest. Nobody likes to hear bad news, but a real friend tells the truth in a gentle way. When my classmate Zahra forgot to study for a test, her best friend told her immediately and offered to help. Zahra was upset at first, but she passed the next test and thanked her friend.\nSecond, a good friend is kind. This does not mean giving expensive presents; small actions are often more important. For example, sharing your lunch, listening to a problem or sending a message when someone is ill can make a big difference. Research from a university in Australia shows that people with kind friends are happier and live longer.\nThird, a good friend is loyal. Loyalty means staying with someone in difficult times, not only in good times. If other people talk badly about your friend, you defend them. If your friend moves to another city, you stay in touch by phone or video call.\nOf course, nobody is perfect. Friends sometimes argue, but real friends say sorry and forgive each other quickly. They never keep a quarrel alive for weeks, because they value the friendship more than winning an argument. To sum up, a good friend is someone who is honest, kind and loyal, and the best way to find one is to become one.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'I will never forget the first time I stood on the stage.'",
+    "- What was the event and why were you there?",
+    "- How did you feel and what happened?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "I will never forget the first time I stood on the stage. It was the school's annual talent show, and I was going to recite a poem that I had written. My heart was beating so fast that I thought everybody could hear it.\n\nWhen the curtain opened, I saw hundreds of faces in the dark hall. My mouth was completely dry, and I forgot the first line. Then I saw my mother in the front row, smiling and nodding. I took a deep breath and began to speak slowly.\n\nAfter the last line, the audience clapped loudly. My friends ran onto the stage and hugged me. Although I did not win the competition, I felt proud. That night I learnt that fear becomes smaller when we face it.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Dalia (subject: Our class party). Write a reply of at least 100 words.",
+    "Email: Hi! Our class is planning an end-of-term party, and I have to organise it. I need a few ideas. What kind of activities do you think we should do? Where can we hold it? Could you also tell me what food we should order? Thanks a lot! Dalia",
+    "In your reply, you must:",
+    "- say hello and thank her",
+    "- suggest some activities",
+    "- suggest a place",
+    "- suggest some food",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Dalia,\n\nThanks for your message. An end-of-term party is a lovely idea!\n\nFor activities, we could play team games, such as a quiz, and we could also have a talent show where everybody performs something. Music is important, so I suggest making a playlist together before the day.\n\nThe best place is the school hall because it is big, and we do not have to pay. If the weather is nice, we could also use the playground.\n\nFor food, I think pizza and fruit juice are the easiest choices. We should also ask whether anybody has special food needs.\n\nLet me know if you need any help!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

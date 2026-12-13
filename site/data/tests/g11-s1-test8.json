@@ -1,0 +1,856 @@
+{
+ "id": "g11-s1-test8",
+ "grade": 11,
+ "semester": 1,
+ "title": "Grade 11 Semester 1 - Practice Test 8",
+ "titleAr": "الصف الحادي عشر - الفصل الأول - اختبار تدريبي 8",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "audio": "audio/g11-s1-test8-l1.mp3",
+   "intro": [
+    "You are going to hear a conversation between Talal, a student, and Ms. Ahlam, a journalist, who is visiting his school. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Talal is interviewing Ms. Ahlam for ____________.",
+     "options": [
+      "the school magazine",
+      "a TV show",
+      "his homework"
+     ],
+     "answer": 0,
+     "answerText": "the school magazine",
+     "explanation": "Talal is interviewing Ms. Ahlam for the school magazine.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "She studied media at ____________ University.",
+     "options": [
+      "Nizwa",
+      "Sultan Qaboos",
+      "Sohar"
+     ],
+     "answer": 1,
+     "answerText": "Sultan Qaboos",
+     "explanation": "She studied media at Sultan Qaboos University for four years.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "Her first job was in ____________.",
+     "options": [
+      "Muscat",
+      "Salalah",
+      "Dubai"
+     ],
+     "answer": 1,
+     "answerText": "Salalah",
+     "explanation": "Her first job was with a newspaper in Salalah.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "Ms. Ahlam now writes for ____________.",
+     "options": [
+      "a TV channel",
+      "a radio station",
+      "an online newspaper"
+     ],
+     "answer": 2,
+     "answerText": "an online newspaper",
+     "explanation": "She now works as a writer for an online newspaper.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "The most interesting person she interviewed was ____________.",
+     "options": [
+      "an old sea captain",
+      "a football player",
+      "a doctor"
+     ],
+     "answer": 0,
+     "answerText": "an old sea captain",
+     "explanation": "Her most interesting interview was with an old sea captain.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "She advises young writers to ____________ every day.",
+     "options": [
+      "watch the news",
+      "read in English",
+      "write emails"
+     ],
+     "answer": 1,
+     "answerText": "read in English",
+     "explanation": "She advises young writers to read in English every day.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "The interview will appear in the magazine ____________.",
+     "options": [
+      "next week",
+      "tomorrow",
+      "next month"
+     ],
+     "answer": 0,
+     "answerText": "next week",
+     "explanation": "The interview will appear in the magazine next week.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "audio": "audio/g11-s1-test8-l2.mp3",
+   "intro": [
+    "You are going to hear a talk about Mariam, a teenager who started her own business.",
+    "Part One: Listen and for each item, write a short answer (not more than FOUR words or a number).",
+    "Part Two: Listen again. For each item, shade in the bubble next to the correct option.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "Where is Mariam from?",
+     "type": "short",
+     "accept": [
+      "Barka",
+      "from Barka"
+     ],
+     "answerText": "Barka",
+     "explanation": "Mariam is a seventeen-year-old student who lives in Barka.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "How many bracelets did she sell in the first month? (number)",
+     "type": "short",
+     "accept": [
+      "thirty",
+      "30",
+      "about thirty"
+     ],
+     "answerText": "30",
+     "explanation": "She sold thirty bracelets in her first month.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "Who drives the boxes to the post office?",
+     "type": "short",
+     "accept": [
+      "her father",
+      "father",
+      "her dad"
+     ],
+     "answerText": "her father",
+     "explanation": "Her father drives the boxes to the post office.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "num": 11,
+     "stem": "When does he drive to the post office?",
+     "type": "short",
+     "accept": [
+      "every Thursday",
+      "on Thursdays",
+      "Thursday",
+      "every Thursday after work"
+     ],
+     "answerText": "every Thursday",
+     "explanation": "He drives the boxes there every Thursday after work.",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 12,
+     "num": 12,
+     "stem": "In the first three months, ____________ visited her page.",
+     "options": [
+      "hundreds of people",
+      "only her friends",
+      "almost nobody"
+     ],
+     "answer": 2,
+     "answerText": "almost nobody",
+     "explanation": "Almost nobody visited her page in the first three months.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 13,
+     "stem": "Mariam's videos showed ____________.",
+     "options": [
+      "her family at home",
+      "how she makes bracelets",
+      "her school"
+     ],
+     "answer": 1,
+     "answerText": "how she makes bracelets",
+     "explanation": "Her videos showed how she makes each bracelet.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 14,
+     "stem": "Mariam learned that people buy ____________.",
+     "options": [
+      "cheap things",
+      "famous brands",
+      "stories"
+     ],
+     "answer": 2,
+     "answerText": "stories",
+     "explanation": "She learned that people buy stories, not just things.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 15,
+     "stem": "Next year, Mariam wants to ____________.",
+     "options": [
+      "study business at university",
+      "stop making bracelets",
+      "travel abroad"
+     ],
+     "answer": 0,
+     "answerText": "study business at university",
+     "explanation": "Next year Mariam wants to study business at university.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read the dialogue. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "A: (1) ______ can I join the photography club?\nB: Fill in this form. The club (2) ______ every Tuesday after school in Room 9.\nA: Great. And (3) ______ is the new photography teacher?\nB: Mr. Fahmy. (4) ______ is taking photos in the garden now.\nA: I see him. I (5) ______ my camera to school tomorrow.\nB: See you on Tuesday! Bring the form with you.",
+   "items": [
+    {
+     "n": 16,
+     "num": 1,
+     "stem": "",
+     "options": [
+      "How",
+      "What"
+     ],
+     "answer": 0,
+     "answerText": "How",
+     "explanation": "How asks about the way, and the answer explains the method.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 2,
+     "stem": "",
+     "options": [
+      "is meeting",
+      "meets"
+     ],
+     "answer": 1,
+     "answerText": "meets",
+     "explanation": "A regular weekly event takes the present simple meets.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 3,
+     "stem": "",
+     "options": [
+      "Whose",
+      "Who"
+     ],
+     "answer": 1,
+     "answerText": "Who",
+     "explanation": "Who asks about a person, and the answer names Mr. Fahmy.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 4,
+     "stem": "",
+     "options": [
+      "Anyone",
+      "Someone"
+     ],
+     "answer": 1,
+     "answerText": "Someone",
+     "explanation": "Someone fits a positive sentence about an unnamed person.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 5,
+     "stem": "",
+     "options": [
+      "am bringing",
+      "bring"
+     ],
+     "answer": 0,
+     "answerText": "am bringing",
+     "explanation": "The present continuous shows a fixed plan for tomorrow.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Our school started a small (6) ______ behind the science building last year. First, we prepared the soil carefully and planted (7) ______ of tomatoes and cucumbers. Every day, two students (8) ______ the plants and pull out the weeds. In spring, we pick the vegetables and sell them at the school (9) ______ for a small price. The money buys more tools for the garden. Our teacher takes photos every month. Working outside together is fun, and our vegetables are always (10) ______!",
+   "items": [
+    {
+     "n": 21,
+     "num": 6,
+     "stem": "",
+     "options": [
+      "park",
+      "forest",
+      "garden"
+     ],
+     "answer": 2,
+     "answerText": "garden",
+     "explanation": "Tomatoes and cucumbers grow in the school garden.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 7,
+     "stem": "",
+     "options": [
+      "stones",
+      "leaves",
+      "seeds"
+     ],
+     "answer": 2,
+     "answerText": "seeds",
+     "explanation": "You plant seeds to grow vegetables like cucumbers.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 8,
+     "stem": "",
+     "options": [
+      "eat",
+      "draw",
+      "water"
+     ],
+     "answer": 2,
+     "answerText": "water",
+     "explanation": "Two students water the plants every single day.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 9,
+     "stem": "",
+     "options": [
+      "fair",
+      "office",
+      "bus"
+     ],
+     "answer": 0,
+     "answerText": "fair",
+     "explanation": "They sell the vegetables at the school fair.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 10,
+     "stem": "",
+     "options": [
+      "fresh",
+      "old",
+      "expensive"
+     ],
+     "answer": 0,
+     "answerText": "fresh",
+     "explanation": "Fresh describes vegetables that have just been picked from the garden.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read each text. Then shade in the bubble next to True or False.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "Sports Day\nSports Day is on 21 October, on the school field. Races start at 8:30 a.m. All students must wear their house T-shirts and sports shoes. Bring a hat and a bottle of water. Parents can watch from the green tent."
+    },
+    {
+     "id": "B",
+     "text": "Lost and Found\nA black bag was found in the library on Monday afternoon. It has two English books and a red pencil case inside. The owner can take it from Mr. Khamis in Room 5, but he must describe the bag correctly first."
+    },
+    {
+     "id": "C",
+     "text": "Bus 7 - New Stop\nStudents who take Bus 7: from Sunday, the bus will stop at the new station behind the supermarket, not at the mosque. The morning time does not change: 6:45 a.m. Please tell your parents about the new stop."
+    },
+    {
+     "id": "D",
+     "text": "Spring Art Exhibition\nOur Spring Art Exhibition opens on Monday at 9:00 a.m. in the school hall. Paintings by Grades 10 and 11 will be on show for three days. Visitors can vote for their favourite painting. The winner gets a set of art colours."
+    },
+    {
+     "id": "E",
+     "text": "Library Hours\nThe library now opens from 7:30 a.m. until 2:30 p.m., Sunday to Thursday. During exams, it stays open until 4:00 p.m. Students can borrow four books for two weeks. Quiet voices, please: others are studying."
+    }
+   ],
+   "items": [
+    {
+     "n": 26,
+     "num": 1,
+     "stem": "Students can wear any T-shirt on Sports Day.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Students must wear house T-shirts.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 2,
+     "stem": "The bag was found in Room 5.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The bag was found in the library.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 3,
+     "stem": "Bus 7 will leave at a new time from Sunday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The morning time stays 6:45.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 4,
+     "stem": "Visitors choose the winning painting.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Visitors vote for their favourite painting.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 5,
+     "stem": "During exams, the library closes at 2:30 p.m.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "During exams the library closes at 4:00.",
+     "type": "tf",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 6-12) (7 marks)",
+   "marks": 7,
+   "range": [
+    6,
+    12
+   ],
+   "intro": [
+    "Read the text. Then for each item, shade in the bubble next to the correct option.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "Learning English: Classroom or Screen?\nToday, a student in Oman can learn English in two ways: in a classroom with a teacher, or online with an app or a website. Both ways can work, but they are not the same. Each has real advantages and real problems. Which one should a teenager choose, or is the question wrong?\nThe classroom has clear advantages. A good teacher sees your mistakes and corrects them immediately. You practise speaking with real people every lesson, and you learn to work in a team. In an invented survey of two hundred Omani students, eighty percent said they understand better when a teacher explains a lesson face to face. Classroom friends also push you forward: nobody wants to be the only one who did not do the homework.\nOnline learning has its own strengths. It is usually cheaper, and it is always available: you can study at midnight if you want. Apps remember your mistakes carefully and repeat the words you forget. Videos let you hear real English accents from London to Sydney. For shy students, speaking to a screen first can be much less frightening than speaking in front of the whole class.\nBut the screen has dangers. It is easy to open a game or a video instead of a lesson, and nobody notices when you stop. An invented study found that online students finish only half of the courses they start, because nobody is there watching them.\nThe smartest students mix the two ways together. They learn grammar and speaking in the classroom, and they use apps and videos at home for extra practice. The teacher gives direction; the screen gives repetition.\nMany teachers now mix the two methods, using short online exercises at home and speaking activities in class. In the end, the best teacher is not a person or an app. It is the student's own decision to learn.",
+   "items": [
+    {
+     "n": 31,
+     "num": 6,
+     "stem": "The main purpose of the text is to ____________.",
+     "options": [
+      "prove apps are better",
+      "compare learning ways",
+      "describe a new app"
+     ],
+     "answer": 1,
+     "answerText": "compare learning ways",
+     "explanation": "The text compares learning English in class and online.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 32,
+     "num": 7,
+     "stem": "In the invented survey, eighty percent of students said they ____________.",
+     "options": [
+      "prefer apps",
+      "study only online",
+      "learn better in class"
+     ],
+     "answer": 2,
+     "answerText": "learn better in class",
+     "explanation": "Eighty percent understand better when a teacher explains.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 33,
+     "num": 8,
+     "stem": "Classroom friends push you forward because ____________.",
+     "options": [
+      "they do your homework",
+      "they are funnier",
+      "everyone does their work"
+     ],
+     "answer": 2,
+     "answerText": "everyone does their work",
+     "explanation": "Nobody wants to be the only one without homework.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 34,
+     "num": 9,
+     "stem": "Online learning is usually ____________ than classroom learning.",
+     "options": [
+      "cheaper",
+      "better",
+      "slower"
+     ],
+     "answer": 0,
+     "answerText": "cheaper",
+     "explanation": "Online learning is usually cheaper than classroom learning.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 35,
+     "num": 10,
+     "stem": "For shy students, speaking to a screen is ____________.",
+     "options": [
+      "more frightening",
+      "less frightening",
+      "impossible"
+     ],
+     "answer": 1,
+     "answerText": "less frightening",
+     "explanation": "Speaking to a screen feels less frightening for shy students.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 36,
+     "num": 11,
+     "stem": "The invented study found that online students finish ____________ of the courses they start.",
+     "options": [
+      "all",
+      "most",
+      "half"
+     ],
+     "answer": 2,
+     "answerText": "half",
+     "explanation": "Online students finish only half of the courses they start.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 37,
+     "num": 12,
+     "stem": "The writer concludes that the best teacher is ____________.",
+     "options": [
+      "the learner's decision",
+      "a good app",
+      "a classroom teacher"
+     ],
+     "answer": 0,
+     "answerText": "the learner's decision",
+     "explanation": "The learner's own decision matters most.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "READING 3",
+   "header": "READING 3 (Items 13-20) (8 marks)",
+   "marks": 8,
+   "range": [
+    13,
+    20
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "The Kite Festival\nEvery March, the beach of Al-Sawadi fills with hundreds of colourful kites. People come from all over Oman to enjoy the Kite Festival, and this year, thirteen-year-old Salma entered the competition for the first time.\nSalma's kite was not like the others. She built it herself from bamboo sticks and blue plastic, and she painted a silver fish on it. Her grandfather taught her how to make kites when she was seven, and every year since then they flew their kites together on this same beach. But this year Grandfather was sick in hospital, and Salma wanted to win for him.\nThe morning of the competition was windy and perfect. Salma's kite rose fast and danced high above the blue sea. Then, at eleven o'clock, a strong wind pulled the string, and the kite crashed into the water. Salma ran into the shallow water to save it, but two bamboo sticks were broken. She sat on the sand, and her eyes filled with sad tears.\nA boy about her age saw her and walked over. His name was Mubarak, and his kite was winning: a huge red eagle, highest in the sky. He looked at Salma's broken fish, then at his own beautiful kite, and he did something very surprising. He gave Salma his spare kite, a small yellow bird. 'Every kite deserves to fly today,' he said with a smile.\nSalma flew the little yellow bird for the rest of the day, and she laughed every time it danced in the wind. It did not win first prize, but the judges gave Salma a special medal for 'the happiest flyer on the beach'. In the end, Mubarak's red eagle won the competition.\nThat evening, Salma visited her grandfather in hospital and put the medal around his neck. 'Next year,' she said, 'we will build a new fish together, the biggest one on the beach.' Grandfather laughed happily for the first time in a whole week. Salma did not win the big competition, but she found something much better: a kind new friend and a happy grandfather. Every March since then, Salma and her grandfather build a kite together.",
+   "items": [
+    {
+     "divider": "Task One: Answer the questions with a short answer (not more than FOUR words)."
+    },
+    {
+     "n": 38,
+     "num": 13,
+     "stem": "How old is Salma? (number)",
+     "type": "short",
+     "accept": [
+      "thirteen",
+      "13",
+      "thirteen years old",
+      "13 years old"
+     ],
+     "answerText": "13",
+     "explanation": "Salma is thirteen years old, the text says.",
+     "star": false
+    },
+    {
+     "n": 39,
+     "num": 14,
+     "stem": "Who taught Salma to make kites?",
+     "type": "short",
+     "accept": [
+      "her grandfather",
+      "grandfather"
+     ],
+     "answerText": "her grandfather",
+     "explanation": "Her grandfather taught her how to make kites when she was seven.",
+     "star": false
+    },
+    {
+     "n": 40,
+     "num": 15,
+     "stem": "What time did the kite crash? (number)",
+     "type": "short",
+     "accept": [
+      "eleven o'clock",
+      "11 o'clock",
+      "at eleven o'clock",
+      "at 11 o'clock",
+      "11"
+     ],
+     "answerText": "11 o'clock",
+     "explanation": "The kite crashed into the water at eleven o'clock.",
+     "star": false
+    },
+    {
+     "n": 41,
+     "num": 16,
+     "stem": "What did Mubarak give Salma?",
+     "type": "short",
+     "accept": [
+      "his spare kite",
+      "a spare kite",
+      "his kite",
+      "a yellow kite",
+      "his spare kite, a small yellow bird"
+     ],
+     "answerText": "his spare kite (a yellow bird)",
+     "explanation": "Mubarak gave her his spare kite, a yellow bird.",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 42,
+     "num": 17,
+     "stem": "The Kite Festival happens at ____________.",
+     "options": [
+      "a park in Muscat",
+      "Al-Sawadi beach",
+      "Salma's school"
+     ],
+     "answer": 1,
+     "answerText": "Al-Sawadi beach",
+     "explanation": "The festival takes place on Al-Sawadi beach every March.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 43,
+     "num": 18,
+     "stem": "Salma wanted to win because ____________.",
+     "options": [
+      "she loved prizes",
+      "Mubarak was winning",
+      "her grandfather was sick"
+     ],
+     "answer": 2,
+     "answerText": "her grandfather was sick",
+     "explanation": "She wanted to win because her grandfather was sick.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 44,
+     "num": 19,
+     "stem": "The judges gave Salma a medal for ____________.",
+     "options": [
+      "the happiest flyer",
+      "the highest kite",
+      "the biggest fish"
+     ],
+     "answer": 0,
+     "answerText": "the happiest flyer",
+     "explanation": "The judges honoured her as the happiest flyer.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 45,
+     "num": 20,
+     "stem": "At the end, Salma was happy because ____________.",
+     "options": [
+      "she won",
+      "she found a friend",
+      "she got a kite"
+     ],
+     "answer": 1,
+     "answerText": "she found a friend",
+     "explanation": "She was happy because she found a kind new friend.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write an informative text of at least 85 words on the following topic:",
+    "\"My favourite free-time activity\"",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "My favourite free-time activity is fishing. I go fishing with my uncle on Friday mornings, and we usually leave home before sunrise. Fishing teaches me patience, because sometimes we wait two hours before a fish comes. I also love the sea air and the quiet water early in the morning. When we catch fish, my aunt cooks it for the family lunch, and everyone enjoys it. Fishing is not only a hobby for me; it is special time with my uncle and a way to relax after a busy school week. Last month I caught a fish that was bigger than my arm, and my uncle took a photo of me holding it. I am saving it as my best memory of the year, and I cannot wait for the next Friday trip.",
+   "teacherNote": "Mark on the SAH writing levels. Look for: topic covered with relevant details, clear topic sentence, linking words, correct spelling and punctuation."
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: You are Badr/Bashaer. Your English friend Tom/Tina is coming to visit your town for one day next month and asks you what to do.",
+    "Task: Write an email to your friend. Suggest two places to visit together, and tell him/her two things to bring.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Tom,\nI am so happy you are coming to Nizwa next month! One day is short, but we can see a lot.\nFirst, we must visit Nizwa Fort in the morning, before it gets hot. The view from the top is amazing, and you can take great photos there. After that, we will walk through the old souq, where you can see silver jewellery and buy dates for your family.\nPlease bring a hat and sunglasses, because the sun is strong here. Also, wear comfortable shoes, because we will walk a lot. And do not forget your camera!\nIn the evening, we can eat at a small restaurant near the fort and try the local halwa, which is famous in our city. Tell me what time your bus arrives, and I will meet you at the station.\nSee you soon,\nBadr",
+   "teacherNote": "Mark on the SAH writing levels. Look for: email format (greeting, paragraphs, closing), two places and two things to bring covered, linking words, register."
+  }
+ ]
+}

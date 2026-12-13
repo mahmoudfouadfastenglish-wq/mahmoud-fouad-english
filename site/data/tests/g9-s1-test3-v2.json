@@ -1,0 +1,647 @@
+{
+ "id": "g9-s1-test3-v2",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 3 (new recordings)",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 3 (تسجيلات جديدة)",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Which language is Salma learning now?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Salma says she is learning Spanish at school.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test3-l1-q1-a.png",
+      "img/g9-s1-test3-l1-q1-b.png",
+      "img/g9-s1-test3-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "How did the girl contact her friend first?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The girl's phone was dead, so she contacted her friend first on her laptop.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test3-l1-q2-a.png",
+      "img/g9-s1-test3-l1-q2-b.png",
+      "img/g9-s1-test3-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Where does the man want to go?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The man says he is looking for the post office.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test3-l1-q3-a.png",
+      "img/g9-s1-test3-l1-q3-b.png",
+      "img/g9-s1-test3-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What time must they test the camera?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "A quarter to four means 3:45, which is the time they must test the camera.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test3-l1-q4-a.png",
+      "img/g9-s1-test3-l1-q4-b.png",
+      "img/g9-s1-test3-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What does the speaker like reading now?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "His favourite things to read now are comics and magazines.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test3-l1-q5-a.png",
+      "img/g9-s1-test3-l1-q5-b.png",
+      "img/g9-s1-test3-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test3-l1-v2.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear a conversation about learning languages with Omar, who studies in Spain.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "What could Omar say when he arrived?",
+     "options": [
+      "a few words",
+      "nothing at all",
+      "many sentences"
+     ],
+     "answer": 0,
+     "answerText": "a few words",
+     "explanation": "Omar only knew hello and thank you when he arrived, so he could say a few words.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "How often did he go to class?",
+     "options": [
+      "every day",
+      "twice a week",
+      "once a week"
+     ],
+     "answer": 1,
+     "answerText": "twice a week",
+     "explanation": "Omar says he went to class twice a week.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Where did he practise the app words?",
+     "options": [
+      "on the bus",
+      "at home",
+      "in class"
+     ],
+     "answer": 0,
+     "answerText": "on the bus",
+     "explanation": "Omar says he practised the app words on the bus.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "How long before he felt confident?",
+     "options": [
+      "a month",
+      "six months",
+      "three months"
+     ],
+     "answer": 1,
+     "answerText": "six months",
+     "explanation": "Omar says it took about six months before he felt confident.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What is Omar's advice?",
+     "options": [
+      "avoid mistakes",
+      "use more apps",
+      "speak every day"
+     ],
+     "answer": 2,
+     "answerText": "speak every day",
+     "explanation": "Omar's advice is to speak every day.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-test3-l2-v2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "kept",
+      "keep",
+      "keeps",
+      "are keeping"
+     ],
+     "answer": 1,
+     "answerText": "keep",
+     "explanation": "We keep in touch is a habit, so the present simple keep is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "visited",
+      "visit",
+      "visiting",
+      "was visiting"
+     ],
+     "answer": 0,
+     "answerText": "visited",
+     "explanation": "Last summer shows a finished past time, so the past simple visited is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "did",
+      "had",
+      "made",
+      "took"
+     ],
+     "answer": 1,
+     "answerText": "had",
+     "explanation": "The fixed phrase is have a language exchange, so the past form had fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "teach",
+      "taught",
+      "taught to",
+      "was teaching"
+     ],
+     "answer": 1,
+     "answerText": "taught",
+     "explanation": "The past simple of teach is taught, so taught completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "writes",
+      "write",
+      "wrote",
+      "was written"
+     ],
+     "answer": 2,
+     "answerText": "wrote",
+     "explanation": "Wrote down is the past simple of write, which fits a finished action.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "learn",
+      "learning",
+      "learned",
+      "learns"
+     ],
+     "answer": 2,
+     "answerText": "learned",
+     "explanation": "The sentence tells about a finished past event, so the past simple learned is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "knew",
+      "know",
+      "knowing",
+      "knows"
+     ],
+     "answer": 0,
+     "answerText": "knew",
+     "explanation": "After was surprised that, the past simple knew fits the finished past time.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "look",
+      "looked",
+      "looking",
+      "looks"
+     ],
+     "answer": 0,
+     "answerText": "look",
+     "explanation": "The phrasal verb look up uses the base form here, so look is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "good",
+      "best",
+      "more good",
+      "better"
+     ],
+     "answer": 3,
+     "answerText": "better",
+     "explanation": "Than shows a comparison, and the comparative of good is better.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "meeting",
+      "met",
+      "meets",
+      "meet"
+     ],
+     "answer": 3,
+     "answerText": "meet",
+     "explanation": "After I hope we, the present simple meet is used for a future wish.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "My cousin Rashid lives in Italy, so we (11) ______ in touch online. Last summer I (12) ______ him for two weeks. We (13) ______ a language exchange. I (14) ______ him Arabic words every morning, and he (15) ______ them down. I (16) ______ a lot of Italian too, and I was surprised that I (17) ______ so many words. Now I (18) ______ new words up in a dictionary. He is also (19) ______ than me at pronunciation. I hope we (20) ______ again soon.\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Hamad enjoys speaking in public and wants to present shows. He is free on Tuesday afternoons, has no experience with microphones, and would like other students to hear his work.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Hamad wants to present shows on Tuesday afternoons and needs training, which Radio Club offers.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Layla speaks Arabic and English well and wants to use both. She is free at the weekend, and she would like a certificate for her CV. She also needs a free lunch.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Layla uses two languages at the weekend and wants a certificate and lunch, so Translation Weekend fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Khalid wants to improve his English but lives far from school. He has a laptop and a microphone at home, and he prefers late-evening lessons. He would like to try one lesson free first.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Khalid wants online lessons late in the evening with a free first lesson, which English Online offers.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Mariam loves creative writing and has a good idea about two friends. She is fourteen and hopes to see her work in print. She would like to win a prize for her imagination.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Mariam writes a story about friends and wants print and a prize, so Writing Competition fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  English Online\nPractise your English with a real teacher on your laptop! Lessons last forty minutes, and you can choose any time until ten at night. You only need a computer and a microphone. The first lesson is free, and you can cancel at any time. We also send you homework by email."
+    },
+    {
+     "id": "B",
+     "text": "B.  Sign Language Club\nLearn to talk with your hands! Our club meets every Wednesday at the community centre and teaches the basics of sign language. The teacher is a deaf student who is very patient. There is no exam, and the club is free for anyone over twelve. Bring a notebook and a pen."
+    },
+    {
+     "id": "C",
+     "text": "C.  Writing Competition\nCan you write a story in one hundred words? Send us your short story about a friendship by the end of the month. The winner gets a tablet, and the best ten stories appear in our school magazine. Entries must be typed and include the writer's name and class. Teachers will choose the winner."
+    },
+    {
+     "id": "D",
+     "text": "D.  Translation Weekend\nDo you speak two languages? Come to our workshop at the library on Saturday and Sunday and help to translate stories for young children. You will learn how professional translators work, and you will meet other bilingual students. Lunch is provided, and all helpers receive a certificate. Please bring a dictionary if you have one."
+    },
+    {
+     "id": "E",
+     "text": "E.  Radio Club\nDo you like talking? Join the school radio club and present your own programme! Every Tuesday after school, members record interviews, news and music shows in our studio. We teach you how to use the equipment, and your best programme will be played during break. No experience is needed, and places are limited."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "How many people learned English as a first language?",
+     "type": "short",
+     "accept": [
+      "400 million",
+      "four hundred million",
+      "about four hundred million"
+     ],
+     "answerText": "about 400 million",
+     "explanation": "Only about four hundred million people learned English as a first language.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "Who uses English to share information?",
+     "type": "short",
+     "accept": [
+      "scientists, pilots and doctors",
+      "scientists pilots doctors",
+      "doctors",
+      "pilots",
+      "scientists"
+     ],
+     "answerText": "scientists, pilots and doctors",
+     "explanation": "Scientists, pilots and doctors use English to share information.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "Where did Fahad get a university place?",
+     "type": "short",
+     "accept": [
+      "Australia",
+      "in Australia"
+     ],
+     "answerText": "in Australia",
+     "explanation": "Fahad got a university place in Australia.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "How many languages exist in the world?",
+     "type": "short",
+     "accept": [
+      "seven thousand",
+      "7000",
+      "around seven thousand",
+      "about seven thousand"
+     ],
+     "answerText": "around seven thousand",
+     "explanation": "There are around seven thousand languages in the world.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What can families do at home?",
+     "type": "short",
+     "accept": [
+      "speak their mother tongue",
+      "speak their own language",
+      "tell traditional stories"
+     ],
+     "answerText": "speak their mother tongue",
+     "explanation": "Families can speak their mother tongue at home.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What is the best solution, according to the writer?",
+     "type": "short",
+     "accept": [
+      "become bilingual",
+      "to become bilingual",
+      "be bilingual"
+     ],
+     "answerText": "to become bilingual",
+     "explanation": "The last paragraph says the best solution is to become bilingual.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Is English Becoming the World's Only Language?",
+   "passage": "More than one and a half billion people speak English today, but only about four hundred million of them learned it as their first language. For most speakers, English is a tool for travel, study and work. Many experts think it will become even more common, while others are worried about other languages.\nThere are good reasons to learn English. Scientists, pilots and doctors from different countries use it to share information. Most websites and films are in English, so learners can enjoy them without help. For a young person, English can also open the door to a better job. A student in my school, Fahad, got a place at a university in Australia because he spoke English fluently.\nHowever, the situation is not simple. Around seven thousand languages exist in the world, and half of them may disappear before the end of this century. When a language dies, a whole culture disappears with it: songs, stories and special words. In Oman, for example, languages such as Kumzari are spoken by only a few thousand people, and the children often prefer to speak Arabic or English.\nWhat can we do? Governments can support small languages in schools and on television. Families can speak their mother tongue at home and tell traditional stories to children. Technology can help too: some apps now teach rare languages for free.\nIn conclusion, learning English is a clever choice, but we must not forget our own languages. The best solution is to become bilingual and keep both worlds alive.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'I could not believe what I saw on the screen.'",
+    "- What was on the screen, and who sent it?",
+    "- What did you do?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "I could not believe what I saw on the screen. It was a message from my best friend Yusuf, who moved to Canada three years ago. He wrote, 'Look out of your window!'\n\nI ran to the window, and I saw a taxi outside. Yusuf was getting out of it with a big suitcase and a huge smile. I was so surprised that I dropped my phone. I ran downstairs and opened the door.\n\nWe hugged each other for a long time. He told me that he had planned the trip secretly with my mother. We spent the whole evening talking about old times, and my mother cooked his favourite food. It was the best surprise of my life.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Nora (subject: My language project). Write a reply of at least 100 words.",
+    "Email: Hi! My teacher asked us to write about someone who helped us to learn a language. I'm not sure who to choose. Who helped you with English, and how? What is the hardest thing about learning a language for you? Could you also recommend a good way to practise at home? Thanks! Nora",
+    "In your reply, you must:",
+    "- thank her for her email",
+    "- say who helped you and how",
+    "- say what is hardest for you",
+    "- recommend a way to practise",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Nora,\n\nThanks for your email. Your project sounds really interesting, and I would love to help!\n\nMy English teacher, Mr Hassan, helped me the most. He gave us short stories to read and he corrected our speaking in a kind way. I also learned a lot from my cousin, who lives in London.\n\nFor me, the hardest thing is pronunciation. Some words look easy, but I say them wrongly, and people don't understand me. I also forget new words quickly.\n\nMy advice is to watch films with English subtitles. You can also record yourself reading a page every day and listen to it carefully. It really works for me.\n\nGood luck with your project!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

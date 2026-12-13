@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Cover</title>
+<style>
+@page{size:A4;margin:14mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:Verdana,"DejaVu Sans",Tahoma,sans-serif;color:#000;font-size:11pt;line-height:1.5}
+.head{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:6px;font-size:11pt}
+.head .c{text-align:center;font-weight:bold}.head .r{text-align:right;direction:rtl}
+.lk{text-align:center;font-size:8.5pt;margin-bottom:16px}
+h1{text-align:center;font-size:17pt;margin:14px 0 4px}
+.sub{text-align:center;font-weight:bold;margin:4px 0}
+.ar{direction:rtl;text-align:center;font-weight:bold}
+.box{border:1.5px solid #000;padding:10px 16px;margin:18px 0}
+.box.rtl{direction:rtl;text-align:right}
+.box h2{margin:0 0 6px;font-size:12pt}
+.box p{margin:4px 0}
+.opts{direction:rtl;display:flex;gap:26px;justify-content:center;font-weight:bold;margin:6px 0}
+</style></head><body>
+<div class="head"><div>Abdullah bin Omar School</div><div class="c">Mr. Mahmoud Fouad<br>English Language</div><div class="r">مدرسة عبدالله بن عمر</div></div>
+<div class="lk" id="lk"></div>
+<div class="ar" id="art"></div>
+<h1 id="h1"></h1>
+<p class="sub">2026/2027</p>
+<p class="sub">Abdullah bin Omar School</p>
+<p class="sub">Mr. Mahmoud Fouad</p>
+<div class="box rtl"><h2>تنبيه:</h2>
+<p>• زمن الإجابة: <span id="tm"></span></p>
+<p>• الأسئلة في (٧) صفحات.</p>
+<p>• الإجابة في الورقة نفسها.</p>
+<p>• المادة: English Language</p></div>
+<div class="box rtl"><h2>تعليمات مهمة:</h2>
+<p>- يجب الحضور إلى قاعة الاختبار قبل عشر دقائق على الأقل من بدء زمن الاختبار.</p>
+<p>- يحظر على الممتحنين اصطحاب الهواتف النقالة والساعات الذكية والآلات الحاسبة والكتب الدراسية والدفاتر والمذكرات.</p>
+<p>- يقوم المتقدم بالإجابة عن الأسئلة المقالية بقلم الحبر (الأزرق أو الأسود).</p>
+<p>- يقوم المتقدم بالإجابة عن أسئلة الاختيار من متعدد بتظليل الشكل وفق النموذج الآتي:</p>
+<p>س - عاصمة سلطنة عمان هي:</p>
+<div class="opts"><span>○ الدوحة</span><span>○ القاهرة</span><span>○ أبوظبي</span><span>● مسقط</span></div>
+<p><b>ملاحظة:</b> يتم تظليل الشكل باستخدام القلم الرصاص وعند الخطأ، امسح بعناية لإجراء التغيير.</p></div>
+<script>
+var id=new URLSearchParams(location.search).get('id')||'g8-s1-test1';
+var n=+(id.match(/(\d+)$/)||[0,1])[1], g=+(id.match(/^g(\d+)/)||[0,8])[1];
+var ad=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'], an=String(n).split('').map(function(c){return ad[+c]}).join('');
+var gn={5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};
+document.getElementById('art').innerHTML='الصف '+gn[g]+' - الفصل الأول - اختبار تدريبي '+an;
+document.getElementById('h1').textContent='Grade '+g+' · Semester 1 · Practice Test '+n;
+document.getElementById('tm').textContent='ساعتان.';
+var u='mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/test.html?id='+id;
+document.getElementById('lk').innerHTML='Interactive test: <b>'+u+'</b>';
+</script></body></html>

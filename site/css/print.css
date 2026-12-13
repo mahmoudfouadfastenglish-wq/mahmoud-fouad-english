@@ -1,0 +1,53 @@
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+ body{background:#fff;color:#000;font:12pt/1.45 "Times New Roman",Times,serif}
+ .topbar,.score,.actions,.noprint,footer.site,.audio audio,#lang,.btn{display:none!important}
+ .wrap{max-width:none;padding:0}
+ .screen{display:none!important}
+ .paper{display:block!important;direction:ltr;text-align:left}
+ .card{border:0;padding:0;margin:0;background:none}
+ .paper .head{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:8px;font-size:11pt}
+ .paper .head .c{text-align:center;font-weight:bold}.paper .head .r{text-align:right;direction:rtl;font-family:Tahoma,Arial,sans-serif}
+ .paper h1{font-size:16pt;text-align:center;margin:6px 0}
+ .paper .info{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin:8px 0;border:1px solid #000;padding:6px 10px}
+ .paper table{width:100%;border-collapse:collapse;margin:8px 0}.paper th,.paper td{border:1px solid #000;padding:3px 7px;font-size:11pt}
+ .paper .sec{break-inside:auto;margin-top:12px}
+ .paper .sechead{background:#e6e6e6;border:1px solid #000;padding:3px 8px;font-weight:bold;margin:10px 0 6px;break-after:avoid;display:flex;justify-content:space-between}
+ .paper .passage{border:1px solid #000;background:none;padding:6px 10px;white-space:pre-wrap;break-inside:avoid;font-size:11.5pt}
+ .paper .q{border:0;padding:3px 0;break-inside:avoid}
+ .paper .opts{display:flex;gap:2px 26px;flex-wrap:wrap;margin:2px 0 0 28px}
+ .paper .line{border-bottom:1px dotted #000;height:22px;margin:2px 0}
+ .paper .pagebreak{break-before:page}
+ .paper .qr{float:right;width:22mm;height:22mm;margin-left:8px;text-align:center;font-size:8pt}
+ .paper .qr img{width:22mm;height:22mm}
+ .paper .key{color:#000;font-weight:bold}
+ .paper .foot{text-align:center;font-size:9pt;margin-top:10px;border-top:1px solid #000;padding-top:4px}
+ .teacher-only{display:block}
+}
+@media print{.paper .pics{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:6px 0}.paper .pic{border:1px solid #000;text-align:center;padding:4px;break-inside:avoid}.paper .pic .e{font-size:28pt;line-height:1.1}.paper .bigE{font-size:22pt;vertical-align:middle}}
+@media print{.em{width:1em;height:1em}}
+
+.paper .gapo{display:inline-flex;gap:14px;margin:0 8px;vertical-align:baseline;font-weight:bold}.paper .q.gapq{padding:5px 0}
+@media print{.paper .pics .pic{padding:8px}}
+.paper.pb .opts .ip img{max-width:78px;max-height:64px}.paper.pb .bigE{font-size:34pt}.paper.pb .opts.imgs{gap:18px}
+
+@media print{.paper .sec{break-before:page}}
+
+/*verdana-print*/
+@media print{.paper,.paper *,.paper table,.paper th,.paper td{font-family:Verdana,"DejaVu Sans","Segoe UI",Tahoma,sans-serif!important;color:#000!important}.paper .wm{color:rgba(0,0,0,.07)!important}.paper .opts,.paper .opts *,.paper .gapo,.paper .gapo *,.paper .q .opt,.paper .tf,.paper .tf *{font-weight:bold!important}body{font-family:Verdana,"DejaVu Sans","Segoe UI",Tahoma,sans-serif!important}}
+
+/*qrfix*/
+@media print{.paper .qr{width:28mm;margin-left:10px;white-space:nowrap;font-size:7pt}.paper .qr img{width:22mm;height:22mm}.paper .qr~.pics{margin-right:32mm}}
+
+/*pagefit*/
+@media print{body[data-g="8"] .paper .sec,body[data-g="9"] .paper .sec,body[data-g="10"] .paper .sec,body[data-g="11"] .paper .sec{break-before:auto}body[data-g="8"] .paper .pagebreak,body[data-g="9"] .paper .pagebreak,body[data-g="10"] .paper .pagebreak,body[data-g="11"] .paper .pagebreak{break-before:auto}body[data-g="8"] .paper .passage,body[data-g="9"] .paper .passage,body[data-g="10"] .paper .passage,body[data-g="11"] .paper .passage{break-inside:auto;font-size:10.5pt;line-height:1.35}body[data-g="8"] .paper .sec>p,body[data-g="9"] .paper .sec>p,body[data-g="10"] .paper .sec>p,body[data-g="11"] .paper .sec>p{break-after:avoid}body[data-g="8"] .paper .q,body[data-g="9"] .paper .q,body[data-g="10"] .paper .q,body[data-g="11"] .paper .q{padding:2px 0}body[data-g="9"] .paper .sec[data-sid="reading1"],body[data-g="9"] .paper .sec[data-sid="reading2"],body[data-g="9"] .paper .sec[data-sid="writing1"],body[data-g="9"] .paper .sec[data-sid="writing2"],body[data-g="10"] .paper .sec[data-sid="listening2"],body[data-g="10"] .paper .sec[data-sid="reading1"],body[data-g="10"] .paper .sec[data-sid="reading2"],body[data-g="10"] .paper .sec[data-sid="writing1"],body[data-g="10"] .paper .sec[data-sid="writing2"],body[data-g="11"] .paper .sec[data-sid="reading1"],body[data-g="11"] .paper .sec[data-sid="reading2"],body[data-g="11"] .paper .sec[data-sid="reading3"],body[data-g="11"] .paper .sec[data-sid="writing1"],body[data-g="11"] .paper .sec[data-sid="writing2"]{break-before:page}body[data-t="g9-s1-test3"] .paper .sec[data-sid="reading1"]{break-before:auto}body[data-t="g9-s1-test3"] .paper .sec[data-sid="writing2"]{break-before:auto}body[data-t="g9-s1-test8"] .paper .sec[data-sid="reading1"]{break-before:auto}body[data-t="g9-s1-test8"] .paper .sec[data-sid="writing2"]{break-before:auto}body[data-t="g11-s1-test2"] .paper .sec[data-sid="listening2"]{break-before:page}body[data-t="g11-s1-test3"] .paper .sec[data-sid="listening2"]{break-before:page}body[data-t="g11-s1-test7"] .paper .sec[data-sid="listening2"]{break-before:page}body[data-t="g9-s1-test1"] .paper .sec[data-sid="reading1"]{break-before:auto}body[data-t="g11-s1-test5"] .paper .sec[data-sid="reading1"]{break-before:auto}body[data-t="g11-s1-test5"] .paper .sec[data-sid="reading2"]{break-before:auto}body[data-t="g11-s1-test5"] .paper .sec[data-sid="reading3"]{break-before:auto}body[data-t="g11-s1-test5"] .paper .sec[data-sid="listening2"]{break-before:page}body[data-t="g11-s1-test5"] .paper .sec[data-sid="grammar"]{break-before:page}body[data-g="8"] .paper .sec[data-sid^="writing"],body[data-g="9"] .paper .sec[data-sid^="writing"],body[data-g="10"] .paper .sec[data-sid^="writing"],body[data-g="11"] .paper .sec[data-sid^="writing"]{break-inside:avoid}}
+
+/* Low-ink printing only. Images and QR codes remain printable. */
+@media print {
+  html,body { background:white!important; color:black!important; }
+  .wrap,.paper,.paper *,.hero,.grades,.gcard,.card,.plinks,.plrow { color:black!important; background-color:transparent!important; background-image:none!important; box-shadow:none!important; text-shadow:none!important; }
+  .paper .sechead { background-color:#f4f4f4!important; }
+  .paper .wm { color:rgba(0,0,0,.07)!important; }
+  .wrap a,.wrap small,.wrap b,.wrap h1,.wrap h2,.wrap p { color:black!important; }
+  .paper .pics img,.paper .qr img { max-width:100%; }
+}

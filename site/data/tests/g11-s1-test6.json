@@ -1,0 +1,860 @@
+{
+ "id": "g11-s1-test6",
+ "grade": 11,
+ "semester": 1,
+ "title": "Grade 11 Semester 1 - Practice Test 6",
+ "titleAr": "الصف الحادي عشر - الفصل الأول - اختبار تدريبي 6",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "audio": "audio/g11-s1-test6-l1.mp3",
+   "intro": [
+    "You are going to hear a conversation between a student called Ahmed and a travel agent called Mr. Fahad about a family trip. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "The family will travel in ____________.",
+     "options": [
+      "July",
+      "June",
+      "August"
+     ],
+     "answer": 0,
+     "answerText": "July",
+     "explanation": "The family will travel in the middle of July after exams.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "There are ____ people in Ahmed's family group.",
+     "options": [
+      "five",
+      "six",
+      "seven"
+     ],
+     "answer": 1,
+     "answerText": "six",
+     "explanation": "Six people will travel: parents, grandmother, two brothers and Ahmed.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "The family will fly to Salalah because ____________.",
+     "options": [
+      "grandmother cannot sit long",
+      "father dislikes driving",
+      "flights are cheaper"
+     ],
+     "answer": 0,
+     "answerText": "grandmother cannot sit long",
+     "explanation": "They will fly because the grandmother cannot sit that long.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "The hotel will be ____________.",
+     "options": [
+      "in the mountains",
+      "near the sea",
+      "in the city centre"
+     ],
+     "answer": 1,
+     "answerText": "near the sea",
+     "explanation": "The hotel is near the sea because his mother loves the waves.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "The boat trip starts at ____________.",
+     "options": [
+      "nine o'clock",
+      "half past eight",
+      "eight o'clock"
+     ],
+     "answer": 2,
+     "answerText": "eight o'clock",
+     "explanation": "The boat trip starts at eight, when the sea is calm.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "The whole trip will cost the family ____ rials.",
+     "options": [
+      "four hundred",
+      "five hundred and fifty",
+      "four hundred and fifty"
+     ],
+     "answer": 2,
+     "answerText": "four hundred and fifty",
+     "explanation": "The total cost for the whole family is 450 rials.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Ahmed's father will visit the travel agent ____________.",
+     "options": [
+      "tomorrow",
+      "today",
+      "next week"
+     ],
+     "answer": 0,
+     "answerText": "tomorrow",
+     "explanation": "Ahmed's father will visit the travel agent tomorrow with the money.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "audio": "audio/g11-s1-test6-l2.mp3",
+   "intro": [
+    "You are going to hear a talk about adventure tourism.",
+    "Part One: Listen and for each item, write a short answer (not more than FOUR words or a number).",
+    "Part Two: Listen again. For each item, shade in the bubble next to the correct option.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "When did adventure tourism start to grow quickly? (decade)",
+     "type": "short",
+     "accept": [
+      "the nineteen nineties",
+      "the 1990s",
+      "1990s",
+      "nineteen nineties",
+      "in the 1990s"
+     ],
+     "answerText": "the 1990s",
+     "explanation": "Adventure tourism began growing quickly in the nineteen nineties.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "How many climbers visit Jebel Shams every year? (number)",
+     "type": "short",
+     "accept": [
+      "five thousand",
+      "5,000",
+      "5000",
+      "about five thousand",
+      "about 5,000"
+     ],
+     "answerText": "about 5,000",
+     "explanation": "About five thousand climbers visit Jebel Shams every year.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "What is the name of the wadi with beautiful pools and caves?",
+     "type": "short",
+     "accept": [
+      "Wadi Shab",
+      "wadi shab",
+      "Shab"
+     ],
+     "answerText": "Wadi Shab",
+     "explanation": "Wadi Shab is famous for its pools and caves.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "num": 11,
+     "stem": "Who do most adventure tourists travel with? (words)",
+     "type": "short",
+     "accept": [
+      "small groups of friends",
+      "groups of friends",
+      "friends",
+      "with friends"
+     ],
+     "answerText": "small groups of friends",
+     "explanation": "Most adventure tourists travel in small groups of friends.",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 12,
+     "num": 12,
+     "stem": "Experts advise tourists in the mountains to ____________.",
+     "options": [
+      "climb quickly",
+      "tell someone the plan",
+      "go alone"
+     ],
+     "answer": 1,
+     "answerText": "tell someone the plan",
+     "explanation": "Experts advise telling someone your plan before going into the mountains.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 13,
+     "stem": "In one wadi, volunteers collected ____________ of rubbish in a month.",
+     "options": [
+      "100 bags",
+      "200 bags",
+      "500 bags"
+     ],
+     "answer": 1,
+     "answerText": "200 bags",
+     "explanation": "Volunteers collected two hundred bags of rubbish in one month.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 14,
+     "stem": "On a 'green adventure' trip, tourists ____________.",
+     "options": [
+      "collect rubbish for money",
+      "sleep without tents",
+      "plant a tree"
+     ],
+     "answer": 2,
+     "answerText": "plant a tree",
+     "explanation": "On a green adventure tourists plant a tree before starting.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 15,
+     "stem": "The speaker says that once nature is lost, it ____________.",
+     "options": [
+      "is lost for ever",
+      "grows back soon",
+      "can be bought again"
+     ],
+     "answer": 0,
+     "answerText": "is lost for ever",
+     "explanation": "The speaker warns that lost nature is lost for ever.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read the dialogue. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "A: Hi Dana! What (1) ______ do this summer?\nB: We (2) ______ to Turkey. We booked the tickets yesterday!\nA: Wonderful! When (3) ______?\nB: On 20 July. The plane (4) ______ at 7 a.m. from Muscat airport.\nA: How long will you stay?\nB: Ten days in Istanbul.\nA: How exciting! I'm sure you (5) ______ a great time there.\nB: I will send you photos!",
+   "items": [
+    {
+     "n": 16,
+     "num": 1,
+     "stem": "",
+     "options": [
+      "you are going to",
+      "are you going to"
+     ],
+     "answer": 1,
+     "answerText": "are you going to",
+     "explanation": "The question form puts are before you in going to.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 2,
+     "stem": "",
+     "options": [
+      "are flying",
+      "flies"
+     ],
+     "answer": 0,
+     "answerText": "are flying",
+     "explanation": "The present continuous shows a fixed plan already booked.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 3,
+     "stem": "",
+     "options": [
+      "do you travel",
+      "you do travel"
+     ],
+     "answer": 0,
+     "answerText": "do you travel",
+     "explanation": "Do you travel is the question form for this future plan.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 4,
+     "stem": "",
+     "options": [
+      "leaves",
+      "leave"
+     ],
+     "answer": 0,
+     "answerText": "leaves",
+     "explanation": "A timetable takes the present simple, so leaves fits.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 5,
+     "stem": "",
+     "options": [
+      "have",
+      "will have"
+     ],
+     "answer": 1,
+     "answerText": "will have",
+     "explanation": "The sentence predicts the future, so will comes before the verb.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Last winter, my family stayed in a (6) ______ on Jebel Akhdar. The view was amazing: high mountains and deep valleys. We walked on the mountain (7) ______ every cold morning, and one sunny day we tried climbing with a (8) ______ who knew every rock on the mountain. In the evening, we sat by the warm fire in the (9) ______ and drank hot Omani coffee with dates. It was truly an unforgettable (10) ______ for all of us.",
+   "items": [
+    {
+     "n": 21,
+     "num": 6,
+     "stem": "",
+     "options": [
+      "tent",
+      "cave",
+      "hotel"
+     ],
+     "answer": 2,
+     "answerText": "hotel",
+     "explanation": "A hotel fits because they sat by a fire inside.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 7,
+     "stem": "",
+     "options": [
+      "doors",
+      "rivers",
+      "paths"
+     ],
+     "answer": 2,
+     "answerText": "paths",
+     "explanation": "Mountain paths are the ways people walk in the hills.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 8,
+     "stem": "",
+     "options": [
+      "tourist",
+      "driver",
+      "guide"
+     ],
+     "answer": 2,
+     "answerText": "guide",
+     "explanation": "A guide knows the mountain and leads the climbers.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 9,
+     "stem": "",
+     "options": [
+      "market",
+      "lobby",
+      "pool"
+     ],
+     "answer": 1,
+     "answerText": "lobby",
+     "explanation": "The lobby is the warm room inside the hotel.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 10,
+     "stem": "",
+     "options": [
+      "dream",
+      "accident",
+      "experience"
+     ],
+     "answer": 2,
+     "answerText": "experience",
+     "explanation": "The whole holiday was an unforgettable experience for them.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read each text. Then shade in the bubble next to True or False.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "MUSCAT YOUTH HOSTEL\nBeds from 5 rials a night. Shared kitchen, free Wi-Fi, and a small library. Reception is open 24 hours. Guests under 18 must come with an adult. Breakfast costs 1.5 rials extra. Please pay on arrival."
+    },
+    {
+     "id": "B",
+     "text": "Dear Mr. Salim,\nOur flight to Dubai tomorrow morning is cancelled because of the storm. The airline moved us to the evening flight at 19:40. We will arrive at the hotel around 22:00. Please keep our booking.\nRegards, Talal Al-Balushi"
+    },
+    {
+     "id": "C",
+     "text": "HIKING TRIP - JEBEL SHAMS\nThe Geography Club is organising a two-day hiking trip on 18-19 November. Cost: 12 rials (transport and food). Bring a sleeping bag and strong shoes. Only 20 places. Give your name to Ms. Amal in room 14 by Sunday."
+    },
+    {
+     "id": "D",
+     "text": "Mum, we arrived safely! The train was full but very comfortable. Aunt Maryam met us at the station and drove us to her house. Tomorrow we are going to the beach if the weather is good. Love you, see you Sunday. - Khalid"
+    },
+    {
+     "id": "E",
+     "text": "ROYAL OPERA HOUSE TOURS\nGuided tours every day at 10:00 and 16:00, except Friday. Tickets: 3 rials for adults, free for children under 10. The tour takes about 50 minutes. Photos are allowed in the garden only. Please arrive early."
+    }
+   ],
+   "items": [
+    {
+     "n": 26,
+     "num": 1,
+     "stem": "Breakfast at the youth hostel is included in the bed price.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Breakfast costs extra, so it is not included in the bed price.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 2,
+     "stem": "Talal's family will fly in the morning tomorrow.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The morning flight is cancelled.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 3,
+     "stem": "The hiking trip price includes transport and food.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The twelve rials covers transport and food.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 4,
+     "stem": "Khalid's aunt drove them from the station.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Aunt Maryam met them and drove them home.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 5,
+     "stem": "Visitors can take photos everywhere in the Opera House.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Photos are allowed only in the garden.",
+     "type": "tf",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 6-12) (7 marks)",
+   "marks": 7,
+   "range": [
+    6,
+    12
+   ],
+   "intro": [
+    "Read the text. Then for each item, shade in the bubble next to the correct option.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "Tourism: A Gift or a Problem for Small Villages?\nAll over the world, small villages are opening their doors to tourists. Visitors bring money and new ideas, but some villagers worry that tourism is changing their quiet lives for ever. Is tourism a gift for these villages, or a slow disaster? The answer is not simple.\nThe advantages are easy to see. Tourists need places to sleep and eat, so villagers open guest houses and small restaurants. Young people who used to leave for the cities can now find work at home as guides, drivers and cooks, so families stay together. Traditional crafts, which were almost forgotten, are alive again because tourists buy them. In an invented study of twenty mountain villages, family income rose by thirty percent in the five years after tourism started, and most families said they were happier.\nBut there is another side. Popular villages can become too crowded. Narrow streets fill with cars, and prices in local shops rise so much that old families cannot buy their daily bread. Some visitors do not respect local customs; they wear unsuitable clothes or take photos of people without asking. Worst of all, more visitors means more rubbish and more pressure on water, which is precious in mountain areas. Wells that served a village for a hundred years can run dry in one busy season.\nVillages that succeed are the ones that plan early. They limit the number of visitors, build small hotels instead of big ones, and teach tourists about local customs before they arrive. Some villages ask every visitor to pay a small 'green fee' of one rial, which pays for cleaning and water projects.\nLocal councils, hotel owners and visitors must all work together to protect the villages that make tourism possible. Tourism is like rain: a little makes the desert bloom; too much destroys the fields. The secret is knowing how much is enough.",
+   "items": [
+    {
+     "n": 31,
+     "num": 6,
+     "stem": "The main purpose of the text is to ____________.",
+     "options": [
+      "discuss tourism effects",
+      "advertise village holidays",
+      "describe tourism history"
+     ],
+     "answer": 0,
+     "answerText": "discuss tourism effects",
+     "explanation": "The text discusses the effects of tourism on small villages.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 32,
+     "num": 7,
+     "stem": "Traditional crafts are alive again because ____________.",
+     "options": [
+      "schools teach them",
+      "tourists buy them",
+      "they are on television"
+     ],
+     "answer": 1,
+     "answerText": "tourists buy them",
+     "explanation": "Traditional crafts survive because visitors buy these handmade things.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 33,
+     "num": 8,
+     "stem": "In the invented study, family income in the twenty villages rose by ____ in five years.",
+     "options": [
+      "twenty percent",
+      "fifty percent",
+      "thirty percent"
+     ],
+     "answer": 2,
+     "answerText": "thirty percent",
+     "explanation": "Family income rose by thirty percent in five years.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 34,
+     "num": 9,
+     "stem": "One problem mentioned is that in popular villages, ____________.",
+     "options": [
+      "hotels become cheap",
+      "daily goods cost more",
+      "tourists learn customs"
+     ],
+     "answer": 1,
+     "answerText": "daily goods cost more",
+     "explanation": "Prices in local shops rise so families cannot buy daily goods.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 35,
+     "num": 10,
+     "stem": "The word 'ones' in 'small hotels instead of big ones' refers to ____________.",
+     "options": [
+      "hotels",
+      "villages",
+      "visitors"
+     ],
+     "answer": 0,
+     "answerText": "hotels",
+     "explanation": "Ones refers back to hotels mentioned earlier in the sentence.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 36,
+     "num": 11,
+     "stem": "The 'green fee' pays for ____________.",
+     "options": [
+      "cleaning and water projects",
+      "new hotels",
+      "tour guides"
+     ],
+     "answer": 0,
+     "answerText": "cleaning and water projects",
+     "explanation": "The green fee pays for cleaning and water projects.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 37,
+     "num": 12,
+     "stem": "The writer compares tourism to rain to show that ____________.",
+     "options": [
+      "tourists visit all year",
+      "rain is a problem",
+      "too much is harmful"
+     ],
+     "answer": 2,
+     "answerText": "too much is harmful",
+     "explanation": "The rain comparison shows that too much tourism harms villages.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "READING 3",
+   "header": "READING 3 (Items 13-20) (8 marks)",
+   "marks": 8,
+   "range": [
+    13,
+    20
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "The Dhow and the Storm\nEvery summer, thirteen-year-old Salim travelled from Muscat to Sur to spend two weeks with his grandfather, who had been a sailor for forty years. This year, his grandfather had a surprise: a real trip on a wooden dhow, the same kind of ship his own grandfather had used to sail to India.\nThey left the harbour at sunrise on a Tuesday. The dhow was called Al-Noor, and its white sail shone in the early light. The sea was flat like glass, and Salim stood at the front of the boat, feeling the wind in his face. His grandfather showed him how to read the stars at night, how to tie twelve different knots, and how to know the depth of the water with a long rope. 'A sailor's eyes must be everywhere,' the old man said.\nOn the third day, the sky changed. Black clouds came from the east, and the wind grew stronger every hour. 'A storm is coming,' Grandfather said calmly. 'We must reach the small island before dark.' Salim was afraid, but he remembered the lessons. He held the rope exactly as his grandfather had taught him, while the old man fought with the sail.\nThe waves grew as tall as houses, and rain fell like stones. Then Salim saw a light. 'There! The lighthouse!' he shouted. With the light to guide them, they reached the island's quiet bay at eight o'clock that night. They ate dates and drank hot tea, listening to the storm outside.\nIn the morning, the sea was calm again. Before they sailed home, Grandfather put his hand on Salim's shoulder. 'Yesterday you were a passenger. Today you are a sailor.'\nThey sailed home slowly the next day, and Salim watched the sea with new eyes. Sometimes he still sits on the deck at night and listens to the quiet sea. When Salim returned to Muscat, he told his friends about the storm, but he did not tell them the most important thing: that night, on the small island, he had decided to study navigation after school and become a sea captain. His grandfather's dhow, Al-Noor, still waits for him every long summer.",
+   "items": [
+    {
+     "divider": "Task One: Answer the questions with a short answer (not more than FOUR words)."
+    },
+    {
+     "n": 38,
+     "num": 13,
+     "stem": "Where did Salim's grandfather live?",
+     "type": "short",
+     "accept": [
+      "in Sur",
+      "Sur"
+     ],
+     "answerText": "in Sur",
+     "explanation": "His grandfather lived in Sur, where Salim spent summers.",
+     "star": false
+    },
+    {
+     "n": 39,
+     "num": 14,
+     "stem": "How long had the grandfather been a sailor?",
+     "type": "short",
+     "accept": [
+      "forty years",
+      "40 years",
+      "for forty years",
+      "for 40 years"
+     ],
+     "answerText": "forty years",
+     "explanation": "The grandfather had been a sailor for forty years.",
+     "star": false
+    },
+    {
+     "n": 40,
+     "num": 15,
+     "stem": "What did Grandfather use to know the depth of the water?",
+     "type": "short",
+     "accept": [
+      "a long rope",
+      "long rope",
+      "a rope"
+     ],
+     "answerText": "a long rope",
+     "explanation": "He used a long rope to measure the depth.",
+     "star": false
+    },
+    {
+     "n": 41,
+     "num": 16,
+     "stem": "When did they reach the island's bay?",
+     "type": "short",
+     "accept": [
+      "at eight o'clock",
+      "eight o'clock",
+      "at 8 o'clock",
+      "at eight o'clock that night",
+      "8 p.m.",
+      "at eight"
+     ],
+     "answerText": "at eight o'clock (that night)",
+     "explanation": "They reached the island bay at eight o'clock that night.",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 42,
+     "num": 17,
+     "stem": "The dhow trip started on ____________.",
+     "options": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+     ],
+     "answer": 1,
+     "answerText": "Tuesday",
+     "explanation": "The dhow left the harbour on a Tuesday at sunrise.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 43,
+     "num": 18,
+     "stem": "Salim first knew the storm was coming when ____________.",
+     "options": [
+      "rain fell hard",
+      "the lighthouse appeared",
+      "black clouds appeared"
+     ],
+     "answer": 2,
+     "answerText": "black clouds appeared",
+     "explanation": "Salim saw black clouds and stronger wind before the storm.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 44,
+     "num": 19,
+     "stem": "They found the island because of ____________.",
+     "options": [
+      "the lighthouse light",
+      "the stars",
+      "the radio"
+     ],
+     "answer": 0,
+     "answerText": "the lighthouse light",
+     "explanation": "The lighthouse light guided them to the island.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 45,
+     "num": 20,
+     "stem": "At the end of the story, Salim decided to ____________.",
+     "options": [
+      "build a wooden dhow",
+      "become a sea captain",
+      "sail to India"
+     ],
+     "answer": 1,
+     "answerText": "become a sea captain",
+     "explanation": "Salim decided to study navigation and become a sea captain.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write an informative text of at least 85 words on the following topic:",
+    "\"A journey I will never forget\"",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "A journey I will never forget is our family trip to Jebel Shams last winter. We drove up the mountain early in the morning, and the road was narrow and full of turns. At the top, the view was incredible: deep valleys and small villages under the clouds. We walked for two hours on the mountain path, and my father told us stories about the people who lived there long ago. In the evening, we sat around a fire, drank tea, and watched thousands of stars in the black sky. I felt small but very happy. That journey taught me that the most beautiful places are often the hardest to reach. Even now, when I look at the photos, I remember the cold wind on my face and the smell of the wood smoke. I hope we can repeat this trip next winter with my cousins.",
+   "teacherNote": "Mark on the SAH writing levels. Look for: topic covered with relevant details, clear topic sentence, linking words, correct spelling and punctuation."
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: You are Amal/Ahmed. Your cousin Fahad/Fatma lives in Muscat. You want to invite him/her to join your family on a camping trip to the desert next weekend.",
+    "Task: Write an email to your cousin. Invite him/her, tell him/her where you will go and what activities you will do, and tell him/her two things to bring.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Fahad,\nHow are you? I have wonderful news! My family is going on a camping trip to the Sharqiya Sands next weekend, and my parents say you can come with us. Please say yes!\nWe will leave on Thursday after school and come back on Saturday. We will sleep in tents under the stars, ride camels in the morning, and climb the big dunes to watch the sunset. In the evening, my father will cook on the fire, and we will tell stories and look at the stars through his telescope.\nPlease bring two important things: a warm jacket, because the desert is cold at night, and your camera, because the views are amazing. Do not forget your sleeping bag!\nI really hope you can come. It will be our best trip ever.\nYour cousin,\nAhmed",
+   "teacherNote": "Mark on the SAH writing levels. Look for: email format (greeting, paragraphs, closing), invitation + place + activities + two things to bring covered, linking words, register."
+  }
+ ]
+}

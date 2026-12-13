@@ -1,0 +1,645 @@
+{
+ "id": "g9-s1-test7",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 7",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 7",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short texts. Listen, and for each question, shade in the bubble next to the correct picture.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What time does the bus leave?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'The bus leaves at seven thirty, not eight o'clock.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test7-l1-q1-a.png",
+      "img/g9-s1-test7-l1-q1-b.png",
+      "img/g9-s1-test7-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Where will the family stay?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'we decided to stay with my grandmother in her village house.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test7-l1-q2-a.png",
+      "img/g9-s1-test7-l1-q2-b.png",
+      "img/g9-s1-test7-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What did the boy buy for his brother?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'I bought him a blue cap from the clothes shop.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test7-l1-q3-a.png",
+      "img/g9-s1-test7-l1-q3-b.png",
+      "img/g9-s1-test7-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What was the boy's favourite part of the museum?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'my favourite part was the boat room.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test7-l1-q4-a.png",
+      "img/g9-s1-test7-l1-q4-b.png",
+      "img/g9-s1-test7-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What was the weather like when they arrived?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'when we arrived, the sun came out.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test7-l1-q5-a.png",
+      "img/g9-s1-test7-l1-q5-b.png",
+      "img/g9-s1-test7-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test7-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear an interview with a student called Laila about a school trip to Wadi Shab. Listen and for each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "What time did the bus leave school?",
+     "options": [
+      "five",
+      "six",
+      "seven"
+     ],
+     "answer": 1,
+     "answerText": "six",
+     "explanation": "Script: 'We left school at six in the morning.'",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 7,
+     "stem": "Where did they stop on the way?",
+     "options": [
+      "at a restaurant",
+      "at a shop",
+      "at a beach"
+     ],
+     "answer": 0,
+     "answerText": "at a restaurant",
+     "explanation": "Script: 'we stopped once for breakfast at a small restaurant in Sur.'",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 8,
+     "stem": "How long was the walk along the wadi?",
+     "options": [
+      "twenty-five minutes",
+      "forty-five minutes",
+      "one hour"
+     ],
+     "answer": 1,
+     "answerText": "forty-five minutes",
+     "explanation": "Script: 'we walked for forty-five minutes along the wadi.'",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 9,
+     "stem": "What did Laila learn about herself?",
+     "options": [
+      "to be brave",
+      "to swim fast",
+      "to take photos"
+     ],
+     "answer": 0,
+     "answerText": "to be brave",
+     "explanation": "Script: 'I learned to be brave and try new things.'",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 10,
+     "stem": "What happened to Laila's friend?",
+     "options": [
+      "he lost his bag",
+      "he dropped his phone",
+      "he fell in water"
+     ],
+     "answer": 1,
+     "answerText": "he dropped his phone",
+     "explanation": "Script: 'My friend dropped his phone in the water.'",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test7-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "made",
+      "went",
+      "took",
+      "did"
+     ],
+     "answer": 2,
+     "answerText": "took",
+     "explanation": "The fixed phrase is take a trip, so the past simple took is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "leave",
+      "left",
+      "leaving",
+      "leaves"
+     ],
+     "answer": 1,
+     "answerText": "left",
+     "explanation": "Early shows a finished past action, so the past simple left is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "sleep",
+      "slept",
+      "sleeps",
+      "sleeping"
+     ],
+     "answer": 2,
+     "answerText": "sleeps",
+     "explanation": "Usually shows a habit, so the present simple sleeps goes with the subject.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "had",
+      "took",
+      "made",
+      "went"
+     ],
+     "answer": 1,
+     "answerText": "took",
+     "explanation": "The fixed phrase is take a walk, so took completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "Have",
+      "Did",
+      "Are",
+      "Do"
+     ],
+     "answer": 0,
+     "answerText": "Have",
+     "explanation": "A present perfect question for experience begins with have, so Have you ever seen.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "taking",
+      "takes",
+      "take",
+      "took"
+     ],
+     "answer": 3,
+     "answerText": "took",
+     "explanation": "The sentence tells of a finished past event, so the past simple took is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "small",
+      "smally",
+      "smaller",
+      "smallest"
+     ],
+     "answer": 0,
+     "answerText": "small",
+     "explanation": "An adjective comes before a noun, so small souvenir is the correct order.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "but",
+      "so",
+      "because",
+      "or"
+     ],
+     "answer": 0,
+     "answerText": "but",
+     "explanation": "The food was cheap is a contrast with the earlier idea, so but joins them.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "Who",
+      "Where",
+      "Why",
+      "Whose"
+     ],
+     "answer": 1,
+     "answerText": "Where",
+     "explanation": "A question about a place begins with where, as in where did you go.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "go",
+      "goes",
+      "gone",
+      "went"
+     ],
+     "answer": 3,
+     "answerText": "went",
+     "explanation": "After did you in a past question we may use the past simple went in the answer sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last weekend my family (11) ______ a trip to Sur. We (12) ______ early. My brother usually (13) ______ in the car, but this time he stayed awake. We (14) ______ a walk by the harbour. (15) ______ you ever seen a turtle? We saw one! My mother (16) ______ many photos, and my father bought a (17) ______ souvenir. We had lunch at a restaurant, (18) ______ the food was cheap. (19) ______ did you go yesterday? I (20) ______ to the cinema.\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Lamia is on holiday in Muscat with her three children. They love animals and the sea, and want a morning activity. She wants equipment included and no extra payment for drinks.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Lamia and her children want sea animals in the morning with equipment and free drinks, so Boat Trip.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Anwar is fascinated by history and old buildings. He is free every morning this week. He would like an expert guide to explain things to him, and he does not want to spend much money.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Anwar likes history, is free mornings and wants a cheap guide, so Fort Tour fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Dina enjoys photography and wants advice from professionals. She is an early riser and free on Sundays. She has her own camera, and she would be delighted to see her work in print.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Dina takes photos at sunrise on Sunday with her own camera and wants print, so Photo Walk fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Hamdan wants a night of adventure with his friends. They are free on Friday evening, and want something exciting in the sand. They also want a traditional meal and somewhere to sleep.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Hamdan and friends want a Friday night in the sand with a meal and beds, so Desert Camp.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Desert Camp\nSpend a night under the stars! Our desert camp in Wahiba Sands offers camel rides, sand-boarding and a traditional dinner. Tents are comfortable, and every guest receives a blanket. The bus leaves from Muscat at two on Friday afternoon. Prices start at forty rials, and children under six stay free."
+    },
+    {
+     "id": "B",
+     "text": "B.  Boat Trip\nHave you ever seen dolphins? Join our morning boat trip from Muttrah harbour. The journey lasts three hours, and the captain tells interesting stories about the coast. Snorkelling equipment is provided, and drinks are free. We do not take place in bad weather, so please call us before you come."
+    },
+    {
+     "id": "C",
+     "text": "C.  Cooking Class\nLearn to cook delicious Omani dishes! Our chefs teach you how to prepare shuwa, harees and halwa in a friendly kitchen. The class lasts four hours, and you eat everything you cook. Everyone takes home a recipe book. Classes start on Saturdays at ten and are suitable for all ages."
+    },
+    {
+     "id": "D",
+     "text": "D.  Fort Tour\nWalk through history with a local guide! The tour of Nakhal Fort starts every day at nine and finishes at eleven. You can climb the towers and see the old rooms. Entrance tickets are cheap, and a cold drink is included. Wear comfortable shoes, because there are many steps to climb."
+    },
+    {
+     "id": "E",
+     "text": "E.  Photo Walk\nDo you love taking pictures? Our photography club organises a walk through old Muscat every Sunday at sunrise. Experienced photographers share advice about light and angles. Bring your own camera or phone. The walk is free, and the best photo of the month is printed in a local magazine every time."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "Where did Tariq travel last summer?",
+     "type": "short",
+     "accept": [
+      "Japan",
+      "to Japan"
+     ],
+     "answerText": "to Japan",
+     "explanation": "Tariq travelled to Japan last summer.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "What did Tariq respect in Japan?",
+     "type": "short",
+     "accept": [
+      "clean cities",
+      "how clean the cities are",
+      "keeping cities clean",
+      "the way they keep cities clean"
+     ],
+     "answerText": "clean cities",
+     "explanation": "Tariq respected how Japanese people keep their cities clean.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What do you learn if you are lost abroad?",
+     "type": "short",
+     "accept": [
+      "how to ask for directions",
+      "ask for directions",
+      "to ask for directions"
+     ],
+     "answerText": "to ask for directions",
+     "explanation": "You learn how to ask for directions.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What makes lessons come alive?",
+     "type": "short",
+     "accept": [
+      "visiting places",
+      "travel",
+      "travelling"
+     ],
+     "answerText": "visiting places",
+     "explanation": "Visiting places makes lessons come alive.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Why can planes harm the environment?",
+     "type": "short",
+     "accept": [
+      "carbon dioxide",
+      "they produce carbon dioxide",
+      "they produce large amounts of carbon dioxide"
+     ],
+     "answerText": "they produce carbon dioxide",
+     "explanation": "Planes produce large amounts of carbon dioxide, which harms the environment.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What is one cheaper way to explore?",
+     "type": "short",
+     "accept": [
+      "virtual tours",
+      "school trip",
+      "a school trip",
+      "visit your own country"
+     ],
+     "answerText": "virtual tours",
+     "explanation": "Virtual tours are one cheaper way to explore.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Is Travelling the Best Way to Learn?",
+   "passage": "Some people say that the best education does not happen in a classroom but on the road. They believe that travelling teaches us things that books never can. Others reply that it is too expensive and unnecessary. In my view, travel has many benefits, and I will explain why.\nFirst, travel helps us to understand other cultures. When you try different food, listen to new music and talk to local people, you start to see the world from another point of view. Last summer, my cousin Tariq visited Japan with his school, and he came back with a lot of respect for the way Japanese people keep their cities clean. Second, travelling improves our language skills. If you are lost in a foreign city, you will quickly learn how to ask for directions!\nThird, travel teaches independence. You must plan your journey, keep your tickets safe and solve problems alone. These skills are valuable in adult life. Finally, many travellers say that visiting places makes lessons come alive. Standing in front of the pyramids, for example, is far more exciting than reading about them.\nOf course, there are disadvantages. Flights are expensive, and hotels cost a lot. Some places can also be dangerous, so it is important to read about them before you go. Travelling too much may also harm the environment, because planes produce large amounts of carbon dioxide.\nHowever, there are cheaper ways to explore. You can visit different parts of your own country, join a school trip or even travel online with virtual tours. To sum up, I believe that travelling is a powerful way to learn, but we must do it wisely and respectfully.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'We were completely lost, and it was starting to get dark.'",
+    "- Where were you and who was with you?",
+    "- What did you do to find the way?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "We were completely lost, and it was starting to get dark. My cousin and I were walking in a mountain village near Nizwa, and the path had disappeared. We were carrying only a small bottle of water, and our phones had no signal.\n\nI felt very afraid, but my cousin stayed calm. He climbed a big rock and looked around. 'I can see a light!' he shouted. We walked towards it for twenty minutes, and we finally reached a small house.\n\nAn old man opened the door and smiled. He gave us hot tea and dates and then he called our parents. An hour later, my father arrived by car. We learnt an important lesson that night: always tell someone before you walk alone.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Salim (subject: Holiday ideas). Write a reply of at least 100 words.",
+    "Email: Hi! My family is planning a holiday for next month, and I want to suggest somewhere exciting. I'm thinking about the mountains or the beach. Which do you prefer? Where did you go on your last holiday? Could you recommend something to do there? Thanks! Salim",
+    "In your reply, you must:",
+    "- say hello and thank him",
+    "- say which place you prefer and why",
+    "- describe your last holiday",
+    "- recommend something to do",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Salim,\n\nThanks for your message. A holiday next month sounds really great, and I am sure you will enjoy it!\n\nI prefer the beach because I love swimming, and the sea makes me relaxed. In the mountains, it can be cold, and I get tired quickly.\n\nLast winter, my family went to Salalah for a week. The weather was lovely, and we stayed in a small hotel near the sea. We visited the Frankincense Land Museum and ate fresh fruit every day.\n\nIf you go to a beach, I recommend taking a boat trip to see dolphins. It was the best part of my holiday, and I will never forget how happy everyone looked.\n\nHave a wonderful time!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

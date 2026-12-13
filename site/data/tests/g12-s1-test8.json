@@ -1,0 +1,854 @@
+{
+ "id": "g12-s1-test8",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 - Semester 1 - Test 8",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار ٨",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between a student called Hanan and a careers adviser called Mr Said. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test8-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "What is Hanan choosing?",
+     "type": "mcq",
+     "options": [
+      "a university abroad",
+      "a summer job",
+      "her subjects for next year"
+     ],
+     "answer": 2,
+     "answerText": "her subjects for next year",
+     "explanation": "'I have to choose my subjects for next year.'",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "What did Hanan repair last month?",
+     "type": "mcq",
+     "options": [
+      "a radio",
+      "a washing machine",
+      "her brother's fan"
+     ],
+     "answer": 2,
+     "answerText": "her brother's fan",
+     "explanation": "'Last month I repaired my brother's fan.'",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "What was her mark in mathematics?",
+     "type": "mcq",
+     "options": [
+      "seventy-eight",
+      "ninety",
+      "eighty"
+     ],
+     "answer": 0,
+     "answerText": "seventy-eight",
+     "explanation": "'Seventy-eight in mathematics and ninety in art.'",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "Which mark do engineering courses usually ask for?",
+     "type": "mcq",
+     "options": [
+      "eighty",
+      "seventy-eight",
+      "ninety"
+     ],
+     "answer": 0,
+     "answerText": "eighty",
+     "explanation": "'engineering usually asks for eighty.'",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "How long is the summer mathematics course?",
+     "type": "mcq",
+     "options": [
+      "four weeks",
+      "ten weeks",
+      "six weeks"
+     ],
+     "answer": 2,
+     "answerText": "six weeks",
+     "explanation": "'It lasts six weeks.'",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Why does design find work quickly at the moment?",
+     "type": "mcq",
+     "options": [
+      "New companies opened.",
+      "Few students study it.",
+      "The pay is lower."
+     ],
+     "answer": 0,
+     "answerText": "New companies opened.",
+     "explanation": "'three new companies opened in Muscat last year.'",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "When will Hanan tell Mr Said her decision?",
+     "type": "mcq",
+     "options": [
+      "after the examinations",
+      "before 10 September",
+      "in the first week of term"
+     ],
+     "answer": 1,
+     "answerText": "before 10 September",
+     "explanation": "'tell you before the tenth of September.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a young man called Talal and the summer heat. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test8-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "Who was ill in Talal's family?",
+     "type": "short",
+     "accept": [
+      "his father",
+      "his father was ill"
+     ],
+     "answerText": "his father",
+     "explanation": "'his father was ill and the family needed money.'",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "What did the company repair?",
+     "type": "short",
+     "accept": [
+      "air conditioners",
+      "air conditioner"
+     ],
+     "answerText": "air conditioners",
+     "explanation": "'a small company that repairs air conditioners.'",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "What did Abu Salim tell him to drink?",
+     "type": "short",
+     "accept": [
+      "water",
+      "water every hour"
+     ],
+     "answerText": "water",
+     "explanation": "'told him to drink water every hour.'",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "How much did Talal borrow?",
+     "type": "short",
+     "accept": [
+      "two thousand rials",
+      "2000 rials",
+      "two thousand"
+     ],
+     "answerText": "two thousand rials",
+     "explanation": "'He borrowed two thousand rials from the bank.'",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "How hot was the summer?",
+     "type": "mcq",
+     "options": [
+      "thirty-five degrees",
+      "fifty degrees",
+      "forty-five degrees"
+     ],
+     "answer": 2,
+     "answerText": "forty-five degrees",
+     "explanation": "'in forty-five degree heat.'",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "What did Talal buy with the money?",
+     "type": "mcq",
+     "options": [
+      "a second-hand van",
+      "a new workshop",
+      "sixteen machines"
+     ],
+     "answer": 0,
+     "answerText": "a second-hand van",
+     "explanation": "'bought a second-hand van.'",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "Who asked him to look after sixteen machines?",
+     "type": "mcq",
+     "options": [
+      "a bank",
+      "a school",
+      "the technical college"
+     ],
+     "answer": 1,
+     "answerText": "a school",
+     "explanation": "'a school asked him to look after sixteen air conditioners.'",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "What course does he plan to take?",
+     "type": "mcq",
+     "options": [
+      "mathematics",
+      "business",
+      "refrigeration"
+     ],
+     "answer": 2,
+     "answerText": "refrigeration",
+     "explanation": "'a course in refrigeration at the technical college.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Salim: Hardly (16) ______ the door when the telephone rang.\nHuda: That is typical. She is used to (17) ______ up at five every morning, so she is never late.\nSalim: The student (18) ______ book was lost has left the school.\nHuda: If I (19) ______ you, I would apologise at once.\nSalim: You are right, and I will speak to him tomorrow morning. He (20) ______ in Dubai for three years before he came here.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "had he closed",
+      "he had closed"
+     ],
+     "answer": 0,
+     "answerText": "had he closed",
+     "explanation": "After the negative adverb hardly at the start of a sentence, the question order is used: hardly had he closed the door.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "getting",
+      "get"
+     ],
+     "answer": 0,
+     "answerText": "getting",
+     "explanation": "Be used to is followed by the -ing form: she is used to getting up at five.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "whose",
+      "which"
+     ],
+     "answer": 0,
+     "answerText": "whose",
+     "explanation": "Whose shows possession: the student whose book was lost.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "were",
+      "was"
+     ],
+     "answer": 0,
+     "answerText": "were",
+     "explanation": "In the second conditional with I, the past form were is used: if I were you.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "had lived",
+      "has lived"
+     ],
+     "answer": 0,
+     "answerText": "had lived",
+     "explanation": "Before he came here is a past action, so the earlier action takes the past perfect: he had lived in Dubai for three years.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "The market was so (21) ______ that we could not move between the shops. We cannot (22) ______ a new car this year, so we will keep the old one for another year. Please put your (23) ______ in the back of the car; there is enough space for two big bags. Despite the bad news, she stayed (24) ______ and helped the others to pack. I made a (25) ______ in the last question and lost two marks, so I read the paper again more slowly. We also bought two small lamps for the bedroom.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "crowded",
+      "empty",
+      "quiet"
+     ],
+     "answer": 0,
+     "answerText": "crowded",
+     "explanation": "So many people that we could not move means the market was crowded.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "afford",
+      "spend",
+      "cost"
+     ],
+     "answer": 0,
+     "answerText": "afford",
+     "explanation": "To have enough money for something is to afford it.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "luggage",
+      "furniture",
+      "advice"
+     ],
+     "answer": 0,
+     "answerText": "luggage",
+     "explanation": "Bags for a journey are called luggage.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "cheerful",
+      "silent",
+      "angry"
+     ],
+     "answer": 0,
+     "answerText": "cheerful",
+     "explanation": "She stayed happy and helped the others, so she was cheerful.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "mistake",
+      "decision",
+      "promise"
+     ],
+     "answer": 0,
+     "answerText": "mistake",
+     "explanation": "A wrong answer in a question is a mistake.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "A doctor is at the clinic every day.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "A doctor visits on Sundays and Tuesdays only.",
+     "star": false,
+     "passage": "Our clinic is small and a doctor visits on Sundays and Tuesdays only. On the other days, patients who need a doctor must go to the health centre in town. It is worth calling first, especially if you need to arrange transport."
+    },
+    {
+     "n": 27,
+     "stem": "The writer’s father travels home once a week.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Her father comes home every Thursday.",
+     "star": false,
+     "passage": "My father works in the capital and comes home every Thursday evening. We eat late on Thursdays so we can all have dinner together. He always tells us about something he saw during the week, and I tell him about school."
+    },
+    {
+     "n": 28,
+     "stem": "Visitors must leave bags at the entrance.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Visitors must use the lockers at the museum entrance.",
+     "star": false,
+     "passage": "Visitors must leave their bags in the lockers at the museum entrance. The rooms are narrow and some objects stand close to the path. Small cameras are allowed, but please do not bring a tripod. The museum closes at four."
+    },
+    {
+     "n": 29,
+     "stem": "Fatma is paid for teaching the children.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Fatma has not accepted payment from parents.",
+     "star": false,
+     "passage": "Every afternoon, Fatma teaches fifteen children to read under the tree behind the mosque. She uses books she collected from families in the village. Parents have offered to pay her, but she says that seeing the children read is enough for her."
+    },
+    {
+     "n": 30,
+     "stem": "The street lights work again.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The council is still waiting for parts to repair the lights.",
+     "star": false,
+     "passage": "The street lights have still not been fixed, although we reported the problem three weeks ago. The council is waiting for spare parts. Until the lights work again, please carry a torch after sunset and walk with small children when you can."
+    },
+    {
+     "n": 31,
+     "stem": "Players must buy their own shirts.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The school gives every player a shirt.",
+     "star": false,
+     "passage": "At the start of the season, the school gives each player a shirt and a pair of shorts. Families do not need to buy those items. Players must bring their own boots and should write their names inside them before the first match."
+    },
+    {
+     "n": 32,
+     "stem": "The grandfather sells the eggs.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Ali's grandfather sells the eggs to neighbours.",
+     "star": false,
+     "passage": "Ali's grandfather keeps twenty hens behind his house. He sells their eggs to neighbours, and Ali helps him carry the boxes on Saturdays. When they have eggs left over, Ali's grandmother uses them to make cakes for the rest of the family."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email and choose the correct option."
+   ],
+   "passage": "From: orders@bawshar-home.om\nTo: fatma.alsiyabi@mail.om\nSubject: Your order 4471 - delay\n\nDear Ms Al Siyabi,\n\nThank you for your order of 12 September for one table and four chairs. I am writing to tell you that the delivery will be three days later than we promised.\n\nThe furniture arrived at our store on time, but the lorry that brings goods to your area broke down near Bidbid, and the replacement lorry is coming on Friday. Your new delivery date is Monday, 22 September, between nine in the morning and one in the afternoon. Our driver will telephone you thirty minutes before he arrives.\n\nWe are sorry for the delay. As an apology, we will not charge the delivery fee of five rials, and we will send a small cleaning set for the table with the driver.\n\nIf Monday is not convenient, please tell us before Friday and we will keep the furniture in our store for two weeks without charge. After two weeks we must ask for a small storage fee.\n\nOur store is open every day from nine in the morning until nine in the evening, except on Friday morning. If you would like the table put together in your home, our men can do this for you on the same day for a small charge of three rials; please tell the driver when he telephones. We can also take away the empty boxes and the packing material if you ask.\n\nThe table is made of Omani wood and it does not need any special oil for the first year. If you find any damage when the furniture arrives, please write the details on the delivery paper and send us a photograph within three days, and we will repair the table or change it. You can reach the office on 24 55 18 90 from nine until five, or answer this e-mail. We hope you will be happy with the furniture in your home, and we are sorry again for the delay. Please keep this letter with your order number 4471. If nobody is at home when the driver arrives, he will leave a card and come again the next working day.\n\nYours sincerely,\nYousuf Al Habsi\nBawshar Home",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "What did Ms Al Siyabi order?",
+     "type": "mcq",
+     "options": [
+      "a table and four chairs",
+      "four tables",
+      "a table and two chairs"
+     ],
+     "answer": 0,
+     "answerText": "a table and four chairs",
+     "explanation": "'one table and four chairs.'",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "Why is the delivery late?",
+     "type": "mcq",
+     "options": [
+      "The furniture did not arrive.",
+      "A lorry broke down.",
+      "The store was closed."
+     ],
+     "answer": 1,
+     "answerText": "A lorry broke down.",
+     "explanation": "'the lorry that brings goods to your area broke down.'",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "What is the new delivery date?",
+     "type": "mcq",
+     "options": [
+      "Friday, 19 September",
+      "Sunday, 21 September",
+      "Monday, 22 September"
+     ],
+     "answer": 2,
+     "answerText": "Monday, 22 September",
+     "explanation": "'Your new delivery date is Monday, 22 September.'",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "When will the driver telephone?",
+     "type": "mcq",
+     "options": [
+      "thirty minutes before",
+      "one hour before",
+      "the evening before"
+     ],
+     "answer": 0,
+     "answerText": "thirty minutes before",
+     "explanation": "'will telephone you thirty minutes before he arrives.'",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "What will the company not charge?",
+     "type": "mcq",
+     "options": [
+      "the storage fee",
+      "the delivery fee",
+      "the price of the chairs"
+     ],
+     "answer": 1,
+     "answerText": "the delivery fee",
+     "explanation": "'we will not charge the delivery fee of five rials.'",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "What will the driver bring as an apology?",
+     "type": "mcq",
+     "options": [
+      "a small table",
+      "a box of dates",
+      "a cleaning set"
+     ],
+     "answer": 2,
+     "answerText": "a cleaning set",
+     "explanation": "'we will send a small cleaning set for the table.'",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "How long can the furniture stay in the store free?",
+     "type": "mcq",
+     "options": [
+      "two weeks",
+      "one week",
+      "three days"
+     ],
+     "answer": 0,
+     "answerText": "two weeks",
+     "explanation": "'we will keep the furniture in our store for two weeks without charge.'",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "When should Ms Al Siyabi tell them if Monday is not convenient?",
+     "type": "mcq",
+     "options": [
+      "before Monday",
+      "before Friday",
+      "after two weeks"
+     ],
+     "answer": 1,
+     "answerText": "before Friday",
+     "explanation": "'please tell us before Friday.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text and answer the questions. Part One: write a short answer. Part Two: choose the correct option."
+   ],
+   "passage": "The Arabian oryx is a large antelope with long, straight horns. It once lived in groups across the deserts of Arabia, but by 1972 hunters had killed the last wild animal, and the species survived only in zoos and private collections.\n\nThe rescue began in the 1960s, when a few organisations collected the remaining animals and started a breeding programme. The first group was sent back to Oman in 1982, and rangers watched the animals day and night until they learned to find food and water alone. The herd grew slowly: a female usually has one young a year, and the young must be protected from foxes and from cars.\n\nWater is the hardest problem. The oryx can live for weeks without drinking, because it takes water from the plants it eats and stays in the shade during the hottest hours. Even so, a long drought can kill the weakest animals. Rangers now keep a record of every animal, and in 2011 they counted more than a hundred in the desert of Al Wusta.\n\nThe oryx is still on the list of threatened animals, but its numbers are rising, and Oman now sends animals to other countries to start new groups.\n\nThe reserve in Al Wusta is a wide, flat place with very little rain, and the rangers travel long distances in four-wheel-drive cars to follow the herds. Each animal has a mark on its ear, and some wear a light collar that sends a signal, so the rangers know where the group is and whether an animal has stopped moving. When a young animal is born, the rangers write the date and the place in a small book, and once a year they count the whole herd from the air.\n\nSchools in Oman now study the oryx as an example of how a country can bring an animal back. Visitors to the reserve must stay in their cars and must not follow the animals, because a car that comes too close can make a mother leave her young. The reserve also protects other animals and plants of the desert, such as the sand gazelle and the small trees that grow in the dry valleys.\n\nThe work is not finished. A disease that passed through the herd a few years ago showed how easily a small group can be lost, and the rangers now keep a second group in a fenced area, away from the wild herd.",
+   "passageTitle": "The Arabian Oryx",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "What does the oryx have on its head?",
+     "type": "short",
+     "accept": [
+      "long straight horns",
+      "long horns",
+      "straight horns"
+     ],
+     "answerText": "long straight horns",
+     "explanation": "'a large antelope with long, straight horns.'",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "In which year did the last wild animal die?",
+     "type": "short",
+     "accept": [
+      "1972",
+      "in 1972",
+      "nineteen seventy-two"
+     ],
+     "answerText": "1972",
+     "explanation": "'by 1972 hunters had killed the last wild animal.'",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "When was the first group sent back to Oman?",
+     "type": "short",
+     "accept": [
+      "1982",
+      "in 1982",
+      "nineteen eighty-two"
+     ],
+     "answerText": "1982",
+     "explanation": "'The first group was sent back to Oman in 1982.'",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "How many young does a female usually have?",
+     "type": "short",
+     "accept": [
+      "one a year",
+      "one",
+      "one young a year"
+     ],
+     "answerText": "one a year",
+     "explanation": "'a female usually has one young a year.'",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "How long can the oryx live without drinking?",
+     "type": "short",
+     "accept": [
+      "weeks",
+      "for weeks",
+      "several weeks"
+     ],
+     "answerText": "weeks",
+     "explanation": "'can live for weeks without drinking.'",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "How many were counted in 2011?",
+     "type": "short",
+     "accept": [
+      "a hundred",
+      "more than a hundred",
+      "over a hundred"
+     ],
+     "answerText": "a hundred",
+     "explanation": "'they counted more than a hundred in the desert of Al Wusta.'",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "Who watched the animals after 1982?",
+     "type": "mcq",
+     "options": [
+      "hunters",
+      "farmers",
+      "rangers"
+     ],
+     "answer": 2,
+     "answerText": "rangers",
+     "explanation": "'rangers watched the animals day and night.'",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "Where does the oryx get water?",
+     "type": "mcq",
+     "options": [
+      "from the plants it eats",
+      "from small pools",
+      "from the morning mist"
+     ],
+     "answer": 0,
+     "answerText": "from the plants it eats",
+     "explanation": "'it takes water from the plants it eats.'",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "What does the oryx do in the hottest hours?",
+     "type": "mcq",
+     "options": [
+      "walks to a well",
+      "stays in the shade",
+      "digs in the sand"
+     ],
+     "answer": 1,
+     "answerText": "stays in the shade",
+     "explanation": "'stays in the shade during the hottest hours.'",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "What does Oman do with some animals now?",
+     "type": "mcq",
+     "options": [
+      "sells them to zoos",
+      "keeps them in the city",
+      "sends them to other countries"
+     ],
+     "answer": 2,
+     "answerText": "sends them to other countries",
+     "explanation": "'Oman now sends animals to other countries to start new groups.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'Living in a flat is better than living in a house.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "In my opinion, living in a flat is better than living in a house for most families today. First, a flat is easier to look after. There is no garden to water and no roof to repair, and a small family can clean it in an hour. Second, flats are often near the centre, so people spend less time in the car and more time at home. Third, a flat is safer when the family travels, because the neighbours are close and the door is one strong lock. However, a house gives children space to play and a place for a big family to meet at the weekend. In my view, a flat suits a small family and a house suits a large one. The best choice depends on the family, not on the building.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about the first time you travelled to another country.",
+    "Include details such as:",
+    "•  When you went and who was with you",
+    "•  What you saw on the way",
+    "•  Something that surprised you",
+    "•  How you felt during the journey",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "Two years ago I travelled to Dubai for the first time with my father. We left Muscat at five in the morning, and I watched the sun come up over the mountains. At the border a young officer asked us why we were travelling, and my father answered in English, which surprised me, because at home he speaks only Arabic. The road after the border was wide and full of lorries, and I could not stop looking at the tall buildings far away. We reached the city at eleven and ate breakfast in a small restaurant where the waiter spoke three languages. I felt small and excited at the same time. On the way home my father told me that he had been afraid on his first journey too.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}

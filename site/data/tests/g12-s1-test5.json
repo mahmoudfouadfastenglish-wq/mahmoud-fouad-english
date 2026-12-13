@@ -1,0 +1,855 @@
+{
+ "id": "g12-s1-test5",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 - Semester 1 - Test 5",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار ٥",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between a man called Khalid and a shop assistant at a garden centre. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test5-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "What does Khalid need the plants for?",
+     "type": "mcq",
+     "options": [
+      "his garden",
+      "a friend's house",
+      "his office"
+     ],
+     "answer": 2,
+     "answerText": "his office",
+     "explanation": "'I need some plants for my office.'",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "Why must he choose shade plants?",
+     "type": "mcq",
+     "options": [
+      "The room is very small.",
+      "The room is too hot.",
+      "The room gets little sun."
+     ],
+     "answer": 2,
+     "answerText": "The room gets little sun.",
+     "explanation": "'the big window faces north, so the room gets very little sun.'",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "How often does the tall plant need water?",
+     "type": "mcq",
+     "options": [
+      "once a week",
+      "twice a week",
+      "every day"
+     ],
+     "answer": 0,
+     "answerText": "once a week",
+     "explanation": "'It needs water only once a week.'",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "How tall does the tall plant grow?",
+     "type": "mcq",
+     "options": [
+      "about one metre",
+      "about two metres",
+      "about half a metre"
+     ],
+     "answer": 0,
+     "answerText": "about one metre",
+     "explanation": "'About one metre.'",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "How much is each plant in a black pot?",
+     "type": "mcq",
+     "options": [
+      "twelve rials",
+      "twenty rials",
+      "fifteen rials"
+     ],
+     "answer": 2,
+     "answerText": "fifteen rials",
+     "explanation": "'twelve rials in a white pot or fifteen in a black one.'",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "How many small plants does Khalid take?",
+     "type": "mcq",
+     "options": [
+      "five",
+      "three",
+      "four"
+     ],
+     "answer": 0,
+     "answerText": "five",
+     "explanation": "'I will take five.'",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "When will the plants be delivered?",
+     "type": "mcq",
+     "options": [
+      "Monday morning",
+      "Tuesday morning",
+      "Friday afternoon"
+     ],
+     "answer": 1,
+     "answerText": "Tuesday morning",
+     "explanation": "'We can bring them on Tuesday morning.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a girl called Nada and a visit to the market. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test5-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "What did Nada want to buy?",
+     "type": "short",
+     "accept": [
+      "a present",
+      "a gift",
+      "present",
+      "gift"
+     ],
+     "answerText": "a present",
+     "explanation": "'to buy a present for her mother.'",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "How much money did she take?",
+     "type": "short",
+     "accept": [
+      "forty rials",
+      "40 rials",
+      "forty"
+     ],
+     "answerText": "forty rials",
+     "explanation": "'She took forty rials with her.'",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "What did she buy in the shop?",
+     "type": "short",
+     "accept": [
+      "a scarf",
+      "scarf"
+     ],
+     "answerText": "a scarf",
+     "explanation": "'at last she chose a scarf.'",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "Who found the wallet?",
+     "type": "short",
+     "accept": [
+      "a boy",
+      "boy",
+      "a young boy"
+     ],
+     "answerText": "a boy",
+     "explanation": "'a boy of about twelve ran up to her.'",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "Where did the wallet fall?",
+     "type": "mcq",
+     "options": [
+      "near the fish market",
+      "inside the shop",
+      "near the steps"
+     ],
+     "answer": 2,
+     "answerText": "near the steps",
+     "explanation": "'he had seen it fall near the steps.'",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Why did the boy run after Nada?",
+     "type": "mcq",
+     "options": [
+      "to give back the wallet",
+      "to sell her a drink",
+      "to ask for money"
+     ],
+     "answer": 0,
+     "answerText": "to give back the wallet",
+     "explanation": "He was holding the wallet and wanted to return it.",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "What did Nada give the boy?",
+     "type": "mcq",
+     "options": [
+      "eight rials",
+      "five rials",
+      "forty rials"
+     ],
+     "answer": 1,
+     "answerText": "five rials",
+     "explanation": "'She gave the boy five rials.'",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "How did Nada's mother describe the market?",
+     "type": "mcq",
+     "options": [
+      "too crowded and noisy",
+      "a dangerous place",
+      "full of kind people"
+     ],
+     "answer": 2,
+     "answerText": "full of kind people",
+     "explanation": "'the market was full of kind people.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Sara: Have you (16) ______ in Muscat for a long time?\nHuda: Since 2019. The new road to the airport is much (17) ______ than the old one.\nSara: I know. The new bridge (18) ______ last year, wasn't it?\nHuda: Yes, and the engineer (19) ______ designed it lives near us.\nSara: My cousin rides his motorbike across it every day.\nHuda: He (20) ______ wear a helmet. It is the law.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "lived",
+      "live"
+     ],
+     "answer": 0,
+     "answerText": "lived",
+     "explanation": "\"For a long time\" with a situation that started in the past and continues now needs the present perfect: Have you lived in Muscat for a long time?",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "wider",
+      "widest"
+     ],
+     "answer": 0,
+     "answerText": "wider",
+     "explanation": "Two things are compared (the new road and the old one), so the comparative is needed: much wider than the old one.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "was built",
+      "built"
+     ],
+     "answer": 0,
+     "answerText": "was built",
+     "explanation": "The bridge did not build anything; it was built by people, so the passive is needed: the new bridge was built last year.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "who",
+      "which"
+     ],
+     "answer": 0,
+     "answerText": "who",
+     "explanation": "The relative pronoun refers to a person (the engineer), so \"who\" is used: the engineer who designed it.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "must",
+      "might"
+     ],
+     "answer": 0,
+     "answerText": "must",
+     "explanation": "Wearing a helmet is the law, so it is an obligation: he must wear a helmet.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "Last winter my family travelled to the mountains. We left early, but our bus was (21) ______ for an hour because of fog, so we waited at a small cafe near the station. When we finally arrived, the (22) ______ of the mountain was white with snow. My father could not (23) ______ our heavy bags, so a porter helped him. In the evening the guide spoke (24) ______ so that everyone could hear the plan for the next day. In the morning the rain made us (25) ______ the long walk, and we went home one day early.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "delayed",
+      "crowded",
+      "booked"
+     ],
+     "answer": 0,
+     "answerText": "delayed",
+     "explanation": "The bus did not leave on time because of the fog, so it was delayed.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "peak",
+      "edge",
+      "base"
+     ],
+     "answer": 0,
+     "answerText": "peak",
+     "explanation": "The highest point of a mountain is the peak, and that is the part that is white with snow.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "lift",
+      "push",
+      "open"
+     ],
+     "answer": 0,
+     "answerText": "lift",
+     "explanation": "The bags were heavy, so the father could not lift them; a porter helped him.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "loudly",
+      "quietly",
+      "slowly"
+     ],
+     "answer": 0,
+     "answerText": "loudly",
+     "explanation": "He wanted everyone in the group to hear, so he spoke loudly.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "cancel",
+      "attend",
+      "repeat"
+     ],
+     "answer": 0,
+     "answerText": "cancel",
+     "explanation": "The rain stopped the walk, so they cancelled it and went home early.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "Omar goes to school by taxi.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Omar takes the bus and never takes a taxi to school.",
+     "star": false,
+     "passage": "I go to school by bus because it is free for students and stops two minutes from the gate. I never take a taxi to school. At the weekend, I usually walk if I need to get to the town centre."
+    },
+    {
+     "n": 27,
+     "stem": "The library is open on Saturday afternoons.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The school library is closed all day on Saturdays.",
+     "star": false,
+     "passage": "The school library opens from seven until four, Sunday to Thursday. It is closed all day on Saturdays, when the reading room is used for exams. Students who need somewhere quiet to work can use the public library in town instead."
+    },
+    {
+     "n": 28,
+     "stem": "Mariam repeated an examination.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Mariam took the same examination again in September.",
+     "star": false,
+     "passage": "Mariam failed her examination in June. She spent the summer studying with her sister every evening, then took the same examination again in September and passed. She now helps other students with the subject at school on Sunday afternoons."
+    },
+    {
+     "n": 29,
+     "stem": "The teacher has taught for eleven years.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Mr Nasser has taught physics for eleven years.",
+     "star": false,
+     "passage": "Mr Nasser has taught physics for eleven years, eight of them at this school. He still arrives before seven every morning. He says his favourite part of the job is watching a student understand an idea that had seemed impossible."
+    },
+    {
+     "n": 30,
+     "stem": "The sports day has been moved to Thursday.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Sports day moves from Wednesday to Thursday.",
+     "star": false,
+     "passage": "Sports day will now take place on Thursday instead of Wednesday because the field is too wet. Students should wear their house colours and bring water. The programme is unchanged, and the first race will still start at eight o'clock."
+    },
+    {
+     "n": 31,
+     "stem": "Ahmed wants to work in his uncle's shop.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Ahmed wants to become an engineer instead.",
+     "star": false,
+     "passage": "Ahmed does not want to work in his uncle's shop. He wants to become an engineer because he is interested in how machines work. At home, he spends his evenings taking old radios apart and trying to put them back together."
+    },
+    {
+     "n": 32,
+     "stem": "Passengers can buy water on the bus.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Drinks cannot be sold on board while the fridge is being repaired.",
+     "star": false,
+     "passage": "Please bring drinking water for the school bus journey this month. We cannot sell drinks on board while the fridge is being repaired. You can buy water at the station shop, but the driver will not make another stop on the way."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email and choose the correct option."
+   ],
+   "passage": "From: school.office@alnoor.edu.om\nTo: Parents of Grade 12 students\nSubject: Educational trip to Nizwa\n\nDear Parents,\n\nOur school has arranged a one-day educational trip to Nizwa for Grade 12 students on Wednesday, 18 November. The bus will leave the school gate at six in the morning, so students should be at school by five forty-five, and it will return at about seven in the evening. Please do not come to collect your son or daughter before half past six, because the road from Nizwa is busy at that time.\n\nThe morning programme begins at the old fort, where a guide will explain the history of the building and the families who once lived inside it. Students will have thirty minutes to walk round the walls and take notes. After that, the group will visit the Friday market and speak to two shopkeepers about how they sell silver and pottery. Each group of four students must prepare three questions before the visit, and the best questions will be used in the class project next week. Lunch will be at a restaurant near the market at half past twelve, and the school will pay for the meal. Students who do not eat rice should tell their teacher before 15 November. In the afternoon the group will walk through the old houses of the oasis and take photographs for the project.\n\nEach student should bring a small notebook, two pens, a hat and a bottle of water. Students must wear the school shirt and comfortable shoes, because the walk through the oasis takes about ninety minutes. Mobile phones may be used for photographs only. The teachers will keep the money for the market, and no student may leave the group at any time.\n\nThe cost of the trip is eight rials, which covers the bus and the entrance tickets, and it should be paid to the office before Sunday, 15 November. Students who have not paid by that date cannot join the trip, and there are no extra places on the bus.\n\nPlease note that we still need two parents to travel with us. If you are free on that day, kindly write to me before 10 November and tell me your telephone number. If you have any questions about the programme, you can call the school office between eight and one.\n\nWith thanks,\nFatma Al Balushi\nSchool Office",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "Who is the trip for?",
+     "type": "mcq",
+     "options": [
+      "Grade 12 students",
+      "Grade 10 students",
+      "all students"
+     ],
+     "answer": 0,
+     "answerText": "Grade 12 students",
+     "explanation": "The e-mail is addressed to the parents of Grade 12 students and says the trip is for Grade 12 students.",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "When will the bus leave?",
+     "type": "mcq",
+     "options": [
+      "seven in the morning",
+      "six in the morning",
+      "eight in the morning"
+     ],
+     "answer": 1,
+     "answerText": "six in the morning",
+     "explanation": "'The bus will leave the school gate at six in the morning.'",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "What will students do first?",
+     "type": "mcq",
+     "options": [
+      "go to the market",
+      "have lunch",
+      "visit the old fort"
+     ],
+     "answer": 2,
+     "answerText": "visit the old fort",
+     "explanation": "'The morning programme begins at the old fort.'",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "What will the students talk about with the shopkeepers?",
+     "type": "mcq",
+     "options": [
+      "selling silver and pottery",
+      "the history of the fort",
+      "their school project"
+     ],
+     "answer": 0,
+     "answerText": "selling silver and pottery",
+     "explanation": "'speak to two shopkeepers about how they sell silver and pottery.'",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "Who pays for lunch?",
+     "type": "mcq",
+     "options": [
+      "the parents",
+      "the school",
+      "the students"
+     ],
+     "answer": 1,
+     "answerText": "the school",
+     "explanation": "'the school will pay for the meal.'",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "What must students wear?",
+     "type": "mcq",
+     "options": [
+      "a white shirt and tie",
+      "any comfortable clothes",
+      "the school shirt"
+     ],
+     "answer": 2,
+     "answerText": "the school shirt",
+     "explanation": "'Students must wear the school shirt.'",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "What is the last day to pay?",
+     "type": "mcq",
+     "options": [
+      "Sunday, 15 November",
+      "Wednesday, 18 November",
+      "Tuesday, 10 November"
+     ],
+     "answer": 0,
+     "answerText": "Sunday, 15 November",
+     "explanation": "'paid to the office before Sunday, 15 November.'",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "What does the school still need?",
+     "type": "mcq",
+     "options": [
+      "two more buses",
+      "two parents to join",
+      "another guide"
+     ],
+     "answer": 1,
+     "answerText": "two parents to join",
+     "explanation": "'we still need two parents to travel with us.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text and answer the questions. Part One: write a short answer. Part Two: choose the correct option."
+   ],
+   "passage": "Frankincense has been one of the most valuable products of southern Oman for more than four thousand years. The trees grow on the dry hills of Dhofar, where the summer monsoon brings a thin mist that the trees need. Farmers make a small cut in the bark, and after a few weeks a sticky liquid comes out and hardens into small pale lumps. These lumps are collected by hand, usually in the early morning, and then stored in a dry place.\n\nThe best frankincense was once carried by camel to markets as far away as Rome and China. Whole towns grew rich on this trade, and the old port of Khor Rori was built to store and ship it. Caravans left the coast with bags of resin and came back with cloth, spices and metal, and the journey across the desert could take two months. Today the trade is much smaller, but the trees are still important. In 2000, UNESCO listed the frankincense trees and the nearby archaeological sites as a World Heritage site, and farmers now receive help to protect the trees from over-cutting.\n\nNot all frankincense is the same. Farmers tell the difference by colour and by smell. The pale, almost white lumps that fall from the tree by themselves are the best, and they are kept for special guests. The darker pieces, which come from a second cut, are used at home or sold to visitors at a lower price. A good tree can give resin for many years if the cuts are small and the farmer waits between them.\n\nScientists have found that frankincense smoke contains substances that may reduce pain. Many families in Oman still burn it at home on special evenings, and visitors to Dhofar often buy a small bag as a present. Some hotels now offer a short talk about the tree, and a few shops sell soap and oil made from the resin, so the trade is slowly changing from raw lumps to finished products.\n\nThe tree is slow: it takes about eight years before it can be cut for the first time. For that reason, farmers and the government work together to plant new trees each year. Researchers also warn that hotter summers and less mist could make the hills too dry for the trees in the future. For the people of Dhofar, frankincense is not only a product to sell; it is part of the history of the place, and protecting it is part of protecting that history.",
+   "passageTitle": "Frankincense of Dhofar",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "Where do the frankincense trees grow?",
+     "type": "short",
+     "accept": [
+      "in Dhofar",
+      "Dhofar",
+      "the hills of Dhofar"
+     ],
+     "answerText": "in Dhofar",
+     "explanation": "'The trees grow on the dry hills of Dhofar.'",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "What brings mist to the trees in summer?",
+     "type": "short",
+     "accept": [
+      "the monsoon",
+      "monsoon",
+      "the summer monsoon"
+     ],
+     "answerText": "the monsoon",
+     "explanation": "'the summer monsoon brings a thin mist.'",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "What do farmers make in the bark of the tree?",
+     "type": "short",
+     "accept": [
+      "a small cut",
+      "a cut",
+      "small cut"
+     ],
+     "answerText": "a small cut",
+     "explanation": "'Farmers make a small cut in the bark.'",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "How was frankincense once carried to far markets?",
+     "type": "short",
+     "accept": [
+      "by camel",
+      "camel",
+      "on camels"
+     ],
+     "answerText": "by camel",
+     "explanation": "'was once carried by camel to markets as far away as Rome and China.'",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "Which old port stored and shipped it?",
+     "type": "short",
+     "accept": [
+      "Khor Rori",
+      "Khor Rori port"
+     ],
+     "answerText": "Khor Rori",
+     "explanation": "'the old port of Khor Rori was built to store and ship it.'",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "How long before a tree can be cut?",
+     "type": "short",
+     "accept": [
+      "eight years",
+      "about eight years"
+     ],
+     "answerText": "eight years",
+     "explanation": "'it takes about eight years before it can be cut.'",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "When is the hardened frankincense collected?",
+     "type": "mcq",
+     "options": [
+      "late in the evening",
+      "in the afternoon",
+      "early in the morning"
+     ],
+     "answer": 2,
+     "answerText": "early in the morning",
+     "explanation": "'collected by hand, usually in the early morning.'",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "What happened in 2000?",
+     "type": "mcq",
+     "options": [
+      "UNESCO listed the trees",
+      "the trade with China began",
+      "the trees were planted again"
+     ],
+     "answer": 0,
+     "answerText": "UNESCO listed the trees",
+     "explanation": "'In 2000, UNESCO listed the frankincense trees...'",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "Why do farmers receive help now?",
+     "type": "mcq",
+     "options": [
+      "to buy more camels",
+      "to protect the trees",
+      "to build new houses"
+     ],
+     "answer": 1,
+     "answerText": "to protect the trees",
+     "explanation": "'farmers now receive help to protect the trees from over-cutting.'",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "What have scientists found in the smoke?",
+     "type": "mcq",
+     "options": [
+      "a new kind of food",
+      "a strong perfume",
+      "substances that may reduce pain"
+     ],
+     "answer": 2,
+     "answerText": "substances that may reduce pain",
+     "explanation": "'substances that may reduce pain.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'School students should learn a foreign language from the age of six.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I agree that children should start learning a foreign language at the age of six. First, young children learn sounds very easily. A child of six can copy a new sound without thinking, while an older student often keeps the sounds of his own language and finds the new ones difficult. Second, small children are not afraid of making mistakes. They sing, play games and repeat words, and they enjoy the lesson. Third, a language learned early stays longer in the memory, because the child uses it for many years at school. Of course, some people say that six-year-olds should spend their time on reading and numbers, and that a second language confuses them. In my opinion, a short and playful lesson twice a week does no harm. It opens a door that is much harder to open later.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about a day when you got lost.",
+    "Include details such as:",
+    "•  Where you were going and with whom",
+    "•  How you lost your way",
+    "•  Who helped you",
+    "•  How you felt when you were found",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "Two years ago my family went to a wedding in a village near Ibri, and my brother and I decided to walk to a shop before dinner. We took a path behind the houses, but after ten minutes the path divided, and we chose the wrong side. Soon we were standing between empty fields with no houses in sight. The sun was going down, and my brother began to worry. I remembered that the mosque tower was near our aunt's house, so we walked towards the tallest light we could see. After half an hour we reached a small road, and a farmer in a lorry took us back. Our mother was waiting at the gate. She was angry for a minute, then she laughed and gave us dinner.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}

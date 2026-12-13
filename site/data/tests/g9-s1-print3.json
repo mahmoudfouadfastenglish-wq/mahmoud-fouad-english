@@ -1,0 +1,647 @@
+{
+ "id": "g9-s1-print3",
+ "grade": 9,
+ "semester": 1,
+ "title": "Mock Exams G 9 Sem.1 - Mock 3",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار شامل 3",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What will the speaker do at nine tonight?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'I'm going to switch off my phone at nine.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print3-l1-q1-a.png",
+      "img/g9-s1-print3-l1-q1-b.png",
+      "img/g9-s1-print3-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What is new at the supermarket?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'Don't forget our new bakery on the first floor.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print3-l1-q2-a.png",
+      "img/g9-s1-print3-l1-q2-b.png",
+      "img/g9-s1-print3-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "When is the interview?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'On Wednesday at four o'clock.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print3-l1-q3-a.png",
+      "img/g9-s1-print3-l1-q3-b.png",
+      "img/g9-s1-print3-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What does the speaker want to be?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'I'd like to be a chef.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print3-l1-q4-a.png",
+      "img/g9-s1-print3-l1-q4-b.png",
+      "img/g9-s1-print3-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What did the team win?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'We got a small trophy and a gift card.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print3-l1-q5-a.png",
+      "img/g9-s1-print3-l1-q5-b.png",
+      "img/g9-s1-print3-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-print3-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear a doctor, Dr Hana, answering questions from a student about healthy habits.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "How much sleep do teenagers need?",
+     "options": [
+      "six hours",
+      "twelve hours",
+      "nine hours"
+     ],
+     "answer": 2,
+     "answerText": "nine hours",
+     "explanation": "'About nine hours.'",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "What makes falling asleep difficult?",
+     "options": [
+      "loud music",
+      "blue light",
+      "cold weather"
+     ],
+     "answer": 1,
+     "answerText": "blue light",
+     "explanation": "The blue light from phones.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "What is a good breakfast?",
+     "options": [
+      "eggs and fruit",
+      "cola and chips",
+      "only coffee"
+     ],
+     "answer": 0,
+     "answerText": "eggs and fruit",
+     "explanation": "'Eggs, bread and fruit.'",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "How much exercise do students need each day?",
+     "options": [
+      "one hour",
+      "ten minutes",
+      "three hours"
+     ],
+     "answer": 0,
+     "answerText": "one hour",
+     "explanation": "'About an hour a day.'",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What should students do with stress?",
+     "options": [
+      "hide it",
+      "ignore it",
+      "talk about it"
+     ],
+     "answer": 2,
+     "answerText": "talk about it",
+     "explanation": "'Talk about your feelings.'",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-print3-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "didn't call",
+      "don't call",
+      "haven't called",
+      "won't call"
+     ],
+     "answer": 0,
+     "answerText": "didn't call",
+     "explanation": "'Last week' needs the past simple: didn't call.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "drinks",
+      "should drink",
+      "drunk",
+      "drinking"
+     ],
+     "answer": 1,
+     "answerText": "should drink",
+     "explanation": "Advice: should drink.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "will feel",
+      "felt",
+      "was feeling",
+      "feel"
+     ],
+     "answer": 3,
+     "answerText": "feel",
+     "explanation": "First conditional if-clause: present simple, feel.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "healthier",
+      "healthiest",
+      "healthily",
+      "health"
+     ],
+     "answer": 0,
+     "answerText": "healthier",
+     "explanation": "Comparative with 'than': healthier.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "gives",
+      "gave",
+      "give",
+      "is giving"
+     ],
+     "answer": 1,
+     "answerText": "gave",
+     "explanation": "'Yesterday' needs the past simple: gave.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "read",
+      "reads",
+      "am reading",
+      "was read"
+     ],
+     "answer": 2,
+     "answerText": "am reading",
+     "explanation": "'At the moment' needs the present continuous.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "will finish",
+      "finish",
+      "finished",
+      "finishing"
+     ],
+     "answer": 1,
+     "answerText": "finish",
+     "explanation": "Time clause with 'when' uses the present simple: finish.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "will be",
+      "am",
+      "was",
+      "be"
+     ],
+     "answer": 0,
+     "answerText": "will be",
+     "explanation": "A prediction about the future: will be a doctor.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "go",
+      "went",
+      "goes",
+      "am going"
+     ],
+     "answer": 3,
+     "answerText": "am going",
+     "explanation": "A plan: am going to study.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "took",
+      "takes",
+      "has taken",
+      "is taking"
+     ],
+     "answer": 2,
+     "answerText": "has taken",
+     "explanation": "Present perfect with 'so far': has taken.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Dear Mona, I (11) ______ you last week, because I was ill. The doctor said I (12) ______ a lot of water. If I (13) ______ better by Sunday, I will come to school. My brother is (14) ______ than me. He (15) ______ me a book yesterday. I (16) ______ it at the moment. When I (17) ______ it, I will lend it to you. I (18) ______ a doctor one day. I (19) ______ to study medicine. It (20) ______ a long time so far.\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Zayd wants to understand what a banker does every day. He is sixteen and would like to ask real workers some questions. He cannot travel alone, so he needs transport from school.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Zayd: bank, sixteen, questions, transport = Text C.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Sarah has a problem: she feels exhausted every morning. She would like a talk by an expert, and she would also like something to take home to track her habits.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Sarah: tired, expert talk, chart = Text B.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Fouad is looking for a small job on Saturdays. He is interested in hospitality and would like a paper that proves he completed a course. He can pay a little, but needs equipment provided.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Fouad: Saturday job, hospitality, certificate, pays, equipment = Text D.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Ayesha loves competitions and being outside. She wants to win a prize, and she would like her family to watch her. She is free on Wednesday morning, and she hopes to run.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Ayesha: outdoor competition, medals, family watch, Wednesday morning = Text E.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Healthy Lunch Club\nDo you want to eat better? Our school kitchen offers a healthy lunch club every Tuesday and Thursday during the whole term. A dietitian prepares meals with vegetables, fish and fruit, and sugar is not allowed. Members pay one rial per lunch. After eating, you can ask questions about food and exercise."
+    },
+    {
+     "id": "B",
+     "text": "B.  Sleep Seminar\nWhy are you always tired? A doctor will explain how sleep works and give tips to help you rest well. The seminar takes place in the school hall on Monday at one o'clock and lasts forty minutes. Every student receives a free chart to record their sleeping hours for a week."
+    },
+    {
+     "id": "C",
+     "text": "C.  Job Shadow Day\nWould you like to follow a real worker for a day? On Job Shadow Day, you can visit a hospital, a bank, a school or a restaurant. You observe the employee, ask questions and write a short report. Students must be fifteen or older, and transport is provided by the school."
+    },
+    {
+     "id": "D",
+     "text": "D.  Cafe Skills Course\nDo you want to earn pocket money? Our two-week course teaches how to make coffee, serve food and talk to customers. At the end, you receive a certificate and a chance to work at the school cafe on Saturdays. The course costs only ten rials, and all the equipment is provided."
+    },
+    {
+     "id": "E",
+     "text": "E.  Sports Day\nCome and run, jump and throw! Our sports day takes place on Wednesday morning on the school field. There are races, a tug of war and a team relay. Every participant gets a bottle of water, and winners receive medals. Parents are welcome to watch and take photographs of their children."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "Who is worried about fast food?",
+     "type": "short",
+     "accept": [
+      "doctors",
+      "the doctors"
+     ],
+     "answerText": "doctors",
+     "explanation": "Paragraph 1: doctors are worried.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "How many calories can a typical meal have?",
+     "type": "short",
+     "accept": [
+      "more than a thousand",
+      "over a thousand",
+      "1000 calories",
+      "a thousand"
+     ],
+     "answerText": "over a thousand",
+     "explanation": "Paragraph 2: more than a thousand calories.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "How many students ate fast food often?",
+     "type": "short",
+     "accept": [
+      "one in four",
+      "a quarter",
+      "one quarter",
+      "25 percent"
+     ],
+     "answerText": "one in four",
+     "explanation": "Paragraph 2: one in four ate fast food more than three times a week.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Who had no energy in sports lessons?",
+     "type": "short",
+     "accept": [
+      "Hamood",
+      "the writer's friend",
+      "a friend"
+     ],
+     "answerText": "Hamood",
+     "explanation": "Paragraph 3: Hamood had no energy.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What is healthier than a pizza?",
+     "type": "short",
+     "accept": [
+      "a grilled chicken sandwich",
+      "grilled chicken sandwich",
+      "chicken sandwich with salad"
+     ],
+     "answerText": "a grilled chicken sandwich",
+     "explanation": "Paragraph 4: a grilled chicken sandwich with salad.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What could schools teach?",
+     "type": "short",
+     "accept": [
+      "cooking",
+      "cooking lessons",
+      "how to cook",
+      "healthy meals"
+     ],
+     "answerText": "cooking lessons",
+     "explanation": "Paragraph 5: cooking lessons.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Is Fast Food Ruining Our Health?",
+   "passage": "Walk into any shopping centre and you will see long queues outside fast food restaurants. Burgers, fried chicken and fizzy drinks are quick, cheap and tasty, which is why millions of teenagers eat them every week. However, doctors are worried that this habit is damaging our health.\nThe main problem is that fast food contains a lot of fat, salt and sugar. A typical meal of burger, chips and a drink can have more than a thousand calories, which is about half of the energy that a teenager needs in a whole day. Eating like this regularly can cause obesity, high blood pressure and diabetes. A recent study of five thousand students in Oman found that one in four ate fast food more than three times a week.\nAnother problem is that fast food replaces healthy meals. Students who eat burgers for lunch often skip vegetables and fruit, so they do not receive enough vitamins. My friend Hamood, for example, had no energy during sports lessons until he changed his diet.\nOf course, fast food is not always evil. A grilled chicken sandwich with salad is healthier than a pizza with extra cheese. Some restaurants now offer smaller portions and fruit instead of chips. The key is to choose carefully and eat fast food only as an occasional treat.\nWhat should we do? Schools could offer cooking lessons and teach students how to prepare quick, healthy meals. Parents can keep fruit at home, and everyone can read the labels on food packages. If we make small changes now, our bodies will thank us later.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'The moment the doctor said my name, my heart started to beat faster.'",
+    "- Where were you and why?",
+    "- What did the doctor say?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The moment the doctor said my name, my heart started to beat faster. I was sitting in the waiting room with my mother, and I had been worried all morning. For a week, I had felt a pain in my knee after every football match.\n\nThe doctor was kind and asked me many questions. Then he took an X-ray and studied it carefully. 'Good news,' he finally said. 'Nothing is broken. You only need to rest for two weeks and do some simple exercises.'\n\nI was so relieved that I almost laughed. On the way home, my mother bought me an ice cream. I followed the doctor's advice, and a month later I was back on the field, stronger than before.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Rana (subject: Advice about exams). Write a reply of at least 100 words.",
+    "Email: Hi! My exams start in two weeks, and I feel very stressed. I can't sleep well, and I don't know how to organise my revision. How do you prepare for exams? What do you do to relax? Could you also recommend a healthy snack to eat while studying? Thanks! Rana",
+    "In your reply, you must:",
+    "- say hello and thank her",
+    "- say how you prepare for exams",
+    "- say how you relax",
+    "- recommend a healthy snack",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Rana,\n\nThanks for your message. Don't worry, I am sure you will do well!\n\nBefore exams, I make a timetable and study for forty-five minutes. Then I take a short break. I also practise with old papers, because they show me what to expect. My friends and I test each other in the evening.\n\nTo relax, I go for a walk or listen to music. I also try to sleep early, because I think better when I am rested.\n\nA good snack is a handful of nuts with some dates. It gives energy, and it is much healthier than chips.\n\nGood luck with your exams, and tell me how they go!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

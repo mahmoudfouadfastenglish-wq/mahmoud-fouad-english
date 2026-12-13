@@ -1,0 +1,639 @@
+{
+ "id": "g7-s1-test6",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 6",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 6",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer."
+   ],
+   "audio": "audio/g7-s1-test6-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Where did the first speaker go on Saturday?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The speaker describes standing in a glass tunnel with a shark above, which is an aquarium. The answer is A (the aquarium building).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test6-l1-q1-a.png",
+      "img/g7-s1-test6-l1-q1-b.png",
+      "img/g7-s1-test6-l1-q1-c.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Which animal did the class see at the rescue centre?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The speaker says a young seal was found on the beach. The answer is B (the seal).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test6-l1-q2-a.png",
+      "img/g7-s1-test6-l1-q2-b.png",
+      "img/g7-s1-test6-l1-q2-c.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "How did the third speaker travel to Salalah?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The speaker says: \"last time we took the train.\" The answer is B (the train).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test6-l1-q3-a.png",
+      "img/g7-s1-test6-l1-q3-c.png",
+      "img/g7-s1-test6-l1-q3-b.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "What did the fourth speaker's mother buy for her?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The speaker says her mother bought her a pair of blue sandals. The answer is B (the sandals).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test6-l1-q4-b.png",
+      "img/g7-s1-test6-l1-q4-a.png",
+      "img/g7-s1-test6-l1-q4-c.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "What does the fifth speaker want to do after school?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The speaker wants to surprise people with cards and coins on a stage, so the person is a magician. The answer is A (the magician).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test6-l1-q5-a.png",
+      "img/g7-s1-test6-l1-q5-b.png",
+      "img/g7-s1-test6-l1-q5-c.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Maryam and Rashid. Listen, and for each item, shade in the bubble to show whether the sentence is True or False."
+   ],
+   "audio": "audio/g7-s1-test6-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Rashid is in the drum group at school.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Rashid says: \"I am in the drum group, and we open the concert.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Rashid started playing the drums last year.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Rashid says: \"I started two years ago.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "The concert starts at half past six.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Rashid says: \"At half past six, but the doors open at six.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "Tickets can be bought at the school office until Thursday.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Rashid says: \"you can buy them at the school office until Wednesday.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "Rashid tells Maryam not to sit in the front row.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Rashid says: \"please do not sit in the front row. The drums are very loud!\" The sentence is true.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Last month, Ahmed and his family (1) ______ to the mountains for the weekend. They left home early, because the road (2) ______ very busy. Ahmed's sister read a magazine about (3) ______. When they arrived, the air was (4) ______ than in the city. Mum (5) ______ lunch as they arrived. Ahmed wants to be a camera (6) ______ one day. Later he (7) ______ his jacket. \"If you feel cold, you (8) ______ sit near the fire,\" said his mother. They stayed outside (9) ______ the stars. In the morning, they found the tracks of a (10) ______ near the tent.",
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "goes",
+      "going",
+      "went"
+     ],
+     "answer": 2,
+     "answerText": "went",
+     "explanation": "\"Last month\" is the past, so the past simple \"went\" is correct.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "is",
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "answerText": "was",
+     "explanation": "\"The road\" is singular and the story is in the past, so \"was\" is correct.",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "space",
+      "spaces",
+      "spacing"
+     ],
+     "answer": 0,
+     "answerText": "space",
+     "explanation": "After \"about\" we need a noun: a magazine about space.",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "cleanest",
+      "clean",
+      "cleaner"
+     ],
+     "answer": 2,
+     "answerText": "cleaner",
+     "explanation": "We compare the mountains with the city, so we use the comparative \"cleaner\".",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "prepares",
+      "prepare",
+      "was preparing"
+     ],
+     "answer": 2,
+     "answerText": "was preparing",
+     "explanation": "The past continuous shows an action in progress while another happened: \"while their mother was preparing the lunch\".",
+     "star": false
+    },
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "operate",
+      "operating",
+      "operator"
+     ],
+     "answer": 2,
+     "answerText": "operator",
+     "explanation": "The job is a camera operator, so we need the noun.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "brings",
+      "brought",
+      "bringing"
+     ],
+     "answer": 1,
+     "answerText": "brought",
+     "explanation": "The story is in the past, so we use the past simple \"brought\".",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "must",
+      "shouldn't",
+      "can"
+     ],
+     "answer": 2,
+     "answerText": "can",
+     "explanation": "\"You can sit near the fire\" gives permission, which fits the mother's offer.",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "watched",
+      "watch",
+      "watching"
+     ],
+     "answer": 2,
+     "answerText": "watching",
+     "explanation": "After \"until midnight\" we need the -ing form here: \"they stayed outside ... watching the stars\".",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "fox",
+      "foxes",
+      "fox's"
+     ],
+     "answer": 0,
+     "answerText": "fox",
+     "explanation": "After \"a\" we need a singular countable noun: \"a fox\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. She should go to the sports centre on Saturday morning. A coach will teach beginners how to hold the racket, and there are free lessons for students."
+    },
+    {
+     "id": "B",
+     "text": "B. He could visit the school library. There is a shelf of books about animals and a quiet table near the window where he can work."
+    },
+    {
+     "id": "C",
+     "text": "C. They can ask at the ticket office. The man there will explain that the museum closes at four, and that students pay half price."
+    },
+    {
+     "id": "D",
+     "text": "D. You should take the bus at half past seven. The journey takes twenty minutes, and the driver will tell you where to get off."
+    },
+    {
+     "id": "E",
+     "text": "E. She ought to talk to her teacher. He will give her the dates of the competition and a list of the topics she must prepare."
+    },
+    {
+     "id": "F",
+     "text": "F. He needs to fill in a form and bring two photographs. The office opens at eight, and the card is ready in one week."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Salma wants to learn to play tennis, but she has never held a racket in her life.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Salma needs a beginner's lesson with a coach, which is text A.",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Omar is writing a project about desert animals and he needs books and a quiet place.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Omar needs books about animals and a quiet table, which is text B.",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Mr Hamdan is taking his class to the museum and wants to know the price and the closing time.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The class needs the price and closing time, which is text C.",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "Huda's school is holding a writing competition and she does not know what to prepare.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Huda needs the topics and dates from her teacher, which is text E.",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "Ali has an interview in the city next week and he has never taken the bus there.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Ali needs to know which bus to take and where to get off, which is text D.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "A week without a phone",
+   "passage": "Last summer, my cousin Salim bet me that I could not live without my phone for one week. I agreed, because I was sure it would be easy. I was wrong. On the first day, I reached for my phone about twenty times to check the time, and each time I found nothing in my pocket. In the evening, I could not remember when my football practice started, because the times were all in my phone. My brother lent me his old watch, and I wrote my homework in a small notebook. By the third day, I had started to notice things. I talked to my grandmother for half an hour without stopping, and I finished a book I had started two months before. On the last day, I met my friends at the beach. They were all looking at their screens, and nobody was swimming. I swam alone for an hour and it was the best part of the week. On Saturday, Salim gave me back my phone, but I did not turn it on until the evening. I did not win the bet, but I learned something more useful. Now I put my phone in a drawer after dinner, and I sleep better than before.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "How long did Salim bet the writer could live without a phone?",
+     "type": "short",
+     "accept": [
+      "one week",
+      "a week",
+      "1 week"
+     ],
+     "answerText": "one week",
+     "explanation": "The text says Salim bet him he could not live without his phone \"for one week\".",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "What did the writer's brother lend him?",
+     "type": "short",
+     "accept": [
+      "a watch",
+      "his watch",
+      "an old watch",
+      "his old watch"
+     ],
+     "answerText": "a watch",
+     "explanation": "The text says: \"My brother lent me his old watch\".",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "Who did the writer talk to for half an hour?",
+     "type": "short",
+     "accept": [
+      "his grandmother",
+      "grandmother",
+      "his grandma"
+     ],
+     "answerText": "his grandmother",
+     "explanation": "The text says: \"I talked to my grandmother for half an hour\".",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "Where did the writer meet his friends on the last day?",
+     "type": "short",
+     "accept": [
+      "at the beach",
+      "the beach",
+      "beach"
+     ],
+     "answerText": "at the beach",
+     "explanation": "The text says: \"On the last day, I met my friends at the beach.\"",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "When did the writer turn his phone on again?",
+     "type": "short",
+     "accept": [
+      "in the evening",
+      "the evening",
+      "evening",
+      "that evening"
+     ],
+     "answerText": "in the evening",
+     "explanation": "The text says he did not turn it on \"until the evening\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Nizwa Fort, Nizwa:",
+    "old fort / centre of Nizwa / big round tower",
+    "visitors / climb / 120 steps / view of the town",
+    "inside / small rooms / well / history of the families",
+    "market next to the fort / silver / spices / dates",
+    "best time / early morning / few people / cool",
+    "good for / families / school trips"
+   ],
+   "type": "writing",
+   "model": "Nizwa Fort is an old fort in the centre of Nizwa, and it has a very big round tower. Visitors climb one hundred and twenty steps to the top, and from there they can see the whole town and the mountains. Inside the fort there are many small rooms and a deep well, and the guide explains the history of the families who lived there. Next to the fort there is a market where people sell silver, spices and sweet Omani dates. The best time to visit is early in the morning, because there are few people and the weather is cool. Families and school groups enjoy it, because children can learn a lot and walk around safely.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "You spent a weekend at your cousin's house in another town. Write an email to your English friend about the visit. Say where your cousin lives, what you did there, what you liked best and what you would like to do next time."
+   ],
+   "type": "writing",
+   "model": "Dear Emma,\n\nI hope you are well. Last weekend I stayed at my cousin's house in Sur, which is about two hours from my town.\n\nOn Friday evening we walked near the sea and watched the small boats come back. On Saturday morning his father took us to a factory where they build wooden ships, and a man showed us how they cut the wood. In the afternoon we played football with his neighbours. I liked the boat factory best, because I had never seen anything like it. Next time I would like to swim at the beach near his house, and I would like to stay for three days instead of two.\n\nWrite soon,\nSalim",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  }
+ ]
+}

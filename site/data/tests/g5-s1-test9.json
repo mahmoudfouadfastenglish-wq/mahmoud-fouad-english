@@ -1,0 +1,720 @@
+{
+ "id": "g5-s1-test9",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 9",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 9",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test9-l1.mp3",
+   "pictures": [
+    "img/g5-s1-test9-l1-a.png",
+    "img/g5-s1-test9-l1-b.png",
+    "img/g5-s1-test9-l1-c.png",
+    "img/g5-s1-test9-l1-d.png",
+    "img/g5-s1-test9-l1-e.png",
+    "img/g5-s1-test9-l1-f.png"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Dialogue 1",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "In dialogue 1 the speakers talk about buying oranges at the greengrocer's. So the answer is D.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-l1-a.png",
+      "img/g5-s1-test9-l1-b.png",
+      "img/g5-s1-test9-l1-c.png",
+      "img/g5-s1-test9-l1-d.png",
+      "img/g5-s1-test9-l1-e.png",
+      "img/g5-s1-test9-l1-f.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Dialogue 2",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "In dialogue 2 the speakers talk about going to the chemist to buy medicine. So the answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-l1-a.png",
+      "img/g5-s1-test9-l1-b.png",
+      "img/g5-s1-test9-l1-c.png",
+      "img/g5-s1-test9-l1-d.png",
+      "img/g5-s1-test9-l1-e.png",
+      "img/g5-s1-test9-l1-f.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "Dialogue 3",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "In dialogue 3 the speakers talk about a red purse with money inside. So the answer is C.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-l1-a.png",
+      "img/g5-s1-test9-l1-b.png",
+      "img/g5-s1-test9-l1-c.png",
+      "img/g5-s1-test9-l1-d.png",
+      "img/g5-s1-test9-l1-e.png",
+      "img/g5-s1-test9-l1-f.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "Dialogue 4",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "In dialogue 4 the speakers talk about buying meat from the butcher. So the answer is E.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-l1-a.png",
+      "img/g5-s1-test9-l1-b.png",
+      "img/g5-s1-test9-l1-c.png",
+      "img/g5-s1-test9-l1-d.png",
+      "img/g5-s1-test9-l1-e.png",
+      "img/g5-s1-test9-l1-f.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "Dialogue 5",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "In dialogue 5 the speakers talk about a boy putting money in his money box. So the answer is F.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-l1-a.png",
+      "img/g5-s1-test9-l1-b.png",
+      "img/g5-s1-test9-l1-c.png",
+      "img/g5-s1-test9-l1-d.png",
+      "img/g5-s1-test9-l1-e.png",
+      "img/g5-s1-test9-l1-f.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Nasser and his aunt. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test9-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Nasser wants to buy a present for his ____.",
+     "type": "mcq",
+     "options": [
+      "mother",
+      "aunt",
+      "sister"
+     ],
+     "answer": 0,
+     "answerText": "mother",
+     "explanation": "Nasser says: \"I want to buy a present for my mother.\" The answer is mother.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Nasser has ____ rials.",
+     "type": "mcq",
+     "options": [
+      "three",
+      "five",
+      "eight"
+     ],
+     "answer": 2,
+     "answerText": "eight",
+     "explanation": "Nasser says: \"Eight rials. I saved it from my pocket money for three months.\" The answer is eight.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "They will go to the bookshop near the ____.",
+     "type": "mcq",
+     "options": [
+      "school",
+      "roundabout",
+      "market"
+     ],
+     "answer": 1,
+     "answerText": "roundabout",
+     "explanation": "His aunt says: \"Let's go to the bookshop near the roundabout.\" The answer is roundabout.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "The bookshop closes at ____.",
+     "type": "mcq",
+     "options": [
+      "seven o'clock",
+      "eight o'clock",
+      "nine o'clock"
+     ],
+     "answer": 2,
+     "answerText": "nine o'clock",
+     "explanation": "His aunt says: \"it closes at nine o'clock.\" The answer is nine o'clock.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "Nasser's aunt has a lesson at ____.",
+     "type": "mcq",
+     "options": [
+      "seven",
+      "five",
+      "six"
+     ],
+     "answer": 0,
+     "answerText": "seven",
+     "explanation": "His aunt says: \"I have a lesson at seven.\" The answer is seven.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "shoe shop",
+      "wallet",
+      "purse",
+      "greengrocer's",
+      "pharmacy",
+      "jeweller's"
+     ],
+     "answer": 1,
+     "answerText": "wallet",
+     "explanation": "The picture shows a brown wallet with cards and notes inside. The word is 'wallet'.",
+     "star": false,
+     "img": "img/g5-s1-test9-vcb-a.png"
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "shoe shop",
+      "wallet",
+      "purse",
+      "greengrocer's",
+      "pharmacy",
+      "jeweller's"
+     ],
+     "answer": 2,
+     "answerText": "purse",
+     "explanation": "The picture shows a pink purse. The word is 'purse'.",
+     "star": false,
+     "img": "img/g5-s1-test9-vcb-b.png"
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "shoe shop",
+      "wallet",
+      "purse",
+      "greengrocer's",
+      "pharmacy",
+      "jeweller's"
+     ],
+     "answer": 4,
+     "answerText": "pharmacy",
+     "explanation": "The picture shows a pharmacy with a green cross above the door. The word is 'pharmacy'.",
+     "star": false,
+     "img": "img/g5-s1-test9-vcb-c.png"
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "shoe shop",
+      "wallet",
+      "purse",
+      "greengrocer's",
+      "pharmacy",
+      "jeweller's"
+     ],
+     "answer": 3,
+     "answerText": "greengrocer's",
+     "explanation": "The picture shows a greengrocer's shop selling fruit and vegetables. The word is 'greengrocer's'.",
+     "star": false,
+     "img": "img/g5-s1-test9-vcb-d.png"
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "shoe shop",
+      "wallet",
+      "purse",
+      "greengrocer's",
+      "pharmacy",
+      "jeweller's"
+     ],
+     "answer": 5,
+     "answerText": "jeweller's",
+     "explanation": "The picture shows a jeweller's shop window with necklaces. The word is 'jeweller's'.",
+     "star": false,
+     "img": "img/g5-s1-test9-vcb-e.png"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "How ____ sugar do we need for the cake?",
+     "type": "mcq",
+     "options": [
+      "many",
+      "much"
+     ],
+     "answer": 1,
+     "answerText": "much",
+     "explanation": "Sugar is not countable, so we use \"much\" with it. The answer is much.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "There aren't ____ chairs in the room.",
+     "type": "mcq",
+     "options": [
+      "some",
+      "any"
+     ],
+     "answer": 1,
+     "answerText": "any",
+     "explanation": "We use \"any\" in negative sentences. The answer is any.",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "This is ____ book I have ever read.",
+     "type": "mcq",
+     "options": [
+      "the best",
+      "better"
+     ],
+     "answer": 0,
+     "answerText": "the best",
+     "explanation": "We use the superlative \"the best\" with \"I have ever read\". The answer is the best.",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "They ____ the football match on TV last night.",
+     "type": "mcq",
+     "options": [
+      "watched",
+      "watch"
+     ],
+     "answer": 0,
+     "answerText": "watched",
+     "explanation": "\"Last night\" is the past, so we use the past simple \"watched\". The answer is watched.",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "____ you like to come to my house on Friday?",
+     "type": "mcq",
+     "options": [
+      "Would",
+      "Do"
+     ],
+     "answer": 0,
+     "answerText": "Would",
+     "explanation": "We use \"Would you like to ...\" to invite someone. The answer is Would.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test9-rdg1-a.png",
+    "img/g5-s1-test9-rdg1-b.png",
+    "img/g5-s1-test9-rdg1-c.png",
+    "img/g5-s1-test9-rdg1-d.png",
+    "img/g5-s1-test9-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "The man in the blue shirt sells fish every morning. His fish come from the sea near Quriyat.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text matches picture B: a man selling fish.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-rdg1-a.png",
+      "img/g5-s1-test9-rdg1-b.png",
+      "img/g5-s1-test9-rdg1-c.png",
+      "img/g5-s1-test9-rdg1-d.png",
+      "img/g5-s1-test9-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Sara held up the red shoes at the shop. She liked the colour but wanted to check the size.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text matches picture E: a girl holding red shoes in a shop.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-rdg1-a.png",
+      "img/g5-s1-test9-rdg1-b.png",
+      "img/g5-s1-test9-rdg1-c.png",
+      "img/g5-s1-test9-rdg1-d.png",
+      "img/g5-s1-test9-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Omar opened his money box and counted his coins. He has enough to buy a new game.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text matches picture D: a boy counting coins from a money box.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-rdg1-a.png",
+      "img/g5-s1-test9-rdg1-b.png",
+      "img/g5-s1-test9-rdg1-c.png",
+      "img/g5-s1-test9-rdg1-d.png",
+      "img/g5-s1-test9-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "Mona read the price tag on a blue shirt. It cost less than she thought, so she bought it.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text matches picture C: a girl checking the price tag on a blue shirt.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-rdg1-a.png",
+      "img/g5-s1-test9-rdg1-b.png",
+      "img/g5-s1-test9-rdg1-c.png",
+      "img/g5-s1-test9-rdg1-d.png",
+      "img/g5-s1-test9-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "My brother needed a cover for his phone, so we went to the small shop in the mall.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text matches picture A: a boy buying a phone cover.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test9-rdg1-a.png",
+      "img/g5-s1-test9-rdg1-b.png",
+      "img/g5-s1-test9-rdg1-c.png",
+      "img/g5-s1-test9-rdg1-d.png",
+      "img/g5-s1-test9-rdg1-e.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "The purse in the street",
+   "passage": "On Saturday morning, Maryam was walking to the bakery. Near the bus stop, she found a small brown purse on the ground. Inside, there were twenty rials and a photo of two children. She waited at the bus stop for ten minutes, but nobody came. She knew the money was not hers, so she took the purse to the police office beside the market. The officer wrote down her name and phone number. Two days later, an old woman called Maryam. The purse was hers, and the photo showed her sons when they were young. She thanked Maryam for returning the purse and gave her a box of dates. Maryam was glad the woman had her photo back.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "Maryam found the purse near the bus stop.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Maryam found the purse near the bus stop.",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "There was a photo of two children in the purse.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The purse contained a photo of two children.",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "Maryam kept the money and bought a bag.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Maryam took the purse and its money to the police office.",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "Maryam waited for ten minutes at the bus stop.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Maryam waited ten minutes at the bus stop.",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "The old woman gave Maryam some money.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The woman gave Maryam dates, not money.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe a shop you like",
+    "Use these questions to plan your writing:",
+    "what the shop is and where it is",
+    "what it sells",
+    "who works there",
+    "why you like it"
+   ],
+   "type": "writing",
+   "model": "The shop I like best is a small bookshop in the old market. It is near the big mosque, between a coffee shop and a shop that sells school things. It sells books, pencils, maps and small notebooks. The man who works there is old and very kind. He knows every book in the shop, and he helps me choose stories for my little sister. The shop is quiet and it smells of paper. I like it because I can look at the books for a long time and nobody says \"Hurry up!\". I buy one book there every month.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: Your friend Ali sent you an email and asked about the present you bought for your father's birthday.",
+    "Task: Write an email to Ali. Say what you bought, where you bought it, how much it cost and why you chose it."
+   ],
+   "type": "writing",
+   "model": "Dear Ali,\n\nThank you for your email. I am happy to tell you about my father's present.\n\nI bought him a small clock for his desk. I found it in the shop near the post office. It cost six rials, and I paid with the money I saved for two months.\n\nI chose it because his old clock is broken, and he needs to see the time when he works at night. He was very happy.\n\nYour friend,\nNasser",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,869 @@
+{
+ "id": "g11-s1-test2",
+ "grade": 11,
+ "semester": 1,
+ "title": "Grade 11 Semester 1 - Practice Test 2",
+ "titleAr": "الصف الحادي عشر - الفصل الأول - اختبار تدريبي 2",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between two students. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "The date of the show was changed because ____________.",
+     "options": [
+      "students need time",
+      "the hall needs painting",
+      "judges are busy"
+     ],
+     "answer": 1,
+     "answerText": "the hall needs painting",
+     "explanation": "The date was changed because the hall is being painted.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Each act can last ____________.",
+     "options": [
+      "four minutes",
+      "three minutes",
+      "five minutes"
+     ],
+     "answer": 0,
+     "answerText": "four minutes",
+     "explanation": "Each act on stage can last four minutes.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "The money from tickets goes to ____________.",
+     "options": [
+      "the student council",
+      "the singer",
+      "the school library"
+     ],
+     "answer": 2,
+     "answerText": "the school library",
+     "explanation": "Ticket money will go to the school library.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "The prize for the best act is ____________.",
+     "options": [
+      "a bookshop voucher",
+      "a trophy",
+      "a trip"
+     ],
+     "answer": 0,
+     "answerText": "a bookshop voucher",
+     "explanation": "The best act wins a voucher for a bookshop.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "One of the judges is ____________.",
+     "options": [
+      "a parent",
+      "a former student",
+      "the principal"
+     ],
+     "answer": 1,
+     "answerText": "a former student",
+     "explanation": "One judge is a former student who is a singer.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 6,
+     "stem": "The rehearsal is ____________.",
+     "options": [
+      "on Tuesday at four",
+      "on Monday at three",
+      "on Thursday at five"
+     ],
+     "answer": 0,
+     "answerText": "on Tuesday at four",
+     "explanation": "The rehearsal is arranged for Tuesday at four.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "The sound equipment will be provided by ____________.",
+     "options": [
+      "the council",
+      "the school",
+      "the parents"
+     ],
+     "answer": 1,
+     "answerText": "the school",
+     "explanation": "The school will provide all the sound equipment for the show.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    }
+   ],
+   "audio": "audio/g11-s1-test2-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about cultural tourism.",
+    "Part One: Listen and for each item, write a short answer (not more than FOUR words or a number).",
+    "Part Two: Listen again. For each item, shade in the bubble next to the correct option.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "What can tourists learn about on a cultural trip? (List one)",
+     "type": "short",
+     "accept": [
+      "history",
+      "art",
+      "food",
+      "traditions",
+      "its history",
+      "local traditions",
+      "tradition"
+     ],
+     "answerText": "history",
+     "explanation": "On a cultural trip tourists can learn about history.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "What did most people travel for in the past? (List one)",
+     "type": "short",
+     "accept": [
+      "the sun",
+      "the beach",
+      "sun",
+      "beach",
+      "the sun and the beach",
+      "sun and beach"
+     ],
+     "answerText": "the sun",
+     "explanation": "In the past most people travelled for the sun.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What might tourists do in the afternoon of a typical trip?",
+     "type": "short",
+     "accept": [
+      "a cooking class",
+      "cooking class",
+      "take a cooking class",
+      "cooking lesson"
+     ],
+     "answerText": "a cooking class",
+     "explanation": "A typical trip may include a cooking class in the afternoon.",
+     "star": false,
+     "num": 10
+    },
+    {
+     "n": 11,
+     "stem": "What do many travellers like to buy from the artists themselves?",
+     "type": "short",
+     "accept": [
+      "handmade gifts",
+      "hand made gifts",
+      "handmade presents",
+      "gifts"
+     ],
+     "answerText": "handmade gifts",
+     "explanation": "Many travellers buy handmade gifts directly from the artists.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "divider": "Part Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "One problem of too many visitors is that ____________.",
+     "options": [
+      "they buy souvenirs",
+      "they stay long",
+      "they damage buildings"
+     ],
+     "answer": 2,
+     "answerText": "they damage buildings",
+     "explanation": "Too many visitors can damage the old buildings.",
+     "type": "mcq",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 13,
+     "stem": "To solve the problem, some towns ____________.",
+     "options": [
+      "limit visitor numbers",
+      "raise prices",
+      "close museums"
+     ],
+     "answer": 0,
+     "answerText": "limit visitor numbers",
+     "explanation": "Some towns limit the daily number of visitors.",
+     "type": "mcq",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 14,
+     "stem": "Tourists should ask ____________ before taking photographs.",
+     "options": [
+      "if guides are free",
+      "if people agree",
+      "if it is cloudy"
+     ],
+     "answer": 1,
+     "answerText": "if people agree",
+     "explanation": "Tourists should ask whether the people agree to a photo.",
+     "type": "mcq",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 15,
+     "stem": "Good tour companies ____________.",
+     "options": [
+      "reduce the price",
+      "build new hotels",
+      "work with local people"
+     ],
+     "answer": 2,
+     "answerText": "work with local people",
+     "explanation": "Good tour companies work closely with local people.",
+     "type": "mcq",
+     "star": false,
+     "num": 15
+    }
+   ],
+   "audio": "audio/g11-s1-test2-l2.mp3"
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read the dialogue. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "do",
+      "did"
+     ],
+     "answer": 1,
+     "answerText": "did",
+     "explanation": "The question is about yesterday, so did you go is used.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 0,
+     "answerText": "was",
+     "explanation": "The subject I is singular, so was ill fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "Are",
+      "Do"
+     ],
+     "answer": 0,
+     "answerText": "Are",
+     "explanation": "The question asks about the present state, so are is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "for",
+      "since"
+     ],
+     "answer": 0,
+     "answerText": "for",
+     "explanation": "For three days states a length of time, so for fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "more good",
+      "the best"
+     ],
+     "answer": 1,
+     "answerText": "the best",
+     "explanation": "The best is the superlative for the game of the season.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "passage": "A: Hi Salma, _____ (1) you go to the match yesterday?\nB: No, I stayed home because I _____ (2) ill.\nA: _____ (3) you feeling better now?\nB: Yes, a little. The doctor said rest _____ (4) three days.\nA: Good. Our team won, and it was _____ (5) game of the season.\nB: I will watch the next one.\n"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "",
+     "options": [
+      "market",
+      "garden",
+      "fair"
+     ],
+     "answer": 2,
+     "answerText": "fair",
+     "explanation": "A science fair is an event where projects are shown.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 22,
+     "stem": "",
+     "options": [
+      "traffic",
+      "weather",
+      "electricity"
+     ],
+     "answer": 2,
+     "answerText": "electricity",
+     "explanation": "The turbine model shows how electricity is produced.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 23,
+     "stem": "",
+     "options": [
+      "jealous",
+      "afraid",
+      "proud"
+     ],
+     "answer": 2,
+     "answerText": "proud",
+     "explanation": "The teacher was proud of the group's working model.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 24,
+     "stem": "",
+     "options": [
+      "problem",
+      "prize",
+      "mistake"
+     ],
+     "answer": 1,
+     "answerText": "prize",
+     "explanation": "The best project won a prize at the fair.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 25,
+     "stem": "",
+     "options": [
+      "take part",
+      "take off",
+      "take away"
+     ],
+     "answer": 0,
+     "answerText": "take part",
+     "explanation": "Take part means to join the competition next year.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last week, our school organised a science (6) ______ in the hall. Students from every class showed their projects to the visitors. My group made a small model of a wind turbine, and we explained how it produces (7) ______. Our teacher was very (8) ______ of us because the model worked well. At the end, the best project won a (9) ______. Next year, I want to (10) ______ in the big competition again. The visitors gave us a big round of applause."
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read each text. Then shade in the bubble next to True or False.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "The swimming pool will be open on 6 March.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The notice closes the pool for repairs.",
+     "type": "tf",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "Maha will go to a piano lesson before the party.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Maha's piano lesson ends at five, before the party.",
+     "type": "tf",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "Children under six pay two rials.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Children under six enter free.",
+     "type": "tf",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "Students need to take their notebooks to the lab.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The teacher asks students to bring notebooks.",
+     "type": "tf",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "The classes are held in the morning.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The French classes are in the evening.",
+     "type": "tf",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "Notice at the sports centre\nThe sports centre will be closed on 6 March for repairs to the swimming pool. The gym will stay open as usual from 8 a.m. to 9 p.m. Members can use the pool again from Saturday."
+    },
+    {
+     "id": "B",
+     "text": "Email from a friend\nHi Laila, thanks for the invitation to your party. I would love to come, but I have a piano lesson until 5 p.m. Can I arrive at 6 p.m.? I will bring a cake and some juice. Maha"
+    },
+    {
+     "id": "C",
+     "text": "Museum information\nThe Heritage Museum is open from Sunday to Thursday, 9 a.m. to 5 p.m. Tickets cost two rials for adults, and children under six enter free. Guided tours start every hour. Visitors may not use a flash."
+    },
+    {
+     "id": "D",
+     "text": "Message from a teacher\nDear students, tomorrow's English lesson will be in the computer lab, not in our usual classroom. It will start at the normal time. Please bring your notebooks and a pen. We will practise writing emails."
+    },
+    {
+     "id": "E",
+     "text": "Advertisement for a language course\nLearn French in only eight weeks! Our evening classes start on 1 April and meet twice a week. Each class has no more than twelve students. Register online before 20 March and receive a free book."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 6-12) (7 marks)",
+   "marks": 7,
+   "range": [
+    6,
+    12
+   ],
+   "intro": [
+    "Read the text. Then for each item, shade in the bubble next to the correct option.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "n": 31,
+     "stem": "The main purpose of the text is to ____________.",
+     "options": [
+      "advertise a website",
+      "discuss online friendship",
+      "teach photography"
+     ],
+     "answer": 1,
+     "answerText": "discuss online friendship",
+     "explanation": "The text discusses how social media affects friendship.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 32,
+     "stem": "According to paragraph 2, social media helps families because ____________",
+     "options": [
+      "it is free",
+      "children play games",
+      "relatives see each other"
+     ],
+     "answer": 2,
+     "answerText": "relatives see each other",
+     "explanation": "Families in different countries can see each other on video calls.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "Social media can be useful for shy people because ____________",
+     "options": [
+      "talking online is easier",
+      "they avoid school",
+      "they hide names"
+     ],
+     "answer": 0,
+     "answerText": "talking online is easier",
+     "explanation": "Starting a conversation online feels easier for shy people.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "One disadvantage mentioned in paragraph 3 is that teenagers ____________",
+     "options": [
+      "cannot find hobbies",
+      "sleep and study less",
+      "lose their phones"
+     ],
+     "answer": 1,
+     "answerText": "sleep and study less",
+     "explanation": "Too much phone time leaves less time for homework, sport and sleep.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "In paragraph 3, \"feel that their own lives are boring\" is the result of ____________",
+     "options": [
+      "meeting friends",
+      "too much homework",
+      "seeing perfect pictures"
+     ],
+     "answer": 2,
+     "answerText": "seeing perfect pictures",
+     "explanation": "Seeing other people's perfect pictures makes teenagers feel unhappy with their lives.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    },
+    {
+     "n": 36,
+     "stem": "According to the experts, real friendships ____________",
+     "options": [
+      "are impossible online",
+      "depend on messages",
+      "need time together"
+     ],
+     "answer": 2,
+     "answerText": "need time together",
+     "explanation": "Experts say real friendship needs time spent together.",
+     "type": "mcq",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "The writer advises teenagers to ____________.",
+     "options": [
+      "control online time",
+      "stop using it",
+      "make many friends"
+     ],
+     "answer": 0,
+     "answerText": "control online time",
+     "explanation": "The writer tells teenagers to decide and control their daily online time.",
+     "type": "mcq",
+     "star": false,
+     "num": 12
+    }
+   ],
+   "passage": "Social Media and Friendship\nMillions of teenagers use social media every day. They send messages, share photos and follow the lives of their friends. Some people believe that these websites make friendships stronger, while others think they make people lonely. What is the truth?\nThe main advantage of social media is that it helps people stay in touch. A student who moves to another city can still talk to old classmates every day, and families who live in different countries can see each other on video calls. Social media also helps shy people. It can be easier to start a conversation online than face to face, and many young people find friends who share their hobbies, such as football, cooking or photography. Group chats and online clubs also let students work together on school projects.\nHowever, there are also serious disadvantages. First, many teenagers spend too much time on their phones, so they have less time for homework, sport and sleep. Second, people usually post only the happy moments of their lives. When teenagers see these perfect pictures, they may feel that their own lives are boring, and this can make them sad. Finally, some users write unkind comments about other people, which can hurt feelings badly.\nAnother important point is the quality of online friendships. A friend who sends a quick message is not the same as a friend who sits next to you and listens. A message also cannot show a smile or a tone of voice. Experts say that real friendships need time together, and that talking in person is still the best way to understand another person's feelings.\nIn conclusion, social media is a useful tool, but it should not replace real meetings. Teenagers should decide how long they spend online each day, choose their friends carefully, and remember to switch off the phone when they are with the people they care about."
+  },
+  {
+   "id": "reading3",
+   "title": "READING 3",
+   "header": "READING 3 (Items 13-20) (8 marks)",
+   "marks": 8,
+   "range": [
+    13,
+    20
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "divider": "Task One: Answer the questions with a short answer (not more than FOUR words)."
+    },
+    {
+     "n": 38,
+     "stem": "How old was Noor when she moved to the small town?",
+     "type": "short",
+     "accept": [
+      "Thirteen",
+      "13",
+      "thirteen years old"
+     ],
+     "answerText": "Thirteen",
+     "explanation": "Noor was thirteen when her family moved to the town.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "Where did the class go on the trip?",
+     "type": "short",
+     "accept": [
+      "To the library",
+      "the library",
+      "library",
+      "to the library in the next town",
+      "the library in the next town"
+     ],
+     "answerText": "To the library",
+     "explanation": "The class went on a trip to the library.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "Who telephoned the school?",
+     "type": "short",
+     "accept": [
+      "The librarian",
+      "Mrs. Hind",
+      "Mrs Hind",
+      "the librarian Mrs. Hind",
+      "librarian"
+     ],
+     "answerText": "The librarian",
+     "explanation": "The librarian telephoned the school about the coach.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "What did Noor do at the library on Saturday?",
+     "type": "short",
+     "accept": [
+      "Worked as a volunteer",
+      "she worked as a volunteer",
+      "volunteer",
+      "as a volunteer",
+      "helped with the books",
+      "she helped with the books",
+      "started a job as a volunteer"
+     ],
+     "answerText": "Worked as a volunteer",
+     "explanation": "On Saturday Noor worked as a volunteer at the library.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 42,
+     "stem": "Noor missed the coach because ____________",
+     "options": [
+      "she was sleeping",
+      "she did not hear",
+      "she bought a drink"
+     ],
+     "answer": 1,
+     "answerText": "she did not hear",
+     "explanation": "She did not hear the teacher calling, so the coach left.",
+     "type": "mcq",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "When the students were counted, ____________",
+     "options": [
+      "the list was lost",
+      "Noor felt ill",
+      "a mistake was made"
+     ],
+     "answer": 2,
+     "answerText": "a mistake was made",
+     "explanation": "The students were counted carelessly before the coach left.",
+     "type": "mcq",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "While she waited for the taxi, Noor ____________",
+     "options": [
+      "walked home",
+      "read a story",
+      "phoned her father"
+     ],
+     "answer": 1,
+     "answerText": "read a story",
+     "explanation": "While waiting she read a story in the children's section.",
+     "type": "mcq",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "At the end of the story, Noor felt ____________",
+     "options": [
+      "happy with new friends",
+      "afraid of the library",
+      "angry with the librarian"
+     ],
+     "answer": 0,
+     "answerText": "happy with new friends",
+     "explanation": "At the end Noor felt happy with her new friends.",
+     "type": "mcq",
+     "star": false,
+     "num": 20
+    }
+   ],
+   "passage": "The Last Bus\nNoor was thirteen years old when she moved to a small town with her parents. On the first day at her new school, she did not know anyone, and she felt very alone. At lunch, she sat by herself and read a book while the other students laughed in groups.\nIn the afternoon, her class went on a trip to the library in the next town. Noor enjoyed the visit, and she spent so much time looking at the books that she did not hear the teacher calling the students back to the coach. When she finally walked outside, the coach had gone. She looked at her watch. It was already five o'clock, and the sun was going down.\nAt first, Noor felt afraid, but then she remembered the advice her father always gave her: stay calm and think. She went back inside and asked the librarian for help. The librarian, Mrs. Hind, telephoned the school, and the teacher said that the coach was already half way back. A mistake had been made when the students were counted. The teacher promised to send a taxi, but it would take an hour.\nWhile she waited, Mrs. Hind made her a cup of hot chocolate and showed her the children's section. Noor read a story about a girl who travelled around the world alone, and she forgot her worries. When the taxi came, she thanked the librarian and asked if she could return on Saturday to help with the books. Mrs. Hind smiled and said that she would be very welcome.\nAt school the next morning, the teacher said sorry in front of the whole class. Many students came to ask Noor if she was all right, and a girl called Amira invited her to sit with her group at lunch. Noor told them about the taxi and the hot chocolate. By the end of the day, she had three new friends. That Saturday, she went to the library and started her first job as a volunteer. She also wrote a short thank-you card to Mrs. Hind and left it on the library desk. She no longer felt alone, and she thought that the town was not so strange after all."
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write an informative text of at least 85 words on the following topic:",
+    "\"A place in my town or city that visitors can enjoy\"",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "One of the best places in my city is the Corniche, which is next to the sea. It is a long, clean street where families walk every evening. Visitors can do many things there. They can walk along the water, ride a bike, or sit in a cafe and watch the boats. Children enjoy the playground, and there are small shops that sell traditional gifts. I like this place because it is calm, beautiful and safe, and the sea air makes me feel fresh. I often go there with my family at the weekend, and we usually walk for an hour and then eat ice cream. In my opinion, every visitor should see it at sunset, because the view is wonderful.",
+   "teacherNote": "Mark on the SAH writing levels. Look for: the topic is covered with relevant details, a clear topic sentence, linking words, accurate simple grammar, spelling and punctuation, and a short closing sentence."
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: You are Amal/Ahmed. Your new pen friend Anna from England wants to know about your daily life.",
+    "Task: Write an email to Anna describing your school day, telling her what you do in your free time, and explaining which subject you like best and why.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Anna,\n\nThank you for your email. It is nice to have a pen friend from England. I will tell you about my life.\n\nOn a normal school day, I wake up at six o'clock, have breakfast and go to school by bus. We have seven lessons, and the day finishes at two o'clock. After lunch, I do my homework and review my lessons.\n\nIn my free time, I like to play football with my friends and to watch documentaries. At the weekend, I sometimes visit my grandparents.\n\nMy favourite subject is science because we do interesting experiments, and my teacher explains everything clearly. I also like it because it helps me to understand the world around me.\n\nPlease write back soon and tell me about your school too.\n\nBest wishes,\nAmal",
+   "teacherNote": "Mark on the SAH writing levels. Must cover all three content points of the task, with greeting and closing, suitable register, paragraphs and accurate grammar."
+  }
+ ]
+}

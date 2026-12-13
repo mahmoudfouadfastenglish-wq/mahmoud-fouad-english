@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة المعلم | Fast English with Mr. Mahmoud Fouad</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body{font-family:Almarai,system-ui,sans-serif;background:#f6f7fb;margin:0;padding:18px}
+  .wrap{max-width:1080px;margin:0 auto}
+  h1{font-size:20px;margin:0 0 4px}
+  .sub{color:#667;font-size:13px;margin-bottom:16px}
+  .card{background:#fff;border:1px solid #e3e6ef;border-radius:14px;padding:14px;margin-bottom:14px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  input,select{padding:9px 11px;border:1px solid #ccd2e0;border-radius:9px;font:inherit;background:#fff}
+  input[type=text],input[type=password]{min-width:240px}
+  button{padding:9px 14px;border:0;border-radius:9px;background:#1f4fd8;color:#fff;font:inherit;cursor:pointer}
+  button.ghost{background:#eef1f8;color:#1f4fd8}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{padding:7px 8px;border-bottom:1px solid #eef0f6;text-align:right;white-space:nowrap}
+  th{background:#f7f9ff;font-weight:700}
+  .k{display:inline-block;background:#eef1f8;border-radius:999px;padding:3px 10px;font-size:12px;margin:0 4px 4px 0}
+  .good{color:#0a7a3d;font-weight:700}.bad{color:#b4232c;font-weight:700}
+  .hint{color:#7a8095;font-size:12px}
+  .scroll{max-height:420px;overflow:auto;border:1px solid #eef0f6;border-radius:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>لوحة المعلم</h1>
+  <div class="sub">نتائج الطلبة على البوابة — تُقرأ من مخزنك الخاص بكود سري مشترك.</div>
+
+  <div class="card">
+    <div class="row">
+      <input type="text" id="url" placeholder="رابط الجمع (…/exec)">
+      <input type="password" id="key" placeholder="الكود السري">
+      <button id="load">تحديث</button>
+      <button class="ghost" id="pick">استيراد ملفات من الجهاز</button>
+      <input type="file" id="files" accept=".json" multiple hidden>
+    </div>
+    <div class="hint" id="status" style="margin-top:8px">مفيش بيانات لسه.</div>
+  </div>
+
+  <details class="card">
+    <summary style="cursor:pointer;font-weight:700">إزاي أشغّل الجمع التلقائي؟</summary>
+    <div class="hint" style="margin-top:10px;line-height:1.9">
+      ١) افتح script.google.com واعمل مشروع جديد.<br>
+      ٢) الصق كود الجمع اللي اتبعتلك، وغيّر السطر <b>SECRET</b> لكلمة سر طويلة.<br>
+      ٣) شغّل الدالة <b>setup</b> مرة واحدة ووافق على الأذونات.<br>
+      ٤) Deploy → New deployment → Web app → Execute as: Me · Who has access: Anyone.<br>
+      ٥) انسخ الرابط اللي بينتهي بـ <b>/exec</b> وحطه فوق مع الكود السري.<br>
+      <b>مهم:</b> الكود السري مش موجود في صفحة الطالب. الطالب بيكتبه مرة واحدة على جهازه، والمعلم بيكتبه هنا. من غيره مفيش حد يقدر يقرأ أو يكتب.
+    </div>
+  </details>
+
+  <div class="card" id="kpis" hidden></div>
+
+  <div class="card" id="byTestBox" hidden>
+    <h3 style="margin:0 0 10px;font-size:15px">حسب الاختبار</h3>
+    <div class="scroll"><table id="byTest"></table></div>
+  </div>
+
+  <div class="card" id="missedBox" hidden>
+    <h3 style="margin:0 0 10px;font-size:15px">أكتر الأسئلة اللي الطلبة غلطوا فيها</h3>
+    <div class="row" style="margin-bottom:10px"><select id="tfilter"></select></div>
+    <div class="scroll"><table id="missed"></table></div>
+  </div>
+
+  <div class="card" id="studentsBox" hidden>
+    <h3 style="margin:0 0 10px;font-size:15px">الطلبة</h3>
+    <div class="row" style="margin-bottom:10px">
+      <input type="text" id="q" placeholder="بحث بالاسم أو الصف">
+      <button class="ghost" id="csv">تصدير Excel (CSV)</button>
+    </div>
+    <div class="scroll"><table id="students"></table></div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+let ROWS = [];
+function loadSettings(){ try{ $('#url').value=localStorage.getItem('dash-url')||''; $('#key').value=localStorage.getItem('dash-key')||''; }catch(e){} }
+function saveSettings(){ try{ localStorage.setItem('dash-url',$('#url').value.trim()); localStorage.setItem('dash-key',$('#key').value.trim()); }catch(e){} }
+function say(t,bad){ const s=$('#status'); s.textContent=t; s.className='hint'+(bad?' bad':''); }
+function jsonp(url){
+  return new Promise((ok,no)=>{
+    const n='dashcb'+Math.random().toString(36).slice(2);
+    const s=document.createElement('script');
+    const t=setTimeout(()=>{clean();no(new Error('timeout'))},25000);
+    function clean(){clearTimeout(t);try{delete window[n]}catch(e){}s.remove()}
+    window[n]=d=>{clean();ok(d)};
+    s.onerror=()=>{clean();no(new Error('load failed'))};
+    s.src=url+(url.includes('?')?'&':'?')+'cb='+n;
+    document.head.appendChild(s);
+  });
+}
+async function fetchRemote(){
+  const url=$('#url').value.trim(), key=$('#key').value.trim();
+  if(!url||!key){ say('اكتب الرابط والكود السري الأول.',true); return; }
+  saveSettings(); say('بيحمّل…');
+  const q=url+(url.includes('?')?'&':'?')+'k='+encodeURIComponent(key);
+  let j=null;
+  try{ j=await jsonp(q); }
+  catch(e){ try{ const r=await fetch(q,{cache:'no-store'}); j=await r.json(); }catch(e2){ j=null; } }
+  if(!j){ say('مش قادر أوصل للمخزن. اتأكد إن الرابط ينتهي بـ /exec وإن النشر Anyone.',true); return; }
+  if(!j.ok){ say('مرفوض: '+(j.err==='bad_key'?'الكود السري غلط':(j.err||'خطأ')),true); return; }
+  ROWS=(j.rows||[]).map(normalise).filter(Boolean);
+  say('تم — '+ROWS.length+' نتيجة.'); render();
+}
+function normalise(o){
+  if(!o||!o.test) return null;
+  let items=o.items;
+  if(typeof items==='string'){ try{ items=JSON.parse(items); }catch(e){ items=[]; } }
+  return {name:String(o.name||'').trim(),cls:String(o.cls||''),test:String(o.test),title:String(o.title||o.test),
+    grade:String(o.grade||''),score:+o.score||0,total:+o.total||0,pct:+o.pct||0,
+    ts:o.ts?new Date(o.ts):new Date(),items:Array.isArray(items)?items:[]};
+}
+async function importFiles(files){
+  const got=[];
+  for(const f of files){ try{ const o=JSON.parse(await f.text()); const n=normalise(o); if(n) got.push(n); }catch(e){} }
+  ROWS=ROWS.concat(got); say('اتضاف '+got.length+' ملف — الإجمالي '+ROWS.length+'.'); render();
+}
+function render(){
+  if(!ROWS.length){ ['#kpis','#byTestBox','#missedBox','#studentsBox'].forEach(s=>$(s).hidden=true); return; }
+  const n=ROWS.length, avg=Math.round(ROWS.reduce((a,r)=>a+r.pct,0)/n);
+  const names=new Set(ROWS.map(r=>r.name||'(بدون اسم)')), tests=new Set(ROWS.map(r=>r.test));
+  $('#kpis').hidden=false;
+  $('#kpis').innerHTML='<span class="k">نتائج: '+n+'</span><span class="k">طلبة: '+names.size+'</span><span class="k">اختبارات: '+tests.size+'</span><span class="k">متوسط العام: '+avg+'%</span>';
+  renderByTest(); renderMissed(); renderStudents();
+}
+function renderByTest(){
+  const m=new Map();
+  ROWS.forEach(r=>{ const x=m.get(r.test)||{test:r.test,title:r.title,n:0,sum:0,best:-1,worst:101,who:new Set()};
+    x.n++; x.sum+=r.pct; x.best=Math.max(x.best,r.pct); x.worst=Math.min(x.worst,r.pct); x.who.add(r.name||'?'); m.set(r.test,x); });
+  const rows=[...m.values()].sort((a,b)=>b.n-a.n);
+  $('#byTestBox').hidden=false;
+  $('#byTest').innerHTML='<tr><th>الاختبار</th><th>طلبة</th><th>متوسط</th><th>أعلى</th><th>أقل</th></tr>'+
+    rows.map(x=>'<tr><td>'+esc(x.title)+'</td><td>'+x.who.size+'</td><td>'+Math.round(x.sum/x.n)+'%</td><td class="good">'+x.best+'%</td><td class="bad">'+x.worst+'%</td></tr>').join('');
+  const sel=$('#tfilter'), cur=sel.value;
+  sel.innerHTML=rows.map(x=>'<option value="'+esc(x.test)+'">'+esc(x.title)+'</option>').join('');
+  if(cur) sel.value=cur;
+  sel.onchange=renderMissed;
+}
+function renderMissed(){
+  const t=$('#tfilter').value, agg=new Map();
+  ROWS.filter(r=>r.test===t).forEach(r=>(r.items||[]).forEach(it=>{
+    const x=agg.get(it.n)||{n:it.n,sec:it.sec||'',wrong:0,total:0};
+    x.total++; if(!+it.ok) x.wrong++; agg.set(it.n,x);
+  }));
+  const rows=[...agg.values()].filter(x=>x.total>0).sort((a,b)=>(b.wrong/b.total)-(a.wrong/a.total)).slice(0,25);
+  $('#missedBox').hidden=false;
+  $('#missed').innerHTML='<tr><th>سؤال</th><th>القسم</th><th>غلط</th><th>من</th><th>نسبة الغلط</th></tr>'+
+    rows.map(x=>{const p=Math.round(x.wrong/x.total*100);
+      return '<tr><td>'+x.n+'</td><td>'+esc(x.sec)+'</td><td class="bad">'+x.wrong+'</td><td>'+x.total+'</td><td>'+p+'%</td></tr>';}).join('');
+}
+function renderStudents(){
+  const q=($('#q').value||'').trim().toLowerCase();
+  const rows=ROWS.filter(r=>!q||(r.name+' '+r.cls).toLowerCase().includes(q)).sort((a,b)=>b.ts-a.ts);
+  $('#studentsBox').hidden=false;
+  $('#students').innerHTML='<tr><th>الاسم</th><th>الصف</th><th>الاختبار</th><th>الدرجة</th><th>%</th><th>التاريخ</th></tr>'+
+    rows.map(r=>'<tr><td>'+esc(r.name||'(بدون اسم)')+'</td><td>'+esc(r.cls)+'</td><td>'+esc(r.title)+'</td><td>'+r.score+' / '+r.total+'</td><td>'+r.pct+'%</td><td>'+r.ts.toLocaleDateString('ar-OM')+'</td></tr>').join('');
+}
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function exportCSV(){
+  const head=['الاسم','الصف','الاختبار','الرمز','الصف الدراسي','الدرجة','من','النسبة','التاريخ'];
+  const lines=[head.join(',')].concat(ROWS.map(r=>[r.name,r.cls,r.title,r.test,r.grade,r.score,r.total,r.pct,r.ts.toISOString().slice(0,10)]
+    .map(v=>{const s=String(v==null?'':v); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}).join(',')));
+  const blob=new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download='portal-results-'+new Date().toISOString().slice(0,10)+'.csv';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+$('#load').onclick=fetchRemote;
+$('#pick').onclick=()=>$('#files').click();
+$('#files').onchange=e=>importFiles(e.target.files);
+$('#q').oninput=renderStudents;
+$('#csv').onclick=exportCSV;
+loadSettings();
+</script>
+</body>
+</html>

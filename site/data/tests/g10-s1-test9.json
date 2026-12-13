@@ -1,0 +1,790 @@
+{
+ "id": "g10-s1-test9",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 9",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 9",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between Noura and Ali. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Noura is going to interview a ______.",
+     "options": [
+      "journalist",
+      "scientist",
+      "teacher"
+     ],
+     "answer": 0,
+     "answerText": "journalist",
+     "explanation": "Noura will interview a real journalist for the school project.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "Ms. Huda writes about the ______.",
+     "options": [
+      "economy",
+      "environment",
+      "sport"
+     ],
+     "answer": 1,
+     "answerText": "environment",
+     "explanation": "Ms. Huda writes about the environment for her newspaper.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "Noura has prepared ______ questions.",
+     "options": [
+      "six",
+      "eighteen",
+      "eight"
+     ],
+     "answer": 2,
+     "answerText": "eight",
+     "explanation": "Noura has prepared eight questions for the interview.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "The interview will last about ______ minutes.",
+     "options": [
+      "ten",
+      "thirty",
+      "twenty"
+     ],
+     "answer": 2,
+     "answerText": "twenty",
+     "explanation": "The interview will last about twenty minutes, Noura says.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "Noura will record the interview with her ______.",
+     "options": [
+      "phone",
+      "laptop",
+      "radio"
+     ],
+     "answer": 0,
+     "answerText": "phone",
+     "explanation": "Noura will record the interview with her phone.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "The article will have about ______ words.",
+     "options": [
+      "30",
+      "300",
+      "3,000"
+     ],
+     "answer": 1,
+     "answerText": "300",
+     "explanation": "The finished article will have about three hundred words.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "Ali will bring his ______ to the library.",
+     "options": [
+      "notebook",
+      "laptop",
+      "camera"
+     ],
+     "answer": 2,
+     "answerText": "camera",
+     "explanation": "Noura asks Ali to bring his camera to the library.",
+     "type": "mcq",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test9-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about the greenhouse effect.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "Task Two: Listen. For each item, indicate whether the statement is True or False.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "What does the glass of a greenhouse let in?",
+     "type": "short",
+     "accept": [
+      "sunlight",
+      "the sunlight"
+     ],
+     "answerText": "sunlight",
+     "explanation": "The glass of a greenhouse lets the sunlight in.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "What would the average temperature on Earth be without the natural greenhouse effect?",
+     "type": "short",
+     "accept": [
+      "minus eighteen",
+      "minus 18",
+      "-18",
+      "minus eighteen degrees",
+      "minus 18 degrees"
+     ],
+     "answerText": "minus eighteen degrees",
+     "explanation": "Without it the average temperature would be minus eighteen degrees.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "Which gas do cows produce?",
+     "type": "short",
+     "accept": [
+      "methane"
+     ],
+     "answerText": "methane",
+     "explanation": "Cows produce methane, a greenhouse gas from farming animals.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "By how much has the average temperature risen since 1900?",
+     "type": "short",
+     "accept": [
+      "more than one degree",
+      "one degree",
+      "1 degree"
+     ],
+     "answerText": "more than one degree",
+     "explanation": "Since 1900 the average temperature has risen more than one degree.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "stem": "The greenhouse effect is completely harmful.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The greenhouse effect keeps the planet warm.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Trees absorb carbon dioxide.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Trees absorb carbon dioxide.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "Burning coal, oil and gas produces carbon dioxide.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Burning coal, oil and gas releases carbon dioxide.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "The speaker says it is too late to solve the problem.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Quick action can still help.",
+     "type": "tf",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test9-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Last week, a (16) ______ from a newspaper visited our school and gave a talk about climate change. He explained that burning fossil fuels increases the temperature of the (17) ______ and causes the polar ice to melt. He also asked us to (18) ______ electricity at home, for example by switching off the lights. Then he showed us a short video on his tablet, and we could (19) ______ it from his website. At the end, he said that every (20) ______ can make a difference, even a student.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "blogger",
+      "follower",
+      "presenter",
+      "journalist"
+     ],
+     "answer": 3,
+     "answerText": "journalist",
+     "explanation": "A journalist from a newspaper visited the school and gave the talk.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "brand",
+      "slogan",
+      "habit",
+      "planet"
+     ],
+     "answer": 3,
+     "answerText": "planet",
+     "explanation": "Burning fossil fuels raises the temperature of the planet.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "save",
+      "upload",
+      "post",
+      "delete"
+     ],
+     "answer": 0,
+     "answerText": "save",
+     "explanation": "We save electricity by switching off lights and using less.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "operate",
+      "download",
+      "delete",
+      "release"
+     ],
+     "answer": 1,
+     "answerText": "download",
+     "explanation": "Download means copying a file from the Internet to a device.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "government",
+      "individual",
+      "company",
+      "expert"
+     ],
+     "answer": 1,
+     "answerText": "individual",
+     "explanation": "An individual is one person, so every student can help.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  If we plant more trees, the air (21) ______ (would is / will be) cleaner.\nSpeaker B:  I agree. Trees absorb carbon dioxide, (22) ______ (so / but) they help to reduce global warming.\nSpeaker A:  Next year, the school (23) ______ (will / did) organise a tree-planting day.\nSpeaker B:  Wonderful! (24) ______ (Would / Will) you like me to design the posters?\nSpeaker A:  Yes, please. We will need about ten posters for the corridors. Your posters are (25) ______ (more good than / better than) mine, and everybody likes them.\nSpeaker B:  Thank you. I will start this afternoon, and I'll send you the first design, so that you can tell me what you think.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "would is",
+      "will be"
+     ],
+     "answer": 1,
+     "answerText": "will be",
+     "explanation": "The first conditional result uses will be for the future.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "so",
+      "but"
+     ],
+     "answer": 0,
+     "answerText": "so",
+     "explanation": "So introduces the result: trees absorb gas and reduce warming.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "will",
+      "did"
+     ],
+     "answer": 0,
+     "answerText": "will",
+     "explanation": "Next year needs the future form will organise.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "Would",
+      "Will"
+     ],
+     "answer": 0,
+     "answerText": "Would",
+     "explanation": "Would you like me to is a polite offer of help.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "more good than",
+      "better than"
+     ],
+     "answer": 1,
+     "answerText": "better than",
+     "explanation": "The comparative of good is better, followed by than.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "The Boy Who Lit Up a Village\nKarim lived in a small village in the mountains of Africa, where there was no electricity. When the sun went down, the families used kerosene lamps, which gave a weak light and produced black smoke. Karim's mother often coughed because of the smoke, and the children found it hard to do their homework at night.\nWhen he was fourteen, Karim read a book about renewable energy in his school library. It explained that solar panels convert sunlight into electricity, and that a small panel can charge a battery during the day. \"Why don't we use the sun?\" he asked his teacher. She smiled and said that it was an excellent question.\nKarim started to build a solar lamp from used materials. He found a broken panel on a rubbish heap and got a small battery from a damaged phone. A local mechanic helped him to connect them to a bright LED bulb. After three weeks and many failed attempts, the lamp finally worked.\nThe first night was magical. The family sat around the lamp, and the light was twice as bright as the kerosene lamps. Best of all, there was no smoke. Soon, the neighbours came to see the invention and asked Karim to make lamps for them. Even the old man who had never trusted new ideas came, looked at the bright bulb for a long time and smiled.\nWith the help of his teacher, Karim formed a small group of students. They collected old panels and batteries, and in one year, they made sixty lamps. The families of the village saved money because they no longer needed to buy kerosene, and the children's marks improved.\nNews about the project spread quickly. A radio station interviewed Karim, and a company donated fifty new solar panels. Today, every house in his village has light at night, and the group teaches students from other villages to build the lamps.\nNow Karim is eighteen, and he has won a national prize for young inventors. He says that he wants to study engineering. \"One idea can change a community,\" he says. \"The sun shines for everyone, and we only need to use it.\"",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Before the lamp, the families used ______ lamps.",
+     "options": [
+      "gas",
+      "candle",
+      "kerosene"
+     ],
+     "answer": 2,
+     "answerText": "kerosene",
+     "explanation": "Before the lamp, the families used kerosene lamps at night.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "Karim read about renewable energy in his school ______.",
+     "options": [
+      "laboratory",
+      "garden",
+      "library"
+     ],
+     "answer": 2,
+     "answerText": "library",
+     "explanation": "Karim read about renewable energy in his school library.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "Karim found a broken panel on a ______.",
+     "options": [
+      "roof",
+      "shop",
+      "rubbish heap"
+     ],
+     "answer": 2,
+     "answerText": "rubbish heap",
+     "explanation": "He found a broken panel on a rubbish heap.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "It took ______ weeks before the lamp worked.",
+     "options": [
+      "three",
+      "thirteen",
+      "thirty"
+     ],
+     "answer": 0,
+     "answerText": "three",
+     "explanation": "The lamp worked after three weeks of failed attempts.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "The new lamp's light was ______ as bright as the kerosene lamps.",
+     "options": [
+      "half",
+      "ten times",
+      "twice"
+     ],
+     "answer": 2,
+     "answerText": "twice",
+     "explanation": "The new light was twice as bright as the old lamps.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "In one year, the group made ______ lamps.",
+     "options": [
+      "six",
+      "sixty",
+      "six hundred"
+     ],
+     "answer": 1,
+     "answerText": "sixty",
+     "explanation": "In one year the student group made sixty lamps.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "A local ______ helped Karim to connect the parts.",
+     "type": "short",
+     "accept": [
+      "mechanic",
+      "a mechanic"
+     ],
+     "answerText": "mechanic",
+     "explanation": "A local mechanic helped him connect the panel and battery.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "A radio station ______ Karim.",
+     "type": "short",
+     "accept": [
+      "interviewed"
+     ],
+     "answerText": "interviewed",
+     "explanation": "A radio station interviewed Karim about the project.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "A company donated fifty new solar ______.",
+     "type": "short",
+     "accept": [
+      "panels"
+     ],
+     "answerText": "panels",
+     "explanation": "A company donated fifty new solar panels to the group.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Karim wants to study ______.",
+     "type": "short",
+     "accept": [
+      "engineering"
+     ],
+     "answerText": "engineering",
+     "explanation": "Karim now wants to study engineering at university.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Every country has special places that tell the story of its past, such as old forts, ancient tombs and traditional villages. These are called heritage sites, and some of them are so important that they belong to all humanity. In my opinion, we must protect heritage sites for three main reasons, and I would like to explain them.\nThe first reason is education. A heritage site is like an open history book. When students visit an old fort or an archaeological site, they can see how people lived, worked and defended their cities. This experience is more memorable than reading a text in a classroom. Moreover, the objects that archaeologists find, such as pottery, coins and tools, give us information that is not written in any book.\nThe second reason is identity. Our heritage makes us who we are. The traditions, buildings and crafts of our ancestors connect us to our roots, and they give us a feeling of pride. If we lose them, the next generations will have nothing to show of their past. For example, young Omanis who visit the forts of Bahla and Nizwa understand the skills and the courage of their ancestors.\nThe third reason is economy. Heritage attracts tourists, and tourists spend money in hotels, restaurants and shops. In this way, they create jobs for local people, such as guides, drivers and craftsmen. Therefore, protecting a site is also an investment.\nHowever, protecting heritage is not easy. Old buildings need repairs, and repairs are expensive. Large numbers of visitors may also damage the sites, for instance by touching the walls or leaving rubbish. Climate change is another threat, because heavy rain and floods destroy mud-brick buildings.\nNevertheless, there are practical solutions. Governments can set rules for visitors and give money to experts who repair the buildings with traditional materials. Schools can organise visits and teach students how to behave. Finally, individuals can respect the sites, keep them clean and never take any object away.\nThere is also a cultural reason that people often forget. Heritage sites help different generations to talk to one another. Grandparents tell stories about the old village, parents remember festivals, and children ask questions when they visit the place together. In this way, memory and pride are passed on from one family member to the next, and the community stays strong.\nTo conclude, heritage sites teach us, give us our identity and support our economy. For these reasons, every citizen has a duty to protect them for the future.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "What are special places that tell the story of a country's past called?",
+     "type": "short",
+     "accept": [
+      "heritage sites",
+      "heritage site"
+     ],
+     "answerText": "heritage sites",
+     "explanation": "Such places are called heritage sites, the writer explains.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "What does the writer compare a heritage site to?",
+     "type": "short",
+     "accept": [
+      "an open history book",
+      "a history book",
+      "an open book"
+     ],
+     "answerText": "an open history book",
+     "explanation": "He compares a heritage site to an open history book.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "Which objects do archaeologists find? (List one)",
+     "type": "short",
+     "accept": [
+      "pottery",
+      "coins",
+      "tools"
+     ],
+     "answerText": "pottery",
+     "explanation": "Archaeologists find pottery, coins and tools at the sites.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "Which two forts are mentioned in the text? (List one)",
+     "type": "short",
+     "accept": [
+      "Bahla",
+      "Nizwa",
+      "Bahla and Nizwa"
+     ],
+     "answerText": "Bahla",
+     "explanation": "The forts of Bahla and Nizwa are mentioned as examples.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "Who spend money in hotels, restaurants and shops?",
+     "type": "short",
+     "accept": [
+      "tourists",
+      "the tourists"
+     ],
+     "answerText": "tourists",
+     "explanation": "Tourists spend money in hotels, restaurants and local shops.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "What destroys mud-brick buildings?",
+     "type": "short",
+     "accept": [
+      "heavy rain and floods",
+      "heavy rain",
+      "floods"
+     ],
+     "answerText": "heavy rain and floods",
+     "explanation": "Heavy rain and floods destroy the mud-brick buildings.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The writer gives three main reasons to protect heritage sites.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The writer gives three main reasons.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "Repairing old buildings is cheap.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Repairs to old buildings are expensive.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "Visitors can sometimes damage heritage sites.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Visitors may damage sites by touching walls.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer says visitors can take objects away from the sites.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Never take objects away.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The bar chart compares the electricity that four renewable sources produced in 2015 and in 2025.\n\nAll four sources produced more electricity in 2025 than in 2015. Solar power showed the biggest increase, from 200 to 900 gigawatt-hours, which is more than four times higher. Wind power also grew quickly, from 300 to 700. In contrast, hydropower increased only slightly, from 500 to 550, but it was the largest source in 2015. Biofuel was the smallest source in both years, with 100 in 2015 and 250 in 2025.\n\nIn 2025, solar power became the largest source of renewable electricity, and hydropower dropped to third place.\n\nIn conclusion, the chart shows that solar and wind energy are growing much faster than the other sources.",
+   "img": "img/g10-s1-test9-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Electricity produced by renewable sources in one country (gigawatt-hours). 2015: Solar 200, Wind 300, Hydropower 500, Biofuel 100; 2025: Solar 900, Wind 700, Hydropower 550, Biofuel 250"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. Your cousin Sara lives in another country and wants to know about solar panels at your home.",
+    "Task: Write an informal email to your cousin about the solar panels that your family has installed.",
+    "You can include the following details.",
+    "- When and why your family installed them.",
+    "- How they work.",
+    "- What difference they have made.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Sara,\n\nHow are you? Thanks for your last message. You asked about our solar panels, so here is the news.\n\nMy father installed them on the roof about a year ago, because our electricity bills were very high in summer. The panels convert sunlight into electricity, and a small screen in the kitchen shows how much power they produce each day. The difference has been great. Our bills are about half of what they were, and we feel that we are helping the environment. My little brother even checks the screen every morning, like a game!\n\nWould your family like to try the same? Write soon and tell me what you think.\n\nLove,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Informal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

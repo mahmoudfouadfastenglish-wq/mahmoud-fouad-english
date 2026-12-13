@@ -1,0 +1,642 @@
+{
+ "id": "g8-s1-test9",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 9",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 9",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "audio": "audio/g8-s1-test9-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "What did the girl choose in the shop?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'I wanted to buy a football ... In the end I chose a backpack for school.' Options: A) a backpack; B) a football; C) a toy robot. The answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test9-l1-q1-c.png",
+      "img/g8-s1-test9-l1-q1-a.png",
+      "img/g8-s1-test9-l1-q1-b.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Why did the boys arrive late for the match?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'the police had closed the main road because of the heavy rain ... A car had a flat tyre in front of us too, but that was not our problem.' Options: A) a flat tyre; B) the road was flooded; C) heavy traffic. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test9-l1-q2-a.png",
+      "img/g8-s1-test9-l1-q2-b.png",
+      "img/g8-s1-test9-l1-q2-c.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "What did the girl see close to the rocks?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'a dolphin jumped out of the water twice, very close to us.' Options: A) a turtle; B) a shark; C) a dolphin. The answer is C.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test9-l1-q3-a.png",
+      "img/g8-s1-test9-l1-q3-b.png",
+      "img/g8-s1-test9-l1-q3-c.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "What did the boy make at the weekend?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'So we made biscuits with butter and sugar, and we put some chocolate on top.' Options: A) biscuits; B) some bread; C) a lemon cake. The answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test9-l1-q4-a.png",
+      "img/g8-s1-test9-l1-q4-b.png",
+      "img/g8-s1-test9-l1-q4-c.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "Which form of transport did the family use for the wedding?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'In the end we took the bus at six in the morning, and we arrived at eleven.' Options: A) by plane; B) by bus; C) by car. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test9-l1-q5-a.png",
+      "img/g8-s1-test9-l1-q5-b.png",
+      "img/g8-s1-test9-l1-q5-c.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Shatha and a friend. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "audio": "audio/g8-s1-test9-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "The visit to the factory is on Thursday.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Nasser says \"they moved it to Thursday, because the factory is closed on Wednesday for cleaning\". The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Students must pay two rials for the visit.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Nasser says \"Nothing. The school is paying for the bus, and the factory visit is free for students.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "Students will see how the dates are packed.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Nasser says \"a man will show us how the dates are washed and packed in boxes\". The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "The factory is in Nizwa.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Nasser says \"It is in Samail ... Some people think it is in Nizwa, but it is not.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "Shatha will take a notebook with her.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Shatha says \"I will bring both\", after Nasser asked for a notebook and a hat. The sentence is true.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Last July, my family and I (1) ______ to Salalah for the khareef festival. The mountains were (2) ______ green, and there were small (3) ______ everywhere. The weather was (4) ______ than in Muscat, so we wore light jackets in the evening. My father said he had never (5) ______ such thick mist before. If I had more time, I (6) ______ stay for another week. We bought some (7) ______ from the market, and my mother (8) ______ loved the frankincense. Before we left, we visited my (9) ______ house, and she cooked us lunch. Next year, we (10) ______ go again in August.",
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "travel",
+      "travelling",
+      "travelled"
+     ],
+     "answer": 2,
+     "answerText": "travelled",
+     "explanation": "The sentence is about last July, so the past simple is needed: \"my family and I travelled to Salalah\". The answer is travelled.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "incredible",
+      "incredibility",
+      "incredibly"
+     ],
+     "answer": 2,
+     "answerText": "incredibly",
+     "explanation": "The word describes the adjective \"green\", so an adverb is needed: \"incredibly green\". The answer is incredibly.",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "waterfall",
+      "water's",
+      "waterfalls"
+     ],
+     "answer": 2,
+     "answerText": "waterfalls",
+     "explanation": "After \"small\" and \"there were\" we need a plural noun: \"there were small waterfalls everywhere\". The answer is waterfalls.",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "cool",
+      "cooler",
+      "coolest"
+     ],
+     "answer": 1,
+     "answerText": "cooler",
+     "explanation": "\"than\" shows a comparison, so the comparative is needed: \"cooler than in Muscat\". The answer is cooler.",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "saw",
+      "see",
+      "seen"
+     ],
+     "answer": 2,
+     "answerText": "seen",
+     "explanation": "After \"had never\" we use the past participle: \"he had never seen such thick mist\". The answer is seen.",
+     "star": false
+    },
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "would",
+      "will",
+      "did"
+     ],
+     "answer": 0,
+     "answerText": "would",
+     "explanation": "This is the second conditional: \"If I had more time, I would stay\". The answer is would.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "receipts",
+      "souvenirs",
+      "luggage"
+     ],
+     "answer": 1,
+     "answerText": "souvenirs",
+     "explanation": "Things you buy to remember a place are souvenirs. The answer is souvenirs.",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "definite",
+      "definition",
+      "definitely"
+     ],
+     "answer": 2,
+     "answerText": "definitely",
+     "explanation": "The word describes the verb \"loved\", so an adverb is needed: \"definitely loved\". The answer is definitely.",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "grandmother's",
+      "grandmother",
+      "grandmothers"
+     ],
+     "answer": 0,
+     "answerText": "grandmother's",
+     "explanation": "The house belongs to the grandmother, so the possessive is needed: \"my grandmother's house\". The answer is grandmother's.",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "mustn't",
+      "must",
+      "needn't"
+     ],
+     "answer": 1,
+     "answerText": "must",
+     "explanation": "The family plans to go again, so we need \"must\": \"we must go again in August\". The answer is must.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. The bus leaves at 7:15, and the journey takes about an hour, so we will be there before nine."
+    },
+    {
+     "id": "B",
+     "text": "B. You must bring your own gloves, because the school cannot lend them this year."
+    },
+    {
+     "id": "C",
+     "text": "C. She has already finished the first three chapters and wants to discuss them with the group on Sunday."
+    },
+    {
+     "id": "D",
+     "text": "D. The doctor said he should rest for two days and drink plenty of water."
+    },
+    {
+     "id": "E",
+     "text": "E. We collected sixty rials, which is enough to buy the two fans for the classroom."
+    },
+    {
+     "id": "F",
+     "text": "F. The results will be put on the notice board on Thursday morning, and nobody will receive them by phone."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Our class wanted to buy two fans for the classroom, and now we have the money. The room gets hot in the afternoon and only one window opens.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Text E says the sixty rials \"is enough to buy the two fans for the classroom\". The answer is E.",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "My brother is not well, so he is going to stay at home and rest. He felt tired when he woke up this morning and did not go to school.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Text D says \"he should rest for two days and drink plenty of water\". The answer is D.",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "The reading group will meet on Sunday to talk about their book. They chose a mystery story at their last meeting and agreed to read the opening chapters.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says she \"wants to discuss them with the group on Sunday\". The answer is C.",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "We are going on a trip, and we will arrive before nine o'clock. We need to reach the museum before our guide starts the tour.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says the bus leaves at 7:15 and \"we will be there before nine\". The answer is A.",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "Students who join the sports club have to bring their own gloves. The first training session is outside on Thursday afternoon. The coach said everyone should check their kit before coming.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says \"You must bring your own gloves, because the school cannot lend them this year.\" The answer is B.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "Our school garden",
+   "passage": "Two years ago, the ground behind our school was dry and empty. Nobody used it, and there was a lot of rubbish under the old trees. Last September, our science teacher, Mr. Salim, asked thirty students to join a new garden club. They met every Tuesday after school.\n\nThe first job was not planting. The students had to remove the rubbish, and they filled fourteen bags in one afternoon. Then they brought good soil from a farm outside the city, because the ground near the school was too hard. The school paid for the seeds, and a shop in the town gave them ten small trees for free.\n\nIn the first year, the students grew tomatoes, mint and beans. They sold some of the vegetables to the teachers, and they collected 120 rials. With that money they bought two water tanks, so the garden no longer needs water from the school building.\n\nThe garden is now open at break time on Sundays and Wednesdays. Students must bring their own water bottle, and they must not pick vegetables without asking Mr. Salim. Next year, the club wants to build a small shade and start a herb garden. Everybody in the school is proud of it.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "How many students joined the garden club? (number)",
+     "type": "short",
+     "accept": [
+      "thirty",
+      "30",
+      "thirty students",
+      "30 students"
+     ],
+     "answerText": "thirty",
+     "explanation": "\"our science teacher, Mr. Salim, asked thirty students to join a new garden club.\"",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "How many bags of rubbish did they fill? (number)",
+     "type": "short",
+     "accept": [
+      "fourteen",
+      "14",
+      "fourteen bags",
+      "14 bags"
+     ],
+     "answerText": "fourteen",
+     "explanation": "\"they filled fourteen bags in one afternoon.\"",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "Who gave the school ten small trees?",
+     "type": "short",
+     "accept": [
+      "a shop",
+      "a shop in town",
+      "a shop in the town",
+      "shop"
+     ],
+     "answerText": "a shop",
+     "explanation": "\"a shop in the town gave them ten small trees for free.\"",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "What did they buy with 120 rials?",
+     "type": "short",
+     "accept": [
+      "two water tanks",
+      "water tanks",
+      "two tanks"
+     ],
+     "answerText": "two water tanks",
+     "explanation": "\"With that money they bought two water tanks.\"",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "When is the garden open at break time?",
+     "type": "short",
+     "accept": [
+      "Sundays and Wednesdays",
+      "Sunday and Wednesday",
+      "on Sundays and Wednesdays"
+     ],
+     "answerText": "Sundays and Wednesdays",
+     "explanation": "\"The garden is now open at break time on Sundays and Wednesdays.\"",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "type": "writing",
+   "model": "The diagrams show the answers of one hundred students, aged thirteen and fourteen, to two questions about recycling at school.\n\nThe bar chart asks if it is important to recycle at school. Most students, eighty per cent, said yes. Only twelve per cent said no, and eight per cent said that they did not know. This shows that almost everybody understands the importance of recycling.\n\nThe donut chart shows what students recycle most. Paper is the most popular, at forty per cent, and plastic bottles come next with thirty per cent. Glass is twenty per cent, and metal cans are the least popular, at only ten per cent.\n\nIn conclusion, the students believe that recycling is important, and paper is the thing they recycle most. I think our school should put more boxes for metal cans in the corridors, because only ten per cent of the students recycle them.",
+   "img": "img/g8-s1-test9-w1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of vocabulary; accuracy). The model is about 140 words; the student needs at least 80.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Samia/Sami. Write an email to your friend Farah/Fahad telling her/him about a school club that you have joined.",
+    "Say",
+    "• which club you joined and when it meets.",
+    "• what you do in the club.",
+    "• why you like it.",
+    "Your writing should be clear and well-organised."
+   ],
+   "type": "writing",
+   "model": "Hi Farah,\n\nHow are you? I have some news: I have joined the school garden club!\n\nWe meet every Tuesday after school for one hour, behind the science building. There are thirty students in the club, and Mr. Salim is our teacher. At the moment we are growing tomatoes, mint and beans, and it is my job to water the small plants every week. In the first year, the club sold vegetables and bought two water tanks for the garden.\n\nI like the club because I am outside with my friends, and I learn something new every week. Before, I did not know how to plant anything, and now I have my own small corner with six plants.\n\nYou should join a club too. Tell me which one you like.\n\nBest wishes,\nSamia",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. Look for: a greeting and ending, the three points covered, and at least 80 words.",
+   "items": []
+  }
+ ]
+}

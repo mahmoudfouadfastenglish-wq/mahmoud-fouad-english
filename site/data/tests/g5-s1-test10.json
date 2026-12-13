@@ -1,0 +1,717 @@
+{
+ "id": "g5-s1-test10",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 10",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 10",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test10-l1.mp3",
+   "pictures": [
+    "img/g5-s1-test10-l1-a.png",
+    "img/g5-s1-test10-l1-b.png",
+    "img/g5-s1-test10-l1-c.png",
+    "img/g5-s1-test10-l1-d.png",
+    "img/g5-s1-test10-l1-e.png",
+    "img/g5-s1-test10-l1-f.png"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Dialogue 1",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The boy will play the guitar at the talent show.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-l1-a.png",
+      "img/g5-s1-test10-l1-b.png",
+      "img/g5-s1-test10-l1-c.png",
+      "img/g5-s1-test10-l1-d.png",
+      "img/g5-s1-test10-l1-e.png",
+      "img/g5-s1-test10-l1-f.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Dialogue 2",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "The girl is looking at the Moon through a telescope.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-l1-a.png",
+      "img/g5-s1-test10-l1-b.png",
+      "img/g5-s1-test10-l1-c.png",
+      "img/g5-s1-test10-l1-d.png",
+      "img/g5-s1-test10-l1-e.png",
+      "img/g5-s1-test10-l1-f.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "Dialogue 3",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The child needs a bigger pair of the red shoes.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-l1-a.png",
+      "img/g5-s1-test10-l1-b.png",
+      "img/g5-s1-test10-l1-c.png",
+      "img/g5-s1-test10-l1-d.png",
+      "img/g5-s1-test10-l1-e.png",
+      "img/g5-s1-test10-l1-f.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "Dialogue 4",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The postcard shows an old fort.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-l1-a.png",
+      "img/g5-s1-test10-l1-b.png",
+      "img/g5-s1-test10-l1-c.png",
+      "img/g5-s1-test10-l1-d.png",
+      "img/g5-s1-test10-l1-e.png",
+      "img/g5-s1-test10-l1-f.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "Dialogue 5",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The girl is drawing the Sun and the planets.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-l1-a.png",
+      "img/g5-s1-test10-l1-b.png",
+      "img/g5-s1-test10-l1-c.png",
+      "img/g5-s1-test10-l1-d.png",
+      "img/g5-s1-test10-l1-e.png",
+      "img/g5-s1-test10-l1-f.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Nasser and his aunt. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test10-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "The shopper wants a present for her ____.",
+     "type": "mcq",
+     "options": [
+      "brother",
+      "father",
+      "friend"
+     ],
+     "answer": 0,
+     "answerText": "brother",
+     "explanation": "She says she wants a birthday present for her brother.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "The shop assistant first shows her a model ____.",
+     "type": "mcq",
+     "options": [
+      "boat",
+      "rocket",
+      "plane"
+     ],
+     "answer": 1,
+     "answerText": "rocket",
+     "explanation": "The assistant first offers a model rocket.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "The small box contains ____ pencils.",
+     "type": "mcq",
+     "options": [
+      "ten",
+      "twenty",
+      "twelve"
+     ],
+     "answer": 2,
+     "answerText": "twelve",
+     "explanation": "The shop assistant says there are twelve pencils in the small box.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "The small box costs ____ rials.",
+     "type": "mcq",
+     "options": [
+      "four",
+      "five",
+      "six"
+     ],
+     "answer": 0,
+     "answerText": "four",
+     "explanation": "The small box costs four rials.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "The shopper made a ____ yesterday.",
+     "type": "mcq",
+     "options": [
+      "bag",
+      "card",
+      "model"
+     ],
+     "answer": 1,
+     "answerText": "card",
+     "explanation": "She tells the assistant she made her brother a card yesterday.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telescope",
+      "wallet",
+      "trainers",
+      "guitar",
+      "rocket",
+      "scarf"
+     ],
+     "answer": 3,
+     "answerText": "guitar",
+     "explanation": "The picture shows: guitar.",
+     "star": false,
+     "img": "img/g5-s1-test10-vcb-a.png"
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telescope",
+      "wallet",
+      "trainers",
+      "guitar",
+      "rocket",
+      "scarf"
+     ],
+     "answer": 0,
+     "answerText": "telescope",
+     "explanation": "The picture shows: telescope.",
+     "star": false,
+     "img": "img/g5-s1-test10-vcb-b.png"
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telescope",
+      "wallet",
+      "trainers",
+      "guitar",
+      "rocket",
+      "scarf"
+     ],
+     "answer": 1,
+     "answerText": "wallet",
+     "explanation": "The picture shows: wallet.",
+     "star": false,
+     "img": "img/g5-s1-test10-vcb-c.png"
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telescope",
+      "wallet",
+      "trainers",
+      "guitar",
+      "rocket",
+      "scarf"
+     ],
+     "answer": 4,
+     "answerText": "rocket",
+     "explanation": "The picture shows: rocket.",
+     "star": false,
+     "img": "img/g5-s1-test10-vcb-d.png"
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telescope",
+      "wallet",
+      "trainers",
+      "guitar",
+      "rocket",
+      "scarf"
+     ],
+     "answer": 2,
+     "answerText": "trainers",
+     "explanation": "The picture shows: trainers.",
+     "star": false,
+     "img": "img/g5-s1-test10-vcb-e.png"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "Yesterday, Sara ____ a postcard for her cousin.",
+     "type": "mcq",
+     "options": [
+      "buys",
+      "bought"
+     ],
+     "answer": 1,
+     "answerText": "bought",
+     "explanation": "Yesterday tells us to use the past simple.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "The blue bag is ____ than the red one.",
+     "type": "mcq",
+     "options": [
+      "cheaper",
+      "cheapest"
+     ],
+     "answer": 0,
+     "answerText": "cheaper",
+     "explanation": "Use the comparative before than.",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "How ____ pencils are there in the box?",
+     "type": "mcq",
+     "options": [
+      "much",
+      "many"
+     ],
+     "answer": 1,
+     "answerText": "many",
+     "explanation": "Pencils are countable, so use many.",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "Tomorrow, I am going ____ the guitar at school.",
+     "type": "mcq",
+     "options": [
+      "to play",
+      "played"
+     ],
+     "answer": 0,
+     "answerText": "to play",
+     "explanation": "Use going to plus the verb for a plan.",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "The blue shoes are nice, but the red ____ are cheaper.",
+     "type": "mcq",
+     "options": [
+      "one",
+      "ones"
+     ],
+     "answer": 1,
+     "answerText": "ones",
+     "explanation": "Use ones to replace a plural noun.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test10-rdg1-a.png",
+    "img/g5-s1-test10-rdg1-b.png",
+    "img/g5-s1-test10-rdg1-c.png",
+    "img/g5-s1-test10-rdg1-d.png",
+    "img/g5-s1-test10-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Ali was nervous before the show. He stood on the stage and threw three balls into the air.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The boy on stage is juggling three balls.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-rdg1-a.png",
+      "img/g5-s1-test10-rdg1-b.png",
+      "img/g5-s1-test10-rdg1-c.png",
+      "img/g5-s1-test10-rdg1-d.png",
+      "img/g5-s1-test10-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Maha went shopping with her aunt. She looked at the bags and chose one with bright colours.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The girl is choosing a colourful bag.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-rdg1-a.png",
+      "img/g5-s1-test10-rdg1-b.png",
+      "img/g5-s1-test10-rdg1-c.png",
+      "img/g5-s1-test10-rdg1-d.png",
+      "img/g5-s1-test10-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Hamza visited a museum with his class. He stopped to look at a white space suit inside a glass case.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The boy is looking at a space suit inside a glass case.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-rdg1-a.png",
+      "img/g5-s1-test10-rdg1-b.png",
+      "img/g5-s1-test10-rdg1-c.png",
+      "img/g5-s1-test10-rdg1-d.png",
+      "img/g5-s1-test10-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "My grandfather wanted to write to an old friend. He took a pen and paper to his desk.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The man is writing a letter with a pen at a desk.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-rdg1-a.png",
+      "img/g5-s1-test10-rdg1-b.png",
+      "img/g5-s1-test10-rdg1-c.png",
+      "img/g5-s1-test10-rdg1-d.png",
+      "img/g5-s1-test10-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "After the school show, Sara held up a big cup. She smiled while her friends took a photo.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The girl is holding a trophy after a school event.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test10-rdg1-a.png",
+      "img/g5-s1-test10-rdg1-b.png",
+      "img/g5-s1-test10-rdg1-c.png",
+      "img/g5-s1-test10-rdg1-d.png",
+      "img/g5-s1-test10-rdg1-e.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "A surprise at the market",
+   "passage": "Last Friday, Ahmed went to the market with his sister, Layla. They wanted to buy a present for their mother. First, they went to the shoe shop, but the shoes cost too much. Then Layla saw a green bag on a table. It was six rials. Ahmed wanted to buy it, but his wallet was not in his pocket. They went back to the shoe shop to look for it. The shop assistant found the wallet under a chair and gave it to Ahmed. He thanked her, and the children returned to buy the green bag. At home, their mother smiled when she opened her present. She said green was her favourite colour.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "Ahmed went to the market with his sister.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Ahmed went with his sister, Layla.",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "The children bought shoes at the first shop.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The shoes cost too much, so they did not buy them.",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "The green bag cost six rials.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The text says the bag was six rials.",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "The shop assistant found the wallet on a table.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The assistant found it under a chair.",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "Their mother liked the colour of the bag.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "She said green was her favourite colour.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe a person in your school",
+    "Say who the person is, what they look like and what they like doing.",
+    "Your writing should be clear and organised."
+   ],
+   "type": "writing",
+   "model": "My friend Noor is in my class. She is tall and has long black hair. She usually wears a blue school bag on her back. Noor likes drawing and playing the guitar. She often helps me with my drawings at school. I like working with her because she is friendly and patient.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Your English-speaking friend Sam wants to know about a shop you visited. Write an email to Sam. Say where the shop was, who went with you and what you bought.",
+    "Your writing should be clear and organised."
+   ],
+   "type": "writing",
+   "model": "Hi Sam,\n\nLast Friday I went to a shop near the market with my sister. It was a small shop, but it sold many school things. I chose a box of coloured pencils and a blue notebook. My sister helped me choose the notebook. I use both of them in art class now.\n\nWrite back soon,\nAli",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

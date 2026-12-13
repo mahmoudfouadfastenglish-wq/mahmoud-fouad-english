@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/sitemap.xml

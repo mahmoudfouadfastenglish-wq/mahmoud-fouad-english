@@ -1,0 +1,720 @@
+{
+ "id": "g5-s1-test8",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 8",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 8",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test8-l1.mp3",
+   "pictures": [
+    "img/g5-s1-test8-l1-a.png",
+    "img/g5-s1-test8-l1-b.png",
+    "img/g5-s1-test8-l1-c.png",
+    "img/g5-s1-test8-l1-d.png",
+    "img/g5-s1-test8-l1-e.png",
+    "img/g5-s1-test8-l1-f.png"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Dialogue 1",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "In dialogue 1 the speakers talk about a big white rocket. So the answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-l1-a.png",
+      "img/g5-s1-test8-l1-b.png",
+      "img/g5-s1-test8-l1-c.png",
+      "img/g5-s1-test8-l1-d.png",
+      "img/g5-s1-test8-l1-e.png",
+      "img/g5-s1-test8-l1-f.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Dialogue 2",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "In dialogue 2 the speakers talk about a comet with a long tail. So the answer is F.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-l1-a.png",
+      "img/g5-s1-test8-l1-b.png",
+      "img/g5-s1-test8-l1-c.png",
+      "img/g5-s1-test8-l1-d.png",
+      "img/g5-s1-test8-l1-e.png",
+      "img/g5-s1-test8-l1-f.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "Dialogue 3",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "In dialogue 3 the speakers talk about the Moon and the stars in the sky. So the answer is E.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-l1-a.png",
+      "img/g5-s1-test8-l1-b.png",
+      "img/g5-s1-test8-l1-c.png",
+      "img/g5-s1-test8-l1-d.png",
+      "img/g5-s1-test8-l1-e.png",
+      "img/g5-s1-test8-l1-f.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "Dialogue 4",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "In dialogue 4 the speakers talk about an astronaut in a white suit. So the answer is D.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-l1-a.png",
+      "img/g5-s1-test8-l1-b.png",
+      "img/g5-s1-test8-l1-c.png",
+      "img/g5-s1-test8-l1-d.png",
+      "img/g5-s1-test8-l1-e.png",
+      "img/g5-s1-test8-l1-f.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "Dialogue 5",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "In dialogue 5 the speakers talk about a satellite in the sky. So the answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-l1-a.png",
+      "img/g5-s1-test8-l1-b.png",
+      "img/g5-s1-test8-l1-c.png",
+      "img/g5-s1-test8-l1-d.png",
+      "img/g5-s1-test8-l1-e.png",
+      "img/g5-s1-test8-l1-f.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Salim and his mother. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test8-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Salim's bag is heavy because it has ____ in it.",
+     "type": "mcq",
+     "options": [
+      "a football",
+      "two big books",
+      "some water"
+     ],
+     "answer": 1,
+     "answerText": "two big books",
+     "explanation": "Salim says: \"Two big books about space, Mother.\" The answer is two big books.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "The present in the box is for ____.",
+     "type": "mcq",
+     "options": [
+      "his mother",
+      "his teacher",
+      "his friend"
+     ],
+     "answer": 1,
+     "answerText": "his teacher",
+     "explanation": "Salim says: \"It is a present for my teacher.\" The answer is his teacher.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "The teacher is leaving the school ____.",
+     "type": "mcq",
+     "options": [
+      "next week",
+      "next month",
+      "tomorrow"
+     ],
+     "answer": 0,
+     "answerText": "next week",
+     "explanation": "Salim says: \"She is leaving our school next week.\" The answer is next week.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "The party is on Wednesday at ____.",
+     "type": "mcq",
+     "options": [
+      "half past ten",
+      "nine o'clock",
+      "half past nine"
+     ],
+     "answer": 0,
+     "answerText": "half past ten",
+     "explanation": "Salim says: \"On Wednesday at half past ten.\" The answer is half past ten.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "Before they make the card, Salim must ____.",
+     "type": "mcq",
+     "options": [
+      "clean his room",
+      "finish his homework",
+      "go to the shop"
+     ],
+     "answer": 1,
+     "answerText": "finish his homework",
+     "explanation": "His mother says: \"first you must finish your homework.\" The answer is finish his homework.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "satellite",
+      "space station",
+      "rocket",
+      "astronaut",
+      "Earth",
+      "telescope"
+     ],
+     "answer": 1,
+     "answerText": "space station",
+     "explanation": "The picture shows a space station with big solar panels. The word is 'space station'.",
+     "star": false,
+     "img": "img/g5-s1-test8-vcb-a.png"
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "satellite",
+      "space station",
+      "rocket",
+      "astronaut",
+      "Earth",
+      "telescope"
+     ],
+     "answer": 4,
+     "answerText": "Earth",
+     "explanation": "The picture shows the planet Earth. The word is 'Earth'.",
+     "star": false,
+     "img": "img/g5-s1-test8-vcb-b.png"
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "satellite",
+      "space station",
+      "rocket",
+      "astronaut",
+      "Earth",
+      "telescope"
+     ],
+     "answer": 2,
+     "answerText": "rocket",
+     "explanation": "The picture shows a rocket on a launch pad. The word is 'rocket'.",
+     "star": false,
+     "img": "img/g5-s1-test8-vcb-c.png"
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "satellite",
+      "space station",
+      "rocket",
+      "astronaut",
+      "Earth",
+      "telescope"
+     ],
+     "answer": 3,
+     "answerText": "astronaut",
+     "explanation": "The picture shows an astronaut in a white space suit. The word is 'astronaut'.",
+     "star": false,
+     "img": "img/g5-s1-test8-vcb-d.png"
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "satellite",
+      "space station",
+      "rocket",
+      "astronaut",
+      "Earth",
+      "telescope"
+     ],
+     "answer": 5,
+     "answerText": "telescope",
+     "explanation": "The picture shows a telescope on a tripod. The word is 'telescope'.",
+     "star": false,
+     "img": "img/g5-s1-test8-vcb-e.png"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "My bag is ____ than yours.",
+     "type": "mcq",
+     "options": [
+      "heavy",
+      "heavier"
+     ],
+     "answer": 1,
+     "answerText": "heavier",
+     "explanation": "We compare two bags, so we use the comparative form: heavier. The answer is heavier.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "He ____ his homework at eight o'clock last night.",
+     "type": "mcq",
+     "options": [
+      "finish",
+      "finished"
+     ],
+     "answer": 1,
+     "answerText": "finished",
+     "explanation": "The sentence is about last night, so we use the past simple: finished. The answer is finished.",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "She ____ buy a new bike with her money.",
+     "type": "mcq",
+     "options": [
+      "is going to",
+      "was"
+     ],
+     "answer": 0,
+     "answerText": "is going to",
+     "explanation": "We use \"is going to\" for a plan for the future. The answer is is going to.",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "The girl ____ won the prize is my sister.",
+     "type": "mcq",
+     "options": [
+      "who",
+      "which"
+     ],
+     "answer": 0,
+     "answerText": "who",
+     "explanation": "We use \"who\" for a person. The answer is who.",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "You ____ wear a helmet when you ride your bike.",
+     "type": "mcq",
+     "options": [
+      "must",
+      "mustn't"
+     ],
+     "answer": 0,
+     "answerText": "must",
+     "explanation": "\"must\" shows that something is necessary. The answer is must.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test8-rdg1-a.png",
+    "img/g5-s1-test8-rdg1-b.png",
+    "img/g5-s1-test8-rdg1-c.png",
+    "img/g5-s1-test8-rdg1-d.png",
+    "img/g5-s1-test8-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "My sister takes her new telescope to the roof at night. She looks at the Moon and stars.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text matches picture B: a girl looking through a telescope.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-rdg1-a.png",
+      "img/g5-s1-test8-rdg1-b.png",
+      "img/g5-s1-test8-rdg1-c.png",
+      "img/g5-s1-test8-rdg1-d.png",
+      "img/g5-s1-test8-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Ahmed bought a small model rocket from the shop. He wants to be a pilot one day.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text matches picture D: a boy holding a toy rocket.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-rdg1-a.png",
+      "img/g5-s1-test8-rdg1-b.png",
+      "img/g5-s1-test8-rdg1-c.png",
+      "img/g5-s1-test8-rdg1-d.png",
+      "img/g5-s1-test8-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "The astronaut in the white suit is at the window of the space station. He is waving at us.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text matches picture A: an astronaut waving inside the space station.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-rdg1-a.png",
+      "img/g5-s1-test8-rdg1-b.png",
+      "img/g5-s1-test8-rdg1-c.png",
+      "img/g5-s1-test8-rdg1-d.png",
+      "img/g5-s1-test8-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "The space station goes round the Earth sixteen times a day. Astronauts live and work inside it.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text matches picture E: a space station orbiting Earth.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-rdg1-a.png",
+      "img/g5-s1-test8-rdg1-b.png",
+      "img/g5-s1-test8-rdg1-c.png",
+      "img/g5-s1-test8-rdg1-d.png",
+      "img/g5-s1-test8-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "Maha likes art. She used her new colours to draw the Sun and all the planets around it.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text matches picture C: a girl drawing the planets.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test8-rdg1-a.png",
+      "img/g5-s1-test8-rdg1-b.png",
+      "img/g5-s1-test8-rdg1-c.png",
+      "img/g5-s1-test8-rdg1-d.png",
+      "img/g5-s1-test8-rdg1-e.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "A night in the desert",
+   "passage": "Last Friday, my father took my sister and me to the desert near Bidiyah. We left in the afternoon and arrived before sunset. First, we put up the tent near a big tree. My sister collected some wood for the fire. Then we ate rice and fish and drank hot tea. After sunset, the sky became very dark. We could see thousands of stars. My father showed us three planets and told us their names. He also told us a story about travellers who used the stars to find their way. At eleven o'clock we went into the tent to sleep. In the morning, we saw the tracks of a fox near the tent.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "They arrived at the desert before sunset.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "They arrived before sunset.",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "The tent was near a big tree.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "They put the tent near a big tree.",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "They ate chicken and rice.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "They ate fish with the rice, not chicken.",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "The father showed them three planets.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Their father showed them three planets.",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "In the morning, they saw a fox in the tent.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "They saw a fox’s tracks near the tent, not a fox inside it.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe your favourite place in your town",
+    "Use these questions to plan your writing:",
+    "what the place is",
+    "where it is",
+    "what you do there",
+    "why you like it"
+   ],
+   "type": "writing",
+   "model": "My favourite place in my town is the beach near the fish market. It is in the north of the town, about ten minutes from my house. In the evening, I walk there with my brother. We sit on the sand and watch the small boats and the birds. Sometimes we buy some juice and drink it near the water. It is quiet there, and the air smells of the sea. I like this place because I can think there, and because the sunset is very beautiful. In summer, my cousins come with us, and we all swim together.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: Your English friend, Ben, wants to know about your school.",
+    "Task: Write an email to Ben. Say what your school is like, what your favourite subject is and what you do after the lessons."
+   ],
+   "type": "writing",
+   "model": "Dear Ben,\n\nThank you for your email. I am happy to tell you about my school.\n\nMy school is big and white, and it has a garden with many trees. I am in class five. There are thirty pupils in my class, and my teacher is very kind.\n\nMy favourite subject is science because I like learning about space. After the lessons, I play football with my friends in the playground.\n\nWrite again soon.\n\nYour friend,\nSalim",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

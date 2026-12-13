@@ -1,0 +1,694 @@
+{
+ "id": "g6-s1-test1",
+ "grade": 6,
+ "semester": 1,
+ "title": "Grade 6 - Semester 1 - Practice Test 1",
+ "titleAr": "الصف السادس - الفصل الأول - اختبار تدريبي 1",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. You will hear each dialogue twice. Look at the pictures, then answer the questions."
+   ],
+   "audio": "audio/g6-s1-test1-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Which picture shows the thing that was not working?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "In Dialogue 5 the printer is not working until they put some paper in it.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-l1-pic-a.png",
+      "img/g6-s1-test1-l1-pic-b.png",
+      "img/g6-s1-test1-l1-pic-c.png",
+      "img/g6-s1-test1-l1-pic-d.png",
+      "img/g6-s1-test1-l1-pic-e.png",
+      "img/g6-s1-test1-l1-pic-f.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Which picture shows what the father was working on?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "In Dialogue 2 the father says he is working on his laptop because the internet is slow.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-l1-pic-a.png",
+      "img/g6-s1-test1-l1-pic-b.png",
+      "img/g6-s1-test1-l1-pic-c.png",
+      "img/g6-s1-test1-l1-pic-d.png",
+      "img/g6-s1-test1-l1-pic-e.png",
+      "img/g6-s1-test1-l1-pic-f.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Which picture shows what the girl's father gave her for her birthday?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "In Dialogue 1 the girl says her father gave her the phone for her birthday.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-l1-pic-a.png",
+      "img/g6-s1-test1-l1-pic-b.png",
+      "img/g6-s1-test1-l1-pic-c.png",
+      "img/g6-s1-test1-l1-pic-d.png",
+      "img/g6-s1-test1-l1-pic-e.png",
+      "img/g6-s1-test1-l1-pic-f.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Which picture shows the building that is more than 500 years old?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "In Dialogue 4 the castle is more than 500 years old and its walls are one metre thick.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-l1-pic-a.png",
+      "img/g6-s1-test1-l1-pic-b.png",
+      "img/g6-s1-test1-l1-pic-c.png",
+      "img/g6-s1-test1-l1-pic-d.png",
+      "img/g6-s1-test1-l1-pic-e.png",
+      "img/g6-s1-test1-l1-pic-f.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Which picture shows the sport the girl plays every Monday?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "In Dialogue 3 the girl plays badminton at the sports hall every Monday.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-l1-pic-a.png",
+      "img/g6-s1-test1-l1-pic-b.png",
+      "img/g6-s1-test1-l1-pic-c.png",
+      "img/g6-s1-test1-l1-pic-d.png",
+      "img/g6-s1-test1-l1-pic-e.png",
+      "img/g6-s1-test1-l1-pic-f.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear an interview with a young footballer. Listen, and choose the correct answer."
+   ],
+   "audio": "audio/g6-s1-test1-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "Where is Hamza interviewed?",
+     "options": [
+      "At the school radio.",
+      "At the sports hall.",
+      "In the classroom."
+     ],
+     "answer": 0,
+     "answerText": "At the school radio.",
+     "explanation": "The presenter thanks Hamza for coming to the school radio.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Which days does Hamza's team train?",
+     "options": [
+      "Monday and Thursday.",
+      "Sunday and Wednesday.",
+      "Saturday and Sunday."
+     ],
+     "answer": 1,
+     "answerText": "Sunday and Wednesday.",
+     "explanation": "Hamza says they train twice a week, on Sunday and Wednesday.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "What does Hamza do after he runs for ten minutes?",
+     "options": [
+      "He eats a big meal.",
+      "He watches a video.",
+      "He does some exercises."
+     ],
+     "answer": 2,
+     "answerText": "He does some exercises.",
+     "explanation": "He runs for ten minutes and then he does some exercises.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Who watches every match with Hamza?",
+     "options": [
+      "His father.",
+      "His coach.",
+      "His brother."
+     ],
+     "answer": 0,
+     "answerText": "His father.",
+     "explanation": "His father played football too and watches every match with him.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What does Hamza want to do next year?",
+     "options": [
+      "Play for the school team.",
+      "Change his school.",
+      "Become a coach."
+     ],
+     "answer": 0,
+     "answerText": "Play for the school team.",
+     "explanation": "He says he also wants to play for the school team next year.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    11,
+    15
+   ],
+   "intro": [
+    "Look at the five pictures. For each word, shade in the bubble under the picture that shows it. On paper you write the word."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "Which picture shows: laptop?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Picture A shows a laptop, so the word is laptop.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-vcb-a.png",
+      "img/g6-s1-test1-vcb-b.png",
+      "img/g6-s1-test1-vcb-c.png",
+      "img/g6-s1-test1-vcb-d.png",
+      "img/g6-s1-test1-vcb-e.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "Which picture shows: printer?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Picture A shows a printer, so the word is printer.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-vcb-b.png",
+      "img/g6-s1-test1-vcb-a.png",
+      "img/g6-s1-test1-vcb-c.png",
+      "img/g6-s1-test1-vcb-d.png",
+      "img/g6-s1-test1-vcb-e.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "Which picture shows: castle?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Picture C shows a castle, so the word is castle.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-vcb-a.png",
+      "img/g6-s1-test1-vcb-b.png",
+      "img/g6-s1-test1-vcb-c.png",
+      "img/g6-s1-test1-vcb-d.png",
+      "img/g6-s1-test1-vcb-e.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "Which picture shows: stairs?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Picture D shows stairs, so the word is stairs.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-vcb-a.png",
+      "img/g6-s1-test1-vcb-b.png",
+      "img/g6-s1-test1-vcb-c.png",
+      "img/g6-s1-test1-vcb-d.png",
+      "img/g6-s1-test1-vcb-e.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "Which picture shows: escalator?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Picture E shows an escalator, so the word is escalator.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test1-vcb-a.png",
+      "img/g6-s1-test1-vcb-b.png",
+      "img/g6-s1-test1-vcb-c.png",
+      "img/g6-s1-test1-vcb-d.png",
+      "img/g6-s1-test1-vcb-e.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "Read the sentences. For each gap, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "My brother ______ karate every Saturday morning.",
+     "options": [
+      "do",
+      "does"
+     ],
+     "answer": 1,
+     "answerText": "does",
+     "explanation": "My brother is one person, so the verb takes -s: does.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "Look! The children ______ volleyball in the park now.",
+     "options": [
+      "play",
+      "are playing"
+     ],
+     "answer": 1,
+     "answerText": "are playing",
+     "explanation": "The children are doing it now, so we use the present continuous are playing.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "We ______ use a pen at school last year. We wrote on paper.",
+     "options": [
+      "had to",
+      "has to"
+     ],
+     "answer": 0,
+     "answerText": "had to",
+     "explanation": "Last year is in the past, so we use had to.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "Sami runs ______ than his cousin.",
+     "options": [
+      "more fast",
+      "faster"
+     ],
+     "answer": 1,
+     "answerText": "faster",
+     "explanation": "Faster is the comparative form of the adverb fast, so faster is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "The hospital is the place ______ sick people go.",
+     "options": [
+      "who",
+      "where"
+     ],
+     "answer": 1,
+     "answerText": "where",
+     "explanation": "We use where for a place, so where is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "Read the three short texts (A–C). Match each statement with the correct text. For each statement, shade in the bubble under the correct option."
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. My name is Rashid. I am eleven years old. I love sports, and my favourite is table tennis. I play in the school club every Tuesday after lessons. Last month, our team won a small cup. I was very proud, and my parents took a photo of me with it."
+    },
+    {
+     "id": "B",
+     "text": "B. I am Aisha. I do not like sports very much, but I enjoy making models. I make small houses, bridges and towers from paper and wood. My uncle gave me some special glue. At the weekend, I am going to make a model of a palace for my school project."
+    },
+    {
+     "id": "C",
+     "text": "C. I am Yousuf. My hobby is taking photos. I take pictures of birds, flowers and old buildings near my home. Yesterday I went to the harbour and photographed boats at sunset. I put my best photos on a website, and my friends send me nice messages about them."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "This person's team won a prize.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says their team won a small cup last month.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "This person is preparing a school project.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says the person is making a model of a palace for a school project.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "This person uses a website to show pictures.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says the person puts the best photos on a website.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "This person plays at a club once a week.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says the person plays in the school club every Tuesday.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "This person uses wood and paper.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says the person makes houses from paper and wood.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    26,
+    30
+   ],
+   "intro": [
+    "Read the text. For each statement, shade in the bubble to show whether it is True or False."
+   ],
+   "passageTitle": "A weekend at the Science Centre",
+   "passage": "Last Saturday, Hamad and his sister Dana visited the new Science Centre in Muscat. They went by bus because their father had to work. At the entrance, a guide gave them a map and a free badge. The building is very big, and it has three floors. They took the lift to the second floor first, because Hamad wanted to see the robot show. The robot could talk, dance and even play football, and the children laughed a lot. Then they went downstairs and played games on big touch screens. Dana loved the games, but Hamad preferred the space room. There was a screen on the ceiling, and it showed the stars. At one o'clock, they ate lunch in the cafe and then bought a small gift for their mother. They got home at five o'clock and were tired but very happy.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Hamad and Dana went to the Science Centre by car.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "They went to the Science Centre by bus.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "The guide gave them a map.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "A guide gave them a map and a free badge.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "They visited the robot show on the second floor.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "They took the lift to the second floor to see the robot show.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Dana liked the space room more than the games.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Dana loved the games and Hamad preferred the space room.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "They got home at five o'clock.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "They got home at five o'clock.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Look at the three pictures. Write a story of at least 50 words. Use ALL the words in the box.",
+    "Words: stadium, tickets, excited, match, cheer"
+   ],
+   "type": "writing",
+   "img": "img/g6-s1-test1-w1.png",
+   "model": "Last Friday, Omar and his father went to the stadium to watch a football match. They waited at the bus stop with a big bag and some tickets. Omar was very excited. When they arrived, they walked through the big gate and found their seats. The match was fantastic. The players ran quickly, and the crowd began to cheer. Omar cheered loudly when his team scored a goal. After the match, they went home happily. It was a wonderful day.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 50 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 50 words.",
+    "You use a game or an app at home. Write a short review of it for your school magazine. Say what it is, what you can do with it, and what is good and bad about it. Say if you would tell your friends to use it."
+   ],
+   "type": "writing",
+   "model": "My favourite app is a drawing app on my tablet. You can draw pictures, change the colours and save your work. It is easy to use, and it helps you to be creative. The good thing is that it is free, and you can use it without the internet. The bad thing is that it sometimes closes quickly, and then you lose your picture. I use it every weekend and I enjoy it very much. I think it is brilliant, so I would tell all my friends to download it.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 50 words.",
+   "items": []
+  }
+ ]
+}

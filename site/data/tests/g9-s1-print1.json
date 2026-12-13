@@ -1,0 +1,645 @@
+{
+ "id": "g9-s1-print1",
+ "grade": 9,
+ "semester": 1,
+ "title": "Mock Exams G 9 Sem.1 - Mock 1",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار شامل 1",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Where will Sultan's family eat dinner this year?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'This year, we are going to eat dinner at my grandfather's house.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print1-l1-q1-a.png",
+      "img/g9-s1-print1-l1-q1-b.png",
+      "img/g9-s1-print1-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What sport does the speaker prefer?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'I prefer swimming and cycling.' Chess is his brother's hobby.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print1-l1-q2-a.png",
+      "img/g9-s1-print1-l1-q2-b.png",
+      "img/g9-s1-print1-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What time does the match begin?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'Begins at a quarter past six' = 6:15. The gates open at five.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print1-l1-q3-a.png",
+      "img/g9-s1-print1-l1-q3-b.png",
+      "img/g9-s1-print1-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What did the speaker break?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'I broke my arm.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print1-l1-q4-a.png",
+      "img/g9-s1-print1-l1-q4-b.png",
+      "img/g9-s1-print1-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What do the families climb?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: It is the date harvest; families climb palm trees.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-print1-l1-q5-a.png",
+      "img/g9-s1-print1-l1-q5-b.png",
+      "img/g9-s1-print1-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-print1-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear an interview with Fatima, who organises a traditional festival in her town.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "When does the festival take place?",
+     "options": [
+      "in January",
+      "in March",
+      "in December"
+     ],
+     "answer": 1,
+     "answerText": "in March",
+     "explanation": "'It takes place in my town in March.'",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "What can visitors try?",
+     "options": [
+      "fishing",
+      "weaving",
+      "diving"
+     ],
+     "answer": 1,
+     "answerText": "weaving",
+     "explanation": "'Crafts such as weaving.'",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Who teaches the students songs?",
+     "options": [
+      "old people",
+      "their teachers",
+      "visitors"
+     ],
+     "answer": 0,
+     "answerText": "old people",
+     "explanation": "'The old people of the town teach them songs.'",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "How many stalls are there now?",
+     "options": [
+      "over a hundred",
+      "twenty",
+      "fifty"
+     ],
+     "answer": 0,
+     "answerText": "over a hundred",
+     "explanation": "'More than a hundred.'",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Where does any extra money go?",
+     "options": [
+      "the school",
+      "the mosque",
+      "the library"
+     ],
+     "answer": 2,
+     "answerText": "the library",
+     "explanation": "'Any extra money goes to the town library.'",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-print1-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "favourite",
+      "favour",
+      "favourable",
+      "favouring"
+     ],
+     "answer": 0,
+     "answerText": "favourite",
+     "explanation": "'My favourite holiday': the adjective.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "look",
+      "looks at",
+      "was looking at",
+      "am looking at"
+     ],
+     "answer": 2,
+     "answerText": "was looking at",
+     "explanation": "Past continuous interrupted by a past simple: was looking at.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "holding",
+      "held",
+      "holds",
+      "hold"
+     ],
+     "answer": 0,
+     "answerText": "holding",
+     "explanation": "Participle after 'was': was holding.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "ask",
+      "asked",
+      "asks",
+      "were asking"
+     ],
+     "answer": 1,
+     "answerText": "asked",
+     "explanation": "A short finished action: asked.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "quietest",
+      "quietly",
+      "quiet",
+      "quieter"
+     ],
+     "answer": 3,
+     "answerText": "quieter",
+     "explanation": "Comparative with 'than': quieter.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "tall",
+      "tallest",
+      "more tall",
+      "taller"
+     ],
+     "answer": 3,
+     "answerText": "taller",
+     "explanation": "Comparative with 'than': taller.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "younger",
+      "young",
+      "youngest",
+      "more young"
+     ],
+     "answer": 2,
+     "answerText": "youngest",
+     "explanation": "Superlative with 'the' and 'in the family': youngest.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "are drinking",
+      "were drinking",
+      "drink",
+      "drinks"
+     ],
+     "answer": 1,
+     "answerText": "were drinking",
+     "explanation": "'While' + past continuous: were drinking.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "talk",
+      "talked",
+      "talks",
+      "were talk"
+     ],
+     "answer": 1,
+     "answerText": "talked",
+     "explanation": "Past simple: talked for hours.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "will remember",
+      "remembered",
+      "remembers",
+      "remembering"
+     ],
+     "answer": 0,
+     "answerText": "will remember",
+     "explanation": "A promise or prediction: will remember.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "National Day is my (11) ______ holiday. Yesterday I (12) ______ old photographs when I found a picture of my grandfather. He was (13) ______ a small flag. I (14) ______ him about the past. He said that it was (15) ______ than today. My father is (16) ______ than my grandfather, and I am the (17) ______ in the family. While we (18) ______ tea, he told us a story. We (19) ______ for hours. I (20) ______ that day for ever.\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Moza loves history and old pictures. She is free at lunchtime, and she would like to listen to somebody explain what the pictures show. She does not want to pay at the door.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Moza: old pictures, noon, guide, free = Text D.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Qais enjoys words and rhythm and writes his own poems. He is free on Friday evening and would like to take part in a vote. He does not mind getting a ticket in advance.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Qais: poems, Friday evening, vote, ticket = Text A.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Yara has a young son who loves races and puppets. They can go to the park in the morning, and she wants help if the boy falls. She wants all activities to be free.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Yara: young son, morning, first aid, free = Text C.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Hilal likes cooking and wants to try local sweets. He is free late in the evening and would like to listen to music while he eats. He is careful about the environment and avoids plastic.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Hilal: sweets, late evening, music, bag = Text E.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Poetry Evening\nCome to the cultural centre on Friday at eight to hear young poets read their work. Each poet has five minutes, and the audience votes for the best poem of the night. Tea and sweets are free. Entry is by ticket only, and tickets are available at the front desk until Thursday at noon."
+    },
+    {
+     "id": "B",
+     "text": "B.  Weaving Stall\nLearn how to weave! Our stall in the market square shows how women make baskets and rugs from palm leaves. You can try for yourself and buy the finished product. A craftswoman is available every afternoon from three to six o'clock to answer your questions about the materials and the tools."
+    },
+    {
+     "id": "C",
+     "text": "C.  Children's Games\nBring your kids to the park for traditional games. There will be races, a treasure hunt and a puppet show every morning at ten. All games are free, and prizes are given to every child. A first-aid tent will be next to the entrance, and an adult must stay with each child."
+    },
+    {
+     "id": "D",
+     "text": "D.  Photo Exhibition\nSee the town as it was fifty years ago! The old school hall shows more than two hundred photographs of streets, boats and families. Entry is free, and a guide gives a talk at noon every day. You can also buy a book of the best pictures at a reduced price."
+    },
+    {
+     "id": "E",
+     "text": "E.  Food Market\nTaste the flavours of Oman! Local families sell halwa, dates, bread and many other treats in the main street from noon until midnight. Prices start at half a rial. Please bring your own bag, because we try to avoid plastic. A band plays traditional music every evening, so you can listen while you eat."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "Who cooks the same dish as her mother?",
+     "type": "short",
+     "accept": [
+      "grandmother",
+      "the writer's grandmother",
+      "my grandmother"
+     ],
+     "answerText": "the writer's grandmother",
+     "explanation": "Paragraph 2: my grandmother cooks the dish her mother cooked.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "Where does the writer's uncle live?",
+     "type": "short",
+     "accept": [
+      "Dubai",
+      "in Dubai"
+     ],
+     "answerText": "in Dubai",
+     "explanation": "Paragraph 2: my uncle, who lives in Dubai.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "When does the family gather?",
+     "type": "short",
+     "accept": [
+      "first day of Eid",
+      "on the first day of Eid",
+      "Eid",
+      "on Eid day"
+     ],
+     "answerText": "on Eid day",
+     "explanation": "Paragraph 2: the first day of Eid.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Who says that a person knows who he is?",
+     "type": "short",
+     "accept": [
+      "Mr Abdullah",
+      "a teacher",
+      "the teacher"
+     ],
+     "answerText": "Mr Abdullah",
+     "explanation": "Paragraph 3: Mr Abdullah says it.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What does offering coffee and dates show?",
+     "type": "short",
+     "accept": [
+      "kindness",
+      "generosity"
+     ],
+     "answerText": "kindness",
+     "explanation": "Paragraph 4: it shows kindness.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "Which customs may change?",
+     "type": "short",
+     "accept": [
+      "unfair or harmful",
+      "unfair or harmful customs",
+      "unfair customs",
+      "harmful customs"
+     ],
+     "answerText": "unfair or harmful ones",
+     "explanation": "Paragraph 5: customs that are unfair or harmful.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Why Do Traditions Matter?",
+   "passage": "In a fast-changing world, many people ask whether traditions still matter. Some young people think that old customs are boring or out of date. However, I believe that traditions are valuable, and I will explain three reasons for this.\nFirst, traditions connect us with our families. When my grandmother cooks the same dish that her mother cooked, she is not just feeding us; she is sharing a memory. In my family, we all gather on the first day of Eid, and my uncle, who lives in Dubai, always travels home. These moments make us feel that we belong to a group.\nSecond, traditions give us a sense of identity. Think about the Omani dress, the khanjar or the coffee ceremony. When visitors see them, they immediately recognise something special about our country. A teacher at my school, Mr Abdullah, says that a person who knows his traditions knows who he is.\nThird, traditions teach important values such as respect, generosity and patience. For example, the habit of offering guests coffee and dates shows kindness, while listening to older people teaches us to be humble. Many of these values are not taught in books.\nOf course, traditions should not stop progress, and no one wants to live in the past. Some customs may change when they are unfair or harmful. But we should keep the good ones and pass them on to the next generation. If we forget our traditions, we may lose a part of ourselves. That is why every family, school and town should keep celebrating them with pride.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'The whole village was waiting for the festival, but nobody expected what happened next.'",
+    "- What festival was it and who was there?",
+    "- What unexpected thing happened?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The whole village was waiting for the festival, but nobody expected what happened next. The drums were playing, and the children were running between the stalls. Suddenly, the electricity went off, and the entire square became dark.\n\nFor a moment, nobody moved. Then my grandfather lit an old lamp and began to sing a traditional song. One by one, the other villagers took out their own lamps. Soon the square was shining with hundreds of little lights, and everybody joined the singing.\n\nWhen the electricity came back an hour later, nobody wanted to switch the lights on. It was the most beautiful festival I have ever seen, and I realised that the best traditions need no machines.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Haitham (subject: A family tradition). Write a reply of at least 100 words.",
+    "Email: Hi! My teacher asked us to write about a family tradition for the school magazine. I'm thinking about our Friday lunch, but I am not sure if it is special enough. What tradition does your family have? Why is it important to you? Can you give me advice about how to write my article? Thanks! Haitham",
+    "In your reply, you must:",
+    "- thank him for his email",
+    "- describe a tradition in your family",
+    "- explain why it is important",
+    "- give advice about the article",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Haitham,\n\nThanks for your email. Your Friday lunch sounds like a lovely subject!\n\nIn my family, we have a tradition called the family night. Every Thursday evening, we sit together, drink tea and play a board game. My grandparents often join us and tell stories about the past.\n\nIt is important to me because we are all very busy during the week, and this is the only time that we really talk. I always feel closer to my parents after those evenings.\n\nMy advice for your article is to start with a short, interesting description. Then explain how you feel. Add a small story, because readers love real stories.\n\nGood luck with it!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

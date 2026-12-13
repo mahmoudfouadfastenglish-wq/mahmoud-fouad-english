@@ -1,0 +1,639 @@
+{
+ "id": "g8-s1-test3",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 3",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 3",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What will the weather be like after lunch?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "After lunch the sun will come out and it will be warm and sunny, so picture C.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test3-l1-q1-a.png",
+      "img/g8-s1-test3-l1-q1-b.png",
+      "img/g8-s1-test3-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What does the boy's father make?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The father makes machines that use the sun for energy, so picture B shows his job.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test3-l1-q2-a.png",
+      "img/g8-s1-test3-l1-q2-b.png",
+      "img/g8-s1-test3-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What colour were the trainers when they arrived?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The trainers arrived pink, although the girl had ordered black ones, so picture A fits.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test3-l1-q3-a.png",
+      "img/g8-s1-test3-l1-q3-b.png",
+      "img/g8-s1-test3-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What did the girl do after lunch?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "After lunch the girl chose to ride a camel while her brother tried sandboarding, so picture C.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test3-l1-q4-a.png",
+      "img/g8-s1-test3-l1-q4-b.png",
+      "img/g8-s1-test3-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Who checks the boxes every Monday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The eco-club checks the boxes every Monday, so the recycling club in picture B is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test3-l1-q5-a.png",
+      "img/g8-s1-test3-l1-q5-b.png",
+      "img/g8-s1-test3-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g8-s1-test3-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Yousef and Dana. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Yousef's parents want to go to the sea.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Yousef says his parents want to go to the mountains, not the sea.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Yousef did a diving course last year.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Yousef says he did a diving course last year.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Dana will stay at a farm for five days.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Dana says she will stay at the farm for five days.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Dana's grandfather has fifteen horses.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Dana's grandfather has twenty horses, not fifteen.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Yousef will take a photo if he sees a turtle.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Yousef promises to take a picture for Dana if he sees a turtle.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g8-s1-test3-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "faulty",
+      "second-hand",
+      "extinct"
+     ],
+     "answer": 1,
+     "answerText": "second-hand",
+     "explanation": "New radios are too expensive and this one is cheap, so a second-hand market fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "scientist",
+      "soil",
+      "assistant"
+     ],
+     "answer": 2,
+     "answerText": "assistant",
+     "explanation": "A person who works in a shop and serves customers is a shop assistant.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "was",
+      "were",
+      "be"
+     ],
+     "answer": 0,
+     "answerText": "was",
+     "explanation": "A small one is singular and the sentence is in the past, so was is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "pay",
+      "paid",
+      "paying"
+     ],
+     "answer": 1,
+     "answerText": "paid",
+     "explanation": "The text is in the past, so the past simple paid goes with he.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "valley",
+      "flood",
+      "receipt"
+     ],
+     "answer": 2,
+     "answerText": "receipt",
+     "explanation": "After buying something, you ask for a receipt as proof of payment.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "to",
+      "by",
+      "for"
+     ],
+     "answer": 0,
+     "answerText": "to",
+     "explanation": "Decided to needs a base verb, so the word to completes decided to exchange.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "tornado",
+      "manager",
+      "habitat"
+     ],
+     "answer": 1,
+     "answerText": "manager",
+     "explanation": "The person who apologised in the shop is the manager, who is in charge.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "tsunami",
+      "valley",
+      "refund"
+     ],
+     "answer": 2,
+     "answerText": "refund",
+     "explanation": "For a faulty product, a shop gives back your money, which is a refund.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "not",
+      "no",
+      "don't"
+     ],
+     "answer": 0,
+     "answerText": "not",
+     "explanation": "Told me not to waste money uses not before to plus a base verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "saved",
+      "save",
+      "saving"
+     ],
+     "answer": 1,
+     "answerText": "save",
+     "explanation": "If you save your money is a first conditional, so the result clause uses the base verb save.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last Saturday, Dad and I went to a (1) ______ market. He wanted to buy a cheap radio, because new ones are too expensive. The shop (2) ______ showed us several, and my father chose a small one that (3) ______ a bargain. He (4) ______ with cash and asked for a (5) ______ . The radio did not work, so he decided (6) ______ exchange it. The (7) ______ apologised and gave us a (8) ______ . My father told me (9) ______ to waste money. He said, 'If you (10) ______ your money, you will have more later.' I learned a lot that day."
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Rana wants to learn to dive in the summer, but her parents are worried because they think that the sea is dangerous.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Rana's parents think the sea is dangerous, and text F says a good instructor makes diving safe.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "A very big storm hit the coast late yesterday, and thousands of people had to leave their homes in the early morning.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "A storm hit the coast and people left home, and text E says schools opened as shelters.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Many farmers in our country are now using solar energy because it is clean and does not cost much money.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Farmers use solar energy, and text A says that if more people used renewable energy things would improve.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Last week, Omar saw an advert on television for a new phone, and he wanted it immediately because all his friends had one.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Omar wanted a new phone, and text D says his mother told him to save pocket money.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "The whole class went to the zoo on Tuesday, and the guide told them about some animals that are in danger.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The class heard about animals in danger, and text C talks about forests, habitats and letters.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. If more people used renewable energy, there would be less air pollution, and the planet would be healthier for everyone."
+    },
+    {
+     "id": "B",
+     "text": "B. The football match will start at four o'clock this afternoon, and the players must arrive at the stadium one hour before it begins."
+    },
+    {
+     "id": "C",
+     "text": "C. The students learned that cutting down forests destroys habitats, and they promised to write letters to the minister about it."
+    },
+    {
+     "id": "D",
+     "text": "D. His mother said that he should save his pocket money first, and then he could decide if he still wanted it."
+    },
+    {
+     "id": "E",
+     "text": "E. The government opened some schools as shelters, and volunteers brought blankets, food and warm drinks for everyone there."
+    },
+    {
+     "id": "F",
+     "text": "F. Her teacher explained that a good instructor, a proper mask and some practice would make it safe for beginners."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "What time did they leave the house?",
+     "type": "short",
+     "accept": [
+      "Six o'clock",
+      "6 o'clock",
+      "6:00",
+      "Six"
+     ],
+     "answerText": "Six o'clock",
+     "explanation": "They left the house at six o'clock.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "How many tomatoes did Noor count?",
+     "type": "short",
+     "accept": [
+      "Twelve",
+      "12"
+     ],
+     "answerText": "Twelve",
+     "explanation": "Noor counted the tomatoes to make sure there were twelve.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What kind of shop did they visit?",
+     "type": "short",
+     "accept": [
+      "A second-hand book shop",
+      "Second-hand books",
+      "A book shop",
+      "A second-hand shop"
+     ],
+     "answerText": "A second-hand book shop",
+     "explanation": "They visited a small shop that sells second-hand books.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "How much did Noor's book cost?",
+     "type": "short",
+     "accept": [
+      "One rial",
+      "1 rial",
+      "A rial"
+     ],
+     "answerText": "One rial",
+     "explanation": "The book cost only one rial.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What did Noor want to become?",
+     "type": "short",
+     "accept": [
+      "A travel writer",
+      "Travel writer"
+     ],
+     "answerText": "A travel writer",
+     "explanation": "Noor dreamed of becoming a travel writer.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "A day at the market",
+   "passage": "Last Friday, Noor went to the old market in her town with her grandmother. They left the house at six o'clock, because the best vegetables were sold early. Noor loved the market. There were colourful spices, fresh fish, handmade baskets and a lot of friendly sellers who called out to the customers.\nFirst, they went to the vegetable stalls. Her grandmother never bought anything without checking the price at three different stalls. She said that a clever customer could save a lot of money. Noor carried the heavy bags, and she counted the tomatoes to make sure that they had twelve.\nThen, they visited a small shop that sold second-hand books. Noor found a story about a girl who travelled around the world. It cost only one rial, and she was delighted. Her grandmother paid in cash and asked for a receipt, as she always did.\nAt nine o'clock, they had breakfast at a small café. They ate warm bread with honey and drank sweet tea. Noor told her grandmother about her dream of becoming a travel writer. Her grandmother smiled and said that if Noor worked hard, her dream would come true. Then they walked home slowly with full bags, and the sun was already hot.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The diagrams show the results of a survey about extreme sports. Two hundred students aged 13 and 14 answered the questions.\n\nThe bar chart shows that more than half of the students would like to try an extreme sport. Fifty-five per cent said yes, thirty-five per cent said no and ten per cent did not know.\n\nThe donut chart shows which sport the students would like to try most. Diving is the most popular sport, with thirty-five per cent. Thirty per cent chose sandboarding and twenty per cent chose rock climbing. Abseiling is the least popular, with fifteen per cent.\n\nIn conclusion, many students want to try an extreme sport, and diving and sandboarding are their favourites. I think extreme sports are exciting, but students must always wear a helmet and follow the instructor's advice to stay safe.",
+   "img": "img/g8-s1-test3-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Writing 1 data: Yes 55%, No 35%, Don't know 10%; Diving 35%, Sandboarding 30%, Rock climbing 20%, Abseiling 15%. Survey of 200 students."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Samia/Sami. Write an email to your friend Farah/Fahad telling her/him about a book or a film that you enjoyed.",
+    "Describe",
+    "• what it is about.",
+    "• why you liked it.",
+    "• which character you liked most.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Farah,\n\nHow are you? Last week I watched a film called The Lost Island, and I want to tell you about it. It is about a group of friends who travel by boat to an island and find an old map. They follow the map and have to solve many problems before they find a treasure.\n\nI liked the film because it was exciting and funny, and the scenery was beautiful. It also showed me that friends should help each other. My favourite character is Tariq, the captain. He is brave and clever, and he never gives up, even when the sea is dangerous.\n\nI think you will love it, so please watch it this weekend. Tell me what you think.\n\nBest wishes,\nSami",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks."
+  }
+ ],
+ "pageBreaks": true,
+ "inlineGaps": true
+}

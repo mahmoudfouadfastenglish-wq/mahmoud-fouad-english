@@ -1,0 +1,855 @@
+{
+ "id": "g12-s1-test9",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 - Semester 1 - Test 9",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار ٩",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a telephone conversation between a customer called Yusra and a man at a car rental company. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test9-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "How long does Yusra want the car?",
+     "type": "mcq",
+     "options": [
+      "two days",
+      "a week",
+      "three days"
+     ],
+     "answer": 2,
+     "answerText": "three days",
+     "explanation": "'for three days, from Thursday to Saturday.'",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "How much is the small car each day?",
+     "type": "mcq",
+     "options": [
+      "twenty-two rials",
+      "five rials",
+      "fifteen rials"
+     ],
+     "answer": 2,
+     "answerText": "fifteen rials",
+     "explanation": "'A small car costs fifteen rials a day.'",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "How far will she drive?",
+     "type": "mcq",
+     "options": [
+      "about five hundred kilometres",
+      "two hundred kilometres",
+      "a thousand kilometres"
+     ],
+     "answer": 0,
+     "answerText": "about five hundred kilometres",
+     "explanation": "'that is about five hundred kilometres.'",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "Why does the man suggest the medium car?",
+     "type": "mcq",
+     "options": [
+      "Kilometres are unlimited.",
+      "It is cheaper.",
+      "It is easier to park."
+     ],
+     "answer": 0,
+     "answerText": "Kilometres are unlimited.",
+     "explanation": "'It is twenty-two rials a day with unlimited kilometres.'",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "What is not included in the basic insurance?",
+     "type": "mcq",
+     "options": [
+      "the tyres",
+      "the second driver",
+      "the first hundred rials of damage"
+     ],
+     "answer": 2,
+     "answerText": "the first hundred rials of damage",
+     "explanation": "'you must pay the first hundred rials of any damage yourself.'",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Which two things must Yusra bring?",
+     "type": "mcq",
+     "options": [
+      "a driving licence and identity card",
+      "a passport only",
+      "two photographs"
+     ],
+     "answer": 0,
+     "answerText": "a driving licence and identity card",
+     "explanation": "'please bring your driving licence and your identity card.'",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "How must she pay?",
+     "type": "mcq",
+     "options": [
+      "in cash",
+      "by credit card",
+      "by cheque"
+     ],
+     "answer": 1,
+     "answerText": "by credit card",
+     "explanation": "'We also need a credit card, not cash.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a boy called Ali and a rowing team. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test9-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "How many boys did the coach choose first?",
+     "type": "short",
+     "accept": [
+      "four",
+      "4",
+      "four boys"
+     ],
+     "answerText": "four",
+     "explanation": "'the coach chose only four.'",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "Where did Ali watch the team train?",
+     "type": "short",
+     "accept": [
+      "on the beach",
+      "the beach",
+      "at the beach"
+     ],
+     "answerText": "on the beach",
+     "explanation": "'He went to the beach every afternoon.'",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "How long did he row without stopping?",
+     "type": "short",
+     "accept": [
+      "forty minutes",
+      "40 minutes"
+     ],
+     "answerText": "forty minutes",
+     "explanation": "'Ali rowed for forty minutes without stopping.'",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "Which place did his boat come in the first race?",
+     "type": "short",
+     "accept": [
+      "third",
+      "3rd",
+      "third place"
+     ],
+     "answerText": "third",
+     "explanation": "'Ali's boat came third.'",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "How long did the team train before the first race?",
+     "type": "mcq",
+     "options": [
+      "six weeks",
+      "two weeks",
+      "five months"
+     ],
+     "answer": 2,
+     "answerText": "five months",
+     "explanation": "'The team trained for five months before the first race.'",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "What did the coach ask the boys to write?",
+     "type": "mcq",
+     "options": [
+      "one mistake each",
+      "a letter to him",
+      "the name of the winner"
+     ],
+     "answer": 0,
+     "answerText": "one mistake each",
+     "explanation": "'to write down one mistake each.'",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "By how much did his boat win the second race?",
+     "type": "mcq",
+     "options": [
+      "two minutes",
+      "two seconds",
+      "one second"
+     ],
+     "answer": 1,
+     "answerText": "two seconds",
+     "explanation": "'his boat came first by two seconds.'",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "How often does Ali train now?",
+     "type": "mcq",
+     "options": [
+      "every afternoon",
+      "three days a week",
+      "six days a week"
+     ],
+     "answer": 2,
+     "answerText": "six days a week",
+     "explanation": "'Ali now trains six days a week.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Huda: It was (16) ______ a hot day that we stayed inside all the afternoon.\nSalim: It is no use (17) ______ about the weather. By the time we arrived, the film (18) ______.\nHuda: Neither of the answers (19) ______ correct, so I asked the teacher again.\nSalim: She asked me where I (20) ______, and I told her the name of my village. Then we went home and made tea.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "such",
+      "so"
+     ],
+     "answer": 0,
+     "answerText": "such",
+     "explanation": "Such a + adjective + noun: it was such a hot day.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "complaining",
+      "to complain"
+     ],
+     "answer": 0,
+     "answerText": "complaining",
+     "explanation": "It is no use is followed by the -ing form: it is no use complaining.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "had started",
+      "has started"
+     ],
+     "answer": 0,
+     "answerText": "had started",
+     "explanation": "By the time we arrived looks back from a past moment, so the past perfect is used.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "answerText": "is",
+     "explanation": "Neither of + plural noun takes a singular verb: neither of the answers is correct.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "lived",
+      "live"
+     ],
+     "answer": 0,
+     "answerText": "lived",
+     "explanation": "Reported question after asked: she asked me where I lived, with no change to the word order.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "He is always (21) ______, even when he is tired, and he greets every visitor at the door. The shop sells (22) ______ things like soap and paper, not expensive gifts. We left early to (23) ______ the heavy traffic in the centre of town. The number of students has (24) ______ from two hundred to three hundred in five years. I have (25) ______ finished the report, so we can send it today. The shop is in the old market, next to the bank, and we will meet there at six.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "polite",
+      "rude",
+      "silent"
+     ],
+     "answer": 0,
+     "answerText": "polite",
+     "explanation": "A person who greets every visitor at the door is polite.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "ordinary",
+      "rare",
+      "famous"
+     ],
+     "answer": 0,
+     "answerText": "ordinary",
+     "explanation": "Soap and paper are everyday things, so they are ordinary.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "avoid",
+      "meet",
+      "enter"
+     ],
+     "answer": 0,
+     "answerText": "avoid",
+     "explanation": "We left early so that we did not meet the traffic: we wanted to avoid it.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "increased",
+      "dropped",
+      "repeated"
+     ],
+     "answer": 0,
+     "answerText": "increased",
+     "explanation": "The number went up from two hundred to three hundred, so it increased.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "just",
+      "never",
+      "yet"
+     ],
+     "answer": 0,
+     "answerText": "just",
+     "explanation": "Just with the present perfect means a very short time ago.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "Students may eat in the reading room.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Water is allowed in the room, but food must stay outside.",
+     "star": false,
+     "passage": "The reading room is open again. You may bring water in a bottle with a lid, but please leave all food outside. The librarian checks the tables at the end of each day and asks everyone to put books back on the trolley."
+    },
+    {
+     "n": 27,
+     "stem": "The uncle takes honey twice a year.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "He collects the honey in April and again in October.",
+     "star": false,
+     "passage": "My uncle keeps bees behind his house. He collects the honey in April and again in October, and he says the autumn harvest is usually better. This year he gave me a small jar to take home after the second harvest."
+    },
+    {
+     "n": 28,
+     "stem": "The clinic is inside the supermarket.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The clinic is outside the supermarket.",
+     "star": false,
+     "passage": "The health clinic is outside the supermarket, beside the entrance to the car park. You can come for a blood test without an appointment. If you have been here before, please bring your identity card and any medical papers you were given."
+    },
+    {
+     "n": 29,
+     "stem": "Khalid passed the driving test the first time.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "He failed twice before passing.",
+     "star": false,
+     "passage": "I finally passed my driving test last week. I had already failed it twice, once for stopping too suddenly and once for parking badly. My teacher thought I was nervous, so I took four extra lessons before I tried again."
+    },
+    {
+     "n": 30,
+     "stem": "There is no afternoon bus for the students.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Only the morning bus service will run.",
+     "star": false,
+     "passage": "School buses will still collect students in the morning, but there will be no afternoon service. The company uses the buses for other work after two o'clock. Students should arrange a lift home or use the public bus outside the gate."
+    },
+    {
+     "n": 31,
+     "stem": "Amal works at night.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Amal usually works four nights before taking three days off.",
+     "star": false,
+     "passage": "Amal has worked in the children's ward for six years. She usually works four nights and then has three days off. She likes the ward at night because it is quieter, and she finds it easier to concentrate on her work."
+    },
+    {
+     "n": 32,
+     "stem": "Residents can change the outside walls without permission.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Residents need written permission to change the outside walls.",
+     "star": false,
+     "passage": "Residents of the staff flats must not change the outside walls or paint the doors a different colour without written permission. If you would like to make repairs, please contact the office first and tell us what work needs to be done."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email and choose the correct option."
+   ],
+   "passage": "From: saif.alrashdi@mail.om\nTo: hamza.albadi@mail.om\nSubject: My new job in Salalah\n\nDear Hamza,\n\nI hope you and your family are well. I have some news: I have accepted a job in Salalah, and I will move there at the beginning of next month.\n\nThe work is in a company that sells farm equipment. I will be in charge of the office in Salalah, with three people working under me. The pay is better than my old job by about a hundred and fifty rials a month, and the company pays for a small flat near the sea for the first year.\n\nThe difficult part is the family. My wife's parents live in Muscat, and our children are in the middle of the school year. We have decided that they will stay in Muscat until June, and I will drive back every second weekend. It is about ten hours, so I will leave on Thursday evening after work.\n\nWe will need a bigger flat in Salalah later, so if you hear of anything suitable near a school, please tell me. And when you come to Salalah in the summer, you must stay with us.\n\nThe company has offices in Muscat and Salalah, and the office in Salalah is new. My new manager says that the first month will be training: I will visit farms with an engineer and learn how the machines work. After that I will answer the telephone and prepare the orders, and I will travel to the farms when a machine needs repair. I have never sold anything before, so I am a little nervous, but the manager says that farmers ask good questions and that the answers are not difficult.\n\nThe flat that the company pays for has two rooms and a small kitchen, and it is ten minutes from the office on foot. I will send you some photographs when I arrive. I have also asked about schools for the children: there is a good school near the flat, so they can join it in September if we decide to move the family next year.\n\nMy wife is worried about the long drive, so I have promised to telephone her every evening and to stop for a rest on the way. I will write again after my first week at work.\n\nBest wishes,\nSaif",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "What is Saif's news?",
+     "type": "mcq",
+     "options": [
+      "He has a new job.",
+      "He is buying a house.",
+      "He is leaving the country."
+     ],
+     "answer": 0,
+     "answerText": "He has a new job.",
+     "explanation": "'I have accepted a job in Salalah.'",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "What does the company sell?",
+     "type": "mcq",
+     "options": [
+      "cars",
+      "furniture",
+      "farm equipment"
+     ],
+     "answer": 2,
+     "answerText": "farm equipment",
+     "explanation": "'a company that sells farm equipment.'",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "How many people will work under Saif?",
+     "type": "mcq",
+     "options": [
+      "two",
+      "four",
+      "three"
+     ],
+     "answer": 2,
+     "answerText": "three",
+     "explanation": "'with three people working under me.'",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "How much more will he earn?",
+     "type": "mcq",
+     "options": [
+      "about 150 rials a month",
+      "about 100 rials a month",
+      "about 250 rials a month"
+     ],
+     "answer": 0,
+     "answerText": "about 150 rials a month",
+     "explanation": "'better than my old job by about a hundred and fifty rials a month.'",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "What does the company pay for?",
+     "type": "mcq",
+     "options": [
+      "the children's school",
+      "a flat for the first year",
+      "the car and fuel"
+     ],
+     "answer": 1,
+     "answerText": "a flat for the first year",
+     "explanation": "'the company pays for a small flat near the sea for the first year.'",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "When will his family move?",
+     "type": "mcq",
+     "options": [
+      "next month",
+      "in December",
+      "in June"
+     ],
+     "answer": 2,
+     "answerText": "in June",
+     "explanation": "'they will stay in Muscat until June.'",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "How often will Saif drive back?",
+     "type": "mcq",
+     "options": [
+      "every second weekend",
+      "every week",
+      "once a month"
+     ],
+     "answer": 0,
+     "answerText": "every second weekend",
+     "explanation": "'I will drive back every second weekend.'",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "What does Saif ask Hamza to do?",
+     "type": "mcq",
+     "options": [
+      "lend him money",
+      "tell him about flats",
+      "look after his children"
+     ],
+     "answer": 1,
+     "answerText": "tell him about flats",
+     "explanation": "'if you hear of anything suitable near a school, please tell me.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text and answer the questions. Part One: write a short answer. Part Two: choose the correct option."
+   ],
+   "passage": "The wooden boats called dhows were built in Oman for hundreds of years, and the town of Sur was famous for them. A dhow was made by hand from teak wood brought from India, and it could be thirty metres long. The wood was bent over a fire and fixed with wooden nails, because metal nails rust in sea water.\n\nBuilding a dhow took a team of men and many months. One man, the master builder, decided the shape of the boat without a drawing: he kept the measurements in his head and passed them to his sons. The boat was used for fishing, for carrying goods to East Africa, and for diving for pearls.\n\nThe last big dhows were built in the 1960s, when engines and steel ships took the place of sails. A few master builders are still alive, and the government has built a school in Sur where young men learn the old skills. One large dhow, the Jewel of Muscat, was built in 2009 and sailed to Singapore as a gift. It used no engine at all, only sails and the wind, exactly like the boats of a thousand years ago.\n\nThe wood came from India on small ships that carried it across the sea, and the journey took about a month when the wind was good. A master builder chose the wood himself and left it to dry for a year before the work began. The ribs of the boat were cut from bent branches, and the planks were fixed one by one, so the boat could bend a little in a heavy sea and not break.\n\nThe crew of a large dhow was between twenty and thirty men. They slept on the deck, cooked rice in a small box of sand, and used the stars to find their way at night. The captain kept a record of the winds in his head, and the same families sailed the same route for many years. Goods such as dates, fish and frankincense went north, and cloth, rice and timber came back.\n\nToday a few dhows still sail for tourists and for races, and the old shipyard in Sur is a place that visitors like to see. Young men who learn there can find work repairing wooden boats for museums and for families who keep a boat for pleasure. Some of these wooden boats are more than fifty years old.",
+   "passageTitle": "Dhows of Sur",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "Which town was famous for dhows?",
+     "type": "short",
+     "accept": [
+      "Sur",
+      "in Sur",
+      "the town of Sur"
+     ],
+     "answerText": "Sur",
+     "explanation": "'the town of Sur was famous for them.'",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "What wood was used?",
+     "type": "short",
+     "accept": [
+      "teak",
+      "teak wood",
+      "wood from India"
+     ],
+     "answerText": "teak",
+     "explanation": "'made by hand from teak wood brought from India.'",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "What fixed the wood instead of metal nails?",
+     "type": "short",
+     "accept": [
+      "wooden nails",
+      "wood nails",
+      "nails of wood"
+     ],
+     "answerText": "wooden nails",
+     "explanation": "'fixed with wooden nails, because metal nails rust.'",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "Where were the measurements kept?",
+     "type": "short",
+     "accept": [
+      "in his head",
+      "his head",
+      "in the master's head"
+     ],
+     "answerText": "in his head",
+     "explanation": "'he kept the measurements in his head.'",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "When were the last big dhows built?",
+     "type": "short",
+     "accept": [
+      "in the 1960s",
+      "the 1960s",
+      "1960s"
+     ],
+     "answerText": "in the 1960s",
+     "explanation": "'The last big dhows were built in the 1960s.'",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "Where was the Jewel of Muscat sent?",
+     "type": "short",
+     "accept": [
+      "Singapore",
+      "to Singapore"
+     ],
+     "answerText": "Singapore",
+     "explanation": "'sailed to Singapore as a gift.'",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "How long could a dhow be?",
+     "type": "mcq",
+     "options": [
+      "twenty metres",
+      "fifty metres",
+      "thirty metres"
+     ],
+     "answer": 2,
+     "answerText": "thirty metres",
+     "explanation": "'it could be thirty metres long.'",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "What was a dhow used for?",
+     "type": "mcq",
+     "options": [
+      "fishing and carrying goods",
+      "carrying only passengers",
+      "racing"
+     ],
+     "answer": 0,
+     "answerText": "fishing and carrying goods",
+     "explanation": "'used for fishing, for carrying goods to East Africa, and for diving for pearls.'",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "What replaced sails in the 1960s?",
+     "type": "mcq",
+     "options": [
+      "wooden boats",
+      "engines and steel ships",
+      "larger dhows"
+     ],
+     "answer": 1,
+     "answerText": "engines and steel ships",
+     "explanation": "'engines and steel ships took the place of sails.'",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "How did the Jewel of Muscat travel?",
+     "type": "mcq",
+     "options": [
+      "with a small engine",
+      "behind another ship",
+      "only by sails"
+     ],
+     "answer": 2,
+     "answerText": "only by sails",
+     "explanation": "'It used no engine at all, only sails and the wind.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'Sport should be a required subject in every school.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I agree that sport should be a required subject in every school. First, young people sit for many hours every day, and sport is the only exercise some of them get. A student who plays football twice a week sleeps better and concentrates more in class. Second, sport teaches lessons that are hard to teach in a classroom: a team must share, wait, lose and try again. Third, sport keeps students away from their phones for an hour, which is good for their eyes and their minds. Some parents say that sport takes time from examinations, and that not every student likes games. In my opinion, schools can offer many kinds of sport, from swimming to walking, so that every student finds one he enjoys.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about a day when you received good news.",
+    "Include details such as:",
+    "•  Where you were when the news arrived",
+    "•  Who was with you",
+    "•  How you heard the news",
+    "•  How you and the people around you felt",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "Last March I was waiting for my examination results with my family. The results were to appear on the school website at ten in the morning, and I woke up at six. I could not eat. My mother made tea and told me to sit down, and my father pretended to read the newspaper. At ten o'clock the page was slow, and my brother kept pressing the button. When the marks appeared, I saw eighty-six in English, which was much higher than I expected. I shouted, and my mother put her hand over her mouth. My father telephoned my grandmother at once, and she cried on the telephone. That evening my uncle came with a box of sweets. I felt light for a week.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}

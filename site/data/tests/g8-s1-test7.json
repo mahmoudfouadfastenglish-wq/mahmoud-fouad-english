@@ -1,0 +1,637 @@
+{
+ "id": "g8-s1-test7",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 7",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 7",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What was the boy's favourite day in Egypt?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The boy says his favourite day was the boat trip on the Nile, so picture B.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test7-l1-q1-a.png",
+      "img/g8-s1-test7-l1-q1-b.png",
+      "img/g8-s1-test7-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What did the girl bake last Saturday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The girl made a lemon cake last Saturday, and biscuits are only for next week.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test7-l1-q2-a.png",
+      "img/g8-s1-test7-l1-q2-b.png",
+      "img/g8-s1-test7-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Where can students use their phones now?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Students can now use their phones in the library at break time, so picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test7-l1-q3-a.png",
+      "img/g8-s1-test7-l1-q3-b.png",
+      "img/g8-s1-test7-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What does the girl do to help her father on Fridays?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "On Fridays the girl cleans the car to help her father, so picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test7-l1-q4-a.png",
+      "img/g8-s1-test7-l1-q4-b.png",
+      "img/g8-s1-test7-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What did the coach ask the boy to do on Monday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The coach asked the boy to swim two lengths of the pool on Monday.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test7-l1-q5-a.png",
+      "img/g8-s1-test7-l1-q5-b.png",
+      "img/g8-s1-test7-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g8-s1-test7-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Fahad and Sara. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Sara went to Sur with her cousins.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Sara says she went to Sur with her cousins.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "A big wooden boat takes about six months to build.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "A big wooden boat takes almost two years to build, not six months, so False.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Sara saw some dolphins during the boat trip.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Sara did not see dolphins this time, only colourful fish.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "The restaurant near the port was cheap.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Sara says the restaurant near the port was cheap and delicious.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Sara bought a small wooden boat as a souvenir.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Sara says she bought a small wooden boat for her room.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g8-s1-test7-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "take",
+      "took",
+      "taken"
+     ],
+     "answer": 1,
+     "answerText": "took",
+     "explanation": "Last week shows a finished past time, so the past simple took is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "castles",
+      "tides",
+      "helmets"
+     ],
+     "answer": 0,
+     "answerText": "castles",
+     "explanation": "A fort is a famous old building like a castle, so castles fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "thin",
+      "weak",
+      "thick"
+     ],
+     "answer": 2,
+     "answerText": "thick",
+     "explanation": "Old fort walls are strong and big, so thick is the word that fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "boring",
+      "terrible",
+      "amazing"
+     ],
+     "answer": 2,
+     "answerText": "amazing",
+     "explanation": "A view from a tower is amazing, which fits the happy tone of the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "taller",
+      "tall",
+      "tallest"
+     ],
+     "answer": 0,
+     "answerText": "taller",
+     "explanation": "Than me follows a comparative adjective, so taller is the right form.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "saw",
+      "seen",
+      "see"
+     ],
+     "answer": 1,
+     "answerText": "seen",
+     "explanation": "Had never seen uses the past perfect, which needs the past participle seen.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "will",
+      "did",
+      "would"
+     ],
+     "answer": 2,
+     "answerText": "would",
+     "explanation": "If I had a time machine is a second conditional, so the result needs would.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "receipts",
+      "souvenirs",
+      "queues"
+     ],
+     "answer": 1,
+     "answerText": "souvenirs",
+     "explanation": "Tourists buy small gifts to remember a trip, and these are called souvenirs.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "definitely",
+      "definite",
+      "definition"
+     ],
+     "answer": 0,
+     "answerText": "definitely",
+     "explanation": "An adverb is needed before the verb, so definitely completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "families",
+      "family's",
+      "family"
+     ],
+     "answer": 2,
+     "answerText": "family",
+     "explanation": "After my, a singular noun is needed, so family fits with my family.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last week, my class (1) ______ a trip to Nizwa Fort. It is one of the most famous (2) ______ in Oman. The walls are very (3) ______ and strong. The view from the tower was (4) ______. My friend Ali is (5) ______ than me, so he reached the top first. I had never (6) ______ such an old building before. If I had a time machine, I (7) ______ go back and meet the builders. Before we left, we bought some (8) ______ from the souq. I will (9) ______ visit this place again with my (10) ______."
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Hamda is making a presentation about ancient Egypt for her history class. She is looking for photographs of the pyramids on the internet.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Hamda prepares a presentation on Egypt, and text C says she found a photo of a statue.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Our football team trains every Tuesday and Thursday. Last week, the coach told us that the next match will be very important.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The football team has an important match, and text D says they must win to join the final.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "My brother bought a new phone yesterday, but he lost it on the same day. He is very upset because it was expensive.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "The brother lost his expensive phone, and text F says he will save money for a cheaper one.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "A tornado hit the small town on Sunday afternoon. The sky became dark, and the wind blew so hard that roofs flew away.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "A tornado hit the town, and text B says the rescue team helped everybody leave the area.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "I'd love to try rock climbing during the holiday. I've never done it before, but my cousin does it every weekend.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The speaker has never climbed, and text A says the cousin will teach the basics first.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. He says that he will teach me the basics first, and then we will climb a small wall near his house."
+    },
+    {
+     "id": "B",
+     "text": "B. The rescue team arrived at once, and they helped everybody leave the area before the wind became stronger."
+    },
+    {
+     "id": "C",
+     "text": "C. She has already found one photo of a very old statue, and she wants to put it on the first slide."
+    },
+    {
+     "id": "D",
+     "text": "D. We must win it to join the final round, so everybody should come early, and nobody should be late."
+    },
+    {
+     "id": "E",
+     "text": "E. The train to Dubai leaves at eight in the morning, and the tickets can be bought at the station or online without any extra cost."
+    },
+    {
+     "id": "F",
+     "text": "F. He decided to save some money from his pocket allowance, and he hopes to buy a cheaper one next month."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "Which city did Khalid's family move to?",
+     "type": "short",
+     "accept": [
+      "Sohar",
+      "To Sohar"
+     ],
+     "answerText": "Sohar",
+     "explanation": "Khalid's family had just moved to Sohar from Salalah, so Sohar.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What did Khalid eat at the first break?",
+     "type": "short",
+     "accept": [
+      "A sandwich",
+      "His sandwich"
+     ],
+     "answerText": "A sandwich",
+     "explanation": "Khalid ate his sandwich at the first break.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "How many goals did Khalid score?",
+     "type": "short",
+     "accept": [
+      "Two",
+      "2",
+      "Two goals"
+     ],
+     "answerText": "Two",
+     "explanation": "Khalid scored two goals.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "How long had Khalid played in a club?",
+     "type": "short",
+     "accept": [
+      "Three years",
+      "For three years",
+      "3 years"
+     ],
+     "answerText": "Three years",
+     "explanation": "Khalid had played in a club in Salalah for three years.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "Who made tea and sweet dates?",
+     "type": "short",
+     "accept": [
+      "Majid's mother",
+      "His mother",
+      "Majid's mum"
+     ],
+     "answerText": "Majid's mother",
+     "explanation": "Majid's mother made them tea and sweet dates.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "The new student",
+   "passage": "On Sunday morning, a new student joined Class 8A. His name was Khalid, and his family had just moved to Sohar from Salalah. He was shy, and he did not know anybody in the school.\n\nAt the first break, Khalid sat alone on a bench in the yard and ate his sandwich. A boy named Majid noticed him and walked over. \"Hello! I'm Majid. Would you like to play football with us?\" he asked. Khalid was very surprised, but he smiled and said, \"Yes, thank you.\"\n\nDuring the game, Khalid scored two goals, and his new team won five to three. All the boys were impressed. \"You're a great player!\" Majid said. \"Why don't you join the school team?\" Khalid said that he had played in a club in Salalah for three years.\n\nAfter school, Majid invited Khalid to his house. They did their homework together, and Majid's mother made them some tea and sweet dates. Khalid felt much happier than in the morning.\n\nThe next day, the coach put Khalid's name on the school team list. When he heard the news, Khalid could not stop smiling. He called his mother at once and told her about his wonderful first week. \"Now I have a real friend,\" he said."
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The diagrams show the results of a survey about holidays. Two hundred students aged 13 and 14 answered the questions.\n\nThe bar chart shows that travelling in the summer is very popular. Seventy per cent of the students said yes, while twenty per cent said no and only ten per cent did not know.\n\nThe donut chart shows where the students prefer to go. The beach is the most popular place, with forty per cent. Thirty per cent of the students prefer the mountains and twenty per cent prefer a big city. The desert is the least popular, at only ten per cent.\n\nIn conclusion, most students like to travel in summer, and the beach is their favourite place. I think families should visit different places in Oman because our country has many beautiful and interesting places.",
+   "img": "img/g8-s1-test7-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Writing 1 data: Yes 70%; No 20%; Don't know 10%; The beach 40%; The mountains 30%; A big city 20%; The desert 10%. Survey of 200 students."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Samia/Sami. Write an email to your friend Farah/Fahad telling her/him about a historical place that you visited.",
+    "Describe",
+    "• where the place was.",
+    "• what you saw and learned.",
+    "• how you felt.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Farah,\n\nHow are you? I am writing to tell you about a historical place that I visited last month. My family and I went to Nizwa Fort, which is one of the most famous forts in Oman.\n\nFirst, we walked through the big wooden door, and the guide told us the fort was more than three hundred years old. Then we climbed to the top of the tower, and we could see the whole town and the date palms. After that, we bought some small souvenirs from the souq next to the fort.\n\nI felt amazed and proud because our ancestors built such a strong and beautiful place. I took many photos, and I will send them to you soon.\n\nNext time, you should come with us. I am sure you would love it!\n\nBest wishes,\nSamia",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks."
+  }
+ ]
+}

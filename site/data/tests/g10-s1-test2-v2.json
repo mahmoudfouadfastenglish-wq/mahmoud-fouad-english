@@ -1,0 +1,792 @@
+{
+ "id": "g10-s1-test2-v2",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 2 (new recordings)",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 2 (تسجيلات جديدة)",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between Salma and Yousef. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Mrs. Khadija said the students can choose any ______.",
+     "options": [
+      "country",
+      "famous person",
+      "ancient civilisation"
+     ],
+     "answer": 2,
+     "answerText": "ancient civilisation",
+     "explanation": "Yousef reports that Mrs. Khadija allows any ancient civilisation as a topic.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "Salma says the Maya built huge ______.",
+     "options": [
+      "pyramids",
+      "forts",
+      "ships"
+     ],
+     "answer": 0,
+     "answerText": "pyramids",
+     "explanation": "Salma mentions that the Maya built huge pyramids and a clever calendar.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "Yousef watched a documentary about ______ last week.",
+     "options": [
+      "the Romans",
+      "the Egyptians",
+      "the Sumerians"
+     ],
+     "answer": 1,
+     "answerText": "the Egyptians",
+     "explanation": "Yousef watched a documentary about the Egyptians the week before.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "The students finally choose ______ for their project.",
+     "options": [
+      "the Maya",
+      "the ancient Greeks",
+      "the Egyptians"
+     ],
+     "answer": 1,
+     "answerText": "the ancient Greeks",
+     "explanation": "Salma suggests the ancient Greeks and Yousef agrees, so that is their choice.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "They must present the project on ______.",
+     "options": [
+      "Thursday",
+      "Sunday",
+      "Wednesday"
+     ],
+     "answer": 2,
+     "answerText": "Wednesday",
+     "explanation": "Yousef says the presentation is on Wednesday in the first lesson.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Each student will speak for ______ minutes.",
+     "options": [
+      "5",
+      "15",
+      "50"
+     ],
+     "answer": 0,
+     "answerText": "5",
+     "explanation": "Salma says each of them will speak for five minutes.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "They will start their research in the ______.",
+     "options": [
+      "library",
+      "computer lab",
+      "museum"
+     ],
+     "answer": 0,
+     "answerText": "library",
+     "explanation": "Yousef suggests starting the research in the library after school.",
+     "type": "mcq",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test2-l1-v2.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about the news.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "Task Two: Listen. For each item, indicate whether the statement is True or False.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "When did the first printed newspapers appear? (century)",
+     "type": "short",
+     "accept": [
+      "the seventeenth century",
+      "seventeenth century",
+      "early seventeenth century",
+      "17th century",
+      "the early seventeenth century"
+     ],
+     "answerText": "early seventeenth century",
+     "explanation": "The talk dates the first printed newspapers to the early seventeenth century.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "Which invention let reporters send messages across a country in minutes?",
+     "type": "short",
+     "accept": [
+      "the telegraph",
+      "telegraph",
+      "a telegraph"
+     ],
+     "answerText": "the telegraph",
+     "explanation": "The telegraph let reporters send a message across a country in minutes.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "What brought the news into people's homes in the 1920s?",
+     "type": "short",
+     "accept": [
+      "radio",
+      "the radio"
+     ],
+     "answerText": "radio",
+     "explanation": "In the 1920s radio carried the news into people's homes.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "Which problem does fast online news create?",
+     "type": "short",
+     "accept": [
+      "fake news",
+      "false stories"
+     ],
+     "answerText": "fake news",
+     "explanation": "Fast online news brings the problem of fake news, the speaker warns.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "stem": "The first printed newspapers were cheap.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Only a few people could buy them because they were expensive.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Television allowed people to see events as they happened.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Television let people watch events as they happened.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "Today anyone with a phone can publish a story.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Anyone with a phone can publish a story or photo.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "The speaker says we should share exciting stories quickly.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The speaker advises waiting before sharing exciting stories.",
+     "type": "tf",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test2-l2-v2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "The ancient (16) ______ of Egypt is famous all over the world. Every year, thousands of tourists visit the pyramids and learn about its history. Archaeologists often (17) ______ new objects in the sand. An (18) ______ studies the things that were found in old buildings and graves. The Egyptians were also skilled in (19) ______ , so they grew food near the River Nile and sold it to other countries. Today, many people believe that it is important to (20) ______ our history and protect old monuments for the next generation.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "century",
+      "community",
+      "commodity",
+      "civilisation"
+     ],
+     "answer": 3,
+     "answerText": "civilisation",
+     "explanation": "Egypt is a famous ancient civilisation, meaning a society with its own culture.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "respect",
+      "inhabit",
+      "promote",
+      "discover"
+     ],
+     "answer": 3,
+     "answerText": "discover",
+     "explanation": "Archaeologists discover objects in the sand, which means they find them.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "entrepreneur",
+      "journalist",
+      "archaeologist",
+      "merchant"
+     ],
+     "answer": 2,
+     "answerText": "archaeologist",
+     "explanation": "An archaeologist is the person who studies old buildings and graves.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "education",
+      "agriculture",
+      "equality",
+      "charity"
+     ],
+     "answer": 1,
+     "answerText": "agriculture",
+     "explanation": "Growing food near the Nile shows the Egyptians were skilled in agriculture.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "charge",
+      "inhabit",
+      "switch",
+      "respect"
+     ],
+     "answer": 3,
+     "answerText": "respect",
+     "explanation": "Respecting history means treating the past with care and protecting monuments.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  I read that this old castle (21) ______ (was / were) built in the sixteenth century.\nSpeaker B:  Yes, and it (22) ______ (restored / was restored) last year. It looks beautiful now.\nSpeaker A:  I would like to visit it, (23) ______ (but / or) I don't have a car.\nSpeaker B:  We can go by bus. The tickets are cheap. (24) ______ (However, / In addition,) the bus stops near the entrance.\nSpeaker A:  Great! Shall we go on Friday (25) ______ (or / and) Saturday?\nSpeaker B:  Friday is better for me, because we will not have homework after the weekend, and the weather will be cooler.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 0,
+     "answerText": "was",
+     "explanation": "Castle is singular, so the past passive uses was built.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "restored",
+      "was restored"
+     ],
+     "answer": 1,
+     "answerText": "was restored",
+     "explanation": "The castle did not do the work itself, so the past passive is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "but",
+      "or"
+     ],
+     "answer": 0,
+     "answerText": "but",
+     "explanation": "But marks the contrast between wanting to visit and having no car.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "However,",
+      "In addition,"
+     ],
+     "answer": 1,
+     "answerText": "In addition,",
+     "explanation": "In addition adds the useful fact that the bus stops near the entrance.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "or",
+      "and"
+     ],
+     "answer": 0,
+     "answerText": "or",
+     "explanation": "Or offers a choice between two possible days for the visit.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "When Hind was ten years old, her village in the mountains faced the worst summer anyone could remember. It had not rained for eleven months, and the small stream near her house, which usually flowed all year, became a line of dry stones. Every morning, Hind and her mother walked two kilometres to the well to carry water home in heavy buckets.\nHind's father worked in a nearby town and came home only on Fridays. When he arrived one evening, he brought bad news. \"The farmers in the valley are losing their date palms,\" he said. \"Without water, the trees will not survive another summer.\" Hind looked at her mother, who said nothing, but her eyes were sad.\nThat night, Hind could not sleep. She remembered a lesson about climate change at school. Her teacher, Mr. Rashid, had explained that rising temperatures cause longer droughts in some places. He had also said that people could not stop the weather, but they could change their habits. In the morning, Hind decided to do something.\nShe asked her friends to meet under the old tree and shared her ideas. First, they would collect the water from washing hands and vegetables and use it for the plants. Second, they would ask every family to fix leaking taps. Third, they would build a small tank to catch rainwater for the day when the rain finally came. Nine children promised to help.\nDuring the next month, the children visited every house. At first, some adults laughed, but others listened carefully. Hind's neighbour, Mr. Hamoud, was the first to repair his tap. After a week, he told everyone that he was saving about twenty buckets of water a day. Slowly, other families followed his example.\nBuilding the tank was not easy. The children had no money, so they asked the mechanic and the carpenter of the village for old barrels and pipes. On Saturdays, they dug a hole behind the school and carried stones from the dry stream. Hind's mother brought tea for the workers, and some of the adults who had laughed at first came to help. By the end of October, the tank was ready, and everyone was waiting for the sky to change.\nIn November, thunder finally rolled over the mountains, and heavy rain filled the new tank in only two nights. The water was enough to give the palm trees a drink for six weeks, and the villagers cheered in the street.\nToday, Hind is fifteen, and the tank is still there. Every child in the village learns how to save water at school, and Hind is the leader of the school environment club. She says that the drought taught her an important lesson: \"Even a small action can make a big difference if many people join in.\"",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "It had not rained in Hind's village for ______.",
+     "options": [
+      "three months",
+      "two years",
+      "eleven months"
+     ],
+     "answer": 2,
+     "answerText": "eleven months",
+     "explanation": "The first paragraph says the village had no rain for eleven months.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "Hind and her mother walked ______ to the well.",
+     "options": [
+      "200 metres",
+      "12 kilometres",
+      "2 kilometres"
+     ],
+     "answer": 2,
+     "answerText": "2 kilometres",
+     "explanation": "Hind and her mother walked two kilometres to the well each morning.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "Hind's father came home only on ______.",
+     "options": [
+      "Sundays",
+      "Fridays",
+      "Mondays"
+     ],
+     "answer": 1,
+     "answerText": "Fridays",
+     "explanation": "Her father worked in a nearby town and returned only on Fridays.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "The teacher who explained climate change was ______.",
+     "options": [
+      "Mr. Hamoud",
+      "Hind's uncle",
+      "Mr. Rashid"
+     ],
+     "answer": 2,
+     "answerText": "Mr. Rashid",
+     "explanation": "Mr. Rashid is the teacher who explained climate change at school.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "______ children promised to help Hind.",
+     "options": [
+      "Five",
+      "Nineteen",
+      "Nine"
+     ],
+     "answer": 2,
+     "answerText": "Nine",
+     "explanation": "Nine children promised to help Hind after her talk under the tree.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "The first person to repair a tap was ______.",
+     "options": [
+      "Mr. Hamoud",
+      "Mr. Rashid",
+      "Hind's father"
+     ],
+     "answer": 0,
+     "answerText": "Mr. Hamoud",
+     "explanation": "Mr. Hamoud repaired his tap first and told everyone about the saving.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "Mr. Hamoud saved about ______ buckets of water a day. (number)",
+     "type": "short",
+     "accept": [
+      "twenty",
+      "20"
+     ],
+     "answerText": "twenty",
+     "explanation": "He reported saving about twenty buckets of water every day.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "Heavy rain filled the tank in ______.",
+     "type": "short",
+     "accept": [
+      "November",
+      "in November"
+     ],
+     "answerText": "November",
+     "explanation": "The rain came in November and filled the new tank in two nights.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "The water was enough for the palm trees for ______ weeks. (number)",
+     "type": "short",
+     "accept": [
+      "six",
+      "6"
+     ],
+     "answerText": "six",
+     "explanation": "The stored water gave the palm trees a drink for six weeks.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Hind is now the leader of the school ______ club.",
+     "type": "short",
+     "accept": [
+      "environment",
+      "environmental"
+     ],
+     "answerText": "environment",
+     "explanation": "Hind now leads the school environment club, as the last paragraph says.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Some people say that learning about ancient civilisations is a waste of time because the world has changed so much. In my opinion, studying ancient history is important for students, and I would like to explain why.\nFirst, ancient history helps us understand where our ideas come from. For example, the Greeks invented democracy in Athens long before the modern world, and many countries still use similar systems today. The Sumerians invented writing, and the Romans built roads and laws that influenced Europe for centuries. If students know these facts, they will understand why modern societies work the way they do.\nSecond, history teaches critical thinking. Historians do not just read old stories; they compare different sources and decide which ones are reliable. When students practise this skill, they become better at judging information, especially online, where fake news spreads quickly. I believe that this skill is useful in every job.\nThird, learning about the past makes us proud of our own culture. In Oman, for instance, students can learn about the Majan civilisation, which traded copper with Mesopotamia more than four thousand years ago, and about the frankincense trade, which connected Dhofar to Egypt, Greece and Rome. Knowing this history gives young people confidence and respect for their country.\nOn the other hand, critics say that students already study too many subjects. They argue that more time should be spent on science and technology, which will help students to find jobs. I agree that these subjects are very important. However, history lessons can be short, interesting and practical. Museum visits, films and projects, such as the ones we do in class, make the past come alive, help students to remember facts for a long time and are more enjoyable than memorising dates.\nTherefore, I think schools should keep history in the curriculum but teach it in a modern way. Students could use maps, videos and virtual tours of famous sites instead of long texts. In addition, teachers should connect the past to today's problems, such as climate change or trade.\nTo conclude, studying ancient history is not a waste of time. It explains our world, trains our minds and builds respect for our culture. A person who knows where he or she comes from is better prepared for the future. Moreover, ancient history reminds us that every great civilisation depended on trade, agriculture and respect between different communities.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "Which city developed the idea of democracy?",
+     "type": "short",
+     "accept": [
+      "Athens",
+      "the city of Athens"
+     ],
+     "answerText": "Athens",
+     "explanation": "Athens is the city where democracy began about two thousand five hundred years ago.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "What did the Sumerians invent?",
+     "type": "short",
+     "accept": [
+      "writing",
+      "(the) writing"
+     ],
+     "answerText": "writing",
+     "explanation": "The Sumerians are credited with inventing writing, according to the second paragraph.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "What do historians compare?",
+     "type": "short",
+     "accept": [
+      "different sources",
+      "sources",
+      "(different) sources"
+     ],
+     "answerText": "different sources",
+     "explanation": "Historians compare different sources to decide which ones are reliable.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "What did the Majan civilisation trade with Mesopotamia?",
+     "type": "short",
+     "accept": [
+      "copper"
+     ],
+     "answerText": "copper",
+     "explanation": "The Majan civilisation traded copper with Mesopotamia more than four thousand years ago.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "Which trade connected Dhofar to Egypt, Greece and Rome?",
+     "type": "short",
+     "accept": [
+      "frankincense",
+      "the frankincense trade",
+      "frankincense trade"
+     ],
+     "answerText": "frankincense (trade)",
+     "explanation": "The frankincense trade linked Dhofar with Egypt, Greece and Rome.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "What do critics say students should spend more time on?",
+     "type": "short",
+     "accept": [
+      "science and technology",
+      "science",
+      "technology"
+     ],
+     "answerText": "science and technology",
+     "explanation": "Critics want more time spent on science and technology for future jobs.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The writer thinks that studying ancient history is a waste of time.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The writer calls ancient history important for students.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "The writer says that critical thinking is useful in every job.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "This skill helps in every job.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "The writer agrees that science and technology are very important.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The writer agrees science and technology are very important.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer thinks history lessons should use long texts.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The writer prefers maps, videos and virtual tours to long texts.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The pie chart shows how the waste of a school is divided into five types.\n\nPaper is the biggest type of waste, at 35% of the total. Plastic comes second with 25%, which is a quarter of all the waste. Food waste makes up 20%, so it is smaller than plastic but still a large part. Glass and other types of waste are the smallest, and each of them represents only 10%.\n\nIt is interesting that paper and plastic together make 60% of the total, which means that more than half of the waste could be recycled. Food waste could also be used to make compost.\n\nIn conclusion, the chart shows that paper and plastic are the main kinds of waste in the school, while glass and other waste are the smallest.",
+   "img": "img/g10-s1-test2-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: How the waste of a school is divided (%). Waste: Paper 35, Plastic 25, Food 20, Glass 10, Other 10"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. Your class has studied ancient civilisations and would like to visit a museum.",
+    "Task: Write a formal email to your headmaster asking for permission to organise a class visit to the museum.",
+    "You can include the following details.",
+    "- Why you would like to visit the museum.",
+    "- When the visit could take place.",
+    "- How the students will travel.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Mr. Anwar,\n\nI am writing on behalf of Grade 10 to ask for your permission to organise a class visit to the national museum.\n\nWe have been studying ancient civilisations this term, and we would like to see real objects such as clay tablets, coins and tools. I believe that the visit would help us to understand our lessons and to remember them more easily. We suggest going on a Wednesday morning in two weeks' time, because we have no examinations on that day. We could travel by school bus, and our teacher, Mrs. Khadija, has kindly offered to come with us. All students would bring a permission form signed by their parents.\n\nI would be very grateful if you could consider our request. Thank you for your time and support.\n\nYours sincerely,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Formal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

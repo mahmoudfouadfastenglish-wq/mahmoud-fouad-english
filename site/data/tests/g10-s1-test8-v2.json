@@ -1,0 +1,791 @@
+{
+ "id": "g10-s1-test8-v2",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 8 (new recordings)",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 8 (تسجيلات جديدة)",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between Reem and Hassan. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "The class will visit a wind farm in ______.",
+     "options": [
+      "Dhofar",
+      "Muscat",
+      "Sohar"
+     ],
+     "answer": 0,
+     "answerText": "Dhofar",
+     "explanation": "Reem says the class will visit a wind farm in Dhofar.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "The students will travel by ______.",
+     "options": [
+      "bus",
+      "ship",
+      "plane"
+     ],
+     "answer": 2,
+     "answerText": "plane",
+     "explanation": "They will travel by plane to the south of the country.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "The wind farm has ______ turbines.",
+     "options": [
+      "thirteen",
+      "thirty-one",
+      "three hundred"
+     ],
+     "answer": 1,
+     "answerText": "thirty-one",
+     "explanation": "The farm has thirty-one turbines, according to Reem.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "Each turbine is about ______ metres high.",
+     "options": [
+      "eighteen",
+      "eight hundred",
+      "eighty"
+     ],
+     "answer": 2,
+     "answerText": "eighty",
+     "explanation": "Each turbine is about eighty metres high, Reem explains.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "The students must prepare a list of ______ questions.",
+     "options": [
+      "five",
+      "two",
+      "ten"
+     ],
+     "answer": 0,
+     "answerText": "five",
+     "explanation": "Students must prepare a list of five questions for the visit.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "The farm will give the visitors a safety ______.",
+     "options": [
+      "jacket",
+      "helmet",
+      "map"
+     ],
+     "answer": 1,
+     "answerText": "helmet",
+     "explanation": "The farm will give every visitor a safety helmet.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "The students must give the money to the teacher by the end of ______.",
+     "options": [
+      "today",
+      "this week",
+      "next month"
+     ],
+     "answer": 1,
+     "answerText": "this week",
+     "explanation": "The money must reach the teacher by the end of this week.",
+     "type": "mcq",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test8-l1-v2.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about the history of writing.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "Task Two: Listen. For each item, indicate whether the statement is True or False.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "Who invented the first writing system?",
+     "type": "short",
+     "accept": [
+      "the Sumerians",
+      "Sumerians"
+     ],
+     "answerText": "the Sumerians",
+     "explanation": "The Sumerians invented the first writing system, the talk says.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "What is the Sumerian writing called?",
+     "type": "short",
+     "accept": [
+      "cuneiform"
+     ],
+     "answerText": "cuneiform",
+     "explanation": "Their writing is called cuneiform, which used wedge shapes.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "What did the Egyptians use for everyday writing?",
+     "type": "short",
+     "accept": [
+      "papyrus"
+     ],
+     "answerText": "papyrus",
+     "explanation": "Egyptians used papyrus for everyday writing instead of stone.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "How many letters did the Phoenician alphabet have? (number)",
+     "type": "short",
+     "accept": [
+      "22",
+      "twenty-two",
+      "twenty two"
+     ],
+     "answerText": "twenty-two",
+     "explanation": "The Phoenician alphabet had only twenty-two letters, which was easier.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "stem": "The Sumerians first used pictures to count goods.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "At first the Sumerians used pictures to count grain and sheep.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Hieroglyphs were carved on the walls of temples and tombs.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Egyptians carved hieroglyphs on temple and tomb walls.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "The Phoenician alphabet was more difficult than picture writing.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The alphabet was much easier to learn.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Our modern alphabet comes from the Greeks and Romans.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Our modern alphabet comes from the Greeks and Romans.",
+     "type": "tf",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test8-l2-v2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Experts warn today that global (16) ______ is making the oceans warmer. As a result, the polar ice caps (17) ______ , and the sea level is rising. To protect coastal cities, we must (18) ______ greenhouse gases and use clean sources of power. A wind (19) ______ produces electricity without burning coal or oil, and it is (20) ______ because the wind never ends. Governments should invest more money in these projects today, as well as in research, because the future of the planet depends on them.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "charging",
+      "greeting",
+      "design",
+      "warming"
+     ],
+     "answer": 3,
+     "answerText": "warming",
+     "explanation": "Global warming means the rise in the Earth's temperature.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "convert",
+      "install",
+      "melt",
+      "operate"
+     ],
+     "answer": 2,
+     "answerText": "melt",
+     "explanation": "Ice caps melt as the oceans and the air become warmer.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "reduce",
+      "enjoy",
+      "provide",
+      "request"
+     ],
+     "answer": 0,
+     "answerText": "reduce",
+     "explanation": "We must reduce greenhouse gases to protect coastal cities.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "space",
+      "heat",
+      "steam",
+      "farm"
+     ],
+     "answer": 3,
+     "answerText": "farm",
+     "explanation": "A wind farm is a group of turbines producing electricity.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "renewable",
+      "limited",
+      "non-renewable",
+      "harmful"
+     ],
+     "answer": 0,
+     "answerText": "renewable",
+     "explanation": "Wind never ends, so it is a renewable source of power.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  The wind farm (21) ______ (were / was) built five years ago in the south of the country.\nSpeaker B:  I know. It provides electricity for many homes, (22) ______ (and / but) it does not pollute the air.\nSpeaker A:  Turbines are expensive, (23) ______ (therefore, / however,) they save money in the long term.\nSpeaker B:  True. A wind turbine is (24) ______ (not so more / not as) noisy as a car engine.\nSpeaker A:  What (25) ______ (would / will) you like to ask the engineer?\nSpeaker B:  I will ask him how long the blades will last, and whether the farm will be larger in the future.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "were",
+      "was"
+     ],
+     "answer": 1,
+     "answerText": "was",
+     "explanation": "Farm is singular, so the past passive uses was built.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "and",
+      "but"
+     ],
+     "answer": 0,
+     "answerText": "and",
+     "explanation": "And adds the second good point about clean air.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "therefore,",
+      "however,"
+     ],
+     "answer": 1,
+     "answerText": "however,",
+     "explanation": "However marks the contrast between high cost and long-term savings.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "not so more",
+      "not as"
+     ],
+     "answer": 1,
+     "answerText": "not as",
+     "explanation": "The comparison not as noisy as needs as in both places.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "would",
+      "will"
+     ],
+     "answer": 0,
+     "answerText": "would",
+     "explanation": "Would you like to asks politely what the engineer wants.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "A Night with the Turtles\nLast summer, my family travelled to Ras Al Jinz in the east of Oman, where thousands of green turtles come every year to lay their eggs. My father had booked a night tour, and I could hardly wait. I had read about these animals in my geography book, but I had never seen one.\nWe arrived at about nine o'clock in the evening and met our guide, a young woman called Aisha. She told us that we must be quiet, switch off our torches and not use cameras with a flash, because light confuses the turtles. Then she led us along the dark beach with only a small red light.\nSoon we saw a huge turtle slowly moving out of the sea. She was about one metre long, and she moved heavily on the sand. She dug a deep hole with her back flippers and laid about a hundred eggs. When she finished, she covered the hole carefully and returned to the sea.\nAisha explained that only one turtle in a thousand lives to become an adult, because crabs, birds and fish eat many of the eggs and baby turtles. She added that a new danger comes from global warming. The temperature of the sand decides whether the babies will be male or female, and when the sand is too hot, almost all of them become female.\nShe also talked about other problems: plastic waste in the sea, which turtles eat by mistake because it looks like food, and lights near the beach, which confuse the babies and make them go in the wrong direction. Some turtles die in fishing nets too. To help them, the reserve controls the number of visitors and cleans the beach regularly.\nBefore we left, we saw a nest where the baby turtles were coming out. They were as small as my hand, and they ran towards the sea as fast as they could. I felt very emotional, and I promised myself that I would do something to help.\nAfter that trip, I joined the Eco Club at my school. We organised a beach clean-up, and we collected more than two hundred kilograms of rubbish. That night with the turtles changed the way that I think about nature.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Ras Al Jinz is in the ______ of Oman.",
+     "options": [
+      "west",
+      "north",
+      "east"
+     ],
+     "answer": 2,
+     "answerText": "east",
+     "explanation": "Ras Al Jinz lies in the east of Oman, the first paragraph says.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "The night tour started at about ______ o'clock.",
+     "options": [
+      "seven",
+      "eleven",
+      "nine"
+     ],
+     "answer": 2,
+     "answerText": "nine",
+     "explanation": "The family's night tour began at about nine o'clock.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "The guide used a small ______ light.",
+     "options": [
+      "blue",
+      "green",
+      "red"
+     ],
+     "answer": 2,
+     "answerText": "red",
+     "explanation": "The guide walked with a small red light to avoid confusing turtles.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "The turtle laid about ______ eggs.",
+     "options": [
+      "ten",
+      "a hundred",
+      "a thousand"
+     ],
+     "answer": 1,
+     "answerText": "a hundred",
+     "explanation": "The turtle laid about a hundred eggs in the hole.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "Only one turtle in ______ becomes an adult.",
+     "options": [
+      "a thousand",
+      "ten",
+      "a hundred"
+     ],
+     "answer": 0,
+     "answerText": "a thousand",
+     "explanation": "Only one turtle in a thousand reaches adulthood, the guide explained.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "After the trip, the writer joined ______.",
+     "options": [
+      "a diving team",
+      "the school radio",
+      "the Eco Club"
+     ],
+     "answer": 2,
+     "answerText": "the Eco Club",
+     "explanation": "After the trip the writer joined the school Eco Club.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "Turtles eat plastic by mistake because it looks like ______.",
+     "type": "short",
+     "accept": [
+      "food"
+     ],
+     "answerText": "food",
+     "explanation": "Turtles eat plastic because it looks like their food.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "Lights near the beach confuse the ______.",
+     "type": "short",
+     "accept": [
+      "babies",
+      "baby turtles"
+     ],
+     "answerText": "babies",
+     "explanation": "Lights near the beach confuse the baby turtles.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "The baby turtles were as small as the writer's ______.",
+     "type": "short",
+     "accept": [
+      "hand"
+     ],
+     "answerText": "hand",
+     "explanation": "The babies were as small as the writer's hand.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "The Eco Club collected more than two hundred ______ of rubbish.",
+     "type": "short",
+     "accept": [
+      "kilograms",
+      "kilos",
+      "kg"
+     ],
+     "answerText": "kilograms",
+     "explanation": "The club collected more than two hundred kilograms of rubbish.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "The oceans cover more than seventy percent of our planet, and they play an important role in controlling the climate. They absorb a large amount of the heat and the carbon dioxide that human activities produce. However, global warming is now changing the oceans in several ways, and the consequences are serious for both nature and people. I believe that protecting the oceans is the most urgent environmental task.\nThe first effect is a rise in temperature. As the water becomes warmer, many fish move towards colder areas, so fishermen must travel farther to find them. Warm water also damages coral reefs. When the temperature is too high, the corals lose their colour and may die. This is called coral bleaching, and it has happened in many places around the world. Reefs are the home of about a quarter of all sea animals, so their loss is a disaster.\nThe second effect is the rise in sea level. Glaciers and ice caps are melting, and water expands when it becomes warmer. Since 1900, the sea level has risen by about twenty centimetres. This may seem small, but it increases the danger of floods in low coastal areas. Some islands, such as the Maldives, could disappear if the sea continues to rise.\nThe third effect is a change in the chemistry of the water. When the oceans absorb carbon dioxide, they become more acidic. This makes it difficult for animals with shells, such as shellfish, to grow. In the long term, it can affect the food chain, including the fish that people eat.\nAnother consequence concerns people who live on the coast. Many families depend on fishing for food and income, and tourism near beautiful reefs gives jobs to thousands of workers. When fish and corals disappear, these families lose their work, and their communities become poorer.\nWhat can be done? Governments should reduce emissions by using clean energy, and they should protect important marine areas where fishing is not allowed, so that fish and corals can recover. Companies can reduce their pollution, and scientists can continue to study the oceans and warn us about any new changes.\nIndividuals can also help. They can save energy, use public transport and avoid single-use plastic, because plastic often ends up in the sea. In addition, people who live near the coast can join beach clean-up days and teach children to respect the sea.\nIn conclusion, I believe that the health of the oceans is closely connected to our own future. We must act now, because the longer we wait, the more difficult the problem will become.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "What percentage of our planet do the oceans cover?",
+     "type": "short",
+     "accept": [
+      "more than seventy percent",
+      "70%",
+      "more than 70%",
+      "seventy percent"
+     ],
+     "answerText": "more than seventy percent",
+     "explanation": "Oceans cover more than seventy percent of the planet.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "What happens to fish when the water becomes warmer?",
+     "type": "short",
+     "accept": [
+      "they move towards colder areas",
+      "they move to colder areas",
+      "move towards colder areas",
+      "move to colder areas"
+     ],
+     "answerText": "they move to colder areas",
+     "explanation": "Warmer water makes fish move towards colder areas.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "What is the loss of colour in corals called?",
+     "type": "short",
+     "accept": [
+      "coral bleaching",
+      "bleaching"
+     ],
+     "answerText": "coral bleaching",
+     "explanation": "Coral bleaching is the name for corals losing colour.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "By how much has the sea level risen since 1900?",
+     "type": "short",
+     "accept": [
+      "twenty centimetres",
+      "20 centimetres",
+      "about twenty centimetres",
+      "20 cm"
+     ],
+     "answerText": "about twenty centimetres",
+     "explanation": "The sea level has risen about twenty centimetres since 1900.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What do oceans become when they absorb carbon dioxide?",
+     "type": "short",
+     "accept": [
+      "more acidic",
+      "acidic"
+     ],
+     "answerText": "more acidic",
+     "explanation": "Oceans become more acidic when they absorb carbon dioxide.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "Where does plastic often end up?",
+     "type": "short",
+     "accept": [
+      "in the sea",
+      "the sea",
+      "sea"
+     ],
+     "answerText": "in the sea",
+     "explanation": "Plastic often ends up in the sea, the writer warns.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "Oceans absorb heat and carbon dioxide.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Oceans absorb heat and carbon dioxide.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "Coral reefs are the home of about half of all sea animals.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Reefs hold about a quarter of sea animals.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "Warm water expands.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Water expands when it becomes warmer.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer says that we should wait before we act.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "We must act now.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The line graph shows how much the average sea level rose between 1900 and 2025.\n\nThe sea level rose steadily during the whole period. The graph starts in 1900 at 0 centimetres. After twenty-five years, in 1925, the level was 4 centimetres higher. It then continued to rise by 4 centimetres every twenty-five years, reaching 8 centimetres in 1950, 12 centimetres in 1975 and 16 centimetres in 2000. The highest point on the graph is in 2025, when the rise was 20 centimetres.\n\nThe line is straight, which means that the increase was the same in every period.\n\nIn conclusion, the graph shows that the sea level has been rising constantly for more than a hundred years, and the total rise is 20 centimetres.",
+   "img": "img/g10-s1-test8-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Average sea level rise since 1900 (centimetres). Rise: 1900 0, 1925 4, 1950 8, 1975 12, 2000 16, 2025 20"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. Your class would like to visit a wind farm in Dhofar.",
+    "Task: Write a formal email to the headmaster asking for permission for the class to visit the wind farm.",
+    "You can include the following details.",
+    "- Why you want to visit the wind farm.",
+    "- How you will travel and how long you will stay.",
+    "- How you will pay for the trip.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Mr. Anwar,\n\nI am writing on behalf of Grade 10 to ask for your permission to organise a class visit to the wind farm in Dhofar.\n\nWe have been studying renewable energy this term, and we would like to see how wind turbines work. We believe that the visit would help us to understand the advantages of clean energy. We suggest travelling by plane and staying for two nights. Each student would pay forty rials, and we hope that the school can help with part of the cost. Our science teacher, Mrs. Zainab, has offered to come with us.\n\nI would be very grateful if you could consider our request. Thank you for your time and support.\n\nYours sincerely,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Formal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

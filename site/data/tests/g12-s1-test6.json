@@ -1,0 +1,854 @@
+{
+ "id": "g12-s1-test6",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 - Semester 1 - Test 6",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار ٦",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between two friends, Aisha and Maryam, about a family holiday. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test6-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "What has Maryam not done yet?",
+     "type": "mcq",
+     "options": [
+      "packed the car",
+      "checked the tyres",
+      "booked the hotel"
+     ],
+     "answer": 2,
+     "answerText": "booked the hotel",
+     "explanation": "'have you booked the hotel...? Not yet.'",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "How much is the family room each night?",
+     "type": "mcq",
+     "options": [
+      "fifty rials",
+      "thirty rials",
+      "thirty-five rials"
+     ],
+     "answer": 2,
+     "answerText": "thirty-five rials",
+     "explanation": "'a family room for thirty-five rials a night.'",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "What does the room not include?",
+     "type": "mcq",
+     "options": [
+      "breakfast",
+      "a bathroom",
+      "air conditioning"
+     ],
+     "answer": 0,
+     "answerText": "breakfast",
+     "explanation": "'it has no breakfast.'",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "How many nights will they stay?",
+     "type": "mcq",
+     "options": [
+      "five",
+      "four",
+      "six"
+     ],
+     "answer": 0,
+     "answerText": "five",
+     "explanation": "'Five nights.'",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "How will the family travel?",
+     "type": "mcq",
+     "options": [
+      "by plane",
+      "by bus",
+      "by car"
+     ],
+     "answer": 2,
+     "answerText": "by car",
+     "explanation": "'We decided to drive.'",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Where will they stop for lunch?",
+     "type": "mcq",
+     "options": [
+      "in Haima",
+      "in Salalah",
+      "in Sur"
+     ],
+     "answer": 0,
+     "answerText": "in Haima",
+     "explanation": "'stop for lunch in Haima.'",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "What does Aisha tell Maryam to take?",
+     "type": "mcq",
+     "options": [
+      "a map",
+      "a cool box",
+      "a tent"
+     ],
+     "answer": 1,
+     "answerText": "a cool box",
+     "explanation": "'Do not forget the cool box.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a boy called Yousuf and a bicycle. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test6-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "Where did Yousuf find the bicycle?",
+     "type": "short",
+     "accept": [
+      "in a store",
+      "a store",
+      "his grandfather's store"
+     ],
+     "answerText": "in a store",
+     "explanation": "'he found an old bicycle in his grandfather's store.'",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "What was covered in rust?",
+     "type": "short",
+     "accept": [
+      "the chain",
+      "chain"
+     ],
+     "answerText": "the chain",
+     "explanation": "'the chain was covered in rust.'",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "How many tyres did he buy?",
+     "type": "short",
+     "accept": [
+      "two",
+      "two tyres",
+      "2"
+     ],
+     "answerText": "two",
+     "explanation": "'He bought two tyres and a new chain.'",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "How long did the work take?",
+     "type": "short",
+     "accept": [
+      "eleven evenings",
+      "11 evenings"
+     ],
+     "answerText": "eleven evenings",
+     "explanation": "'The work took him eleven evenings.'",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "How long did Yousuf save money for?",
+     "type": "mcq",
+     "options": [
+      "six months",
+      "a year",
+      "three months"
+     ],
+     "answer": 2,
+     "answerText": "three months",
+     "explanation": "'money he had saved for three months.'",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Where did he ride the bicycle first?",
+     "type": "mcq",
+     "options": [
+      "to the beach",
+      "to his school",
+      "to the shop"
+     ],
+     "answer": 0,
+     "answerText": "to the beach",
+     "explanation": "'he rode it to the beach.'",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "How much did a big repair cost?",
+     "type": "mcq",
+     "options": [
+      "three rials",
+      "five rials",
+      "eight rials"
+     ],
+     "answer": 1,
+     "answerText": "five rials",
+     "explanation": "'He charged three rials for a small repair and five for a big one.'",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "What does Yousuf want to study?",
+     "type": "mcq",
+     "options": [
+      "medicine",
+      "business",
+      "engineering"
+     ],
+     "answer": 2,
+     "answerText": "engineering",
+     "explanation": "'he wants to study engineering after school.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Salim: By next June, I (16) ______ at this school for ten years.\nHuda: Congratulations. Is it the (17) ______ school you have worked in?\nSalim: Yes, it is. While I (18) ______ my last lesson, the head teacher came in with some news.\nHuda: Really? If they offer you the new job, (19) ______ you take it?\nSalim: I am not sure. I am quite good (20) ______ my subject, but I like my students here.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "will have worked",
+      "worked"
+     ],
+     "answer": 0,
+     "answerText": "will have worked",
+     "explanation": "By next June looks forward from now to a finished period, so the future perfect is used: I will have worked here for ten years.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "best",
+      "better"
+     ],
+     "answer": 0,
+     "answerText": "best",
+     "explanation": "The definite article the before a superlative, and he compares this school with all the others: the best school I have worked in.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "was teaching",
+      "have taught"
+     ],
+     "answer": 0,
+     "answerText": "was teaching",
+     "explanation": "The past continuous describes the longer action that was in progress when the shorter one happened: while I was teaching, the head teacher came in.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "will",
+      "would"
+     ],
+     "answer": 0,
+     "answerText": "will",
+     "explanation": "This is a first conditional: if + present simple, then will + infinitive.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "at",
+      "in"
+     ],
+     "answer": 0,
+     "answerText": "at",
+     "explanation": "The adjective good is followed by at before a subject or skill: good at my subject.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "Last Saturday I went to the shopping centre to buy a jacket. The shop offered a (21) ______ of twenty per cent, so I paid less than I expected. At the cash desk there was a long (22) ______, and while we waited I asked a woman if I could (23) ______ her pen to write my name on the form. She was very kind. It was a (24) ______ decision to come early, because the shop was quiet. Before I paid, the assistant helped me (25) ______ the size on the label.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "discount",
+      "bill",
+      "price"
+     ],
+     "answer": 0,
+     "answerText": "discount",
+     "explanation": "Twenty per cent off the price is a discount.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "queue",
+      "corner",
+      "row"
+     ],
+     "answer": 0,
+     "answerText": "queue",
+     "explanation": "People waiting one behind the other at a cash desk form a queue.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "borrow",
+      "lend",
+      "rent"
+     ],
+     "answer": 0,
+     "answerText": "borrow",
+     "explanation": "You borrow something from someone; the other person lends it.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "sensible",
+      "strange",
+      "expensive"
+     ],
+     "answer": 0,
+     "answerText": "sensible",
+     "explanation": "Coming early so the shop was quiet was a sensible (wise) decision.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "check",
+      "count",
+      "collect"
+     ],
+     "answer": 0,
+     "answerText": "check",
+     "explanation": "The assistant helped him check the size on the label.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "Sara's family live on the ground floor.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Sara's flat is on the fourth floor.",
+     "star": false,
+     "passage": "We have moved into a flat on the fourth floor. There is no lift, so my father carries the shopping up the stairs every evening. He used to complain about it, but now he says the climb is good exercise."
+    },
+    {
+     "n": 27,
+     "stem": "A book can be renewed by telephone.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Students can call the librarian to renew the book once.",
+     "star": false,
+     "passage": "Students may renew a library book once by calling the librarian. Please have your school card ready when you phone. If you need the book a second time after that, bring it to the library so we can check whether anyone else is waiting."
+    },
+    {
+     "n": 28,
+     "stem": "Hamad studies English in the evening.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "His English class is on Sunday morning.",
+     "star": false,
+     "passage": "I cannot meet you on Sunday morning because I have English class at the centre. The lesson starts at nine and finishes at twelve. I am free in the evening, though, so we could play football after five if you like."
+    },
+    {
+     "n": 29,
+     "stem": "The neighbour sells honey.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "He sells jars of honey in summer.",
+     "star": false,
+     "passage": "Our neighbour keeps bees on the roof of his house. In the summer he sells jars of honey for four rials each. It is dark and thick, and most of the families in our street buy it from him."
+    },
+    {
+     "n": 30,
+     "stem": "The large pool is closed every Monday morning.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The large pool closes every Monday morning for cleaning.",
+     "star": false,
+     "passage": "The large pool is closed every Monday morning for cleaning and opens again at two in the afternoon. The small pool is open as usual, but children under eight must come with an adult. Please use the side gate on Mondays."
+    },
+    {
+     "n": 31,
+     "stem": "Khalid still works in the bookshop.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Khalid left the bookshop and now teaches Arabic.",
+     "star": false,
+     "passage": "Khalid worked in the museum bookshop for nine years. He left at the end of last month and now teaches Arabic at a school in Nizwa. We will miss him at the shop, and we wish him well in his new job."
+    },
+    {
+     "n": 32,
+     "stem": "Visitors may take photographs with a flash everywhere.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "A flash must not be used near the old manuscripts.",
+     "star": false,
+     "passage": "You may take photographs in most parts of the museum. Please turn off your camera's flash in the room with old manuscripts, as bright light can damage the ink. A member of staff can show you where photography is allowed."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email and choose the correct option."
+   ],
+   "passage": "From: huda.albusaidi@mail.om\nTo: salma.alkindi@mail.om\nSubject: My new course\n\nDear Salma,\n\nThank you for your message. I am sorry I did not answer earlier; the last two weeks have been very busy. My youngest son was ill for a week, and I had to stay at home with him, so I missed two lessons and had to copy the notes from a friend in my group.\n\nI started a course in business English at the college near my office. The lessons are on Sunday and Tuesday evenings from six to eight, and there are eighteen students in my group. Most of them work in banks or hotels, and two of them are secretaries in a government office like me. Our teacher is from Manchester, and she asks us to speak for five minutes at the beginning of every lesson. I was very nervous the first time, but now I enjoy it. Last Tuesday I spoke about my work in the office, and the class asked me six questions. That was the hardest part of the evening.\n\nThe course lasts four months, and at the end there is a written test and a short presentation. My presentation will be about how to write a polite e-mail to a customer who is angry, because we do that every week at work. If I pass, my company will pay for the next level. The only difficulty is the homework: we have to write a business letter every week, and I usually do it on Thursday, after the children are asleep. My husband helps with the housework on those evenings.\n\nThe college has a small library with books about business and a computer room that students can use until nine o'clock. I go there before the lesson sometimes and read for half an hour. There is also a notice board with jobs for people who speak good English, and I have already copied two telephone numbers from it.\n\nWould you like to meet on Friday? There is a new cafe next to the college, and it is quiet in the afternoon. We could sit outside if the weather is good, and I can show you the notes from my course. I finish work at two o'clock that day, so any time after three is fine for me.\n\nWrite soon and tell me about your new house.\n\nLove,\nHuda",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "Why did Huda not answer earlier?",
+     "type": "mcq",
+     "options": [
+      "She has been busy.",
+      "She was on holiday.",
+      "She lost Salma's number."
+     ],
+     "answer": 0,
+     "answerText": "She has been busy.",
+     "explanation": "'the last two weeks have been very busy.'",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "What course is Huda taking?",
+     "type": "mcq",
+     "options": [
+      "a computer course",
+      "business English",
+      "a course for teachers"
+     ],
+     "answer": 1,
+     "answerText": "business English",
+     "explanation": "'a course in business English at the college.'",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "When are the lessons?",
+     "type": "mcq",
+     "options": [
+      "Monday and Wednesday evenings",
+      "Saturday mornings",
+      "Sunday and Tuesday evenings"
+     ],
+     "answer": 2,
+     "answerText": "Sunday and Tuesday evenings",
+     "explanation": "'on Sunday and Tuesday evenings from six to eight.'",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "Where do most students work?",
+     "type": "mcq",
+     "options": [
+      "in banks or hotels",
+      "in schools",
+      "in hospitals"
+     ],
+     "answer": 0,
+     "answerText": "in banks or hotels",
+     "explanation": "'Most of them work in banks or hotels.'",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "What does the teacher ask them to do first?",
+     "type": "mcq",
+     "options": [
+      "write a letter",
+      "speak for five minutes",
+      "read a book"
+     ],
+     "answer": 1,
+     "answerText": "speak for five minutes",
+     "explanation": "'she asks us to speak for five minutes at the beginning of every lesson.'",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "What happens at the end of the course?",
+     "type": "mcq",
+     "options": [
+      "a long holiday",
+      "a party for the class",
+      "a test and a presentation"
+     ],
+     "answer": 2,
+     "answerText": "a test and a presentation",
+     "explanation": "'at the end there is a written test and a short presentation.'",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "Who will pay for the next level?",
+     "type": "mcq",
+     "options": [
+      "Huda's company",
+      "Huda herself",
+      "the college"
+     ],
+     "answer": 0,
+     "answerText": "Huda's company",
+     "explanation": "'my company will pay for the next level.'",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "What does Huda suggest for Friday?",
+     "type": "mcq",
+     "options": [
+      "studying together",
+      "meeting at a cafe",
+      "going to the college"
+     ],
+     "answer": 1,
+     "answerText": "meeting at a cafe",
+     "explanation": "'There is a new cafe next to the college.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text and answer the questions. Part One: write a short answer. Part Two: choose the correct option."
+   ],
+   "passage": "The falaj system of Oman is more than two thousand years old. A falaj carries water from a spring or a well in the mountains, along a gently sloping channel, to villages and farms many kilometres away. Because the channel slopes down very slowly, the water moves by itself, without any machine. Some falajs run under the ground for several kilometres, which keeps the water cool and stops it from drying in the sun.\n\nBuilding a falaj was difficult and dangerous work. Men dug the channel by hand and used simple tools to measure the slope. A mistake of a few centimetres could stop the water. Work on one falaj could take years, and the men sometimes worked at night by the light of small oil lamps. Families whose farms received water helped with the digging, because everyone knew that the water belonged to the whole village and not to one person.\n\nEach village had a person called an arif who knew the falaj well; he checked the channel, repaired the walls and decided how the water was shared. When a wall broke, the arif called the men of the village and they worked together until the water ran again. He also settled the arguments between farmers, which happened often in a dry summer.\n\nWater is shared by time, not by quantity. Each farmer receives a share of the flow for a fixed number of minutes or hours, and the shares pass from one farm to the next in a set order, day and night. In some villages the shares are counted with a simple clock made of a bowl with a small hole in it, which sinks slowly in a bucket of water. The system is still used in many villages today, and it is one of the reasons why the old farms near the mountains still grow dates and vegetables.\n\nIn 2006, five Omani falajs were added to the UNESCO World Heritage list, and the government now helps villages to repair the old channels. Some villages have added modern pumps and pipes to bring water to new houses, but the old channels are still cleaned every year by groups of neighbours. Visitors who walk along a falaj can see how carefully the slope was measured, and how much work was needed to bring a little water to a dry place. Engineers now study these old channels before they plan new water projects in the same villages.",
+   "passageTitle": "The Falaj of Oman",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "How old is the falaj system?",
+     "type": "short",
+     "accept": [
+      "two thousand years",
+      "more than two thousand years",
+      "2000 years"
+     ],
+     "answerText": "two thousand years",
+     "explanation": "'more than two thousand years old.'",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "What moves the water along the channel?",
+     "type": "short",
+     "accept": [
+      "the slope",
+      "slope",
+      "gravity"
+     ],
+     "answerText": "the slope",
+     "explanation": "'the channel slopes down very slowly, the water moves by itself.'",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "Where do some falajs run?",
+     "type": "short",
+     "accept": [
+      "under the ground",
+      "under the ground for several kilometres"
+     ],
+     "answerText": "under the ground",
+     "explanation": "'Some falajs run under the ground ... keeps the water cool.'",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "Who checked the falaj in each village?",
+     "type": "short",
+     "accept": [
+      "an arif",
+      "arif",
+      "the arif"
+     ],
+     "answerText": "an arif",
+     "explanation": "'a person called an arif who knew the falaj well.'",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "How is the water shared?",
+     "type": "short",
+     "accept": [
+      "by time",
+      "time",
+      "by time not quantity"
+     ],
+     "answerText": "by time",
+     "explanation": "'Water is shared by time, not by quantity.'",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "How many falajs joined the UNESCO list?",
+     "type": "short",
+     "accept": [
+      "five",
+      "5",
+      "five falajs"
+     ],
+     "answerText": "five",
+     "explanation": "'five Omani falajs were added to the UNESCO World Heritage list.'",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "What did men use to dig the channel?",
+     "type": "mcq",
+     "options": [
+      "large machines",
+      "camels",
+      "simple tools"
+     ],
+     "answer": 2,
+     "answerText": "simple tools",
+     "explanation": "'Men dug the channel by hand and used simple tools.'",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "What could stop the water?",
+     "type": "mcq",
+     "options": [
+      "a small mistake in the slope",
+      "a heavy rain",
+      "a new road"
+     ],
+     "answer": 0,
+     "answerText": "a small mistake in the slope",
+     "explanation": "'A mistake of a few centimetres could stop the water.'",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "How long does each farmer receive water?",
+     "type": "mcq",
+     "options": [
+      "as much as he needs",
+      "fixed minutes or hours",
+      "only at night"
+     ],
+     "answer": 1,
+     "answerText": "fixed minutes or hours",
+     "explanation": "'a share of the flow for a fixed number of minutes or hours.'",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "What does the government do now?",
+     "type": "mcq",
+     "options": [
+      "builds new falajs everywhere",
+      "sells the water to farmers",
+      "helps repair old channels"
+     ],
+     "answer": 2,
+     "answerText": "helps repair old channels",
+     "explanation": "'the government now helps villages to repair the old channels.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'Working from home is better than working in an office.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I believe that working from home is better for many people. First, it saves time and money. A worker who does not travel to an office every morning gains two hours a day, and he spends less on fuel and on meals. Second, home is quieter. A person can finish a report without the interruptions of a busy office, and he can plan his own day. Third, families benefit, because a parent can collect a child from school and still finish his work in the evening. However, an office has advantages too. Young workers learn from older colleagues, and some people feel lonely at home. In my opinion, the best arrangement is a mixture: two or three days at home and the rest in the office.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about a day when you looked after a young child.",
+    "Include details such as:",
+    "•  Who the child was and why you were with him",
+    "•  What you did together",
+    "•  What went wrong",
+    "•  How you felt at the end of the day",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "Last year my aunt asked me to look after her son, who was four years old, for one afternoon. I thought it would be easy. We watched a cartoon, and then I made him a sandwich, but he did not want it. He wanted to play outside, so we went into the garden. Five minutes later he fell and cut his knee, and he cried loudly. I cleaned the cut and put a plaster on it, and I told him a story about a brave boy who never cried. He stopped crying and asked for another story. When my aunt came back, he told her he had a brave afternoon. I was tired, but I felt proud.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}

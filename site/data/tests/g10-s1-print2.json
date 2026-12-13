@@ -1,0 +1,794 @@
+{
+ "id": "g10-s1-print2",
+ "grade": 10,
+ "semester": 1,
+ "title": "Mock Exams G.10 Sem.1 - Mock 2",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 2",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between Maryam and Hamad. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "The clean-up day will be on ______.",
+     "options": [
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "answer": 1,
+     "answerText": "Friday",
+     "explanation": "Maryam asks 'Are you free this Friday?' and the clean-up is on Friday.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "The clean-up starts at ______.",
+     "options": [
+      "6 a.m.",
+      "7 a.m.",
+      "10 a.m."
+     ],
+     "answer": 1,
+     "answerText": "7 a.m.",
+     "explanation": "Maryam says it starts at seven in the morning.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "Students should bring a hat and ______.",
+     "options": [
+      "gloves",
+      "plastic bags",
+      "a water bottle"
+     ],
+     "answer": 2,
+     "answerText": "a water bottle",
+     "explanation": "Maryam says to bring a hat and a bottle of water. The club provides the gloves and bags.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "Last year, the club collected more than ______ bags of rubbish.",
+     "options": [
+      "20",
+      "200",
+      "2,000"
+     ],
+     "answer": 1,
+     "answerText": "200",
+     "explanation": "Maryam says they collected more than two hundred bags last year.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "Fishing nets are dangerous for ______.",
+     "options": [
+      "turtles",
+      "birds",
+      "fish"
+     ],
+     "answer": 0,
+     "answerText": "turtles",
+     "explanation": "Maryam says fishing nets are very dangerous for turtles.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "The bus will leave the school at ______.",
+     "options": [
+      "6:00",
+      "7:00",
+      "6:30"
+     ],
+     "answer": 2,
+     "answerText": "6:30",
+     "explanation": "Maryam says the bus will leave the school gate at six thirty.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "The team with the most bags will win a ______.",
+     "options": [
+      "T-shirt",
+      "book voucher",
+      "school trip"
+     ],
+     "answer": 1,
+     "answerText": "book voucher",
+     "explanation": "Maryam says the team with the most bags will win a book voucher. The T-shirt is for everyone.",
+     "type": "mcq",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-print2-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about the Great Pyramid of Giza.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "Task Two: Listen. For each item, indicate whether the statement is True or False.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "For which pharaoh was the pyramid built?",
+     "type": "short",
+     "accept": [
+      "Khufu"
+     ],
+     "answerText": "Khufu",
+     "explanation": "The pyramid was built for a pharaoh called Khufu.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "How high was the pyramid when it was finished? (metres)",
+     "type": "short",
+     "accept": [
+      "146",
+      "one hundred and forty-six",
+      "146 metres",
+      "about 146"
+     ],
+     "answerText": "146 metres",
+     "explanation": "It was about one hundred and forty-six metres high.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "How many years did the building take?",
+     "type": "short",
+     "accept": [
+      "20",
+      "twenty",
+      "about twenty",
+      "about 20",
+      "twenty years"
+     ],
+     "answerText": "about twenty",
+     "explanation": "The building took about twenty years.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "What did the workers pour on the sand?",
+     "type": "short",
+     "accept": [
+      "water"
+     ],
+     "answerText": "water",
+     "explanation": "They poured water on the sand to make it easier to slide.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "stem": "Historians think that slaves built the pyramid.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. Historians think skilled workers, not slaves, built it.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "The smooth white stone came by boat.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. It came by boat from the other side of the Nile.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "The ancient Egyptians believed that the pharaoh needed food, furniture and gold in the next life.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. This is why the tomb contained treasures.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Thieves left most of the treasures in the pyramid.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. Thieves stole most of the treasures long ago.",
+     "type": "tf",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-print2-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Today, most teenagers are (16) ______ to their phones. They (17) ______ photos and videos online every day to share with their friends. Some students even create a (18) ______ to write about their hobbies. However, spending too much time on screens is unhealthy, so experts advise people to (19) ______ off their devices before bed. Teenagers should also be careful and not believe every story they read, because some online (20) ______ is not true. A healthy balance between the online and real worlds is the best choice.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "popular",
+      "addicted",
+      "reluctant",
+      "significant"
+     ],
+     "answer": 1,
+     "answerText": "addicted",
+     "explanation": "'Addicted to' means unable to stop using something. The other words do not fit before 'to their phones'.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "design",
+      "download",
+      "delete",
+      "upload"
+     ],
+     "answer": 3,
+     "answerText": "upload",
+     "explanation": "People upload photos and videos to share them. Download means to copy from the Internet.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "blog",
+      "menu",
+      "layout",
+      "source"
+     ],
+     "answer": 0,
+     "answerText": "blog",
+     "explanation": "A blog is a place to write about your hobbies. A menu or layout is not a place to write about hobbies.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "hurry",
+      "bring",
+      "switch",
+      "look"
+     ],
+     "answer": 2,
+     "answerText": "switch",
+     "explanation": "'Switch off' means to turn off a device. 'Bring off', 'hurry off' and 'look off' are not phrasal verbs here.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "layout",
+      "content",
+      "brand",
+      "podcast"
+     ],
+     "answer": 1,
+     "answerText": "content",
+     "explanation": "'Online content' means what is on the Internet. Not all content is true.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  Did you hear that there (21) ______ (will / would) be a heat wave next week?\nSpeaker B:  Yes. (22) ______ (Because / Because of) the heat wave, schools may close early.\nSpeaker A:  Good! I like the sunshine. (23) ______ (However / Therefore), farmers are worried because their crops need water.\nSpeaker B:  True. It has not rained for months, (24) ______ (because / so) the dams are almost empty.\nSpeaker A:  (25) ______ (Because / Due to) the drought, we should all save water at home.\nSpeaker B:  I agree. I will turn off the tap while I brush my teeth, and I will tell my family to do the same.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "will",
+      "would"
+     ],
+     "answer": 0,
+     "answerText": "will",
+     "explanation": "The future simple uses 'will' + base form: 'there will be a heat wave'.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "Because",
+      "Because of"
+     ],
+     "answer": 1,
+     "answerText": "Because of",
+     "explanation": "'Because of' is followed by a noun phrase (the heat wave). 'Because' is followed by a clause.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "However",
+      "Therefore"
+     ],
+     "answer": 0,
+     "answerText": "However",
+     "explanation": "'However' shows contrast: I like the sunshine, but farmers are worried. 'Therefore' shows a result.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "because",
+      "so"
+     ],
+     "answer": 1,
+     "answerText": "so",
+     "explanation": "'So' shows the result: it has not rained, so the dams are almost empty.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "Because",
+      "Due to"
+     ],
+     "answer": 1,
+     "answerText": "Due to",
+     "explanation": "'Due to' is followed by a noun phrase (the drought). 'Because' needs a clause.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Khalid had always been curious about the old fort that stood on the hill above his grandfather's village. Nobody lived there, and the walls were falling down in places. Every summer, when Khalid visited his grandfather, he asked the same question: \"Who built it?\" His grandfather always smiled and answered, \"Nobody remembers. Perhaps the mountain knows.\"\nThis summer was different. When Khalid arrived in July, he saw a white tent near the fort and a group of people working carefully with small brushes. They were archaeologists from the university, and their leader was a woman called Dr. Sumaya. When Khalid asked if he could watch, she laughed and said, \"You can do more than watch. We need two helpers for the next three weeks.\"\nKhalid's job was to sift sand through a net and look for small objects. At first, he found only stones, and he felt a little bored. On the fourth day, however, something shiny appeared in the net. It was a copper coin, green with age. Dr. Sumaya cleaned it gently and held it up to the light. \"This coin is about eight hundred years old,\" she said. \"It tells us that traders passed through this place.\"\nAfter that, Khalid worked even harder. Over the next two weeks, the team found broken pottery, a stone lamp and part of an old wall inside a room under the fort. Dr. Sumaya explained that the fort was probably built to protect a trade road, so merchants carrying frankincense and spices could rest safely at night. Khalid loved imagining the camels and traders arriving after a long journey.\nOn the last day, the team held a small exhibition for the villagers. Khalid's grandfather arrived early and stood in front of the copper coin for a long time. \"I have lived here for seventy years,\" he said quietly, \"and I never knew this.\" Khalid felt proud, because he had helped to uncover a piece of his own history.\nBefore leaving, Dr. Sumaya gave Khalid a small brush as a gift. \"Every discovery begins with someone who asks questions,\" she said. Now Khalid keeps the brush on his desk at home. He has decided to study archaeology at university, and he dreams of returning to the fort one day as a real archaeologist.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "The old fort stood on a hill above the village of Khalid's ______.",
+     "options": [
+      "grandfather",
+      "uncle",
+      "teacher"
+     ],
+     "answer": 0,
+     "answerText": "grandfather",
+     "explanation": "Paragraph 1: the fort stood above his grandfather's village.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "Dr. Sumaya needed two helpers for ______.",
+     "options": [
+      "two weeks",
+      "three weeks",
+      "a month"
+     ],
+     "answer": 1,
+     "answerText": "three weeks",
+     "explanation": "Paragraph 2: 'for the next three weeks'.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "Khalid's job was to ______.",
+     "options": [
+      "sift sand",
+      "clean pottery",
+      "draw maps"
+     ],
+     "answer": 0,
+     "answerText": "sift sand",
+     "explanation": "Paragraph 3: his job was to sift sand through a net.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "On the fourth day, Khalid found a ______.",
+     "options": [
+      "stone lamp",
+      "copper coin",
+      "clay pot"
+     ],
+     "answer": 1,
+     "answerText": "copper coin",
+     "explanation": "Paragraph 3: on the fourth day he found a copper coin.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "The fort was probably built to protect a ______.",
+     "options": [
+      "trade road",
+      "village well",
+      "mountain farm"
+     ],
+     "answer": 0,
+     "answerText": "trade road",
+     "explanation": "Paragraph 4: the fort was probably built to protect a trade road.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "Khalid's grandfather has lived in the village for ______.",
+     "options": [
+      "17 years",
+      "70 years",
+      "700 years"
+     ],
+     "answer": 1,
+     "answerText": "70 years",
+     "explanation": "Paragraph 5: 'I have lived here for seventy years'.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "The coin was about ______ years old. (number)",
+     "type": "short",
+     "accept": [
+      "eight hundred",
+      "800"
+     ],
+     "answerText": "eight hundred",
+     "explanation": "Paragraph 3: about eight hundred years old.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "The team also found pottery and a stone ______.",
+     "type": "short",
+     "accept": [
+      "lamp",
+      "a lamp"
+     ],
+     "answerText": "lamp",
+     "explanation": "Paragraph 4: broken pottery, a stone lamp and part of an old wall.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "On the last day, the team held an ______ for the villagers.",
+     "type": "short",
+     "accept": [
+      "exhibition",
+      "an exhibition"
+     ],
+     "answerText": "exhibition",
+     "explanation": "Paragraph 5: a small exhibition for the villagers.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Dr. Sumaya gave Khalid a small ______ as a gift.",
+     "type": "short",
+     "accept": [
+      "brush",
+      "a brush"
+     ],
+     "answerText": "brush",
+     "explanation": "Paragraph 6: a small brush as a gift.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Oman produces most of its electricity by burning natural gas, but many experts say that the country should use more renewable energy. In my opinion, solar energy is the best choice for Oman, although it is not perfect.\nThe first reason is the weather. Oman has bright sunshine on most days of the year, so solar panels can work for many hours every day. For example, a small solar farm in a desert area can produce enough electricity for hundreds of homes. I believe that few countries in the world have better conditions for solar power. Furthermore, the sun is strongest in the afternoon, exactly when people use air conditioners most, so solar power matches the country's electricity needs very well.\nThe second reason is the cost over time. It is true that solar panels are expensive to buy and install. However, once they are working, sunlight is free, and the panels need very little repair. One engineer explained that a panel pays for itself in about seven years and then works for another eighteen years. As a result, families and companies can save a lot of money in the long run.\nThe third reason is the environment. Burning gas and oil releases carbon dioxide, which causes global warming. Solar panels, on the other hand, produce electricity without any smoke or gas. If Oman builds more solar farms, the air in its cities will become cleaner, and the country will help to slow down climate change.\nOf course, solar energy has some disadvantages. First, panels do not work at night, so the country needs batteries to store the energy, and batteries are costly. Second, dust and sand can cover the panels and reduce the electricity they make, so workers must clean them regularly. Some people also complain that big solar farms take a lot of land. Nevertheless, I think these problems are smaller than the benefits.\nOther renewable sources can also help. Wind turbines, for instance, work well in some coastal areas where the wind is strong. Therefore, the best plan is to use solar energy as the main source and add wind power in the places where it is suitable.\nIn conclusion, solar energy is the smartest choice for Oman because it is clean, cheap in the long term and suited to the weather. With good planning, the country can become a leader in renewable energy and leave a cleaner planet for future generations.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "What does Oman mostly use to produce electricity?",
+     "type": "short",
+     "accept": [
+      "natural gas",
+      "gas"
+     ],
+     "answerText": "natural gas",
+     "explanation": "Paragraph 1: most electricity is produced by burning natural gas.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "How long does a panel work after it pays for itself?",
+     "type": "short",
+     "accept": [
+      "eighteen years",
+      "18 years",
+      "another eighteen years"
+     ],
+     "answerText": "eighteen years",
+     "explanation": "Paragraph 3: it works for another eighteen years.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "Which gas is released when people burn gas and oil?",
+     "type": "short",
+     "accept": [
+      "carbon dioxide",
+      "CO2"
+     ],
+     "answerText": "carbon dioxide",
+     "explanation": "Paragraph 4: burning gas and oil releases carbon dioxide.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "What does the country need to store solar energy at night?",
+     "type": "short",
+     "accept": [
+      "batteries",
+      "(costly) batteries"
+     ],
+     "answerText": "batteries",
+     "explanation": "Paragraph 5: the country needs batteries to store the energy.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What can cover the panels and reduce their electricity?",
+     "type": "short",
+     "accept": [
+      "dust and sand",
+      "dust",
+      "sand",
+      "sand and dust"
+     ],
+     "answerText": "dust and sand",
+     "explanation": "Paragraph 5: dust and sand can cover the panels.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "Where do wind turbines work well? (List one place type)",
+     "type": "short",
+     "accept": [
+      "coastal areas",
+      "some coastal areas",
+      "coastal places",
+      "the coast"
+     ],
+     "answerText": "coastal areas",
+     "explanation": "Paragraph 6: wind turbines work well in some coastal areas.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The writer thinks solar energy is a perfect choice.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. The writer says it is the best choice, 'although it is not perfect'.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "Sunlight costs nothing once the panels are working.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. 'Sunlight is free'.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "Solar panels produce electricity without smoke or gas.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. Paragraph 4 says this.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer suggests using only solar energy and no wind power.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. The writer suggests solar as the main source and adding wind power where it is suitable.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The line graph shows the percentage of Grade 9 and Grade 10 students who used the Internet for homework between 2019 and 2023.\n\nIn general, the number of students using the Internet increased in both grades. In 2019, 40% of Grade 9 students and 50% of Grade 10 students used the Internet. After that, both lines rose steadily. In 2021, the figures were 55% for Grade 9 and 62% for Grade 10. The biggest increase for Grade 10 happened between 2021 and 2022, when it went up by 13% to reach 75%.\n\nBy 2023, 70% of Grade 9 students and 85% of Grade 10 students used the Internet for homework. Grade 10 was higher than Grade 9 in every year.\n\nIn conclusion, the graph shows that more and more students use the Internet for homework, and older students use it more.",
+   "img": "img/g10-s1-print2-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Percentage of students who use the Internet for homework, 2019-2023. Grade 9: 2019 40, 2020 48, 2021 55, 2022 63, 2023 70; Grade 10: 2019 50, 2020 58, 2021 62, 2022 75, 2023 85"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. Your friend Ali/Alia will start Grade 10 next year and wants advice about learning English.",
+    "Task: Write an informal email to your friend giving advice about learning English.",
+    "You can include the following details.",
+    "- How you practise listening.",
+    "- Which websites or apps help you.",
+    "- Your advice for the exam.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Ali,\n\nHow are you? I hope you are having a great summer! Thanks for your message. You asked me how I learn English, so here are my tips.\n\nFirst, I practise my listening every day. I listen to a short podcast for about fifteen minutes, and I watch videos with English subtitles. At the beginning it was difficult, but now I understand much more. Second, some websites and apps really help me. For example, I use a vocabulary app to learn five new words every day, and I read short stories on a reading website. They are free and fun.\n\nMy best advice for the exam is to solve past papers. Time yourself, check your answers and write down your mistakes. Also, read the questions before you listen!\n\nI am sure you will do very well. Write back soon and tell me how it goes.\n\nBest wishes,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Informal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

@@ -1,0 +1,871 @@
+{
+ "id": "g11-s1-test1",
+ "grade": 11,
+ "semester": 1,
+ "title": "Grade 11 Semester 1 - Practice Test 1",
+ "titleAr": "الصف الحادي عشر - الفصل الأول - اختبار تدريبي 1",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between two students. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Mrs. Salma asked each group to ____________.",
+     "options": [
+      "write a report",
+      "plan a trip",
+      "collect money"
+     ],
+     "answer": 1,
+     "answerText": "plan a trip",
+     "explanation": "Mrs. Salma asked every group to plan a trip for the class.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "They choose to visit ____________.",
+     "options": [
+      "the science museum",
+      "a shopping centre",
+      "the nature park"
+     ],
+     "answer": 0,
+     "answerText": "the science museum",
+     "explanation": "The two students agree on a visit to the science museum.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "They get a discount for ____________.",
+     "options": [
+      "booking early",
+      "student cards",
+      "twenty or more students"
+     ],
+     "answer": 2,
+     "answerText": "twenty or more students",
+     "explanation": "The museum gives a discount when they bring twenty or more students.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "The school will pay ____________ of the cost.",
+     "options": [
+      "a quarter",
+      "a third",
+      "a half"
+     ],
+     "answer": 1,
+     "answerText": "a third",
+     "explanation": "The school will pay a third of the total cost of the trip.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Parents must sign the permission slips ____________.",
+     "options": [
+      "by the fifteenth",
+      "by the fifth",
+      "by the twenty-fifth"
+     ],
+     "answer": 0,
+     "answerText": "by the fifteenth",
+     "explanation": "Parents must sign the permission slips by the fifteenth.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 6,
+     "stem": "For lunch, they decide to bring ____________.",
+     "options": [
+      "hot meals",
+      "money for the cafe",
+      "sandwiches and water"
+     ],
+     "answer": 2,
+     "answerText": "sandwiches and water",
+     "explanation": "They decide to bring sandwiches and water for lunch.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Reem will ask ____________ to join the trip.",
+     "options": [
+      "Mrs. Salma",
+      "Mr. Faris",
+      "the principal"
+     ],
+     "answer": 1,
+     "answerText": "Mr. Faris",
+     "explanation": "Reem will ask Mr. Faris to join them on the trip.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    }
+   ],
+   "audio": "audio/g11-s1-test1-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about smart homes.",
+    "Part One: Listen and for each item, write a short answer (not more than FOUR words or a number).",
+    "Part Two: Listen again. For each item, shade in the bubble next to the correct option.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "How can the owner control smart devices? (List one)",
+     "type": "short",
+     "accept": [
+      "with a phone",
+      "a phone",
+      "phone",
+      "by phone",
+      "by voice",
+      "voice",
+      "with voice",
+      "voice command"
+     ],
+     "answerText": "with a phone",
+     "explanation": "The owner can control the smart devices with a phone.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "In which decade did the first smart home experiments start? (years)",
+     "type": "short",
+     "accept": [
+      "the nineteen seventies",
+      "1970s",
+      "the 1970s",
+      "nineteen seventies",
+      "the seventies",
+      "seventies",
+      "1970"
+     ],
+     "answerText": "the nineteen seventies",
+     "explanation": "The first smart home experiments started in the nineteen seventies.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "In the invented survey, what percentage of families owned a smart device? (number)",
+     "type": "short",
+     "accept": [
+      "thirty percent",
+      "30%",
+      "30 percent",
+      "thirty",
+      "30"
+     ],
+     "answerText": "thirty percent",
+     "explanation": "In the survey, thirty percent of families owned a smart device.",
+     "star": false,
+     "num": 10
+    },
+    {
+     "n": 11,
+     "stem": "What does a smart thermostat change by itself?",
+     "type": "short",
+     "accept": [
+      "the temperature",
+      "temperature",
+      "the heating",
+      "heating"
+     ],
+     "answerText": "the temperature",
+     "explanation": "A smart thermostat changes the temperature by itself.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "divider": "Part Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "Smart homes can especially help ____________.",
+     "options": [
+      "elderly people living alone",
+      "young students",
+      "tourists"
+     ],
+     "answer": 0,
+     "answerText": "elderly people living alone",
+     "explanation": "Smart homes especially help elderly people who live alone.",
+     "type": "mcq",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 13,
+     "stem": "For security, experts advise families to ____________.",
+     "options": [
+      "avoid the internet",
+      "buy more devices",
+      "use strong passwords"
+     ],
+     "answer": 2,
+     "answerText": "use strong passwords",
+     "explanation": "Experts advise families to use strong passwords for security.",
+     "type": "mcq",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 14,
+     "stem": "The second problem is that some devices ____________.",
+     "options": [
+      "may not connect",
+      "are too big",
+      "cost too much"
+     ],
+     "answer": 0,
+     "answerText": "may not connect",
+     "explanation": "Devices from different companies may not connect together.",
+     "type": "mcq",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 15,
+     "stem": "People should keep ____________ as a back-up.",
+     "options": [
+      "a second phone",
+      "a manual light switch",
+      "a spare speaker"
+     ],
+     "answer": 1,
+     "answerText": "a manual light switch",
+     "explanation": "People should keep a manual light switch as a back-up.",
+     "type": "mcq",
+     "star": false,
+     "num": 15
+    }
+   ],
+   "audio": "audio/g11-s1-test1-l2.mp3"
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read the dialogue. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "answerText": "is",
+     "explanation": "The singular subject bank needs is in this question.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "at",
+      "to"
+     ],
+     "answer": 1,
+     "answerText": "to",
+     "explanation": "The phrase next to shows position, so to fits the gap.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "to get",
+      "getting"
+     ],
+     "answer": 0,
+     "answerText": "to get",
+     "explanation": "How long does it take is followed by the infinitive to get.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "Do",
+      "Does"
+     ],
+     "answer": 1,
+     "answerText": "Does",
+     "explanation": "Does begins a question about the singular bank in the present.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "since",
+      "until"
+     ],
+     "answer": 1,
+     "answerText": "until",
+     "explanation": "Until marks the end time, so the bank stays open till six.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "passage": "A: Excuse me, _____ (1) there a bank near here?\nB: Yes, it is next _____ (2) the post office.\nA: Thanks. How long does it take _____ (3) there?\nB: Only five minutes.\nA: I will walk. _____ (4) the bank close at four?\nB: No, it stays open _____ (5) six, so you have time.\nA: Thank you for your help.\nB: You are welcome.\n"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "",
+     "options": [
+      "travel",
+      "route",
+      "trip"
+     ],
+     "answer": 2,
+     "answerText": "trip",
+     "explanation": "We take a trip, which is a journey with a visit.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 22,
+     "stem": "",
+     "options": [
+      "queue",
+      "luggage",
+      "staff"
+     ],
+     "answer": 2,
+     "answerText": "staff",
+     "explanation": "The hotel staff were friendly, meaning the workers there.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 23,
+     "stem": "",
+     "options": [
+      "summary",
+      "secret",
+      "habit"
+     ],
+     "answer": 0,
+     "answerText": "summary",
+     "explanation": "A guide gave a short summary of the castle's history.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 24,
+     "stem": "",
+     "options": [
+      "bored",
+      "angry",
+      "sad"
+     ],
+     "answer": 2,
+     "answerText": "sad",
+     "explanation": "She felt sad because she had enjoyed the holiday so much.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 25,
+     "stem": "",
+     "options": [
+      "refuse",
+      "return",
+      "remove"
+     ],
+     "answer": 1,
+     "answerText": "return",
+     "explanation": "Return means to go back, which is what she hopes to do.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last summer, my family took a (6) ______ to Turkey. We stayed in a small hotel near the beach, and the (7) ______ were very friendly. Every morning, we had breakfast on the terrace and looked at the sea. One day, we visited an old castle, where a guide gave us a short (8) ______ of its history. When it was time to leave, I felt (9) ______ because I had enjoyed the holiday so much. I hope to (10) ______ one day."
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read each text. Then shade in the bubble next to True or False.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "The library will close at 1:30 p.m. on 12 March.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The library notice gives 1:30 p.m. on 12 March.",
+     "type": "tf",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "Dina will travel on the 5:15 train.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The message says the 5:15 train is cancelled.",
+     "type": "tf",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "Customers must order a birthday cake two days before.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The bakery asks for birthday cake orders two days early.",
+     "type": "tf",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "The trip costs more than five rials.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The email puts the trip cost at four rials.",
+     "type": "tf",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "Young children must not swim without an adult.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The pool rules say children under ten need an adult.",
+     "type": "tf",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "Library notice\nThe school library will close early on 12 March because of a staff meeting. It will close at 1:30 p.m. instead of 4 p.m. Students can return books in the box at the main entrance."
+    },
+    {
+     "id": "B",
+     "text": "Text message\nHi Rana, I am at the station, but the 5:15 train is cancelled. The next one is at 5:45, so I will be late. Please tell Mum not to start dinner yet, and tell her I am sorry. Dina"
+    },
+    {
+     "id": "C",
+     "text": "Advertisement\nPalm Bakery is open every day from 6 a.m. to 10 p.m. We make fresh bread, cakes and traditional sweets. For a birthday cake, please order two days earlier. Delivery is free for orders over ten rials."
+    },
+    {
+     "id": "D",
+     "text": "Email to parents\nDear parents, the Grade 11 trip to the science centre will be on 20 November. The cost is four rials per student, and the bus leaves school at 8 a.m. Students should bring a packed lunch."
+    },
+    {
+     "id": "E",
+     "text": "Swimming pool rules\nChildren under ten must be with an adult. Everyone must take a shower before entering the water. Swimming caps are required for long hair. Please do not run near the pool. The pool closes at 8 p.m."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 6-12) (7 marks)",
+   "marks": 7,
+   "range": [
+    6,
+    12
+   ],
+   "intro": [
+    "Read the text. Then for each item, shade in the bubble next to the correct option.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "n": 31,
+     "stem": "The main purpose of the text is to ____________.",
+     "options": [
+      "advertise electric cars",
+      "explain how engines work",
+      "discuss electric cars"
+     ],
+     "answer": 2,
+     "answerText": "discuss electric cars",
+     "explanation": "The text weighs the good and bad points of electric cars.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 32,
+     "stem": "Electric cars may help people with asthma because ____________",
+     "options": [
+      "they give no exhaust",
+      "they are cheaper",
+      "they are quiet"
+     ],
+     "answer": 0,
+     "answerText": "they give no exhaust",
+     "explanation": "No exhaust gas means cleaner air for people with asthma.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "According to paragraph 2, electric cars ____________",
+     "options": [
+      "are faster",
+      "need more repair",
+      "make streets quieter"
+     ],
+     "answer": 2,
+     "answerText": "make streets quieter",
+     "explanation": "The second paragraph says quiet cars would make streets less noisy.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "In paragraph 3, the word \"afford\" means ____________",
+     "options": [
+      "choose carefully",
+      "have enough money",
+      "have permission"
+     ],
+     "answer": 1,
+     "answerText": "have enough money",
+     "explanation": "Afford means having enough money to pay for something.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "One weakness of electric cars mentioned in paragraph 3 is that ____________",
+     "options": [
+      "charging stations are rare",
+      "their engines are noisy",
+      "they cannot travel far"
+     ],
+     "answer": 0,
+     "answerText": "charging stations are rare",
+     "explanation": "The third paragraph notes too few charging stations for long journeys.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    },
+    {
+     "n": 36,
+     "stem": "The writer says that electric cars \"move the pollution\" because ____________",
+     "options": [
+      "power stations burn fuel",
+      "batteries are made elsewhere",
+      "charging is slow"
+     ],
+     "answer": 0,
+     "answerText": "power stations burn fuel",
+     "explanation": "When power stations burn fuel, the pollution simply moves there.",
+     "type": "mcq",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "The writer thinks that electric cars ____________",
+     "options": [
+      "should be banned",
+      "are a bad idea",
+      "help, but need changes"
+     ],
+     "answer": 2,
+     "answerText": "help, but need changes",
+     "explanation": "The writer calls electric cars useful but not a complete answer.",
+     "type": "mcq",
+     "star": false,
+     "num": 12
+    }
+   ],
+   "passage": "Are Electric Cars the Future?\nElectric cars have become common on the roads of many countries, and some governments plan to stop the sale of petrol cars by 2035. Supporters say that this change will protect the environment, but critics are not so sure. Which side is right?\nThe main advantage of electric cars is that they produce no gas from the exhaust pipe. In big cities, this could make the air much cleaner and reduce illnesses such as asthma. Electric cars are also quiet, so streets would be less noisy. Furthermore, running an electric car costs less than running a petrol car, because electricity is cheaper than fuel and the engine needs less repair. Many owners also like the smooth, quiet drive, and some charge their cars at home during the night.\nHowever, electric cars have weaknesses. First, they are still expensive to buy, and many families cannot afford one. Second, the battery must be charged, and charging can take from thirty minutes to several hours. In many places, there are not enough charging stations, so a long journey needs careful planning. Finally, making the batteries requires metals that are taken from mines, and this work can damage the land.\nAnother important question is where the electricity comes from. If a country produces most of its power by burning oil or gas, then electric cars simply move the pollution from the road to the power station. The situation is much better in countries that use solar or wind energy, and some governments even help families to put solar panels on their roofs.\nIn conclusion, many experts agree that electric cars are a step in the right direction, but they are not a perfect solution on their own. Governments should build more charging stations, help families to buy cars, and invest in clean energy at the same time. Only then can electric cars really become the future of transport."
+  },
+  {
+   "id": "reading3",
+   "title": "READING 3",
+   "header": "READING 3 (Items 13-20) (8 marks)",
+   "marks": 8,
+   "range": [
+    13,
+    20
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "divider": "Task One: Answer the questions with a short answer (not more than FOUR words)."
+    },
+    {
+     "n": 38,
+     "stem": "How old was Faisal?",
+     "type": "short",
+     "accept": [
+      "Seventeen",
+      "17",
+      "seventeen years old"
+     ],
+     "answerText": "Seventeen",
+     "explanation": "Faisal was seventeen years old.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "What did Sultan do to the tyres before they drove onto the sand?",
+     "type": "short",
+     "accept": [
+      "Let some air out",
+      "let air out",
+      "he let air out",
+      "air out of the tyres",
+      "let the air out"
+     ],
+     "answerText": "Let some air out",
+     "explanation": "Sultan let some air out of the tyres for soft sand.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What did Sultan want to photograph?",
+     "type": "short",
+     "accept": [
+      "A rare flower",
+      "rare flower",
+      "a flower",
+      "the rare flower"
+     ],
+     "answerText": "A rare flower",
+     "explanation": "He wanted to photograph a rare flower in the valley.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "What did Faisal make from white stones?",
+     "type": "short",
+     "accept": [
+      "A sign",
+      "a sign that said HELP",
+      "a sign saying HELP",
+      "HELP",
+      "the word HELP",
+      "a HELP sign",
+      "HELP sign"
+     ],
+     "answerText": "A sign",
+     "explanation": "Faisal built a help sign from white stones.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 42,
+     "stem": "Faisal felt worried at noon because ____________",
+     "options": [
+      "the jeep broke",
+      "his uncle was missing",
+      "his book was lost"
+     ],
+     "answer": 1,
+     "answerText": "his uncle was missing",
+     "explanation": "At noon his uncle had not returned and water was short.",
+     "type": "mcq",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "When his uncle did not come back, Faisal ____________",
+     "options": [
+      "walked to the valley.",
+      "drove the jeep.",
+      "stayed at the camp."
+     ],
+     "answer": 2,
+     "answerText": "stayed at the camp.",
+     "explanation": "Faisal remembered the advice and stayed at the camp.",
+     "type": "mcq",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "The farmer knew that someone needed help because he ____________",
+     "options": [
+      "heard him shouting",
+      "saw a shining light",
+      "got a call"
+     ],
+     "answer": 1,
+     "answerText": "saw a shining light",
+     "explanation": "The farmer saw the mirror shining and called the police.",
+     "type": "mcq",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "At the end of the story, Faisal decided to ____________",
+     "options": [
+      "go with a guide",
+      "stay at home",
+      "learn to drive"
+     ],
+     "answer": 0,
+     "answerText": "go with a guide",
+     "explanation": "At the end Faisal promised to go with a guide.",
+     "type": "mcq",
+     "star": false,
+     "num": 20
+    }
+   ],
+   "passage": "The Desert Rescue\nFaisal had always wanted to see the sunrise from the top of the big dunes, so when his uncle Sultan invited him to a camping weekend in the desert, he accepted immediately. Faisal was seventeen, and he had never spent a night away from the city.\nThey left on Thursday afternoon in his uncle's old jeep. After two hours on the road, they turned onto the sand, and Sultan stopped to let some air out of the tyres. \"This makes the car safer on soft sand,\" he explained. They set up their tent next to a small hill, lit a fire and cooked rice and chicken under a sky full of stars. Faisal thought it was the most beautiful place he had ever seen.\nThe next morning, Sultan decided to drive to a nearby valley to look for a rare flower that he wanted to photograph. Faisal stayed at the camp to read his book. An hour passed, then two. At noon, there was no sign of his uncle. Faisal tried to call him, but his phone showed no signal. He felt worried, because the sun was getting hotter and he had only one bottle of water.\nRemembering what his uncle had taught him, Faisal did not leave the camp to look for him. Instead, he put on his hat, sat in the shade of the tent and made a big sign from white stones: HELP. He also placed the car's mirror on a rock so that it would shine in the sun. Several hours later, he saw a cloud of dust in the distance and heard an engine.\nIt was a rescue vehicle from the village. A farmer had seen the shining light and called the police. In the vehicle, Faisal found his uncle, who was tired but safe. His jeep had got stuck in deep sand, and he had walked for hours to find help.\nThat night, they all had dinner in the village. \"You were very clever,\" said Sultan. \"Next time, I will carry a radio, and you will carry a map.\" Faisal laughed. He still wanted to see the sunrise from the top of the dunes, and this time he promised to go with a guide."
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write an informative text of at least 85 words on the following topic:",
+    "\"A hobby or a sport that I enjoy\"",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "I really enjoy playing football, and it is my favourite sport. I play it with my friends and my cousins on Thursday afternoons, and I also practise twice a week with my school team. I like football for several reasons. First, it keeps me fit and healthy. Second, I learn to work with other people and to be a good team member. Finally, I feel happy and relaxed when I run on the pitch, because I forget about homework for a while. Last month, our team won a small competition, and I felt very proud of everyone. We celebrated together with our coach and our families. In conclusion, football is more than a game for me. It gives me energy, friends and good memories.",
+   "teacherNote": "Mark on the SAH writing levels. Look for: the topic is covered with relevant details, a clear topic sentence, linking words, accurate simple grammar, spelling and punctuation, and a short closing sentence."
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: You are Amal/Ahmed. Your friend Tom from England is going to visit Oman next spring with his class and asks you for advice.",
+    "Task: Write an email to Tom telling him about two places to visit in Oman, what clothes to bring, and a local food that he should try.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Tom,\n\nThank you for your email. I am very happy that your class is coming to Oman next spring! I am sure you will have a great time.\n\nFirst, you should visit Muscat Grand Mosque, which is beautiful inside and outside. You should also go to Wadi Shab, where you can walk between the mountains and swim in clear green pools.\n\nThe weather in spring is warm, so bring light cotton clothes, a hat and sunglasses. Do not forget comfortable shoes for walking. If you visit the mosque, you must wear long sleeves and long trousers.\n\nI also recommend trying shuwa, a traditional meal made of slow-cooked meat. It is delicious because the meat is soft and full of flavour, and people eat it on special days.\n\nI hope to see you soon. Please write to me again with your plans.\n\nBest wishes,\nAmal",
+   "teacherNote": "Mark on the SAH writing levels. Must cover all three content points of the task, with greeting and closing, suitable register, paragraphs and accurate grammar."
+  }
+ ]
+}

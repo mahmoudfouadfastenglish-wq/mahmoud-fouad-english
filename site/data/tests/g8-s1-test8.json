@@ -1,0 +1,639 @@
+{
+ "id": "g8-s1-test8",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 8",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 8",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What can the robot bring?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The robot can carry bags and bring water, so picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test8-l1-q1-a.png",
+      "img/g8-s1-test8-l1-q1-b.png",
+      "img/g8-s1-test8-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What does the girl want to do in Salalah?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The girl says she just wants to eat fresh coconuts every day in Salalah.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test8-l1-q2-a.png",
+      "img/g8-s1-test8-l1-q2-c.png",
+      "img/g8-s1-test8-l1-q2-b.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What did the boy and his father take to the firefighters?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The boy and his father took water and sandwiches to the firefighters, so picture B.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test8-l1-q3-a.png",
+      "img/g8-s1-test8-l1-q3-c.png",
+      "img/g8-s1-test8-l1-q3-b.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What did the girl do after studying yesterday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "She studied for two hours and then went for a walk with her sister.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test8-l1-q4-a.png",
+      "img/g8-s1-test8-l1-q4-c.png",
+      "img/g8-s1-test8-l1-q4-b.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What did the boy and his brother pick last week?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The boy says they picked the first tomatoes last week, so picture B is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test8-l1-q5-b.png",
+      "img/g8-s1-test8-l1-q5-a.png",
+      "img/g8-s1-test8-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g8-s1-test8-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Ahmed and Dalia. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Dalia stayed up late because she was finishing her project.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Dalia says she stayed up until midnight to finish her science project; True.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Dalia's project is about wind energy.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Dalia's project is about solar energy, not wind energy.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Dalia's father helped her to build the model.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Dalia says she built the model by herself.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Ahmed has already started his project.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Ahmed says he has not started his project yet.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "The students will present their models next Sunday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The students will all present their models next Sunday.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g8-s1-test8-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "organised",
+      "organise",
+      "organising"
+     ],
+     "answer": 0,
+     "answerText": "organised",
+     "explanation": "Last year shows a finished past time, so the past simple organised is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "invitation",
+      "inspection",
+      "invention"
+     ],
+     "answer": 2,
+     "answerText": "invention",
+     "explanation": "The students had to make something new, and an invention is a new creation.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "tide",
+      "rubbish",
+      "queue"
+     ],
+     "answer": 1,
+     "answerText": "rubbish",
+     "explanation": "A machine that cleans the sea removes rubbish, so rubbish fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "we",
+      "he",
+      "you"
+     ],
+     "answer": 0,
+     "answerText": "we",
+     "explanation": "The speaker worked with two girls, so the subject is we, which fits built the lamp.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "first",
+      "last",
+      "second"
+     ],
+     "answer": 0,
+     "answerText": "first",
+     "explanation": "At first means at the beginning, so first completes the phrase.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "solve",
+      "solving",
+      "solved"
+     ],
+     "answer": 2,
+     "answerText": "solved",
+     "explanation": "Past simple is needed after we, so solved completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "good",
+      "best",
+      "better"
+     ],
+     "answer": 1,
+     "answerText": "best",
+     "explanation": "The project beat all the others, so the superlative best is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "will",
+      "would",
+      "did"
+     ],
+     "answer": 1,
+     "answerText": "would",
+     "explanation": "If I had more time is a second conditional, so the result needs would.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "learnt",
+      "learn",
+      "learning"
+     ],
+     "answer": 0,
+     "answerText": "learnt",
+     "explanation": "Have learnt is the present perfect, which needs the past participle learnt.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "importance",
+      "importantly",
+      "important"
+     ],
+     "answer": 2,
+     "answerText": "important",
+     "explanation": "After the verb is, an adjective is needed, so important completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last year, my school (1) ______ a science fair. Every student had to make an (2) ______ that could help people. My friend Salim made a machine that cleans the (3) ______ from the sea. I worked with two girls, and (4) ______ built a lamp. We tested it, but it was not working at (5) ______. Finally, we (6) ______ the problem. The judges said that our lamp was the (7) ______ project in the fair. If I had more time, I (8) ______ make a better one. I have (9) ______ that hard work is (10) ______ for everybody."
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Hessa is organising a surprise party for her best friend. She has already bought balloons and a big chocolate cake.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Hessa plans a surprise party, and text A says she will hide the cake before guests arrive.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "The new shopping centre in Sohar opens next week. Many shops are going to have a sale on the first day.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "A new shopping centre opens with sales, and text F says there is a free gift for customers.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Rain and strong winds are expected in the mountains this weekend. The weather centre warns all drivers and families to be careful.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Rain and wind are expected, and text C warns drivers to stay away from the wadis.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Nasser is writing a story about a robot. He wants to publish it in the school magazine at the end of the term.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Nasser writes a robot story, and text B says the robot learns to paint and makes a friend.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "I would love to be able to travel back to the time of the dinosaurs. I would look at their huge bones and eggs.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The speaker wants to visit the dinosaur time, and text D describes a world without cars.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. She is going to hide the cake in her neighbour's house, and all the guests will arrive before six o'clock."
+    },
+    {
+     "id": "B",
+     "text": "B. In the story, the robot learns to paint beautiful pictures, and it becomes friends with a lonely little girl."
+    },
+    {
+     "id": "C",
+     "text": "C. Drivers should not go near the wadis, because the water can rise quickly and take their cars away from the road."
+    },
+    {
+     "id": "D",
+     "text": "D. If we went there, we would see a world without cars, houses or mobile phones, and I would take a lot of notes."
+    },
+    {
+     "id": "E",
+     "text": "E. Our teacher says that every child in the school can join the swimming team in the new pool next year."
+    },
+    {
+     "id": "F",
+     "text": "F. There will be a free gift for the first hundred customers, and there is a big car park next to the entrance."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "How did Aisha and Zayed travel to the village?",
+     "type": "short",
+     "accept": [
+      "By bus",
+      "On a bus",
+      "Bus"
+     ],
+     "answerText": "By bus",
+     "explanation": "Aisha and Zayed travelled to the village by bus.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What did the grandmother use roses to make?",
+     "type": "short",
+     "accept": [
+      "Rose water"
+     ],
+     "answerText": "Rose water",
+     "explanation": "The grandmother says they use the flowers to make rose water.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "How many roses did Zayed pick?",
+     "type": "short",
+     "accept": [
+      "Twenty",
+      "20",
+      "(Only) twenty"
+     ],
+     "answerText": "Twenty",
+     "explanation": "Zayed picked only twenty roses.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Where did they have dinner?",
+     "type": "short",
+     "accept": [
+      "On the roof",
+      "The roof",
+      "On the (family) roof"
+     ],
+     "answerText": "On the roof",
+     "explanation": "The family sat on the roof and had dinner together.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What did the grandmother give them on the last day?",
+     "type": "short",
+     "accept": [
+      "bottle of rose water",
+      "A (small) bottle of rose water",
+      "Rose water",
+      "Small bottles of rose water",
+      "Bottles of rose water"
+     ],
+     "answerText": "bottle of rose water",
+     "explanation": "On the last day, the grandmother gave each of them a small bottle of rose water.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "The mountain village",
+   "passage": "Last spring, Aisha and her brother Zayed visited their grandparents in a small village in Jebel Akhdar. They travelled by bus, and the road was narrow with many curves. When they arrived, the air was cool, and there were pink roses everywhere.\n\nOn the first morning, their grandmother woke them early and took them to the garden. She showed them how to pick roses and put them carefully in a basket. The smell was lovely. \"We use these flowers to make rose water,\" she explained. Aisha picked more than fifty roses, but Zayed only picked twenty because he kept smelling them.\n\nIn the afternoon, their grandfather took the children for a walk along an old falaj. The water was clear and cold, and Zayed put his feet in it. Suddenly, he slipped and fell, and the water splashed everywhere. Aisha laughed so much that she could not stop. Their grandfather said that it happens to everyone once.\n\nIn the evening, the family sat on the roof and had dinner together. They ate lamb with rice and drank warm milk with honey. The sky was full of stars, and they could hear the wind in the trees.\n\nOn the last day, their grandmother gave each of them a small bottle of rose water. Aisha and Zayed promised to come again next spring."
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The diagrams show the results of a survey about free-time activities. One hundred and sixty students aged 13 and 14 answered the questions.\n\nThe bar chart shows that the students have different opinions about their free time. Forty-five per cent of the students said they have enough free time, while forty-two per cent said no and thirteen per cent did not know.\n\nThe donut chart shows what the students do in their free time. Playing games is the most popular activity, with thirty-five per cent. Thirty per cent of the students do sports and twenty per cent read. Watching TV is the least popular, at only fifteen per cent.\n\nIn conclusion, many students enjoy games and sports in their free time. I think students should also read more books because reading improves their English and helps them to relax.",
+   "img": "img/g8-s1-test8-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Writing 1 data: Yes 45%; No 42%; Don't know 13%; Play games 35%; Do sports 30%; Read 20%; Watch TV 15%. Survey of 160 students."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Sami/Samia. Write an email to your friend Fahad/Farah telling him/her about a party or a celebration that you enjoyed.",
+    "Describe",
+    "• what the celebration was.",
+    "• what you did.",
+    "• how you felt.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Fahad,\n\nHow are you? I am writing to tell you about a lovely celebration that I enjoyed last Friday. It was my grandmother's birthday, and the whole family came to our house.\n\nIn the afternoon, my sister put balloons in the garden, and my mother made a big chocolate cake. Then we gave my grandmother her presents. I gave her a red scarf, and she loved it. After dinner, we sang a song and took many photos together.\n\nI felt really happy and proud because my grandmother was so pleased. She even started to cry a little. It was a day that I will never forget, and I hope we can celebrate together again next year.\n\nPlease write soon and tell me about your week.\n\nBest wishes,\nSami",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks."
+  }
+ ]
+}

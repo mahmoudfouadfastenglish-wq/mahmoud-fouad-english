@@ -1,0 +1,634 @@
+{
+ "id": "g7-s1-test3",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 3",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 3",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "audio": "audio/g7-s1-test3-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Which place is Noor's class going to visit?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Noor says her class will look at stars and planets on a huge dome ceiling, so the planetarium picture is correct.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test3-l1-q1-a.png",
+      "img/g7-s1-test3-l1-q1-b.png",
+      "img/g7-s1-test3-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Which animal is Khamis talking about?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Khamis describes an animal with a long neck that eats leaves from tall trees, so the giraffe picture is correct.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test3-l1-q2-a.png",
+      "img/g7-s1-test3-l1-q2-b.png",
+      "img/g7-s1-test3-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What time does the film start?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Maha says the film starts at quarter past seven.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test3-l1-q3-a.png",
+      "img/g7-s1-test3-l1-q3-b.png",
+      "img/g7-s1-test3-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What is Hessa going to wear in Salalah?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Hessa will wear her yellow raincoat in Salalah because it keeps her dry.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test3-l1-q4-a.png",
+      "img/g7-s1-test3-l1-q4-b.png",
+      "img/g7-s1-test3-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What does Ali's mother do?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Ali says his mother is a stunt performer who jumps from tall buildings.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test3-l1-q5-a.png",
+      "img/g7-s1-test3-l1-q5-b.png",
+      "img/g7-s1-test3-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Nada and Ibrahim. Listen, and for each item, shade in the bubble to show whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "audio": "audio/g7-s1-test3-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "Ibrahim has been in the drama club since September.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Ibrahim says he has been a member of the drama club since September.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Ibrahim played a comedian in the show.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Ibrahim says he was a comedian and told five jokes.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "The sound editor made the music very quiet.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The sound editor made the music very loud.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "The students will get certificates on Thursday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Ibrahim says they will get certificates on Thursday.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "The drama club meets on Mondays.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Ibrahim says they meet on Sundays at two o'clock.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Hala has (1) ______ in Muscat since 2018. She is crazy (2) ______ music, and she (3) ______ the guitar for three years. Next week, her school is going to have a talent show. She (4) ______ be nervous. \"I (5) ______ sing a song, or I might play the guitar,\" she says. Her best friend is a (6) ______ and tells funny jokes. If Hala wins the show, her parents (7) ______ very happy. The show (8) ______ at six o'clock on Saturday evening. The tickets are (9) ______ five rials for adults and three for children. Hala hopes (10) ______ will come.",
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "living",
+      "live",
+      "lived"
+     ],
+     "answer": 2,
+     "answerText": "lived",
+     "explanation": "Since 2018 needs the present perfect, so the gap takes lived.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "with",
+      "for",
+      "about"
+     ],
+     "answer": 2,
+     "answerText": "about",
+     "explanation": "We say crazy about something, so about is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "plays",
+      "has played",
+      "is play"
+     ],
+     "answer": 1,
+     "answerText": "has played",
+     "explanation": "For three years shows an action that started in the past and continues now, so has played is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "might",
+      "must to",
+      "mights"
+     ],
+     "answer": 0,
+     "answerText": "might",
+     "explanation": "Might shows that she is possibly nervous, so might is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "coulds",
+      "could",
+      "are"
+     ],
+     "answer": 1,
+     "answerText": "could",
+     "explanation": "Modal verbs do not take -s, so could is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "camera",
+      "costume",
+      "comedian"
+     ],
+     "answer": 2,
+     "answerText": "comedian",
+     "explanation": "A friend who tells funny jokes is a comedian, so comedian is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "will be",
+      "be",
+      "were"
+     ],
+     "answer": 0,
+     "answerText": "will be",
+     "explanation": "In a first conditional sentence the result clause uses will, so will be is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "starting",
+      "starts",
+      "start"
+     ],
+     "answer": 1,
+     "answerText": "starts",
+     "explanation": "A scheduled event uses the present simple and the show is singular, so starts is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "since",
+      "every",
+      "only"
+     ],
+     "answer": 2,
+     "answerText": "only",
+     "explanation": "Only five rials means the price is small, so only is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "everybody",
+      "nobody",
+      "something"
+     ],
+     "answer": 0,
+     "answerText": "everybody",
+     "explanation": "Hala hopes everybody will come, so everybody is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. He should read about stunt performers. They learn to fall safely and they train in special gyms for many months before a film."
+    },
+    {
+     "id": "B",
+     "text": "B. She could ask a vet at the pet shop. The vet can tell her what the puppy should eat and how to keep it clean."
+    },
+    {
+     "id": "C",
+     "text": "C. They should take a taxi at five o'clock. The airport is thirty minutes away, and the road is empty in the early morning."
+    },
+    {
+     "id": "D",
+     "text": "D. He can visit a film studio on Saturday. A camera operator and a sound editor will show him their equipment. He can ask questions, and it is free."
+    },
+    {
+     "id": "E",
+     "text": "E. They will take the bus at eight o'clock. The ticket seller says it takes one hour and the park opens at ten."
+    },
+    {
+     "id": "F",
+     "text": "F. She wants to be a clown. Her uncle has a circus and she will visit it next month to learn some tricks."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Faisal is good at climbing and jumping. He practises every day and he is not afraid of high places.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says Faisal should read about stunt performers.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Alia has a new puppy and she wants to learn how to look after it. She is looking for a book about dogs.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says Alia could ask a vet what her puppy should eat.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "The twins are going to the airport tomorrow. They need to be there early, but they don't know how to get there.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says the twins should take a taxi at five o'clock.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Rayan loves films. He wants to know how the pictures and the sound work together to make a movie.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Text D says Rayan can visit a film studio and ask a camera operator and a sound editor.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Sara and her mother are going to the theme park on Sunday. It's a long way from their house in the morning.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Text E says they will take the bus at eight o'clock and the park opens at ten.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "Lost at the Airport",
+   "passage": "Last winter, Hamdan and his sister Mariam went to the airport with their parents. They were flying to Dubai to visit their cousins for five days. When they arrived, the airport was full of people. Their father went to the desk to get the tickets, and their mother checked the suitcases. Mariam wanted to buy a magazine, so she walked to a small shop near the entrance. Then she could not find her family. She felt scared and started to cry. A kind woman in a blue uniform saw her and asked, \"What's your name, and where is your family?\" Mariam told her everything. The woman took her to the information desk and spoke into a microphone. After ten minutes, Hamdan ran across the hall and shouted, \"Mariam! We're here!\" Their mother hugged her tightly and said, \"Never go alone again.\" Mariam said sorry and promised to stay with the family. Soon they went through passport control and sat near gate twelve. The plane took off at four o'clock in the afternoon. During the flight, Mariam looked out of the window at the white clouds and ate some chocolate. She thought, \"This holiday will be fun, but I will always stay close to my family.\"",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Where were Hamdan and Mariam flying to?",
+     "type": "short",
+     "accept": [
+      "Dubai"
+     ],
+     "answerText": "Dubai",
+     "explanation": "They were flying to Dubai to visit their cousins.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What did Mariam want to buy?",
+     "type": "short",
+     "accept": [
+      "a magazine"
+     ],
+     "answerText": "a magazine",
+     "explanation": "Mariam wanted to buy a magazine from a small shop near the entrance.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What colour was the woman's uniform?",
+     "type": "short",
+     "accept": [
+      "blue"
+     ],
+     "answerText": "blue",
+     "explanation": "A kind woman in a blue uniform saw her and helped.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What did Mariam's mother say?",
+     "type": "short",
+     "accept": [
+      "never go alone again",
+      "Never go alone again"
+     ],
+     "answerText": "Never go alone again",
+     "explanation": "Her mother hugged her and said, never go alone again.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "Which gate did they sit near?",
+     "type": "short",
+     "accept": [
+      "gate twelve",
+      "twelve",
+      "12"
+     ],
+     "answerText": "gate twelve",
+     "explanation": "They went through passport control and sat near gate twelve.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Royal Opera House Muscat, Oman:",
+    "large building / white stone / beautiful gardens",
+    "concerts / plays / music shows",
+    "tickets / buy online / cheap",
+    "evening / shows start / seven o'clock",
+    "visitors / wear nice clothes / quiet",
+    "near / shops / restaurants",
+    "good for / families / music lovers"
+   ],
+   "type": "writing",
+   "model": "The Royal Opera House Muscat is a large and beautiful building in Oman. It is made of white stone and it has lovely gardens around it. People go there to watch concerts, plays and other music shows. Visitors can buy tickets online, and they are not expensive. Most of the shows start in the evening, at about seven o'clock. Visitors should wear nice clothes and be quiet during the show. There are shops and restaurants near the building, so you can have dinner before or after the show with your family. In my opinion, it is a good place for families and for people who love music from around the world. Many visitors also take photos of the gardens before the show starts, and the staff are always polite and helpful. Children can also join special music workshops during the holidays, and this is a great way to learn something new. I would really like to go there again soon.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: You and your family went to a special place last weekend.",
+    "Task: Write an email to your friend telling him/her where you went, who you went with, what you did there, how you felt and why you liked it. Write at least 80 words."
+   ],
+   "type": "writing",
+   "model": "Dear Nasser,\n\nHow are you? I am writing to tell you about my weekend. Last Saturday, my family and I went to the beach in Muscat. We left home at nine o'clock and we arrived one hour later. First, my brother and I built a big sandcastle, and then we swam in the sea. My mother made sandwiches, and we ate them under a tree. In the afternoon, we played football with our cousins and watched the boats. We also collected shells and picked up some rubbish from the sand, so the beach stayed clean for other families. I felt very happy and relaxed because the weather was warm and sunny. I liked the day because I spent time with my family and I learned how to swim better. My father promised that we will go again next month, so you can join us. Would you like to come with us next time? Please write back soon.\n\nBest wishes,\nKhalid",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  }
+ ]
+}

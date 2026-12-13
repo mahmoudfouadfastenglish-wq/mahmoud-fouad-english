@@ -1,0 +1,788 @@
+{
+ "id": "g10-s1-print1",
+ "grade": 10,
+ "semester": 1,
+ "title": "Mock Exams G.10 Sem.1 - Mock 1",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 1",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between Nada and Faisal. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "The tree-planting day will be on ______ December.",
+     "options": [
+      "3rd",
+      "13th",
+      "30th"
+     ],
+     "answer": 0,
+     "answerText": "3rd",
+     "explanation": "Faisal says the tree-planting day will be on the third of December.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "Nada suggests planting a garden near the ______.",
+     "options": [
+      "library",
+      "sports hall",
+      "school gate"
+     ],
+     "answer": 1,
+     "answerText": "sports hall",
+     "explanation": "Nada suggests planting a small garden near the sports hall.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "Faisal is worried that the garden needs a lot of ______.",
+     "options": [
+      "water",
+      "money",
+      "time"
+     ],
+     "answer": 0,
+     "answerText": "water",
+     "explanation": "Faisal says a garden needs a lot of water.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "The students will choose ______ plants.",
+     "options": [
+      "local",
+      "imported",
+      "artificial"
+     ],
+     "answer": 0,
+     "answerText": "local",
+     "explanation": "Nada says they could choose local plants like the ghaf tree.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "The municipality will give them ______ plants for free.",
+     "options": [
+      "ten",
+      "twenty",
+      "thirty"
+     ],
+     "answer": 1,
+     "answerText": "twenty",
+     "explanation": "Nada says the municipality will give them twenty plants for free.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "The ______ club will take care of the plants.",
+     "options": [
+      "art",
+      "science",
+      "sports"
+     ],
+     "answer": 1,
+     "answerText": "science",
+     "explanation": "Nada says the science club will water the garden every morning.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "The students will meet in the ______ on Thursday.",
+     "options": [
+      "library",
+      "computer lab",
+      "playground"
+     ],
+     "answer": 1,
+     "answerText": "computer lab",
+     "explanation": "Nada suggests meeting in the computer lab on Thursday after the last lesson.",
+     "type": "mcq",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-print1-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about saving energy at home.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "Task Two: Listen. For each item, indicate whether the statement is True or False.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "How much of all electricity do homes use in many countries?",
+     "type": "short",
+     "accept": [
+      "one third",
+      "a third",
+      "about one third",
+      "33%"
+     ],
+     "answerText": "about one third",
+     "explanation": "Homes use about one third of all electricity.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "How long does a modern LED bulb last?",
+     "type": "short",
+     "accept": [
+      "ten years",
+      "more than ten years",
+      "10 years",
+      "over ten years"
+     ],
+     "answerText": "more than ten years",
+     "explanation": "An LED bulb lasts for more than ten years.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "At what temperature should you set the air conditioner? (number)",
+     "type": "short",
+     "accept": [
+      "24",
+      "twenty-four",
+      "24 degrees",
+      "twenty-four degrees"
+     ],
+     "answerText": "24",
+     "explanation": "The speaker says to set it at twenty-four degrees.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "What can solar water heaters provide for most of the year?",
+     "type": "short",
+     "accept": [
+      "hot water",
+      "water"
+     ],
+     "answerText": "hot water",
+     "explanation": "Solar water heaters can provide hot water for most of the year.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "stem": "An LED bulb uses more electricity than an old bulb.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. It uses about eighty percent less electricity.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "In hot countries, air conditioners use more energy than any other device in the house.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. This is stated in the second tip.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "Televisions on standby use no electricity.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. Many devices still use electricity on standby.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Some families install solar panels on the roof.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. They produce their own electricity.",
+     "type": "tf",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-print1-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Teenagers today are called digital natives because they have grown up with technology. Many of them spend hours on their phones and often (16) ______ their accounts before they get up. Some students are (17) ______ videos and games and cannot stop. Experts say that too much screen time can reduce a person's (18) ______ , so it is difficult to read a long text. To avoid problems, students should (19) ______ their phones during homework. They should also (20) ______ their sources and not believe every online story.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "hurry up",
+      "hang up",
+      "log in to",
+      "bring up"
+     ],
+     "answer": 2,
+     "answerText": "log in to",
+     "explanation": "'Log in to' an account means to enter it with a password.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "addicted to",
+      "hung up",
+      "reluctant",
+      "excessive"
+     ],
+     "answer": 0,
+     "answerText": "addicted to",
+     "explanation": "'Addicted to' means unable to stop doing something.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "gender",
+      "homepage",
+      "layout",
+      "attention span"
+     ],
+     "answer": 3,
+     "answerText": "attention span",
+     "explanation": "Attention span is how long you can concentrate on one thing.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "scroll through",
+      "turn off",
+      "go into",
+      "make up"
+     ],
+     "answer": 1,
+     "answerText": "turn off",
+     "explanation": "'Turn off' means to stop a device.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "stream",
+      "upload",
+      "trust",
+      "delete"
+     ],
+     "answer": 2,
+     "answerText": "trust",
+     "explanation": "If you trust a source, you believe that it is honest and correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  Did you (21) ______ (read / reading) the article about global warming?\nSpeaker B:  Yes, I did. It says that summers are (22) ______ (more hot / hotter) than they were fifty years ago.\nSpeaker A:  I know. Many glaciers (23) ______ (were / was) melted by the rising temperatures, and the sea level is rising.\nSpeaker B:  That is serious. (24) ______ (So / Because) the Earth is getting warmer, we must use more clean energy.\nSpeaker A:  Yes. Solar energy is (25) ______ (as not / not as) expensive as it was in the past.\nSpeaker B:  True. Our school should install panels on the roof, and we will ask the headmaster tomorrow.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "read",
+      "reading"
+     ],
+     "answer": 0,
+     "answerText": "read",
+     "explanation": "After 'did' we use the base verb: did you read.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "more hot",
+      "hotter"
+     ],
+     "answer": 1,
+     "answerText": "hotter",
+     "explanation": "'Hot' is short, so the comparative is 'hotter than'.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "were",
+      "was"
+     ],
+     "answer": 0,
+     "answerText": "were",
+     "explanation": "'Glaciers' is plural, so the past passive is 'were melted'.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "So",
+      "Because"
+     ],
+     "answer": 1,
+     "answerText": "Because",
+     "explanation": "'Because' gives a reason: the Earth is getting warmer.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "as not",
+      "not as"
+     ],
+     "answer": 1,
+     "answerText": "not as",
+     "explanation": "'not as ... as' compares two things: not as expensive as.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "The Night the Storm Came\nIn June 2007, when I was eleven years old, a strong tropical storm called Cyclone Gonu moved towards the coast of Oman. We lived in a small town near the sea, and everybody was worried. My father, who is a teacher, listened to the news every hour and told us to be ready.\nOn the first day, we put water, dates, rice and torches in a bag, and we moved all the furniture from the ground floor to the second floor. My mother called her sister, who lived in a low area near the beach, and invited her family to stay with us. They arrived in the afternoon with six bags and a very frightened cat.\nThe wind began at night. It made a terrible noise, and the rain hit the windows so hard that I could not sleep. In the morning, the electricity went off, and the streets near our house became rivers. We stayed inside for two days, played cards and listened to a small radio that my father had bought the previous year.\nWhen the storm finally finished, we went out and saw the damage. Trees had fallen, some roads were closed, and many cars were covered with mud. Our neighbours organised teams of volunteers. My brother and I helped to carry water to the older people, and my mother cooked food for families who had lost their homes.\nAfter this experience, I asked my teacher why storms like Gonu were becoming stronger. She explained that the oceans are getting warmer because of global warming, and that warm water gives storms more energy. Scientists also say that the sea level is rising, which makes floods near the coast more dangerous.\nThat year, our school organised a project about climate change. We made posters, and we planted mangrove trees on the beach, because their roots protect the coast from big waves. I also learned how to prepare an emergency bag, and I taught my younger cousins what to put inside it.\nToday, I am studying to become a meteorologist. I want to help people to prepare for bad weather in the future. The night of the storm frightened me, but it also showed me how strong a community can be when people help each other.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Cyclone Gonu came to Oman in ______.",
+     "options": [
+      "May",
+      "June",
+      "July"
+     ],
+     "answer": 1,
+     "answerText": "June",
+     "explanation": "Paragraph 1: in June 2007.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "The writer was ______ years old at the time.",
+     "options": [
+      "nine",
+      "eleven",
+      "thirteen"
+     ],
+     "answer": 1,
+     "answerText": "eleven",
+     "explanation": "Paragraph 1: when I was eleven years old.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "The aunt's family arrived with ______ bags.",
+     "options": [
+      "two",
+      "six",
+      "ten"
+     ],
+     "answer": 1,
+     "answerText": "six",
+     "explanation": "Paragraph 2: with six bags.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "The family stayed inside for ______ days.",
+     "options": [
+      "one",
+      "two",
+      "five"
+     ],
+     "answer": 1,
+     "answerText": "two",
+     "explanation": "Paragraph 3: stayed inside for two days.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "Warm ______ gives storms more energy.",
+     "options": [
+      "water",
+      "air",
+      "sand"
+     ],
+     "answer": 0,
+     "answerText": "water",
+     "explanation": "Paragraph 5: warm water gives storms more energy.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "The school planted ______ on the beach.",
+     "options": [
+      "palm trees",
+      "mangrove trees",
+      "flowers"
+     ],
+     "answer": 1,
+     "answerText": "mangrove trees",
+     "explanation": "Paragraph 6: planted mangrove trees.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "The family moved the furniture to the ______ floor.",
+     "type": "short",
+     "accept": [
+      "second",
+      "2nd"
+     ],
+     "answerText": "second",
+     "explanation": "Paragraph 2: to the second floor.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "The writer helped to carry ______ to the older people.",
+     "type": "short",
+     "accept": [
+      "water"
+     ],
+     "answerText": "water",
+     "explanation": "Paragraph 4: carry water to the older people.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "Mangrove roots protect the coast from big ______.",
+     "type": "short",
+     "accept": [
+      "waves"
+     ],
+     "answerText": "waves",
+     "explanation": "Paragraph 6: protect the coast from big waves.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Today, the writer is studying to become a ______.",
+     "type": "short",
+     "accept": [
+      "meteorologist"
+     ],
+     "answerText": "meteorologist",
+     "explanation": "Paragraph 7: to become a meteorologist.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Oman wants to produce more of its electricity from clean sources, and the two most promising options are the sun and the wind. In this essay, I will compare the advantages and disadvantages of both and give my opinion about which one is better for our country.\nLet us begin with solar energy. The main advantage is that Oman has strong sunshine for most of the year, so solar panels can produce a lot of electricity. Solar panels also have no moving parts, which means that they need little maintenance, and families can install them on the roofs of their houses. Their price has fallen a lot during the last ten years.\nHowever, solar energy has some disadvantages. Panels produce no electricity at night, and dust reduces their efficiency, so they must be cleaned regularly. In addition, large solar farms need a lot of land.\nNow let us consider wind energy. Its main advantage is that turbines can work day and night, whenever the wind blows. In some regions, such as Dhofar, the wind is strong in summer, exactly when people use the most electricity for air conditioning. Wind turbines also use very little land, because farmers can use the ground between them.\nOn the other hand, wind energy also has disadvantages. Turbines only work well in places with steady wind, and these places are often far from cities, so the electricity must travel through long cables. Some people also say that turbines are noisy and spoil the view of the landscape. Moreover, birds can be hurt by the blades.\nIn my opinion, neither source is perfect, and the best solution is to use both. The sun is strongest in the afternoon, and in some places the wind is stronger at night. When the two sources work together with large batteries, the supply of electricity becomes more stable.\nThere is also the question of cost and jobs. Both types of energy create work for engineers, technicians and workers, and both reduce the money that a country spends on imported fuel. Many experts say that the cost of a unit of solar or wind electricity is now lower than that of a new gas power station, so the price of electricity could stay low in the future. This is another reason why the government should support the two technologies, and why schools should teach students about them from a young age.\nTo conclude, solar and wind energy are both clean, unlimited and increasingly cheap. If Oman builds both in the right places, it will save fossil fuels and protect the environment for future generations.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "What are the two options that the writer compares?",
+     "type": "short",
+     "accept": [
+      "sun and wind",
+      "the sun and the wind",
+      "solar and wind",
+      "solar energy and wind energy"
+     ],
+     "answerText": "the sun and the wind",
+     "explanation": "Paragraph 1: the sun and the wind.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "What do solar panels have none of?",
+     "type": "short",
+     "accept": [
+      "moving parts"
+     ],
+     "answerText": "moving parts",
+     "explanation": "Paragraph 2: no moving parts.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "What reduces the efficiency of solar panels?",
+     "type": "short",
+     "accept": [
+      "dust"
+     ],
+     "answerText": "dust",
+     "explanation": "Paragraph 3: dust reduces their efficiency.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "Which region has strong wind in summer?",
+     "type": "short",
+     "accept": [
+      "Dhofar"
+     ],
+     "answerText": "Dhofar",
+     "explanation": "Paragraph 4: Dhofar.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What must the electricity travel through from far wind farms?",
+     "type": "short",
+     "accept": [
+      "long cables",
+      "cables"
+     ],
+     "answerText": "long cables",
+     "explanation": "Paragraph 5: long cables.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "What can store electricity when the sun and wind are weak?",
+     "type": "short",
+     "accept": [
+      "large batteries",
+      "batteries"
+     ],
+     "answerText": "large batteries",
+     "explanation": "Paragraph 6: large batteries.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The writer thinks solar energy is only useful at night.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. Paragraph 3: panels produce no electricity at night.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "Wind turbines use very little land.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. Paragraph 4.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "Wind turbines are always quiet.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. Paragraph 5: some people say they are noisy.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer prefers using both sources together.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. Paragraph 6.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The bar chart compares the number of hours that boys and girls spend on four screen activities every day.\n\nGirls spend more time on social media than boys. They spend 3.5 hours a day on it, while boys spend only 2 hours. In contrast, boys play video games for 3 hours a day, which is much longer than the 1 hour that girls spend on games. Girls also spend slightly more time studying online, at 2 hours compared with 1.5 hours for boys. Both groups spend a similar amount of time watching videos: 2.5 hours for boys and 2 hours for girls.\n\nThe most interesting result is that social media is the favourite activity for girls, whereas video games are the favourite for boys. In total, girls spend 8.5 hours a day on these activities and boys spend 9 hours.\n\nIn conclusion, the chart shows that boys and girls use screens in different ways.",
+   "img": "img/g10-s1-print1-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Average number of hours per day that boys and girls spend on screens. Boys: Social media 2, Video games 3, Studying online 1.5, Watching videos 2.5; Girls: Social media 3.5, Video games 1, Studying online 2, Watching videos 2"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. Your school has no recycling bins, and many students throw bottles and paper on the ground.",
+    "Task: Write a formal email to your headmaster suggesting a recycling campaign at school.",
+    "You can include the following details.",
+    "- Why recycling is important.",
+    "- Where the bins could be placed.",
+    "- How students can help the campaign.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Mr. Anwar,\n\nI am writing to suggest a recycling campaign in our school because I have noticed that many students throw bottles and paper on the ground.\n\nFirstly, recycling is important because it reduces waste and protects the environment. For example, one recycled bottle saves energy and keeps plastic out of the ocean. Secondly, I suggest that we put coloured bins near the canteen, the library and the playground, so that students can find them easily. Finally, students can help the campaign in several ways. They could make posters, remind their friends to use the bins and collect empty bottles during break time. A prize for the cleanest class would also encourage everyone to join in.\n\nI would be very grateful if you could consider my idea. I am ready to discuss it with you at any time.\n\nYours sincerely,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Formal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

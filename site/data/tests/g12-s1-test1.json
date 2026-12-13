@@ -1,0 +1,851 @@
+{
+ "id": "g12-s1-test1",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 Semester 1 - Practice Test 1",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار تدريبي 1",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between a student called Salim and a careers adviser about a summer job. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test1-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Salim wants to work for ____.",
+     "type": "mcq",
+     "options": [
+      "two months",
+      "one month",
+      "three months"
+     ],
+     "answer": 0,
+     "answerText": "two months",
+     "explanation": "'I would like to work for two months before university.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "Salim chooses the front desk because he wants to ____.",
+     "type": "mcq",
+     "options": [
+      "earn bigger tips",
+      "work in the restaurant",
+      "practise his English"
+     ],
+     "answer": 2,
+     "answerText": "practise his English",
+     "explanation": "'I want to practise my English with visitors.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "At the front desk, Salim would work ____ days a week.",
+     "type": "mcq",
+     "options": [
+      "four",
+      "six",
+      "five"
+     ],
+     "answer": 2,
+     "answerText": "five",
+     "explanation": "'you would work five days a week, not six.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "The hotel pays Salim ____ an hour.",
+     "type": "mcq",
+     "options": [
+      "eight hundred baisa",
+      "one rial",
+      "one rial and two hundred baisa"
+     ],
+     "answer": 0,
+     "answerText": "eight hundred baisa",
+     "explanation": "'Eight hundred baisa an hour.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "The training week is ____.",
+     "type": "mcq",
+     "options": [
+      "paid",
+      "not paid",
+      "only for the restaurant"
+     ],
+     "answer": 1,
+     "answerText": "not paid",
+     "explanation": "'The first week is training, and it is not paid.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Salim must bring ____ on his first day.",
+     "type": "mcq",
+     "options": [
+      "the hotel jacket",
+      "a white shirt",
+      "a name badge"
+     ],
+     "answer": 1,
+     "answerText": "a white shirt",
+     "explanation": "'Your passport copy and a white shirt. We give you the jacket and the name badge.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "Salim will take his papers to the hotel on ____.",
+     "type": "mcq",
+     "options": [
+      "the first of July",
+      "Friday",
+      "Sunday"
+     ],
+     "answer": 2,
+     "answerText": "Sunday",
+     "explanation": "'I will bring them on Sunday.' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a girl called Amal and a lost ring. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test1-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "Who did the ring belong to before Amal had it?",
+     "type": "short",
+     "accept": [
+      "her grandmother",
+      "grandmother",
+      "her grandma"
+     ],
+     "answerText": "her grandmother",
+     "explanation": "The correct answer is \"her grandmother\".",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "How long had Amal had the ring?",
+     "type": "short",
+     "accept": [
+      "two weeks",
+      "2 weeks"
+     ],
+     "answerText": "two weeks",
+     "explanation": "The correct answer is \"two weeks\".",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "What was Amal doing with her brother before lunch?",
+     "type": "short",
+     "accept": [
+      "washing the car",
+      "she was washing the car",
+      "washing a car"
+     ],
+     "answerText": "washing the car",
+     "explanation": "The correct answer is \"washing the car\".",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "How long did it take them to get the ring out?",
+     "type": "short",
+     "accept": [
+      "twenty minutes",
+      "20 minutes"
+     ],
+     "answerText": "twenty minutes",
+     "explanation": "The correct answer is \"twenty minutes\".",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "Amal's grandmother lost her own ring for ____.",
+     "type": "mcq",
+     "options": [
+      "three days",
+      "one day",
+      "two weeks"
+     ],
+     "answer": 0,
+     "answerText": "three days",
+     "explanation": "'she had lost the ring for three days.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "The grandmother advised Amal to keep the ring ____.",
+     "type": "mcq",
+     "options": [
+      "in a small box",
+      "in her pocket",
+      "in the kitchen"
+     ],
+     "answer": 0,
+     "answerText": "in a small box",
+     "explanation": "'She advised Amal to keep the ring in a small box when she is not wearing it.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "Amal found the box ____.",
+     "type": "mcq",
+     "options": [
+      "in the kitchen",
+      "in the car",
+      "in her room"
+     ],
+     "answer": 2,
+     "answerText": "in her room",
+     "explanation": "'Amal found an old wooden box in her room.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Amal's mother had been worried that the ring would be ____.",
+     "type": "mcq",
+     "options": [
+      "too small",
+      "dirty",
+      "lost for ever"
+     ],
+     "answer": 2,
+     "answerText": "lost for ever",
+     "explanation": "'she had been worried that the ring would be lost for ever.' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Huda: I (16) ______ letters since eight o'clock this morning.\nSalim: Really? (17) ______ you finished your project yet, or is there more work?\nHuda: Not yet. The numbers (18) ______ on the first page of the report, but the tables are still missing.\nSalim: If I (19) ______ you, I would speak to the teacher today.\nHuda: I will. She says we (20) ______ take a dictionary into the exam.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "have been writing",
+      "was writing"
+     ],
+     "answer": 0,
+     "answerText": "have been writing",
+     "explanation": "The action started at eight and is still going on, so the present perfect continuous is used.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "Have",
+      "Has"
+     ],
+     "answer": 0,
+     "answerText": "Have",
+     "explanation": "The question with you takes have: have you finished your project yet?",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "were printed",
+      "was printed"
+     ],
+     "answer": 0,
+     "answerText": "were printed",
+     "explanation": "The subject numbers is plural, so the passive takes were: the numbers were printed.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "were",
+      "am"
+     ],
+     "answer": 0,
+     "answerText": "were",
+     "explanation": "The second conditional with I uses were: if I were you.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "can",
+      "could"
+     ],
+     "answer": 0,
+     "answerText": "can",
+     "explanation": "The teacher allows it now, so can expresses present permission.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "The new cafe is very (21) ______ with students, and it is full every evening. The hotel (22) ______ are friendly and helpful, and they speak good English. Our school (23) ______ a course in business English last term, and forty students joined it. You must pay a (24) ______ if you return the library book late. Next month the library will (25) ______ its opening hours so that students can study in the evening. Students often stay until nine, and the manager says the new chairs will arrive next week.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "popular",
+      "empty",
+      "expensive"
+     ],
+     "answer": 0,
+     "answerText": "popular",
+     "explanation": "Many students like the cafe, so it is popular with them.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "staff",
+      "customers",
+      "guests"
+     ],
+     "answer": 0,
+     "answerText": "staff",
+     "explanation": "The people who work in a hotel are the staff.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "organised",
+      "collected",
+      "repaired"
+     ],
+     "answer": 0,
+     "answerText": "organised",
+     "explanation": "The school arranged the course, so it organised it.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "fine",
+      "prize",
+      "salary"
+     ],
+     "answer": 0,
+     "answerText": "fine",
+     "explanation": "Money paid as a punishment for a late book is a fine.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "extend",
+      "reduce",
+      "close"
+     ],
+     "answer": 0,
+     "answerText": "extend",
+     "explanation": "To make the hours longer is to extend them.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "The bus will leave earlier for the whole month.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The bus will return to its normal timetable on Monday.",
+     "star": false,
+     "passage": "The bus to my college usually leaves at quarter past seven. This week it has been leaving fifteen minutes earlier while workers repair the bridge. The council expects the work to finish on Sunday, so the normal timetable will return on Monday."
+    },
+    {
+     "n": 27,
+     "stem": "The writer learned to cook from a neighbour.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "A neighbour taught the writer three dishes.",
+     "star": false,
+     "passage": "I used to buy dinner on the way home because I could not cook. Then my neighbour showed me how to make three simple dishes. I still burn the onions sometimes, but I can now cook a meal for my family."
+    },
+    {
+     "n": 28,
+     "stem": "Students have to pay to enter the museum.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Students showing a school card enter free.",
+     "star": false,
+     "passage": "The City Museum is free for students who show their school card. Adults pay one rial, and children under six enter free. Guided tours start every hour, and photographs are allowed but without a flash."
+    },
+    {
+     "n": 29,
+     "stem": "The airline paid for everything the passengers needed.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The airline did not pay for the taxi.",
+     "star": false,
+     "passage": "When our flight was cancelled, your staff found us a room for the night. The airline paid for the room, but it would not cover the taxi to the hotel. We paid twelve rials and would like that money back."
+    },
+    {
+     "n": 30,
+     "stem": "The writer runs five kilometres every day now.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "He runs three times a week.",
+     "star": false,
+     "passage": "The doctor told me to exercise more, so I have started running again. I run five kilometres three times a week, before the sun gets hot. The first week was difficult, but now I look forward to going out."
+    },
+    {
+     "n": 31,
+     "stem": "A student who was ill can still apply after the fifteenth of May.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The office accepts a late form with a doctor's note.",
+     "star": false,
+     "passage": "Applications for the summer English course close on 15 May. After that date, the office will accept a form only if the applicant was ill and can send a doctor's note. Please attach the note when you submit the form."
+    },
+    {
+     "n": 32,
+     "stem": "The swimming pool is open every morning of the week.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The pool is closed on Monday mornings.",
+     "star": false,
+     "passage": "The college swimming pool opens from six to nine in the morning except on Mondays, when staff clean it. On Monday, you can use the gym instead. If you leave anything in a locker, please collect it before the building closes."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email. Then for each item, choose the correct option."
+   ],
+   "passage": "Dear Hamad,\n\nI have been in Salalah for three weeks now, and I am writing this on my laptop in the small room I share with two other students. Before I came, everybody told me that the monsoon would be terrible and that I would hate the wet weather. In fact, the khareef is the most beautiful thing I have seen in my life. The mountains turn green, the clouds sit on the roads, and there is water in places that are dry for the rest of the year.\n\nThe course is harder than I expected. We have lectures every morning from eight until eleven, and then we work in groups in the afternoon. My group is studying the way water moves through the hills, which means we spend two days a week outside with notebooks and a small machine that measures the rain. The first time I used it, I held it upside down and lost an hour of measurements, and my teacher was not pleased. I have not made that mistake again.\n\nLiving away from home is the part I did not think about enough. I can cook rice and chicken now, but I still telephone my mother every evening to ask about simple things, like how long to leave the pot on the fire. My father says I call too much, but he called me three times last week, so I do not listen to him.\n\nThe best day so far was last Friday. A group of us took a bus to a small village in the mountains, and an old man showed us how his family collects honey from the trees. He gave us bread and honey, and we sat under a tree for two hours while the rain fell around us. I took more than a hundred photographs, and I will show you all of them when I come home in September.\n\nThe weather here is cooler now, and the evenings are long and quiet. I sit outside the hotel after dinner and write my notes in a small book.\n\nWrite soon and tell me about your exams. Are you still thinking about studying engineering, or have you changed your mind again?\n\nYour friend,\nYousef",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "Before he left, people told Yousef that he would ____.",
+     "type": "mcq",
+     "options": [
+      "miss his family",
+      "find the course easy",
+      "hate the wet weather"
+     ],
+     "answer": 2,
+     "answerText": "hate the wet weather",
+     "explanation": "'everybody told me that the monsoon would be terrible and that I would hate the wet weather.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "Yousef describes the khareef as ____.",
+     "type": "mcq",
+     "options": [
+      "the most beautiful place",
+      "too wet for visitors",
+      "similar to Muscat"
+     ],
+     "answer": 0,
+     "answerText": "the most beautiful place",
+     "explanation": "'the khareef is the most beautiful thing I have seen in my life.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "His group works outside ____.",
+     "type": "mcq",
+     "options": [
+      "two days a week",
+      "every morning",
+      "only at weekends"
+     ],
+     "answer": 0,
+     "answerText": "two days a week",
+     "explanation": "'we spend two days a week outside with notebooks.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "Yousef lost an hour of measurements because he ____.",
+     "type": "mcq",
+     "options": [
+      "forgot his notebook",
+      "held the machine upside down",
+      "arrived late"
+     ],
+     "answer": 1,
+     "answerText": "held the machine upside down",
+     "explanation": "'I held it upside down and lost an hour of measurements.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "Yousef telephones his mother to ask about ____.",
+     "type": "mcq",
+     "options": [
+      "his exams",
+      "simple cooking questions",
+      "the weather in Muscat"
+     ],
+     "answer": 1,
+     "answerText": "simple cooking questions",
+     "explanation": "'I still telephone my mother every evening to ask about simple things, like how long to leave the pot on the fire.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "Yousef does not listen to his father because his father ____.",
+     "type": "mcq",
+     "options": [
+      "has never lived away from home",
+      "wants him to come back",
+      "calls him too often"
+     ],
+     "answer": 2,
+     "answerText": "calls him too often",
+     "explanation": "'he called me three times last week, so I do not listen to him.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "In the village, the old man showed the students how his family ____.",
+     "type": "mcq",
+     "options": [
+      "keeps goats",
+      "builds houses",
+      "collects honey"
+     ],
+     "answer": 2,
+     "answerText": "collects honey",
+     "explanation": "'an old man showed us how his family collects honey from the trees.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "Yousef will go home in ____.",
+     "type": "mcq",
+     "options": [
+      "June",
+      "September",
+      "December"
+     ],
+     "answer": 1,
+     "answerText": "September",
+     "explanation": "'I will show you all of them when I come home in September.' The answer is B.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "The aflaj of Oman\n\nLong before there were pipes or electric pumps, the people of Oman brought water to their villages using a system of channels called aflaj. A falaj begins at a spring or at a place where water is found under the ground. From there the water travels along a narrow channel that is cut into the rock, sometimes for several kilometres, until it reaches the fields and the houses. The channel is usually covered with stone slabs so that the sun does not dry the water and so that sand and animals do not fall in.\n\nWhat makes the system clever is the way the water is shared. In most villages the water does not flow all the time; it belongs to each family for a fixed number of minutes or hours, day and night, following a timetable that is often hundreds of years old. A man called the arif, who knows the timetable and the channels well, is responsible for opening and closing the small gates. If a family is caught taking water at the wrong time, the arif reports it, and the family may have to pay a fine or lose its turn for a period.\n\nThe aflaj also keep the villages cool. Because the water runs under the ground for much of its journey, it arrives cold even in the hottest month of the year. The trees that grow beside the channels make shade, and the water is used for washing, for the animals and for the mosque before it reaches the fields.\n\nToday there are more than three thousand aflaj in Oman, but many of them carry less water than they did fifty years ago. Some wells were dug too deep, and the water table fell. In the towns, people stopped using the channels and built houses over them, and a few channels were damaged by new roads. In 2006, five of the most important aflaj were added to the UNESCO World Heritage List, and since then the government has paid for repairs and for new stone covers. Young people in the villages are now taught how the timetable works, because the arif is usually an old man and there are not many who can take his place.\n\nWater is still free for the families who share a falaj. What people pay for is the work of keeping the channel open, and that work has never stopped.",
+   "passageTitle": "Frankincense: The Golden Tree of Oman",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "What is a channel of this water system called?",
+     "type": "short",
+     "accept": [
+      "a falaj",
+      "falaj"
+     ],
+     "answerText": "a falaj",
+     "explanation": "The correct answer is \"a falaj\".",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "What is put over the channel to protect the water?",
+     "type": "short",
+     "accept": [
+      "stone slabs",
+      "stone",
+      "slabs"
+     ],
+     "answerText": "stone slabs",
+     "explanation": "The correct answer is \"stone slabs\".",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "Who is responsible for opening and closing the gates?",
+     "type": "short",
+     "accept": [
+      "the arif",
+      "arif"
+     ],
+     "answerText": "the arif",
+     "explanation": "The correct answer is \"the arif\".",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "In which year were five aflaj added to the World Heritage List?",
+     "type": "short",
+     "accept": [
+      "2006",
+      "in 2006"
+     ],
+     "answerText": "2006",
+     "explanation": "The correct answer is \"2006\".",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "What has the government paid for since 2006?",
+     "type": "short",
+     "accept": [
+      "repairs",
+      "repairs and covers",
+      "new stone covers"
+     ],
+     "answerText": "repairs",
+     "explanation": "The correct answer is \"repairs\" (the text says 'paid for repairs and for new stone covers').",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "What is still free for the families who share a falaj?",
+     "type": "short",
+     "accept": [
+      "water",
+      "the water"
+     ],
+     "answerText": "water",
+     "explanation": "The correct answer is \"water\" ('Water is still free for the families who share a falaj').",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "The water in a falaj is shared according to ____.",
+     "type": "mcq",
+     "options": [
+      "a very old timetable",
+      "the size of the family",
+      "the age of the houses"
+     ],
+     "answer": 0,
+     "answerText": "a very old timetable",
+     "explanation": "'following a timetable that is often hundreds of years old.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "A family that takes water at the wrong time may ____.",
+     "type": "mcq",
+     "options": [
+      "pay the arif",
+      "close the gate",
+      "lose its turn"
+     ],
+     "answer": 2,
+     "answerText": "lose its turn",
+     "explanation": "'the family may have to pay a fine or lose its turn for a period.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "Many aflaj carry less water today because ____.",
+     "type": "mcq",
+     "options": [
+      "the rains stopped",
+      "the channels are too narrow",
+      "the water table fell"
+     ],
+     "answer": 2,
+     "answerText": "the water table fell",
+     "explanation": "'Some wells were dug too deep, and the water table fell.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "Young people are taught the timetable because ____.",
+     "type": "mcq",
+     "options": [
+      "they must pay the fines",
+      "the government asks them to",
+      "few people can replace the arif"
+     ],
+     "answer": 2,
+     "answerText": "few people can replace the arif",
+     "explanation": "'the arif is usually an old man and there are not many who can take his place.' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'Students should live in university accommodation instead of staying with their families.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I agree that students should live in university accommodation. First, it saves time. A student who lives on campus can walk to the library in five minutes instead of travelling across a city every morning. Second, it helps young people become independent. They learn to cook, to wash their clothes and to manage their money, which is useful after they finish studying. Third, students who live together often study together, so they help each other before exams. Of course, family life is comfortable and cheaper, and some students miss their parents. However, university is a short and special time. In my opinion, living in a hall for two or three years teaches lessons that no classroom can teach.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about a day when you helped someone you did not know.",
+    "Include details such as:",
+    "•  Where you were and what you were doing",
+    "•  What the problem was",
+    "•  What you did to help",
+    "•  How the person and you felt afterwards",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "Last summer I was waiting for a bus outside the hospital when I noticed an old man with two heavy bags. He looked at every bus and then at a small piece of paper in his hand. He seemed lost. I asked him if he needed help, and he told me he had come from a village to visit his brother and did not know which bus went to the right street. I looked at his paper and saw that the bus I was waiting for went near that street. I carried one of his bags onto the bus and told the driver where the man wanted to get off. He thanked me many times. I felt happy all evening, although I had done very little.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}

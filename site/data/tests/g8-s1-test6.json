@@ -1,0 +1,641 @@
+{
+ "id": "g8-s1-test6",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 6",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 6",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What did the boy help his little brother do?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The boy says he helped his little brother put his toys in a high place.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test6-l1-q1-c.png",
+      "img/g8-s1-test6-l1-q1-a.png",
+      "img/g8-s1-test6-l1-q1-b.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What did the girl order online?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The girl says she ordered a pair of trainers online, so picture B is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test6-l1-q2-b.png",
+      "img/g8-s1-test6-l1-q2-a.png",
+      "img/g8-s1-test6-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "How does the boy go to school?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The boy rides his bicycle to school every morning, so picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test6-l1-q3-a.png",
+      "img/g8-s1-test6-l1-q3-c.png",
+      "img/g8-s1-test6-l1-q3-b.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What did the girl's uncle see under the sea last month?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The uncle saw a beautiful turtle near the rocks under the sea, so picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test6-l1-q4-a.png",
+      "img/g8-s1-test6-l1-q4-b.png",
+      "img/g8-s1-test6-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What did the boy give his grandmother?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The boy gave his grandmother a red scarf, so picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test6-l1-q5-a.png",
+      "img/g8-s1-test6-l1-q5-b.png",
+      "img/g8-s1-test6-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g8-s1-test6-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Omar and Mona. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "The flood happened last week.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Omar says the village had a flood last week and Mona agrees.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Some people were hurt in the flood.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Mona says nobody was hurt in the flood.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Mona's family spent the night in the school sports hall.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Mona says the family spent the night in the school sports hall.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "The water destroyed Mona's house.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Only the garden was damaged and the house was not destroyed.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Omar will help Mona's family on Saturday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Omar says he will come on Friday afternoon, not Saturday.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g8-s1-test6-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "hits",
+      "hit",
+      "hitting"
+     ],
+     "answer": 1,
+     "answerText": "hit",
+     "explanation": "Last month shows a finished past time, so the past simple hit is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "quiet",
+      "slow",
+      "strong"
+     ],
+     "answer": 2,
+     "answerText": "strong",
+     "explanation": "A storm brings strong wind, so strong is the adjective that fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "beach",
+      "school",
+      "market"
+     ],
+     "answer": 0,
+     "answerText": "beach",
+     "explanation": "The sea was rough, so the police told people to stay away from the beach.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "buy",
+      "visit",
+      "cook"
+     ],
+     "answer": 1,
+     "answerText": "visit",
+     "explanation": "The family decided to visit their grandparents' house, so visit fits the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "ever",
+      "never",
+      "always"
+     ],
+     "answer": 1,
+     "answerText": "never",
+     "explanation": "Had never been so afraid before needs never to mean not at any time before.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "return",
+      "returning",
+      "returned"
+     ],
+     "answer": 2,
+     "answerText": "returned",
+     "explanation": "After two days shows a finished past event, so the past simple returned is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "be",
+      "been",
+      "being"
+     ],
+     "answer": 0,
+     "answerText": "be",
+     "explanation": "After the modal must, we use the base verb, so be completes must be prepared.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "came",
+      "come",
+      "comes"
+     ],
+     "answer": 2,
+     "answerText": "comes",
+     "explanation": "If a storm comes again is a first conditional, so the present simple comes is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "preparing",
+      "prepare",
+      "prepared"
+     ],
+     "answer": 1,
+     "answerText": "prepare",
+     "explanation": "After will, we use the base verb, so prepare completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "safety",
+      "safe",
+      "safely"
+     ],
+     "answer": 0,
+     "answerText": "safety",
+     "explanation": "After the importance of, a noun is needed, and safety is the noun.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last month, a strong storm (1) ______ our town. The wind was very (2) ______, and the sea became rough. The police told everybody to stay away from the (3) ______. My family decided to (4) ______ our grandparents' house in the mountains. I had (5) ______ been so afraid before! After two days, the weather became calm, and we (6) ______ home. The streets were blocked by fallen trees. I learned that we must (7) ______ prepared. If a storm (8) ______ again, we will (9) ______ food, water and a torch. Now I understand the importance of (10) ______."
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Reem is saving her pocket money to buy a new camera. She wants to take photos of birds and animals in the mountains.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Reem saves money for a camera, and text F says she found one online but will wait.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "My cousin lives near the sea, and his house was damaged by a cyclone. His family needed a safe place to stay for a few days.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The cousin's house was damaged by a cyclone, and text C says his family could stay with us.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Our class is planning a charity day at school. Students will sell cakes and old toys to help poor families in our town.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The class plans a charity day, and text D says they have already made two hundred cakes.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Tariq loves extreme sports, but his mother is worried. She says that it is dangerous to try new things without a guide.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Tariq loves extreme sports, and text A says he promised to wear a helmet and practise safely.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "I want to go back to the time of the dinosaurs for one day. I would take a camera and a lot of food with me.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The speaker would visit dinosaurs, and text B says they would take pictures from a safe place.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. So Tariq promised to wear a helmet and to practise only with an expert, and his mother smiled and agreed."
+    },
+    {
+     "id": "B",
+     "text": "B. If I saw a big dinosaur, I would run away quickly, but I would also take many pictures from a safe place."
+    },
+    {
+     "id": "C",
+     "text": "C. He said that his family could stay with us, so my father prepared two rooms and bought extra blankets for them."
+    },
+    {
+     "id": "D",
+     "text": "D. They have already made two hundred cakes, and the headteacher promised that she would buy the first one."
+    },
+    {
+     "id": "E",
+     "text": "E. The shop assistant said that the shoes were on sale, and they were the most popular ones in the whole mall."
+    },
+    {
+     "id": "F",
+     "text": "F. She found a good one on a website, but it was expensive, so she decided to wait until the end of the month."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "Where did Rashid's grandfather live?",
+     "type": "short",
+     "accept": [
+      "In an old house",
+      "An old house",
+      "In an old house at the end of the road",
+      "At the end of the road"
+     ],
+     "answerText": "In an old house",
+     "explanation": "The grandfather lived alone in an old house at the end of the road.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What was inside the wooden box?",
+     "type": "short",
+     "accept": [
+      "(Old) photographs",
+      "His old photographs",
+      "Old photos",
+      "Photos"
+     ],
+     "answerText": "(Old) photographs",
+     "explanation": "The wooden box had his old photographs inside.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Which room did Rashid search after the kitchen?",
+     "type": "short",
+     "accept": [
+      "The living room",
+      "Living room"
+     ],
+     "answerText": "The living room",
+     "explanation": "After the kitchen, they searched the living room and then the bedroom, so the living room.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Where did Rashid find the key?",
+     "type": "short",
+     "accept": [
+      "Under a date palm",
+      "Near a date palm",
+      "Under a tree",
+      "In the garden"
+     ],
+     "answerText": "Under a date palm",
+     "explanation": "Rashid looked under a date palm and saw the key near the roots.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "Who was in the favourite photograph?",
+     "type": "short",
+     "accept": [
+      "Rashid's father",
+      "His father",
+      "Rashid's dad"
+     ],
+     "answerText": "Rashid's father",
+     "explanation": "The favourite photograph was a picture of Rashid's father as a boy.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "The lost key",
+   "passage": "Rashid was a quiet boy who lived in a small village near Nizwa. Every Friday, he visited his grandfather, who lived alone in an old house at the end of the road. His grandfather loved telling stories about the village in the past.\n\nOne Friday afternoon, Rashid arrived and found his grandfather very worried. \"I cannot find the key to my wooden box,\" the old man said sadly. \"It has my old photographs inside, and I need them for tomorrow's family meeting.\"\n\nRashid decided to help. First, they looked in the kitchen, but they only found cups and plates. Then they searched the living room and the bedroom, but there was nothing there. Finally, Rashid went into the garden. He looked under a date palm, and he saw something small and shiny near the roots of the tree. It was the key! It was covered in sand, and a little bird was sitting next to it.\n\nRashid ran back inside with the key in his hand. His grandfather was so happy that he hugged him. \"How did you find it?\" he asked. \"I had a feeling that you walked in the garden this morning,\" Rashid answered with a smile.\n\nThat evening, they opened the box together, and the old man showed Rashid his favourite photograph. It was a picture of Rashid's father when he was a boy. Rashid will never forget that Friday."
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The diagrams show the results of a survey about recycling at home. One hundred and eighty students aged 13 and 14 answered the questions.\n\nThe bar chart shows that nearly half of the students recycle at home. Forty-eight per cent of the students said yes, while forty per cent said no and twelve per cent did not know.\n\nThe donut chart shows what the students recycle most. Plastic is the most common item, with thirty-five per cent. Thirty per cent of the students recycle paper and twenty per cent recycle glass. Cans are the least common, at only fifteen per cent.\n\nIn conclusion, a large number of students recycle at home, but many students still do not. I think schools should teach every family how to recycle, because it protects our planet.",
+   "img": "img/g8-s1-test6-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Writing 1 data: Yes 48%; No 40%; Don't know 12%; Plastic 35%; Paper 30%; Glass 20%; Cans 15%. Survey of 180 students."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Sami/Samia. Write an email to your friend Fahad/Farah telling him/her about a bad weather day that you had.",
+    "Describe",
+    "• what the weather was like.",
+    "• what you did.",
+    "• how you felt.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Fahad,\n\nHow are you? I am writing to tell you about a bad weather day that we had last week. In the morning, the sky was clear, but in the afternoon, it became dark and a strong storm hit our town.\n\nThe rain was very heavy, and the wind was so strong that some trees fell down. We closed all the windows, and my mother prepared some food and water. Then we sat in the living room and played board games with my brother while the electricity was off.\n\nI felt a little afraid at first, but I felt safe because my family was with me. The next morning, the sun came out, and we helped our neighbours to clean the street.\n\nPlease write soon and tell me about your week. I hope you are well!\n\nBest wishes,\nSami",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks."
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "id": "g8-s1-test5",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 5",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 5",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "How did the girl feel at the bottom of the cliff?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The girl says she felt really proud at the bottom of the cliff, so C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test5-l1-q1-b.png",
+      "img/g8-s1-test5-l1-q1-c.png",
+      "img/g8-s1-test5-l1-q1-a.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What does the boy's father do after lunch?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The boy says his father always washes the dishes after lunch, so A is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test5-l1-q2-c.png",
+      "img/g8-s1-test5-l1-q2-a.png",
+      "img/g8-s1-test5-l1-q2-b.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Which activity is the boy worried about?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The boy says he is a bit worried about sandboarding because he cannot balance well.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test5-l1-q3-a.png",
+      "img/g8-s1-test5-l1-q3-b.png",
+      "img/g8-s1-test5-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What did the girl draw in her notebook?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The girl says she drew the fort in her notebook last time, so picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test5-l1-q4-b.png",
+      "img/g8-s1-test5-l1-q4-a.png",
+      "img/g8-s1-test5-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Why was the school bus late this morning?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The bus was late because of a lot of traffic on the main road.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test5-l1-q5-a.png",
+      "img/g8-s1-test5-l1-q5-b.png",
+      "img/g8-s1-test5-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g8-s1-test5-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Saif and Huda. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Huda is going to ride a bike on Friday morning.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Huda says she is going on a bike ride in Wadi Shab on Friday morning; True.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "The road to Wadi Shab is very hilly.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Huda says the road is flat, not hilly.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Saif hurt his arm because he was not wearing a helmet.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Saif says he hurt his arm because he was not wearing a helmet.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Saif stopped riding his bike for a year.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Saif stopped riding for only a month, not a year.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Saif can join the ride on Friday because he has no plans.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Saif has a football match at ten o'clock on Friday, so he cannot join; False.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g8-s1-test5-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "start",
+      "started",
+      "starts"
+     ],
+     "answer": 1,
+     "answerText": "started",
+     "explanation": "Last year shows a finished past time, so the past simple started is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "wooden",
+      "metal",
+      "woollen"
+     ],
+     "answer": 1,
+     "answerText": "metal",
+     "explanation": "Cans are made of metal, so metal is the word that fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "pollution",
+      "tournament",
+      "bargain"
+     ],
+     "answer": 0,
+     "answerText": "pollution",
+     "explanation": "The film explained why recycling helps, and the topic of the film is pollution.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "waste",
+      "burn",
+      "use"
+     ],
+     "answer": 2,
+     "answerText": "use",
+     "explanation": "We use the bins to recycle things, so use is the verb that fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "collect",
+      "collecting",
+      "collected"
+     ],
+     "answer": 2,
+     "answerText": "collected",
+     "explanation": "We have collected uses the present perfect, which needs have plus a past participle.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "been",
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "answerText": "is",
+     "explanation": "The money is used is a present passive, so is plus the past participle is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "ourselves",
+      "myself",
+      "yourself"
+     ],
+     "answer": 0,
+     "answerText": "ourselves",
+     "explanation": "The subject is we, so the reflexive pronoun ourselves completes planted it ourselves.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "would",
+      "will",
+      "can"
+     ],
+     "answer": 0,
+     "answerText": "would",
+     "explanation": "If everybody recycled is a second conditional, so the result clause needs would.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "safe",
+      "safest",
+      "safer"
+     ],
+     "answer": 2,
+     "answerText": "safer",
+     "explanation": "Cleaner and safer are both comparatives.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "destroy",
+      "protect",
+      "pollute"
+     ],
+     "answer": 1,
+     "answerText": "protect",
+     "explanation": "The sentence is about our duty to the environment, and protect is the verb that fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last year, my class (1) ______ a recycling project at school. We collected old paper, plastic bottles and (2) ______ cans every week. Our teacher showed us a short film about (3) ______. Now I always (4) ______ the bins. We have (5) ______ over five hundred bottles! Every month, the money from the cans (6) ______ used to buy trees for the school garden. We planted the first tree (7) ______. If everybody recycled, our planet (8) ______ be cleaner and (9) ______ for all living things. We must (10) ______ our environment. Our school is proud of our work."
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Fahad is a very good swimmer, and he wants to try diving in the Red Sea. He is saving money for an expensive course.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Fahad wants to dive in the Red Sea, and text C says the course takes two weeks.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Our school library is going to have a big sale of used books next Sunday. All the books cost only half a rial each.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The library has a book sale, and text B says the speaker wants several books for a cousin.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Maryam's town was hit by a cyclone last year, and many families lost their homes. The government started to help them quickly.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "A cyclone hit the town, and text D says rescue teams brought food and blankets for families.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "My father wants to buy a new car, but he does not have enough money yet. He is looking at different shops online.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "The father wants a car but lacks money, and text F says he found a cheaper one.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Khalfan loves history, and he would like to travel back in time to meet the great Omani sailors of the past.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Khalfan wants to travel back in time, and text A says he would sail with Omani sailors.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. He would sail with them to India and Africa, learn about the stars, and write a diary about everything he saw."
+    },
+    {
+     "id": "B",
+     "text": "B. Some of the books are about adventures and animals, so I would like to buy several for my little cousin."
+    },
+    {
+     "id": "C",
+     "text": "C. He says that the course takes two weeks, and he will get a certificate if he passes the final test."
+    },
+    {
+     "id": "D",
+     "text": "D. Rescue teams brought food and blankets, and volunteers built new tents in the school yard for the families."
+    },
+    {
+     "id": "E",
+     "text": "E. The weather was cold and rainy all week, so the matches were moved to the indoor hall at the sports club."
+    },
+    {
+     "id": "F",
+     "text": "F. He found a cheaper one with a good guarantee, and he decided to pay by card as soon as possible."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "Where did Yousef and Salem go camping?",
+     "type": "short",
+     "accept": [
+      "Near Wahiba Sands",
+      "In the desert near Wahiba Sands",
+      "Wahiba Sands",
+      "The desert"
+     ],
+     "answerText": "Near Wahiba Sands",
+     "explanation": "They went camping in the desert near Wahiba Sands.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "How long did they drive?",
+     "type": "short",
+     "accept": [
+      "Two hours",
+      "2 hours",
+      "For two hours"
+     ],
+     "answerText": "Two hours",
+     "explanation": "They drove for two hours.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What did they drink after dinner?",
+     "type": "short",
+     "accept": [
+      "Hot tea",
+      "(Some) hot tea"
+     ],
+     "answerText": "Hot tea",
+     "explanation": "They cooked chicken and rice and drank hot tea after dinner.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What did the uncle show them how to find?",
+     "type": "short",
+     "accept": [
+      "The North Star",
+      "North Star"
+     ],
+     "answerText": "The North Star",
+     "explanation": "The uncle showed them how to find the North Star.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What was eating the leftover rice?",
+     "type": "short",
+     "accept": [
+      "A (small) desert fox",
+      "A desert fox",
+      "A fox",
+      "A small fox"
+     ],
+     "answerText": "A (small) desert fox",
+     "explanation": "A small desert fox was eating the leftover rice.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "A night in the desert",
+   "passage": "Last winter, Yousef and his cousin Salem went camping with their uncle in the desert near Wahiba Sands. They left home at three o'clock in the afternoon and drove for two hours. The weather was cool, and the sky was clear.\n\nWhen they arrived, their uncle put up the tents while the boys collected wood for a fire. Then they cooked chicken and rice, and they drank hot tea. After dinner, the three of them sat around the fire and looked at the stars. Salem was surprised because he could see so many of them. His uncle showed them how to find the North Star, and he told them stories about the old travellers who used the stars to find their way.\n\nLater that night, they heard a strange noise outside the tent. Yousef was afraid, and he held his torch tightly. Slowly, he opened the tent and looked out. A small desert fox was standing near the fire and eating the leftover rice! The boys laughed quietly because they did not want to frighten the animal.\n\nThe next morning, they woke up early to watch the sunrise over the dunes. The sand looked golden, and everything was quiet. Yousef took a photo of the fox's footprints in the sand. He said it was the most beautiful trip of his life."
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The diagrams show the results of a survey about how students travel to school. One hundred and fifty students aged 13 and 14 answered the questions.\n\nThe bar chart shows that more than half of the students like their journey to school. Fifty-six per cent of the students said yes, while thirty per cent said no and fourteen per cent did not know.\n\nThe donut chart shows how the students travel. The school bus is the most popular way, with forty-five per cent. Thirty per cent of the students come by car and fifteen per cent walk. The bicycle is the least popular, at only ten per cent.\n\nIn conclusion, most students like their journey, and nearly half of them use the school bus. I think the school should ask more students to walk or cycle because this is healthy and it reduces pollution.",
+   "img": "img/g8-s1-test5-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Writing 1 data: Yes 56%; No 30%; Don't know 14%; School bus 45%; Car 30%; Walking 15%; Bicycle 10%. Survey of 150 students."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Samia/Sami. Write an email to your friend Farah/Fahad telling her/him about a new sport or activity that you tried.",
+    "Describe",
+    "• what the activity was.",
+    "• where and when you tried it.",
+    "• how you felt.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Farah,\n\nHow are you? I am writing to tell you about a new activity that I tried last weekend. My cousins and I went sandboarding on the big dunes near Sharqiya Sands.\n\nAt first, I was afraid because the dune was very high and I could not balance well. Then the guide showed me how to stand on the board, and I wore a helmet for safety. I fell twice, but I tried again and again. After an hour, I could go down the dune without falling!\n\nI felt proud and excited, and I laughed a lot with my cousins. It was the best weekend of the year.\n\nNext time, you should join us. I am sure you would love it!\n\nBest wishes,\nSamia",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks."
+  }
+ ]
+}

@@ -1,0 +1,720 @@
+{
+ "id": "g5-s1-test6",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 6",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 6",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test6-l1.mp3",
+   "pictures": [
+    "img/g5-s1-test6-l1-a.png",
+    "img/g5-s1-test6-l1-b.png",
+    "img/g5-s1-test6-l1-c.png",
+    "img/g5-s1-test6-l1-d.png",
+    "img/g5-s1-test6-l1-e.png",
+    "img/g5-s1-test6-l1-f.png"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Dialogue 1",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "In dialogue 1 the speakers talk about a girl baking a chocolate cake. So the answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-l1-a.png",
+      "img/g5-s1-test6-l1-b.png",
+      "img/g5-s1-test6-l1-c.png",
+      "img/g5-s1-test6-l1-d.png",
+      "img/g5-s1-test6-l1-e.png",
+      "img/g5-s1-test6-l1-f.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Dialogue 2",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "In dialogue 2 the speakers talk about a boy fixing a toy robot with a screwdriver. So the answer is D.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-l1-a.png",
+      "img/g5-s1-test6-l1-b.png",
+      "img/g5-s1-test6-l1-c.png",
+      "img/g5-s1-test6-l1-d.png",
+      "img/g5-s1-test6-l1-e.png",
+      "img/g5-s1-test6-l1-f.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "Dialogue 3",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "In dialogue 3 the speakers talk about a boy with new glasses. So the answer is E.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-l1-a.png",
+      "img/g5-s1-test6-l1-b.png",
+      "img/g5-s1-test6-l1-c.png",
+      "img/g5-s1-test6-l1-d.png",
+      "img/g5-s1-test6-l1-e.png",
+      "img/g5-s1-test6-l1-f.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "Dialogue 4",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "In dialogue 4 the speakers talk about a boy juggling three balls in the classroom. So the answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-l1-a.png",
+      "img/g5-s1-test6-l1-b.png",
+      "img/g5-s1-test6-l1-c.png",
+      "img/g5-s1-test6-l1-d.png",
+      "img/g5-s1-test6-l1-e.png",
+      "img/g5-s1-test6-l1-f.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "Dialogue 5",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "In dialogue 5 the speakers talk about a girl with curly hair. So the answer is F.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-l1-a.png",
+      "img/g5-s1-test6-l1-b.png",
+      "img/g5-s1-test6-l1-c.png",
+      "img/g5-s1-test6-l1-d.png",
+      "img/g5-s1-test6-l1-e.png",
+      "img/g5-s1-test6-l1-f.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Hamad and his mother. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test6-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Hamad wants to go to the ____ this afternoon.",
+     "type": "mcq",
+     "options": [
+      "market",
+      "beach",
+      "park"
+     ],
+     "answer": 2,
+     "answerText": "park",
+     "explanation": "Hamad says: \"Mum, can I go to the park with Salim this afternoon?\" The answer is park.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Hamad's ____ are coming at four o'clock.",
+     "type": "mcq",
+     "options": [
+      "friends",
+      "teachers",
+      "aunt and her children"
+     ],
+     "answer": 2,
+     "answerText": "aunt and her children",
+     "explanation": "His mother says: \"Your aunt and her children are coming at four o'clock.\" The answer is aunt and her children.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "On Saturday morning, the family is going to the ____.",
+     "type": "mcq",
+     "options": [
+      "market",
+      "park",
+      "hospital"
+     ],
+     "answer": 0,
+     "answerText": "market",
+     "explanation": "His mother says: \"Tomorrow morning we are going to the market, because we need food for the week.\" The answer is market.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "Salim has a new ____.",
+     "type": "mcq",
+     "options": [
+      "bike",
+      "ball",
+      "cap"
+     ],
+     "answer": 1,
+     "answerText": "ball",
+     "explanation": "Hamad says: \"Salim has a new ball, and we want to play football on the grass.\" The answer is ball.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "Hamad must come home before ____.",
+     "type": "mcq",
+     "options": [
+      "five o'clock",
+      "six o'clock",
+      "seven o'clock"
+     ],
+     "answer": 1,
+     "answerText": "six o'clock",
+     "explanation": "His mother says: \"Before six o'clock. Your father wants to take you to your grandmother's house.\" The answer is six o'clock.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telephone",
+      "tablet",
+      "mobile phone",
+      "piggy bank",
+      "envelope",
+      "keyboard"
+     ],
+     "answer": 5,
+     "answerText": "keyboard",
+     "explanation": "The picture shows a computer keyboard. The word is 'keyboard'.",
+     "star": false,
+     "img": "img/g5-s1-test6-vcb-a.png"
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telephone",
+      "tablet",
+      "mobile phone",
+      "piggy bank",
+      "envelope",
+      "keyboard"
+     ],
+     "answer": 1,
+     "answerText": "tablet",
+     "explanation": "The picture shows a tablet with apps on the screen. The word is 'tablet'.",
+     "star": false,
+     "img": "img/g5-s1-test6-vcb-b.png"
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telephone",
+      "tablet",
+      "mobile phone",
+      "piggy bank",
+      "envelope",
+      "keyboard"
+     ],
+     "answer": 0,
+     "answerText": "telephone",
+     "explanation": "The picture shows a telephone with buttons and a handset. The word is 'telephone'.",
+     "star": false,
+     "img": "img/g5-s1-test6-vcb-c.png"
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telephone",
+      "tablet",
+      "mobile phone",
+      "piggy bank",
+      "envelope",
+      "keyboard"
+     ],
+     "answer": 4,
+     "answerText": "envelope",
+     "explanation": "The picture shows a letter in an envelope with a stamp. The word is 'envelope'.",
+     "star": false,
+     "img": "img/g5-s1-test6-vcb-d.png"
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "telephone",
+      "tablet",
+      "mobile phone",
+      "piggy bank",
+      "envelope",
+      "keyboard"
+     ],
+     "answer": 3,
+     "answerText": "piggy bank",
+     "explanation": "The picture shows a piggy bank with coins. The word is 'piggy bank'.",
+     "star": false,
+     "img": "img/g5-s1-test6-vcb-e.png"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "My sister is ____ than my brother.",
+     "type": "mcq",
+     "options": [
+      "youngest",
+      "younger"
+     ],
+     "answer": 1,
+     "answerText": "younger",
+     "explanation": "\"than\" shows a comparison, so we use the comparative: younger. The answer is younger.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "We ____ to the museum last Thursday.",
+     "type": "mcq",
+     "options": [
+      "don't go",
+      "didn't go"
+     ],
+     "answer": 1,
+     "answerText": "didn't go",
+     "explanation": "The sentence is about last Thursday, so we use the past simple negative: didn't go. The answer is didn't go.",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "Look at those black clouds. It ____ rain.",
+     "type": "mcq",
+     "options": [
+      "is going to",
+      "was going to"
+     ],
+     "answer": 0,
+     "answerText": "is going to",
+     "explanation": "We use \"is going to\" for something we can see will happen. The answer is is going to.",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "This is the boy ____ lives next to my house.",
+     "type": "mcq",
+     "options": [
+      "who",
+      "which"
+     ],
+     "answer": 0,
+     "answerText": "who",
+     "explanation": "We use \"who\" for a person. The answer is who.",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "You ____ run in the corridor. It is dangerous.",
+     "type": "mcq",
+     "options": [
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": 0,
+     "answerText": "mustn't",
+     "explanation": "\"mustn't\" means it is not allowed. The answer is mustn't.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test6-rdg1-a.png",
+    "img/g5-s1-test6-rdg1-b.png",
+    "img/g5-s1-test6-rdg1-c.png",
+    "img/g5-s1-test6-rdg1-d.png",
+    "img/g5-s1-test6-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "I helped my father make a pizza in the kitchen. We put cheese and tomatoes on it.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text matches picture E: a girl making pizza with her father.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-rdg1-a.png",
+      "img/g5-s1-test6-rdg1-b.png",
+      "img/g5-s1-test6-rdg1-c.png",
+      "img/g5-s1-test6-rdg1-d.png",
+      "img/g5-s1-test6-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Noor keeps her room clean. She puts her books on the shelf and makes her bed every morning.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text matches picture A: a clean bedroom with a tidy bookcase.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-rdg1-a.png",
+      "img/g5-s1-test6-rdg1-b.png",
+      "img/g5-s1-test6-rdg1-c.png",
+      "img/g5-s1-test6-rdg1-d.png",
+      "img/g5-s1-test6-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Yousuf is on the stage at the school party. He throws three balls and catches them all.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text matches picture B: a boy juggling three balls on stage.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-rdg1-a.png",
+      "img/g5-s1-test6-rdg1-b.png",
+      "img/g5-s1-test6-rdg1-c.png",
+      "img/g5-s1-test6-rdg1-d.png",
+      "img/g5-s1-test6-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "Rashid won the running race at school. He held his big silver cup high above his head.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text matches picture D: a boy holding up a trophy.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-rdg1-a.png",
+      "img/g5-s1-test6-rdg1-b.png",
+      "img/g5-s1-test6-rdg1-c.png",
+      "img/g5-s1-test6-rdg1-d.png",
+      "img/g5-s1-test6-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "Ali is kind to everybody. Today he gave half of his sweets to the new boy in the class.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text matches picture C: a friendly boy giving sweets to another child.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test6-rdg1-a.png",
+      "img/g5-s1-test6-rdg1-b.png",
+      "img/g5-s1-test6-rdg1-c.png",
+      "img/g5-s1-test6-rdg1-d.png",
+      "img/g5-s1-test6-rdg1-e.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "The cat in the garden",
+   "passage": "On Sunday morning, Amal heard a sound under the car. She looked down and saw a small grey cat with white feet. The cat was wet because it had rained all night. Amal gave the cat some milk in a small bowl. Then she put an old towel in a box, and the cat slept there. In the afternoon, Amal's father read the tag on the cat's neck. It had a name, Lulu, and a phone number. He called the number, and a woman answered. Lulu lived three streets away and had been missing for two days. The woman came with her son to take Lulu home. She thanked Amal for looking after the cat.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "Amal found the cat under the car.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Amal looked under the car and saw the cat.",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "The cat was dry.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The cat was wet after the rain.",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "Amal gave the cat some milk.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Amal gave the cat some milk.",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "Lulu lived three streets away.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Lulu lived three streets away.",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "The woman came to the house with her daughter.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The woman came with her son, not a daughter.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe your favourite place in your home",
+    "Use these questions to plan your writing:",
+    "which place it is",
+    "what it looks like",
+    "what you do there",
+    "why you like it"
+   ],
+   "type": "writing",
+   "model": "My favourite place in my home is the small room next to the kitchen. It has one window and a big brown chair. On the wall, there are photos of my family. I go there after school and read my books in the chair. Sometimes my little sister sits with me, and we listen to the birds outside the window. I like this place because it is quiet, and I can think and rest there. In the evening, the light from the window is very beautiful.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: Your cousin Maryam lives in Salalah. She asked you about your school.",
+    "Task: Write an email to Maryam. Say what your school looks like, who your teacher is and what you like best about your school."
+   ],
+   "type": "writing",
+   "model": "Hi Maryam,\n\nHow are you? Thank you for your email. My school is big and white, and it has two playgrounds. There are tall trees in front of the gate, and a small garden next to the library.\n\nMy teacher is Miss Fatma. She teaches English, and she is very kind. She reads us stories every Sunday.\n\nThe best thing about my school is the library, because it is quiet and there are many new books.\n\nWrite soon,\nSalma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

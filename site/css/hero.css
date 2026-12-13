@@ -1,0 +1,32 @@
+.bwhero{width:100%;box-sizing:border-box;background:#05091a;color:#f4f7ff;padding:clamp(10px,1.8vh,22px) clamp(14px,4vw,40px) clamp(10px,1.8vh,22px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-align:center;border-bottom:1px solid rgba(255,255,255,.08);font-family:'Tajawal','Almarai',Tahoma,system-ui,sans-serif;background-image:radial-gradient(620px 260px at 50% 0%,rgba(255,207,92,.10),transparent 70%)}
+.bwhero .bwlogo{width:clamp(44px,6vw,66px);height:auto;display:block;filter:drop-shadow(0 0 14px rgba(232,196,106,.32))}
+.bwhero .bwblock{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:6px}
+.bwhero .bwblock p{margin:0}
+.bwhero .bwslogan-en{font-size:clamp(16px,2.1vw,24px);font-weight:900;letter-spacing:.09em;color:#ffffff;direction:ltr;line-height:1.15;text-shadow:0 0 14px rgba(255,255,255,.18)}
+.bwhero .bwslogan-ar{font-family:'Tajawal','Almarai',Tahoma,sans-serif;font-size:clamp(17px,2.6vw,28px);font-weight:800;color:#ffcf5c;line-height:1.15}
+.bwhero{padding-top:clamp(6px,1vh,12px)!important;padding-bottom:clamp(6px,1vh,12px)!important}
+.bwhero .bwblock{margin-top:4px!important}
+#app p:has(>a.btn){display:none!important}
+.hero.hero-img{padding:10px 8px 4px!important}
+.hero.hero-img img.cover{max-width:min(620px,92%)!important;max-height:40vh!important;width:auto!important;height:auto!important;margin:0 auto!important;display:block!important}
+.hero.hero-img p{font-size:clamp(12px,1.5vw,15px)!important;margin:4px 0 0!important}
+.grades{gap:clamp(6px,1vw,14px)!important;margin-top:8px!important}
+a.gcard{padding:clamp(8px,1.2vw,16px)!important}
+a.gcard div.n{font-size:clamp(18px,2.4vw,30px)!important}
+#app{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;gap:clamp(18px,2.6vh,34px)!important;min-height:0!important;flex:none!important}
+#app > .hero.hero-img{margin:0!important}
+body{min-height:0!important;display:block!important}
+footer{margin-top:0!important;padding:clamp(10px,1.6vh,22px) 16px!important}
+#app > div:last-child{gap:clamp(8px,1.4vh,18px)!important;display:flex!important;flex-direction:column!important;align-items:center!important}
+@media(min-width:1024px){
+#app{display:block!important;max-width:1180px!important;margin:0 auto!important;gap:0!important;flex:none!important;min-height:0!important}
+body{display:block!important;min-height:0!important}
+footer{margin-top:0!important;padding:18px 16px!important}
+#app > .hero.hero-img{margin:16px 0 0!important}
+.hero.hero-img img.cover{max-width:760px!important;max-height:none!important}
+.grades{max-width:1000px!important;margin:16px auto 0!important}
+}
+
+@media(min-width:1024px){
+#app a.btn.gold ~ small{display:block!important;margin-top:10px!important}
+}

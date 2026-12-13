@@ -1,0 +1,635 @@
+{
+ "id": "g7-s1-test4",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 4",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 4",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "audio": "audio/g7-s1-test4-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Where does Mr. Said work?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Mr. Said says he works at the ticket office of the science museum, so the science museum picture is correct.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test4-l1-q1-b.png",
+      "img/g7-s1-test4-l1-q1-c.png",
+      "img/g7-s1-test4-l1-q1-a.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Which season does Dalia like best?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Dalia likes winter best because she can wear her warm coat.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test4-l1-q2-a.png",
+      "img/g7-s1-test4-l1-q2-b.png",
+      "img/g7-s1-test4-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Which animal is Yaqoob talking about?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Yaqoob describes an animal with fur, whiskers and two flippers that swims fast near the coast, so that picture is correct.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test4-l1-q3-b.png",
+      "img/g7-s1-test4-l1-q3-a.png",
+      "img/g7-s1-test4-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What can't Omar find?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Omar says he can't find his passport.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test4-l1-q4-a.png",
+      "img/g7-s1-test4-l1-q4-c.png",
+      "img/g7-s1-test4-l1-q4-b.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Who is Rana most excited about?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Rana is most excited about the clown because of his funny shoes and huge red nose.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test4-l1-q5-a.png",
+      "img/g7-s1-test4-l1-q5-c.png",
+      "img/g7-s1-test4-l1-q5-b.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Lina and Zaid. Listen, and for each item, shade in the bubble to show whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "audio": "audio/g7-s1-test4-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "Zaid and his family took the bus to Salalah.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Zaid says they took the early bus at six o'clock to Salalah.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "It rained three times during the holiday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Zaid says it rained twice.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Zaid collected shells for his sister.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Zaid collected some pretty shells for his sister.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "A baby camel tried to eat Zaid's hat.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "A baby camel followed Zaid and tried to eat his hat.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Zaid is going to Salalah again in January.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Zaid says they are going to Salalah again in March.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Ahmed lives in a small town in the north. He (1) ______ a vet's assistant for two years. He helps animals (2) ______ are sick. This morning, a woman brought a hedgehog. \"It (3) ______ be hungry,\" Ahmed said. Last week, he saw a bird with a broken (4) ______ . If you visit the clinic, you (5) ______ see many animals. Ahmed (6) ______ to be a doctor when he was young. He is going (7) ______ a new course next month. \"I (8) ______ wait!\" he says. He (9) ______ not get angry easily. His family is proud (10) ______ him.",
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "is",
+      "has been",
+      "was"
+     ],
+     "answer": 1,
+     "answerText": "has been",
+     "explanation": "For two years shows an action that started in the past and continues now, so has been is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "which",
+      "what",
+      "where"
+     ],
+     "answer": 0,
+     "answerText": "which",
+     "explanation": "Which refers to the animals that are sick, so which is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "has",
+      "might",
+      "does"
+     ],
+     "answer": 1,
+     "answerText": "might",
+     "explanation": "Might shows a possibility and is followed by be, so might is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "horn",
+      "fin",
+      "wing"
+     ],
+     "answer": 2,
+     "answerText": "wing",
+     "explanation": "A bird has a wing, so wing is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "are",
+      "would",
+      "will"
+     ],
+     "answer": 2,
+     "answerText": "will",
+     "explanation": "In a first conditional sentence the result clause uses will, so will is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "wanted",
+      "wanting",
+      "wants"
+     ],
+     "answer": 0,
+     "answerText": "wanted",
+     "explanation": "The sentence is about when he was young, so we use the past simple wanted.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "taking",
+      "to take",
+      "take"
+     ],
+     "answer": 1,
+     "answerText": "to take",
+     "explanation": "Is going is followed by to and the base verb, so to take is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "can't",
+      "doesn't",
+      "couldn't"
+     ],
+     "answer": 0,
+     "answerText": "can't",
+     "explanation": "I can't wait means he is very excited, so can't is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "will",
+      "is",
+      "does"
+     ],
+     "answer": 2,
+     "answerText": "does",
+     "explanation": "A present simple negative with he takes does not plus the base verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "in",
+      "on",
+      "of"
+     ],
+     "answer": 2,
+     "answerText": "of",
+     "explanation": "We say proud of someone, so of is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. She should keep training. In May, the school is going to have a swimming race, and she will try to win a third medal."
+    },
+    {
+     "id": "B",
+     "text": "B. They should pack a torch, a first-aid box and a warm blanket. It is very cold at night, so a raincoat will be useful, too."
+    },
+    {
+     "id": "C",
+     "text": "C. She can look at a railway map in the library. It shows the stations, the times when the trains leave and the best places to see."
+    },
+    {
+     "id": "D",
+     "text": "D. He should visit the aviary at the zoo. Some birds have beaks and wings that are different from other animals, and the guide will explain."
+    },
+    {
+     "id": "E",
+     "text": "E. They are going to present the poster on Thursday. Each student will talk for one minute and answer a question from the class."
+    },
+    {
+     "id": "F",
+     "text": "F. He wants to be a pilot. His uncle works at the airport, so he often visits the planes on Friday."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Maha has been a member of the swimming club since March. She practises twice a week and she has won two medals so far.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says the school is going to have a swimming race and Maha will try to win a third medal.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Khalid and his friends are going camping at the weekend. They want to be safe, but they don't know what to take with them.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says to pack a torch, a first-aid box and a warm blanket.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Hind wants to see a famous railway in Oman. She likes trains and she is making a map of the best railway journeys.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says Hind can look at a railway map in the library.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Fahad is interested in animals with unusual bodies. He has read about camels, giraffes and hedgehogs, and now he wants to learn about birds.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Text D says to visit the aviary, where birds have different beaks and wings.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "The class has made a poster about their favourite jobs. Now the teacher wants everybody to say something about it.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Text E says the class will present the poster on Thursday and each student will talk for one minute.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "The Camel Race",
+   "passage": "Every winter, the town of Ibri holds a big camel race. Last January, Yousuf went there with his grandfather and his two cousins. They left home at seven o'clock in the morning and drove for ninety minutes. When they arrived, the field was already full of cars and families. Yousuf's grandfather found a good place near the finish line, and the boys sat on a blanket. A small boy in a bright red shirt was standing next to them. He said, \"My camel is called Barq, and it will win today!\" The race started at ten o'clock. There were twelve camels, and each one had a small robot on its back instead of a rider. The camels ran very fast across the sand, and the crowd shouted and clapped. Barq was in third place at first, but then it ran faster and won the race. The boy jumped up and down with joy. Yousuf's grandfather laughed and said, \"You were right, my friend!\" After the race, the family ate dates and drank cold juice. Later, they visited a market near the field and bought a small wooden camel for Yousuf's little sister. They drove home at five o'clock, tired but very happy.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "How long was the drive to Ibri?",
+     "type": "short",
+     "accept": [
+      "ninety minutes",
+      "90 minutes"
+     ],
+     "answerText": "ninety minutes",
+     "explanation": "They drove for ninety minutes to Ibri.",
+     "star": false,
+     "num": 6,
+     "answer": "ninety minutes"
+    },
+    {
+     "n": 27,
+     "stem": "Where did the grandfather find a place?",
+     "type": "short",
+     "accept": [
+      "near the finish line"
+     ],
+     "answerText": "near the finish line",
+     "explanation": "Yousuf's grandfather found a good place near the finish line.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What was the camel's name?",
+     "type": "short",
+     "accept": [
+      "Barq"
+     ],
+     "answerText": "Barq",
+     "explanation": "The boy says his camel is called Barq.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What was on each camel's back?",
+     "type": "short",
+     "accept": [
+      "a small robot",
+      "a robot"
+     ],
+     "answerText": "a small robot",
+     "explanation": "Each camel had a small robot on its back instead of a rider.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What did the family buy for the little sister?",
+     "type": "short",
+     "accept": [
+      "a small wooden camel",
+      "a wooden camel"
+     ],
+     "answerText": "a small wooden camel",
+     "explanation": "They bought a small wooden camel for Yousuf's little sister.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Jabal Shams, Oman:",
+    "highest mountain / Oman / cold weather",
+    "visitors / drive / winding road",
+    "views / deep canyon / amazing",
+    "walking / paths / safe shoes",
+    "camp / tents / night",
+    "best time / winter / clear sky",
+    "good for / adventure / photographers"
+   ],
+   "type": "writing",
+   "model": "Jabal Shams is the highest mountain in Oman and the weather there is cold. Visitors usually drive up a winding road to reach the top. The views of the deep canyon are amazing and many people stop to look at them. There are paths for walking, but visitors should wear safe shoes. Some families camp in tents at night, and they can watch the stars in the dark sky. The best time to visit is in the winter, because the sky is clear and the air is fresh. It is a good place for people who love adventure, and photographers love it, too. Many people take photos of the mountains, and the views are really worth the long drive to the top.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Your school is going to have a talent show next week.",
+    "Task: Write an email to your friend telling him/her what the show is, when and where it will be, what you are going to do in it and why you feel excited. Write at least 80 words."
+   ],
+   "type": "writing",
+   "model": "Dear Rashid,\n\nHow are you? I am writing to tell you about our school talent show. It is going to be next Thursday at ten o'clock in the school hall. All the students will watch the show, and some parents will come, too. I am going to play the guitar and sing a song with my friend Salim. We have practised every day for two weeks. I feel very excited because it is my first time on a real stage, but I am also a little nervous. I think it will be fun because there will be a comedian, some dancers and a magic show. Would you like to come and watch us? Please write back soon.\n\nBest wishes,\nAhmed",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  }
+ ]
+}

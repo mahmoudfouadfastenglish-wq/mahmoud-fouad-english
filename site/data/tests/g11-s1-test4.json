@@ -1,0 +1,857 @@
+{
+ "id": "g11-s1-test4",
+ "grade": 11,
+ "semester": 1,
+ "title": "Grade 11 Semester 1 - Practice Test 4",
+ "titleAr": "الصف الحادي عشر - الفصل الأول - اختبار تدريبي 4",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "audio": "audio/g11-s1-test4-l1.mp3",
+   "intro": [
+    "You are going to hear a conversation between two students, Said and Mona, who are planning a school radio interview. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "The students will use the radio room on ____________.",
+     "options": [
+      "Tuesday afternoon",
+      "Thursday morning",
+      "Friday"
+     ],
+     "answer": 1,
+     "answerText": "Thursday morning",
+     "explanation": "They booked the radio room for Thursday morning at nine.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Mona agrees to write the ____ of the programme.",
+     "options": [
+      "introduction",
+      "questions",
+      "music list"
+     ],
+     "answer": 0,
+     "answerText": "introduction",
+     "explanation": "Mona agrees to write the introduction to the programme.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "Mr. Hilal's machine cools water using energy from ____________.",
+     "options": [
+      "electricity",
+      "the sun",
+      "ice"
+     ],
+     "answer": 1,
+     "answerText": "the sun",
+     "explanation": "Mr. Hilal's machine cools water with energy from the sun.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "The students will meet Mr. Hilal at ____________.",
+     "options": [
+      "his workshop",
+      "the school gate",
+      "the radio room"
+     ],
+     "answer": 0,
+     "answerText": "his workshop",
+     "explanation": "They will meet Mr. Hilal at his workshop.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "They will record ____ questions.",
+     "options": [
+      "six",
+      "ten",
+      "eight"
+     ],
+     "answer": 2,
+     "answerText": "eight",
+     "explanation": "They will record eight questions for the interview.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Said will use his phone to ____________.",
+     "options": [
+      "take photos",
+      "record the interview",
+      "call Mr. Hilal"
+     ],
+     "answer": 0,
+     "answerText": "take photos",
+     "explanation": "Said will use his phone to take photos during the visit.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "At the end, they agree to practise the interview ____________.",
+     "options": [
+      "on Thursday morning",
+      "at the weekend",
+      "after school on Wednesday"
+     ],
+     "answer": 2,
+     "answerText": "after school on Wednesday",
+     "explanation": "They will practise the interview after school on Wednesday.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "audio": "audio/g11-s1-test4-l2.mp3",
+   "intro": [
+    "You are going to hear a talk about how messages travelled in the past.",
+    "Part One: Listen and for each item, write a short answer (not more than FOUR words or a number).",
+    "Part Two: Listen again. For each item, shade in the bubble next to the correct option.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "How many years ago did people begin using pigeons to carry messages? (number)",
+     "type": "short",
+     "accept": [
+      "three thousand",
+      "3,000",
+      "3000",
+      "about three thousand",
+      "about 3,000"
+     ],
+     "answerText": "about 3,000 years ago",
+     "explanation": "People began using pigeons about three thousand years ago.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "What did ships in Oman carry letters in?",
+     "type": "short",
+     "accept": [
+      "leather bags",
+      "special leather bags",
+      "in leather bags",
+      "bags",
+      "leather bag"
+     ],
+     "answerText": "(special) leather bags",
+     "explanation": "Omani ships carried letters in special leather bags.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "When did the first post office in Muscat open? (year)",
+     "type": "short",
+     "accept": [
+      "1856",
+      "in 1856",
+      "eighteen fifty-six"
+     ],
+     "answerText": "1856",
+     "explanation": "The first post office in Muscat opened in 1856.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "num": 11,
+     "stem": "How long did a letter from Muscat to London take by sea?",
+     "type": "short",
+     "accept": [
+      "six weeks",
+      "about six weeks",
+      "6 weeks",
+      "six weeks by sea"
+     ],
+     "answerText": "(about) six weeks",
+     "explanation": "A letter from Muscat to London took about six weeks by sea.",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 12,
+     "num": 12,
+     "stem": "The telegraph changed communication because messages arrived ____________.",
+     "options": [
+      "in one week",
+      "in minutes",
+      "without paper"
+     ],
+     "answer": 1,
+     "answerText": "in minutes",
+     "explanation": "The telegraph delivered messages in minutes instead of weeks.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 13,
+     "stem": "The telegraph used ____________.",
+     "options": [
+      "radio waves",
+      "electric signals",
+      "paper letters"
+     ],
+     "answer": 1,
+     "answerText": "electric signals",
+     "explanation": "The telegraph used electric signals travelling through wires.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 14,
+     "stem": "Each new invention made communication ____________.",
+     "options": [
+      "faster and cheaper",
+      "slower and harder",
+      "longer and louder"
+     ],
+     "answer": 0,
+     "answerText": "faster and cheaper",
+     "explanation": "Each new invention made communication faster and cheaper.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 15,
+     "stem": "At the end, the speaker advises young people to ____________.",
+     "options": [
+      "write longer messages",
+      "buy old stamps",
+      "visit the postal museum"
+     ],
+     "answer": 2,
+     "answerText": "visit the postal museum",
+     "explanation": "The speaker advises young people to visit the postal museum.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read the dialogue. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "A: Excuse me, (1) ______ do you close this evening?\nB: At nine o'clock.\nA: I (2) ______ for a present for my sister.\nB: (3) ______ does she like?\nA: Music. At the moment she (4) ______ to play the oud.\nB: (5) ______ in this box is oud music. Look!\nA: Wonderful. How much is it?\nB: Only three rials, and it has twelve songs.",
+   "items": [
+    {
+     "n": 16,
+     "num": 1,
+     "stem": "",
+     "options": [
+      "What",
+      "When"
+     ],
+     "answer": 1,
+     "answerText": "When",
+     "explanation": "When fits because the answer gives a time, nine o'clock.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 2,
+     "stem": "",
+     "options": [
+      "am looking",
+      "look"
+     ],
+     "answer": 0,
+     "answerText": "am looking",
+     "explanation": "The action is happening now, so the present continuous is needed.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 3,
+     "stem": "",
+     "options": [
+      "Where",
+      "What"
+     ],
+     "answer": 1,
+     "answerText": "What",
+     "explanation": "The answer music names a thing, so the question word is what.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 4,
+     "stem": "",
+     "options": [
+      "is learning",
+      "learns"
+     ],
+     "answer": 0,
+     "answerText": "is learning",
+     "explanation": "At the moment signals the present continuous is learning.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 5,
+     "stem": "",
+     "options": [
+      "Everything",
+      "Everyone"
+     ],
+     "answer": 0,
+     "answerText": "Everything",
+     "explanation": "The sentence is about music, a thing, so everything fits.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Our school has a monthly (6) ______ called 'The Student Voice'. Students write the (7) ______ themselves, and last month I wrote one about the football team. The newsletter is free, and local shops pay for small (8) ______ on the last page, which pays for the paper. About four hundred (9) ______ read and enjoy it every month, and parents can read it online. Have an idea for a story? (10) ______ it to the editor, Hamed, in class 11-B.",
+   "items": [
+    {
+     "n": 21,
+     "num": 6,
+     "stem": "",
+     "options": [
+      "dictionary",
+      "novel",
+      "newsletter"
+     ],
+     "answer": 2,
+     "answerText": "newsletter",
+     "explanation": "A newsletter is a monthly school publication for students.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 7,
+     "stem": "",
+     "options": [
+      "novels",
+      "poems",
+      "articles"
+     ],
+     "answer": 2,
+     "answerText": "articles",
+     "explanation": "Students write articles, such as one about the football team.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 8,
+     "stem": "",
+     "options": [
+      "posters",
+      "pictures",
+      "advertisements"
+     ],
+     "answer": 2,
+     "answerText": "advertisements",
+     "explanation": "Local shops pay for advertisements on the last page.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 9,
+     "stem": "",
+     "options": [
+      "writers",
+      "readers",
+      "teachers"
+     ],
+     "answer": 1,
+     "answerText": "readers",
+     "explanation": "Readers are the people who read the newsletter every month.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 10,
+     "stem": "",
+     "options": [
+      "lend",
+      "send",
+      "sell"
+     ],
+     "answer": 1,
+     "answerText": "send",
+     "explanation": "Send it to the editor means give or email it to him.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read each text. Then shade in the bubble next to True or False.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "Notice - Computer Room 2\nThe printers in Computer Room 2 are not working today. Students who need to print their projects should go to the library before 12:30. Mr. Rashid will be there to help. The printers will be repaired this evening."
+    },
+    {
+     "id": "B",
+     "text": "Hi Ali! Coach said football practice is cancelled on Sunday because the field is wet. We will practise on Monday instead, same time, 4:30. Bring your new boots! Tell Hamdan, his phone is off. - Yusuf"
+    },
+    {
+     "id": "C",
+     "text": "AL-WAHA LANGUAGE CENTRE\nEvening English courses for teenagers start on 5 October. Two levels: intermediate and advanced. Classes are on Sunday and Tuesday, 5-7 p.m. Register before 28 September and pay half price. Call 24155678 or visit the front desk."
+    },
+    {
+     "id": "D",
+     "text": "Dear Ms. Huda,\nI lost my watch yesterday, probably in the gym. It has a black strap and my name, Tariq, is written on the back. If anyone finds it, please tell me or leave it at the school office. Thank you.\nTariq, Class 11-A"
+    },
+    {
+     "id": "E",
+     "text": "BAIT AL-KUTUB BOOKSHOP\nOpening hours: Saturday to Thursday, 9 a.m. - 9 p.m. Friday: closed in the morning, open 4 p.m. - 9 p.m. School books are on the first floor. Stationery is near the entrance. Staff will help you."
+    }
+   ],
+   "items": [
+    {
+     "n": 26,
+     "num": 1,
+     "stem": "Students can print their projects in the library today.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The notice sends students to the library.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 2,
+     "stem": "Football practice will be at a different time on Monday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Practice stays at the same time, 4:30.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 3,
+     "stem": "The language centre offers a cheaper price for early registration.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Registering before 28 September gives half price.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 4,
+     "stem": "Tariq's watch has his name on the strap.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The name is on the back, not the strap.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 5,
+     "stem": "The bookshop opens at 9 a.m. on Friday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The bookshop opens at 4 p.m. on Friday.",
+     "type": "tf",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 6-12) (7 marks)",
+   "marks": 7,
+   "range": [
+    6,
+    12
+   ],
+   "intro": [
+    "Read the text. Then for each item, shade in the bubble next to the correct option.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "Smartphones: Good or Bad for Teenagers?\nAlmost every teenager in Oman now has a smartphone. These small devices help young people in many ways, but they can also cause serious problems.\nOn the positive side, smartphones make communication easy. Teenagers can talk to their families and friends at any time, and they can share photos and news in seconds. Smartphones are also useful for learning. Students can watch lessons online, translate new words immediately, and find information for their projects in a few moments. A student who misses a lesson can simply watch it again at home. In an invented survey of five hundred students in Muscat, seventy percent said they use their phones for schoolwork every day.\nHowever, many parents and teachers worry. Some teenagers spend four or five hours a day looking at their screens. This means less time for sport, reading and face-to-face conversation. Doctors also say that using a phone late at night can make sleep worse, because the bright screen tells the brain to stay awake. In addition, not everything on the internet is true, and young people sometimes believe false information.\nSo what is the answer? Most experts do not say 'stop using phones'. Instead, they advise balance. They suggest simple rules: no phones during family meals, no phones one hour before sleep, and no more than two hours of free-time screen use a day. Families who follow these rules often find that teenagers sleep better and talk more.\nTeachers notice the difference too. In classes where phones stay in bags, students listen more and finish their work faster. One headteacher in the survey said that break times became louder and happier when phones were left at home. In the end, the smartphone is a tool. Like any tool, it can build or it can break. The choice is in the hands of the person who holds it.",
+   "items": [
+    {
+     "n": 31,
+     "num": 6,
+     "stem": "The main purpose of the text is to ____________.",
+     "options": [
+      "discuss pros and cons",
+      "describe phone history",
+      "explain how to buy"
+     ],
+     "answer": 0,
+     "answerText": "discuss pros and cons",
+     "explanation": "The text discusses the good and bad sides of smartphones.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 32,
+     "num": 7,
+     "stem": "In the invented survey, seventy percent of students use their phones for ____ every day.",
+     "options": [
+      "games",
+      "photography",
+      "schoolwork"
+     ],
+     "answer": 2,
+     "answerText": "schoolwork",
+     "explanation": "Seventy percent said they use phones for schoolwork daily.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 33,
+     "num": 8,
+     "stem": "A suitable title for the third paragraph is ____________.",
+     "options": [
+      "Phone Advantages",
+      "The Problems Phones Cause",
+      "Why People Love Phones"
+     ],
+     "answer": 1,
+     "answerText": "The Problems Phones Cause",
+     "explanation": "The third paragraph lists the problems phones cause.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 34,
+     "num": 9,
+     "stem": "Using a phone late at night can make sleep worse because ____________.",
+     "options": [
+      "the screen keeps awake",
+      "messages wake them",
+      "phones are noisy"
+     ],
+     "answer": 0,
+     "answerText": "the screen keeps awake",
+     "explanation": "The bright screen tells the brain to stay awake.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 35,
+     "num": 10,
+     "stem": "The word 'they' in 'they advise balance' refers to ____________.",
+     "options": [
+      "teenagers",
+      "parents",
+      "experts"
+     ],
+     "answer": 2,
+     "answerText": "experts",
+     "explanation": "They refers to the experts who advise balance.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 36,
+     "num": 11,
+     "stem": "Experts suggest using a phone for free time for no more than ____ a day.",
+     "options": [
+      "two hours",
+      "one hour",
+      "four hours"
+     ],
+     "answer": 0,
+     "answerText": "two hours",
+     "explanation": "Experts suggest no more than two hours of free-time use.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 37,
+     "num": 12,
+     "stem": "The writer's final opinion is that ____________.",
+     "options": [
+      "phones should be banned",
+      "phones are for learning",
+      "the use matters most"
+     ],
+     "answer": 2,
+     "answerText": "the use matters most",
+     "explanation": "The way we use phones matters most.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "READING 3",
+   "header": "READING 3 (Items 13-20) (8 marks)",
+   "marks": 8,
+   "range": [
+    13,
+    20
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "The School Podcast\nAmna was sixteen when she started the first podcast at her school in Nizwa. She loved radio programmes, and one Friday evening she said to her father, 'Why can't our school have its own podcast?' Her father smiled and said, 'Why don't you start one yourself?'\nThe next week, Amna spoke to her English teacher, Mr. Salim, who liked the idea immediately. He gave her permission to use the small recording room after school on Sundays. Amna invited two friends, Badria and Khalid, to join the team. Badria would write the scripts, Khalid would edit the recordings, and Amna would be the presenter.\nFor the first episode, the team decided to interview the school librarian about the new reading club. They prepared ten questions and practised them for a week. On the big day, everything seemed perfect. The librarian answered every question beautifully, and Amna felt like a real radio star. But when they returned to the classroom, Khalid's face went white. 'Amna,' he said quietly, 'I am so sorry. I forgot to turn on the microphone.'\nAmna wanted to cry, but then she remembered her father's words: 'Real presenters solve problems; they do not stop.' The team apologised to the librarian, who laughed kindly and agreed to do the whole interview again the next day. This time, Khalid checked the microphone three times, and the recording was perfect.\nThe first episode was published on the school website on 15 March. In one week, more than six hundred students and parents listened to it. The headteacher congratulated the team in the morning assembly, and a radio journalist from Muscat, who heard the episode, invited Amna and her friends to a media day for young presenters in the capital.\nNow the podcast has a new episode every month, and twelve more students have joined the team, including a young musician who writes the opening music. Today, students from other schools in Nizwa write to Amna and ask for advice about starting their own programmes. 'The mistake with the microphone was the best lesson of my life,' Amna says. 'It taught me that a good team is more important than a perfect plan.'",
+   "items": [
+    {
+     "divider": "Task One: Answer the questions with a short answer (not more than FOUR words)."
+    },
+    {
+     "n": 38,
+     "num": 13,
+     "stem": "Where is Amna's school?",
+     "type": "short",
+     "accept": [
+      "in Nizwa",
+      "Nizwa"
+     ],
+     "answerText": "in Nizwa",
+     "explanation": "Amna's school is in Nizwa, the first line says.",
+     "star": false
+    },
+    {
+     "n": 39,
+     "num": 14,
+     "stem": "Who wrote the scripts for the podcast?",
+     "type": "short",
+     "accept": [
+      "Badria",
+      "Badria wrote them",
+      "Badria wrote the scripts"
+     ],
+     "answerText": "Badria",
+     "explanation": "Badria would write the scripts for each episode.",
+     "star": false
+    },
+    {
+     "n": 40,
+     "num": 15,
+     "stem": "What did Khalid forget to turn on?",
+     "type": "short",
+     "accept": [
+      "the microphone",
+      "microphone",
+      "the mic"
+     ],
+     "answerText": "the microphone",
+     "explanation": "Khalid forgot to turn on the microphone before recording.",
+     "star": false
+    },
+    {
+     "n": 41,
+     "num": 16,
+     "stem": "When was the first episode published?",
+     "type": "short",
+     "accept": [
+      "on 15 March",
+      "15 March",
+      "15th March",
+      "on 15th March"
+     ],
+     "answerText": "on 15 March",
+     "explanation": "The first episode was published on 15 March.",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 42,
+     "num": 17,
+     "stem": "Amna got the idea for the podcast ____________.",
+     "options": [
+      "from her teacher",
+      "from her father",
+      "at the station"
+     ],
+     "answer": 1,
+     "answerText": "from her father",
+     "explanation": "Her father encouraged her to start a podcast herself.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 43,
+     "num": 18,
+     "stem": "For the first episode, the team interviewed ____________.",
+     "options": [
+      "the headteacher",
+      "a radio journalist",
+      "the school librarian"
+     ],
+     "answer": 2,
+     "answerText": "the school librarian",
+     "explanation": "The team interviewed the school librarian about the reading club.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 44,
+     "num": 19,
+     "stem": "In one week, the first episode was heard by ____________.",
+     "options": [
+      "600 students only",
+      "over 600 people",
+      "sixty parents"
+     ],
+     "answer": 1,
+     "answerText": "over 600 people",
+     "explanation": "More than six hundred students and parents listened in one week.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 45,
+     "num": 20,
+     "stem": "Amna says the microphone mistake taught her that ____________.",
+     "options": [
+      "teams matter most",
+      "plans are everything",
+      "recording is hard"
+     ],
+     "answer": 0,
+     "answerText": "teams matter most",
+     "explanation": "Amna says a good team matters more than a perfect plan.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write an informative text of at least 85 words on the following topic:",
+    "\"An invention that is important in my life\"",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "An invention that is very important in my life is the smartphone. I use it every day to talk to my family, to send messages to my friends, and to take photos of beautiful moments. It also helps me with my studies. When I do not understand an English word, I translate it in one second, and I can watch lessons again at home. In addition, my phone wakes me up every morning and reminds me about my homework. Of course, I try not to use it too much, because I also enjoy sport and reading. For me, the smartphone is a small device with a big role in my daily life. I cannot imagine a school day without it, but I always remember that a phone is a tool, and that real conversations with my friends and family are even more valuable.",
+   "teacherNote": "Mark on the SAH writing levels. Look for: topic covered with relevant details, clear topic sentence, linking words, correct spelling and punctuation."
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: You are Amal/Ahmed. Your friend Sami/Salma is nervous because he/she must give a short presentation in English in class next week, and asks you for advice.",
+    "Task: Write an email to your friend. Tell him/her two things to do before the presentation, and give him/her advice about speaking slowly and looking at the audience.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Sami,\nThank you for your email. Do not worry about your presentation; everyone feels nervous before speaking in front of the class, and I am sure you will do very well.\nBefore the presentation, do two things. First, write your main ideas on small cards, not the whole text, so you can speak naturally. Second, practise at home in front of a mirror, or record your voice on your phone and listen to it.\nWhile you are speaking, remember two things: speak slowly, because nervous people always talk too fast, and look at your audience, not at the floor. Smile, and imagine you are talking to one friend, not to thirty students.\nGood luck! I am waiting to hear about your success.\nYour friend,\nAhmed",
+   "teacherNote": "Mark on the SAH writing levels. Look for: email format (greeting, paragraphs, closing), both preparation points and both speaking tips covered, linking words, register."
+  }
+ ]
+}

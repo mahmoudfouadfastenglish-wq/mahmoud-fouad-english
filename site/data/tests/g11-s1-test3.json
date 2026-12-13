@@ -1,0 +1,864 @@
+{
+ "id": "g11-s1-test3",
+ "grade": 11,
+ "semester": 1,
+ "title": "Grade 11 Semester 1 - Practice Test 3",
+ "titleAr": "الصف الحادي عشر - الفصل الأول - اختبار تدريبي 3",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between two students. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Dalia now pays ____________.",
+     "options": [
+      "twelve rials",
+      "eight rials",
+      "fifteen rials"
+     ],
+     "answer": 0,
+     "answerText": "twelve rials",
+     "explanation": "Dalia now pays twelve rials for her monthly phone plan.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Yasser advises against the unlimited plan because ____________.",
+     "options": [
+      "it has little data",
+      "it costs the most",
+      "it has no contract"
+     ],
+     "answer": 1,
+     "answerText": "it costs the most",
+     "explanation": "Yasser advises against the unlimited plan because it costs the most.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "The eight-rial plan ____________.",
+     "options": [
+      "includes a phone",
+      "gives ten gigabytes",
+      "has no contract"
+     ],
+     "answer": 2,
+     "answerText": "has no contract",
+     "explanation": "The eight-rial plan has no contract, which suits Dalia.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Two hours of video use ____________ of data.",
+     "options": [
+      "one gigabyte",
+      "five gigabytes",
+      "two gigabytes"
+     ],
+     "answer": 0,
+     "answerText": "one gigabyte",
+     "explanation": "Two hours of video use about one gigabyte of data.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Keeping the old number ____________.",
+     "options": [
+      "costs two rials",
+      "is free and quick",
+      "takes a week"
+     ],
+     "answer": 1,
+     "answerText": "is free and quick",
+     "explanation": "Keeping the old number is free and quick, according to Yasser.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 6,
+     "stem": "To confirm the change, Dalia needs ____________.",
+     "options": [
+      "a signed letter",
+      "her identity card number",
+      "her old bill"
+     ],
+     "answer": 1,
+     "answerText": "her identity card number",
+     "explanation": "Dalia needs her identity card number to confirm the change.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Dalia will not get the free month because it is only for ____________.",
+     "options": [
+      "students",
+      "long contracts",
+      "new customers"
+     ],
+     "answer": 2,
+     "answerText": "new customers",
+     "explanation": "The free month is only for new customers, so Dalia cannot get it.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    }
+   ],
+   "audio": "audio/g11-s1-test3-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about how 3D printers work.",
+    "Part One: Listen and for each item, write a short answer (not more than FOUR words or a number).",
+    "Part Two: Listen again. For each item, shade in the bubble next to the correct option.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "How does a 3D printer build an object?",
+     "type": "short",
+     "accept": [
+      "layer by layer",
+      "in layers",
+      "one layer at a time"
+     ],
+     "answerText": "layer by layer",
+     "explanation": "A 3D printer builds an object layer by layer.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Who invented the first 3D printing method? (name)",
+     "type": "short",
+     "accept": [
+      "Chuck Hull",
+      "Hull"
+     ],
+     "answerText": "Chuck Hull",
+     "explanation": "Chuck Hull invented the first 3D printing method.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "In which year did he print the first part? (year)",
+     "type": "short",
+     "accept": [
+      "1983",
+      "nineteen eighty-three",
+      "nineteen eighty three"
+     ],
+     "answerText": "1983",
+     "explanation": "He printed the first part in 1983, the talk says.",
+     "star": false,
+     "num": 10
+    },
+    {
+     "n": 11,
+     "stem": "What do doctors make with 3D printers? (List one)",
+     "type": "short",
+     "accept": [
+      "models of hearts",
+      "models of bones",
+      "hearts",
+      "bones",
+      "models of hearts and bones",
+      "heart models"
+     ],
+     "answerText": "models of hearts",
+     "explanation": "Doctors use 3D printers to make models of hearts.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "divider": "Part Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "A ship's crew can use a 3D printer to ____________.",
+     "options": [
+      "print a missing part",
+      "print food",
+      "print maps"
+     ],
+     "answer": 0,
+     "answerText": "print a missing part",
+     "explanation": "A ship's crew can print a missing part on board.",
+     "type": "mcq",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 13,
+     "stem": "One company took ____________ to print a small house.",
+     "options": [
+      "twenty-four hours",
+      "two months",
+      "about two weeks"
+     ],
+     "answer": 0,
+     "answerText": "twenty-four hours",
+     "explanation": "One company printed a small house in twenty-four hours.",
+     "type": "mcq",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 14,
+     "stem": "One disadvantage mentioned is that printed objects ____________.",
+     "options": [
+      "use much paper",
+      "may break easily",
+      "are noisy"
+     ],
+     "answer": 1,
+     "answerText": "may break easily",
+     "explanation": "Printed objects may break more easily than other objects.",
+     "type": "mcq",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 15,
+     "stem": "Some people believe that in the future printers will ____________.",
+     "options": [
+      "disappear",
+      "become larger",
+      "be common in homes"
+     ],
+     "answer": 2,
+     "answerText": "be common in homes",
+     "explanation": "Some people think printers will be common in homes.",
+     "type": "mcq",
+     "star": false,
+     "num": 15
+    }
+   ],
+   "audio": "audio/g11-s1-test3-l2.mp3"
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read the dialogue. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "should",
+      "could"
+     ],
+     "answer": 1,
+     "answerText": "could",
+     "explanation": "Could is the polite way to ask someone for help.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "on",
+      "in"
+     ],
+     "answer": 0,
+     "answerText": "on",
+     "explanation": "Go straight on is the fixed expression for directions.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "arrive",
+      "arriving"
+     ],
+     "answer": 0,
+     "answerText": "arrive",
+     "explanation": "After will the base verb arrive follows without to.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "Is",
+      "Does"
+     ],
+     "answer": 0,
+     "answerText": "Is",
+     "explanation": "The question asks about the station, so is comes first.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "travels",
+      "travel"
+     ],
+     "answer": 1,
+     "answerText": "travel",
+     "explanation": "Many people is plural, so the base form travel fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "passage": "A: _____ (1) you tell me where the train station is?\nB: Go straight _____ (2) and turn left at the lights.\nA: I have fifteen minutes.\nB: That is enough. It is a five-minute walk, so you will _____ (3) in time.\nA: _____ (4) the station always so busy?\nB: Yes, in the morning, because many people _____ (5) to work by train.\n"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "",
+     "options": [
+      "swim",
+      "sleep",
+      "wait"
+     ],
+     "answer": 2,
+     "answerText": "wait",
+     "explanation": "At the dentist you wait until the doctor is ready.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 22,
+     "stem": "",
+     "options": [
+      "paint",
+      "break",
+      "brush"
+     ],
+     "answer": 2,
+     "answerText": "brush",
+     "explanation": "The dentist says you should brush your teeth carefully.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 23,
+     "stem": "",
+     "options": [
+      "paper",
+      "petrol",
+      "water"
+     ],
+     "answer": 2,
+     "answerText": "water",
+     "explanation": "He advises drinking more water instead of sweets.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 24,
+     "stem": "",
+     "options": [
+      "tidy",
+      "nervous",
+      "famous"
+     ],
+     "answer": 1,
+     "answerText": "nervous",
+     "explanation": "She felt nervous at the beginning of the visit.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 25,
+     "stem": "",
+     "options": [
+      "toothbrush",
+      "umbrella",
+      "calendar"
+     ],
+     "answer": 0,
+     "answerText": "toothbrush",
+     "explanation": "The dentist gave her a toothbrush as a present.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Yesterday, I went to the dentist for the first time in a year. I had to (6) ______ for twenty minutes before the doctor was ready. He looked at my teeth and said that I should (7) ______ them more carefully. He also advised me to eat fewer sweets and to drink more (8) ______. I was a little (9) ______ at the beginning, but the visit was easy. When I left, he gave me a new (10) ______ as a present."
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read each text. Then shade in the bubble next to True or False.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "The lost things are in the gym.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The things are in the office.",
+     "type": "tf",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "The practice will begin later than usual.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Practice starts at 4:30 instead of 4.",
+     "type": "tf",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "The Breakfast Special is served all day.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The special is served from 7 to 10 a.m.",
+     "type": "tf",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "Members need to pay to join the club.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "There is no fee.",
+     "type": "tf",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "Students can renew a book one time.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The library rules allow one renewal.",
+     "type": "tf",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "Notice in a school corridor\nLost property: a blue jacket, two water bottles and a calculator were found in the gym last week. They are now in the main office. Things not collected by Thursday will be given to charity."
+    },
+    {
+     "id": "B",
+     "text": "Text message\nHi Sami, football practice will start at 4:30 instead of 4 p.m. because the coach has a meeting. Please bring your boots and a bottle of water. If you cannot come, tell me before lunch. Khalid"
+    },
+    {
+     "id": "C",
+     "text": "Café advertisement\nTry our new Breakfast Special at Sunrise Café! For only two rials, you get eggs, bread, a fruit salad and a hot drink. The offer is available from 7 a.m. to 10 a.m., Sunday to Thursday."
+    },
+    {
+     "id": "D",
+     "text": "Email from a club\nDear member, the next meeting of the Photography Club will be on Tuesday at 3 p.m. in Room 12. We will talk about taking pictures of nature. Please bring your camera or phone. There is no fee."
+    },
+    {
+     "id": "E",
+     "text": "Library rules\nStudents may borrow up to four books for two weeks. If you need a book for longer, you can ask the librarian to renew it once. Please keep silent in the reading area. Food is not allowed."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 6-12) (7 marks)",
+   "marks": 7,
+   "range": [
+    6,
+    12
+   ],
+   "intro": [
+    "Read the text. Then for each item, shade in the bubble next to the correct option.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "n": 31,
+     "stem": "The text discusses ____________.",
+     "options": [
+      "the best cars",
+      "cycling in cities",
+      "car-free city centres"
+     ],
+     "answer": 2,
+     "answerText": "car-free city centres",
+     "explanation": "The text discusses whether city centres should be car-free.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 32,
+     "stem": "According to paragraph 2, a car-free centre would be ____________",
+     "options": [
+      "cheaper for drivers",
+      "quieter and safer",
+      "noisier but cleaner"
+     ],
+     "answer": 1,
+     "answerText": "quieter and safer",
+     "explanation": "Without traffic the centre would be quieter and safer.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "According to paragraph 2, old roads and car parks can become ____________",
+     "options": [
+      "parks or markets",
+      "shops",
+      "bigger roads"
+     ],
+     "answer": 0,
+     "answerText": "parks or markets",
+     "explanation": "Old roads and car parks could become parks or markets.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "Shop owners are worried because ____________",
+     "options": [
+      "they want lorries",
+      "they may lose customers",
+      "they cannot pay rent"
+     ],
+     "answer": 1,
+     "answerText": "they may lose customers",
+     "explanation": "Shop owners fear they may lose customers who cannot park.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "In paragraph 3, the word \"disabled\" refers to people who ____________",
+     "options": [
+      "live far away",
+      "dislike walking",
+      "find walking hard"
+     ],
+     "answer": 2,
+     "answerText": "find walking hard",
+     "explanation": "Disabled describes people who find walking or moving hard.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    },
+    {
+     "n": 36,
+     "stem": "Paragraph 4 shows that ____________",
+     "options": [
+      "all cities lost customers",
+      "some cities gained visitors",
+      "buses are expensive"
+     ],
+     "answer": 1,
+     "answerText": "some cities gained visitors",
+     "explanation": "Paragraph four reports that some cities gained visitors.",
+     "type": "mcq",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "The writer suggests that the council should ____________",
+     "options": [
+      "close all roads",
+      "decide quickly",
+      "plan carefully and listen"
+     ],
+     "answer": 2,
+     "answerText": "plan carefully and listen",
+     "explanation": "The writer wants careful planning and listening to shop owners.",
+     "type": "mcq",
+     "star": false,
+     "num": 12
+    }
+   ],
+   "passage": "Should City Centres Be Car-Free?\nIn many large cities, the streets in the centre are crowded with cars, buses and motorbikes. Some city councils now plan to close their centres to private cars. Supporters say that this will improve life for everyone, but critics worry about the problems it may cause. Is a car-free centre a good idea?\nThe main advantage is cleaner air. Cars produce gases that make people cough and can cause serious illnesses, especially in children and elderly people. Without traffic, the centre would also be much quieter and safer for pedestrians. In addition, the space that used to be a road or a car park can become a park, a playground or a place for markets, and many people enjoy walking or cycling in such areas. Walking and cycling are also good exercise, so a car-free centre can improve people's health in another way.\nHowever, there are some disadvantages. Shop owners often fear that they will lose customers if people cannot park near their shops. People who are disabled or very old may find it difficult to walk long distances, and delivery lorries still need to reach the shops early in the morning. Furthermore, if the cars simply move to the streets around the centre, the traffic problems may become worse in those areas.\nCities that have tried car-free centres give some hope. In several places, the number of visitors went up after the change, because the streets became more pleasant, and many shoppers said that they enjoyed the quieter streets. The councils improved the buses and built cycle lanes, so people could still reach the centre easily.\nTo sum up, a car-free centre can make a city healthier and more attractive, but it needs good planning. The council should offer cheap public transport, keep access for people with special needs, and listen to the shop owners before it makes the final decision."
+  },
+  {
+   "id": "reading3",
+   "title": "READING 3",
+   "header": "READING 3 (Items 13-20) (8 marks)",
+   "marks": 8,
+   "range": [
+    13,
+    20
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "items": [
+    {
+     "divider": "Task One: Answer the questions with a short answer (not more than FOUR words)."
+    },
+    {
+     "n": 38,
+     "stem": "How long had Yousef played the violin?",
+     "type": "short",
+     "accept": [
+      "Six years",
+      "6 years",
+      "six"
+     ],
+     "answerText": "Six years",
+     "explanation": "Yousef had played the violin for six years.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "Where was the competition held?",
+     "type": "short",
+     "accept": [
+      "In Muscat",
+      "Muscat"
+     ],
+     "answerText": "In Muscat",
+     "explanation": "The competition took place in Muscat in March.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What did Yousef's mother give him in the morning?",
+     "type": "short",
+     "accept": [
+      "A glass of milk",
+      "glass of milk",
+      "milk",
+      "a cup of milk"
+     ],
+     "answerText": "A glass of milk",
+     "explanation": "His mother gave him a glass of milk before leaving.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "What did Yousef receive at the end?",
+     "type": "short",
+     "accept": [
+      "A certificate and medal",
+      "certificate and medal",
+      "a certificate and a small medal",
+      "a certificate and a medal",
+      "certificate and a small medal",
+      "a certificate",
+      "a medal",
+      "a small medal",
+      "certificate",
+      "medal",
+      "the certificate",
+      "the medal",
+      "a certificate and the medal"
+     ],
+     "answerText": "A certificate and a medal",
+     "explanation": "He received a certificate and a small medal.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 42,
+     "stem": "Yousef could not sleep the night before the competition because ____________",
+     "options": [
+      "he was nervous.",
+      "he was practising.",
+      "he was ill."
+     ],
+     "answer": 0,
+     "answerText": "he was nervous.",
+     "explanation": "He could not sleep because he was nervous about playing.",
+     "type": "mcq",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "When Yousef heard the first player, ____________",
+     "options": [
+      "he felt relaxed",
+      "she made mistakes",
+      "she seemed better"
+     ],
+     "answer": 2,
+     "answerText": "she seemed better",
+     "explanation": "He thought the first player was better than him.",
+     "type": "mcq",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "Mr. Karim told Yousef to ____________",
+     "options": [
+      "play faster",
+      "play as at home",
+      "go home and rest"
+     ],
+     "answer": 1,
+     "answerText": "play as at home",
+     "explanation": "Mr. Karim told him to play the way he plays at home.",
+     "type": "mcq",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "After the results, Yousef felt ____________",
+     "options": [
+      "disappointed but determined",
+      "happy to stop",
+      "angry with judges"
+     ],
+     "answer": 0,
+     "answerText": "disappointed but determined",
+     "explanation": "He felt disappointed but decided to try again next year.",
+     "type": "mcq",
+     "star": false,
+     "num": 20
+    }
+   ],
+   "passage": "The Violin Competition\nYousef was fifteen, and he had played the violin for six years. He also played at school concerts, but he had never played in front of so many strangers. Every afternoon after school, he practised for one hour in his bedroom. His music teacher, Mr. Karim, thought that he was very talented and advised him to enter the national music competition, which would take place in Muscat in March.\nAt first, Yousef was excited, but as the day came closer, he became more and more nervous. He had to play a long piece in front of three judges and about two hundred people. The night before the competition, he could not sleep, and in the morning he had no appetite for breakfast. His mother gave him a glass of milk and told him to breathe slowly.\nAt the concert hall, Yousef waited behind the stage. When he heard the first player, a girl of his age, he thought that she was much better than he was. His hands began to shake, and he almost wanted to go home. Then Mr. Karim arrived and said quietly, \"Nobody expects you to be perfect. Just play the way you play at home.\"\nWhen it was his turn, Yousef walked onto the stage and closed his eyes for a moment. He imagined that he was in his bedroom, and the first notes came out clearly. He could hear his heart beating, but his fingers knew the music well. Halfway through the piece, he made a small mistake, but he did not stop, and he finished the music with a big smile. The audience clapped for a long time. Mr. Karim shook his hand and told him that the mistake in the middle was not important.\nAfter the last player, the judges announced the results. Yousef did not win first prize. He came third, and he received a certificate and a small medal. At first, he felt a little disappointed, but his mother hugged him and said that she was proud. On the way home, Yousef decided to enter again next year, and this time he would practise two hours a day."
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write an informative text of at least 85 words on the following topic:",
+    "\"A person who helps me to learn something new\"",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The person who helps me to learn is my uncle Khalid. He is a computer engineer, and he teaches me how to write simple programs. We usually meet on Friday afternoons, and he explains every step slowly and patiently. He also gives me small projects, such as making a quiz or a calculator. He is important to me for three reasons. First, he never gets angry when I make mistakes. Second, he shows me how to solve problems by myself. He also tells me stories about his own studies. Finally, he encourages me to study hard and to dream big. Because of him, I have become more confident, and I now want to study technology at university one day, just like him.",
+   "teacherNote": "Mark on the SAH writing levels. Look for: the topic is covered with relevant details, a clear topic sentence, linking words, accurate simple grammar, spelling and punctuation, and a short closing sentence."
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: You are Amal/Ahmed. Your school is planning a trip next month. Mr. Peter Hall, the activities teacher, asks students which kind of trip they prefer: a museum, a day at the beach or a visit to a farm.",
+    "Task: Write an email to Mr. Hall saying which trip you prefer, giving two reasons for your choice, and suggesting what students should bring.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Mr. Hall,\n\nThank you for your email about the school trip. I think a day at the beach is the best choice.\n\nThere are two main reasons for my choice. First, the beach is a great place for students to relax after the exams, and we can play games together. Second, it is cheap and easy to organise, because we only need a bus and a few teachers.\n\nI suggest that students bring a hat, sunscreen, a towel and a bottle of water. They should also bring a packed lunch and wear comfortable clothes. Of course, we must all stay with the teachers near the water.\n\nI am sure everybody will enjoy the day. Thank you for asking for our opinion.\n\nYours sincerely,\nAmal",
+   "teacherNote": "Mark on the SAH writing levels. Must cover all three content points of the task, with greeting and closing, suitable register, paragraphs and accurate grammar."
+  }
+ ]
+}

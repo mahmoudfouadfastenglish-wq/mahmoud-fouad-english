@@ -1,0 +1,720 @@
+{
+ "id": "g5-s1-test3",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 3",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 3",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test3-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Dialogue 1",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Dialogue 1 is about a bright comet with a long tail in the sky, so picture F is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-l1-a.png",
+      "img/g5-s1-test3-l1-b.png",
+      "img/g5-s1-test3-l1-c.png",
+      "img/g5-s1-test3-l1-d.png",
+      "img/g5-s1-test3-l1-e.png",
+      "img/g5-s1-test3-l1-f.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Dialogue 2",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Dialogue 2 is about a rocket flying into space, so picture B is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-l1-a.png",
+      "img/g5-s1-test3-l1-b.png",
+      "img/g5-s1-test3-l1-c.png",
+      "img/g5-s1-test3-l1-d.png",
+      "img/g5-s1-test3-l1-e.png",
+      "img/g5-s1-test3-l1-f.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Dialogue 3",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Dialogue 3 is about an astronaut in a spacesuit outside a space station, so picture D is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-l1-a.png",
+      "img/g5-s1-test3-l1-b.png",
+      "img/g5-s1-test3-l1-c.png",
+      "img/g5-s1-test3-l1-d.png",
+      "img/g5-s1-test3-l1-e.png",
+      "img/g5-s1-test3-l1-f.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Dialogue 4",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Dialogue 4 is about a satellite going around the Earth, so picture A is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-l1-a.png",
+      "img/g5-s1-test3-l1-b.png",
+      "img/g5-s1-test3-l1-c.png",
+      "img/g5-s1-test3-l1-d.png",
+      "img/g5-s1-test3-l1-e.png",
+      "img/g5-s1-test3-l1-f.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Dialogue 5",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Dialogue 5 is about the Moon and many stars above the desert, so picture E is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-l1-a.png",
+      "img/g5-s1-test3-l1-b.png",
+      "img/g5-s1-test3-l1-c.png",
+      "img/g5-s1-test3-l1-d.png",
+      "img/g5-s1-test3-l1-e.png",
+      "img/g5-s1-test3-l1-f.png"
+     ],
+     "num": 5
+    }
+   ],
+   "pictures": [
+    "img/g5-s1-test3-l1-a.png",
+    "img/g5-s1-test3-l1-b.png",
+    "img/g5-s1-test3-l1-c.png",
+    "img/g5-s1-test3-l1-d.png",
+    "img/g5-s1-test3-l1-e.png",
+    "img/g5-s1-test3-l1-f.png"
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Mr Adil and his student Omar. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test3-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "The Moon is about ____ kilometres from the Earth.",
+     "options": [
+      "38,000",
+      "380,000",
+      "3,800"
+     ],
+     "answer": 1,
+     "answerText": "380,000",
+     "explanation": "Mr Adil says the Moon is about 380,000 kilometres from the Earth.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "A rocket will take about ____ to get to the Moon.",
+     "options": [
+      "eight days",
+      "thirty days",
+      "three days"
+     ],
+     "answer": 2,
+     "answerText": "three days",
+     "explanation": "Mr Adil says a rocket takes about three days to reach the Moon.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "The nearest planet to the Sun is ____.",
+     "options": [
+      "Saturn",
+      "Mercury",
+      "Neptune"
+     ],
+     "answer": 1,
+     "answerText": "Mercury",
+     "explanation": "Mercury is the nearest planet to the Sun.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Omar can see the beautiful ____ of Saturn with a small telescope.",
+     "options": [
+      "rings",
+      "moons",
+      "lakes"
+     ],
+     "answer": 0,
+     "answerText": "rings",
+     "explanation": "Omar can see the beautiful rings of Saturn with a small telescope.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "The school club will meet on ____ night.",
+     "options": [
+      "Thursday",
+      "Friday",
+      "Sunday"
+     ],
+     "answer": 1,
+     "answerText": "Friday",
+     "explanation": "Mr Adil says the school club will meet on Friday night.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "img": "img/g5-s1-test3-vcb-1.png",
+     "options": [
+      "telescope",
+      "rocket",
+      "spacesuit",
+      "comet",
+      "space station",
+      "Earth"
+     ],
+     "answer": 4,
+     "answerText": "space station",
+     "explanation": "The picture shows a space station in orbit, so the word is space station.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "img": "img/g5-s1-test3-vcb-2.png",
+     "options": [
+      "telescope",
+      "rocket",
+      "spacesuit",
+      "comet",
+      "space station",
+      "Earth"
+     ],
+     "answer": 5,
+     "answerText": "Earth",
+     "explanation": "The picture shows the planet Earth, so the word is Earth.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "img": "img/g5-s1-test3-vcb-3.png",
+     "options": [
+      "telescope",
+      "rocket",
+      "spacesuit",
+      "comet",
+      "space station",
+      "Earth"
+     ],
+     "answer": 1,
+     "answerText": "rocket",
+     "explanation": "The picture shows a rocket on a launch pad, so the word is rocket.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "img": "img/g5-s1-test3-vcb-4.png",
+     "options": [
+      "telescope",
+      "rocket",
+      "spacesuit",
+      "comet",
+      "space station",
+      "Earth"
+     ],
+     "answer": 2,
+     "answerText": "spacesuit",
+     "explanation": "The picture shows a spacesuit, so the word is spacesuit.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "img": "img/g5-s1-test3-vcb-5.png",
+     "options": [
+      "telescope",
+      "rocket",
+      "spacesuit",
+      "comet",
+      "space station",
+      "Earth"
+     ],
+     "answer": 0,
+     "answerText": "telescope",
+     "explanation": "The picture shows a telescope, so the word is telescope.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "I ____ get him a book. I'll get him a toy.",
+     "options": [
+      "will",
+      "won't"
+     ],
+     "answer": 1,
+     "answerText": "won't",
+     "explanation": "He will get a toy and not a book, so the sentence needs won't.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "How ____ is the Sea of Oman?",
+     "options": [
+      "depth",
+      "deep"
+     ],
+     "answer": 1,
+     "answerText": "deep",
+     "explanation": "We ask how deep the sea is, so we use the adjective deep.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "Next year, we ____ visit the space centre.",
+     "options": [
+      "will",
+      "did"
+     ],
+     "answer": 0,
+     "answerText": "will",
+     "explanation": "Next year is in the future, so we use will.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "The Sun is ____ than the Moon.",
+     "options": [
+      "bigger",
+      "biggest"
+     ],
+     "answer": 0,
+     "answerText": "bigger",
+     "explanation": "We compare the Sun with the Moon, so we use the comparative bigger.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "It ____ rain tomorrow, so we can watch the stars.",
+     "options": [
+      "won't",
+      "didn't"
+     ],
+     "answer": 0,
+     "answerText": "won't",
+     "explanation": "Tomorrow is in the future and the sentence is negative, so we use won't.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test3-rdg1-a.png",
+    "img/g5-s1-test3-rdg1-b.png",
+    "img/g5-s1-test3-rdg1-c.png",
+    "img/g5-s1-test3-rdg1-d.png",
+    "img/g5-s1-test3-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Wafa has a new telescope. Every clear night she climbs to the roof and looks for planets with her brother.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text is about a girl looking at planets with a telescope on the roof, so it matches picture B.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-rdg1-a.png",
+      "img/g5-s1-test3-rdg1-b.png",
+      "img/g5-s1-test3-rdg1-c.png",
+      "img/g5-s1-test3-rdg1-d.png",
+      "img/g5-s1-test3-rdg1-e.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Salem made a rocket from a plastic bottle. On Saturday, he will fill it with water and launch it.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text is about a boy with a rocket made from a plastic bottle, so it matches picture D.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-rdg1-a.png",
+      "img/g5-s1-test3-rdg1-b.png",
+      "img/g5-s1-test3-rdg1-c.png",
+      "img/g5-s1-test3-rdg1-d.png",
+      "img/g5-s1-test3-rdg1-e.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "On the night of the meteor shower, we went to the beach. We lay down and counted the stars.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text is about a family on the beach counting stars at night, so it matches picture E.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-rdg1-a.png",
+      "img/g5-s1-test3-rdg1-b.png",
+      "img/g5-s1-test3-rdg1-c.png",
+      "img/g5-s1-test3-rdg1-d.png",
+      "img/g5-s1-test3-rdg1-e.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "An astronaut sent a message from the space station. She said the Earth looks blue and very small.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text is about an astronaut sending a message from a space station, so it matches picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-rdg1-a.png",
+      "img/g5-s1-test3-rdg1-b.png",
+      "img/g5-s1-test3-rdg1-c.png",
+      "img/g5-s1-test3-rdg1-d.png",
+      "img/g5-s1-test3-rdg1-e.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Dalia is making a poster about the solar system. She is colouring Jupiter orange and Saturn yellow, with its rings.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text is about a girl drawing the planets on a poster, so it matches picture C.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test3-rdg1-a.png",
+      "img/g5-s1-test3-rdg1-b.png",
+      "img/g5-s1-test3-rdg1-c.png",
+      "img/g5-s1-test3-rdg1-d.png",
+      "img/g5-s1-test3-rdg1-e.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "",
+   "passage": "Last summer, Khalfan visited the Wahiba Sands with his uncle. They camped in the desert for two nights. At night, there were no city lights, so the sky was full of stars. Khalfan's uncle had a small telescope. He showed his nephew the planet Jupiter and its four big moons. \"Wow! They are bright,\" said Khalfan. His uncle laughed and said, \"We will see the planet Mars next month.\" Before they went to sleep, they saw a satellite moving slowly across the sky. Khalfan made a wish. In the morning, they made breakfast on a small fire. Then they drove home along the quiet road. In the evening, Khalfan was tired but very happy. Khalfan wrote about the trip for his school magazine.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Khalfan visited the Wahiba Sands with his uncle.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Khalfan visited the Wahiba Sands with his uncle.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "They stayed in the desert for three nights.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "They camped in the desert for two nights.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "His uncle showed him the planet Saturn.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "His uncle showed him the planet Jupiter.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "They will see the planet Mars next month.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "His uncle says they will see the planet Mars next month.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "Khalfan wrote about the trip for his school magazine.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Khalfan wrote about the trip for his school magazine.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe a planet or a star you like",
+    "Use these questions to plan your writing:",
+    "its name",
+    "what it looks like",
+    "where it is in space",
+    "why you like it"
+   ],
+   "type": "writing",
+   "model": "My favourite planet is Saturn. It is a big planet and it is yellow. It has beautiful rings around it. Saturn is far from the Earth, and it is the sixth planet from the Sun. I like Saturn because it looks different from the other planets. I would like to see it through a big telescope. Many people say that Saturn is cold and made of gas. My teacher showed us its picture in a book, and we drew it in class. One day, I want to be an astronaut and travel in a rocket.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: Your school has a new Space Club. Your English friend Anna wants to know about it.",
+    "Task: Write an email to Anna. Say what you do in the club and say what you will do next week."
+   ],
+   "type": "writing",
+   "model": "Hi Anna,\nThank you for your email. Our new Space Club meets every Wednesday after school. We look at pictures of planets and we make small rockets. Next week, we will use a telescope on the school roof. I hope we will see the Moon. Would you like to join a space club too? Our teacher, Mr Adil, tells us stories about stars and comets. Last week, we made a poster of the solar system and put it on the classroom wall. Everybody in the club is kind and friendly.\nBest wishes,\nSaif",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

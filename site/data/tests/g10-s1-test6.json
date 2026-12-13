@@ -1,0 +1,787 @@
+{
+ "id": "g10-s1-test6",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 6",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 6",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between two students about a school trip. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Where is the class going?",
+     "explanation": "Hamad says the class is going on a trip to Bahla Fort.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "to a museum",
+      "to Bahla Fort",
+      "to Muscat castle"
+     ],
+     "answer": 1,
+     "answerText": "to Bahla Fort"
+    },
+    {
+     "n": 2,
+     "stem": "What time will they leave school?",
+     "explanation": "They leave at seven thirty.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "seven o'clock",
+      "eight thirty",
+      "seven thirty"
+     ],
+     "answer": 2,
+     "answerText": "seven thirty"
+    },
+    {
+     "n": 3,
+     "stem": "How long is the bus journey?",
+     "explanation": "The journey takes about two hours.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "about two hours",
+      "about three hours",
+      "about one hour"
+     ],
+     "answer": 0,
+     "answerText": "about two hours"
+    },
+    {
+     "n": 4,
+     "stem": "What does the trip cost for each student?",
+     "explanation": "It costs five rials for each student.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "four rials",
+      "five rials",
+      "fifteen rials"
+     ],
+     "answer": 1,
+     "answerText": "five rials"
+    },
+    {
+     "n": 5,
+     "stem": "What must students bring to write the report?",
+     "explanation": "They must bring a hat, a bottle of water and a notebook.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "a laptop",
+      "a notebook",
+      "a map"
+     ],
+     "answer": 1,
+     "answerText": "a notebook"
+    },
+    {
+     "n": 6,
+     "stem": "What can they NOT use inside the fort?",
+     "explanation": "Photos are allowed, but not with a flash.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "a camera",
+      "a notebook",
+      "a flash"
+     ],
+     "answer": 2,
+     "answerText": "a flash"
+    },
+    {
+     "n": 7,
+     "stem": "When must students give their money to the teacher?",
+     "explanation": "Hamad asks him to give the money by Thursday.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "by Thursday",
+      "by Sunday",
+      "tomorrow morning"
+     ],
+     "answer": 0,
+     "answerText": "by Thursday"
+    }
+   ],
+   "audio": "audio/g10-s1-test6-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about the Silk Road.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "How long was the Silk Road? (number)",
+     "explanation": "The speaker says it was more than six thousand kilometres long.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "more than six thousand kilometres",
+      "six thousand kilometres",
+      "6000 km",
+      "over 6000 kilometres"
+     ],
+     "answerText": "more than six thousand kilometres"
+    },
+    {
+     "n": 9,
+     "stem": "What did Chinese people make silk from?",
+     "explanation": "Silk came from the thread of silkworms.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "silkworms",
+      "thread of silkworms",
+      "the thread of silkworms"
+     ],
+     "answerText": "silkworms"
+    },
+    {
+     "n": 10,
+     "stem": "What were large groups of travellers called? (one word)",
+     "explanation": "Large groups of merchants were called caravans.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "caravans",
+      "caravan"
+     ],
+     "answerText": "caravans"
+    },
+    {
+     "n": 11,
+     "stem": "Which Chinese invention reached the Arab world? (one word)",
+     "explanation": "The invention of paper reached the Arab world and later Europe.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "paper"
+     ],
+     "answerText": "paper"
+    },
+    {
+     "divider": "Task Two: Listen again. For each item, shade in the bubble next to True or False."
+    },
+    {
+     "n": 12,
+     "stem": "The Silk Road began around 130 BC.",
+     "explanation": "True. The road began around 130 BC.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True"
+    },
+    {
+     "n": 13,
+     "stem": "Everybody knew how to make silk.",
+     "explanation": "False. For many years nobody outside China knew how.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False"
+    },
+    {
+     "n": 14,
+     "stem": "Merchants usually travelled all the way from China to Europe.",
+     "explanation": "False. They sold goods to the next merchant.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False"
+    },
+    {
+     "n": 15,
+     "stem": "By the fifteenth century ships were a cheaper way to trade.",
+     "explanation": "True. Ships became faster and cheaper.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True"
+    }
+   ],
+   "audio": "audio/g10-s1-test6-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Oil and gas are (16) ______ energy sources, so they will finish one day. Sunlight and wind are (17) ______ because they will never end. A solar (18) ______ changes sunlight into electricity, and a battery can store it for the night. Some scientists are now working on (19) ______ , which is fuel that is made from plants. The main (20) ______ of renewable energy is that it does not harm nature. Because of this, many families are installing panels on their roofs, and they save money every month.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "unlimited",
+      "sustainable",
+      "natural",
+      "non-renewable"
+     ],
+     "answer": 3,
+     "answerText": "non-renewable",
+     "explanation": "Oil and gas cannot be replaced, so they are non-renewable.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "unlimited",
+      "dangerous",
+      "harmful",
+      "expensive"
+     ],
+     "answer": 0,
+     "answerText": "unlimited",
+     "explanation": "Sunlight and wind never end, so they are unlimited sources.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "turbine",
+      "steam",
+      "space",
+      "panel"
+     ],
+     "answer": 3,
+     "answerText": "panel",
+     "explanation": "A solar panel changes sunlight into electricity for the house.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "oilfield",
+      "geothermal",
+      "biofuel",
+      "coal"
+     ],
+     "answer": 2,
+     "answerText": "biofuel",
+     "explanation": "Biofuel is fuel that is made from plants, the text explains.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "advantage",
+      "disadvantage",
+      "request",
+      "research"
+     ],
+     "answer": 0,
+     "answerText": "advantage",
+     "explanation": "Not harming nature is the main advantage of renewable energy.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  Which is (21) ______ (cheapest / cheaper), solar energy or electricity from coal?\nSpeaker B:  Coal is (22) ______ (not as / as not) cheap as solar energy these days, so most families prefer the sun.\nSpeaker A:  I see, thank you. When (23) ______ (does / did) the school install its panels?\nSpeaker B:  The panels (24) ______ (was / were) installed two years ago.\nSpeaker A:  (25) ______ (Therefore, / But) the school pays much lower bills now.\nSpeaker B:  Exactly. We are saving money and also protecting the planet. Many other schools in the country want to copy our idea, because they have seen how useful it is.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "cheapest",
+      "cheaper"
+     ],
+     "answer": 1,
+     "answerText": "cheaper",
+     "explanation": "Two things are compared, so the comparative cheaper is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "not as",
+      "as not"
+     ],
+     "answer": 0,
+     "answerText": "not as",
+     "explanation": "The structure not as cheap as compares two prices.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "does",
+      "did"
+     ],
+     "answer": 1,
+     "answerText": "did",
+     "explanation": "The question asks about the past, so did install is used.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "answerText": "were",
+     "explanation": "Panels is plural, so the past passive uses were installed.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "Therefore,",
+      "But"
+     ],
+     "answer": 0,
+     "answerText": "Therefore,",
+     "explanation": "Therefore introduces the result of the lower bills.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "A Small School Project, a Big Difference\nNoor is sixteen years old and lives in a small town near the sea. Two years ago, in her geography class, the teacher showed a video about climate change. It explained that the Earth is getting warmer because people burn coal, oil and gas, and that this causes droughts, floods and rising sea levels. Noor was shocked, and she decided to do something.\nFirst, she looked for facts. She read reports on the Internet, but she was careful to check the sources, because she knew that fake news is common online. She learned that her school used a lot of electricity, mostly for air conditioning, and that it produced a large amount of plastic waste every day.\nNext, she shared her ideas with her classmates and invited them to join an Eco Club. Twenty students came to the first meeting. Together, they made a plan with three goals: to reduce electricity, to reduce plastic and to plant trees.\nThe club started with electricity. Members visited every classroom after the last lesson and switched off the lights and air conditioners. After two months, the school's electricity bill was about fifteen percent lower, and the headmaster was very pleased. He gave the club a small amount of money to buy plants.\nTo reduce plastic, the club asked the cafeteria to stop selling single-use bottles. Instead, every student received a reusable bottle, and water coolers were installed in the corridors. Within a month, the number of plastic bottles in the bins fell from more than three hundred a day to fewer than fifty.\nThe tree-planting day was the most exciting event. More than two hundred students and parents planted trees around the school and in a nearby park. Noor made a short video about the day and posted it online, and thousands of people watched it. Other schools in the country contacted her to ask for advice.\nToday, Noor is studying environmental science at university. She says that she learned an important lesson: \"You do not need to be a scientist or a politician to help the planet. You only need to start, and your example will inspire others.\"",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Noor decided to act after a video in her ______ class.",
+     "options": [
+      "maths",
+      "art",
+      "geography"
+     ],
+     "answer": 2,
+     "answerText": "geography",
+     "explanation": "The video was shown in Noor's geography class.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "Noor checked the sources because fake news is ______.",
+     "options": [
+      "rare",
+      "useful",
+      "common online"
+     ],
+     "answer": 2,
+     "answerText": "common online",
+     "explanation": "She checked sources because fake news is common online.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "The Eco Club's first meeting had ______ students.",
+     "options": [
+      "ten",
+      "two hundred",
+      "twenty"
+     ],
+     "answer": 2,
+     "answerText": "twenty",
+     "explanation": "Twenty students came to the club's first meeting.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "After two months, the electricity bill was about ______ percent lower.",
+     "options": [
+      "five",
+      "fifteen",
+      "fifty"
+     ],
+     "answer": 1,
+     "answerText": "fifteen",
+     "explanation": "The electricity bill fell by about fifteen percent.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "The cafeteria stopped selling ______.",
+     "options": [
+      "single-use bottles",
+      "food",
+      "juice"
+     ],
+     "answer": 0,
+     "answerText": "single-use bottles",
+     "explanation": "The cafeteria stopped selling single-use bottles after the club asked.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "The tree-planting day took place around the school and in a ______.",
+     "options": [
+      "farm",
+      "museum",
+      "park"
+     ],
+     "answer": 2,
+     "answerText": "park",
+     "explanation": "Trees were planted around the school and in a nearby park.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "Water coolers were installed in the ______.",
+     "type": "short",
+     "accept": [
+      "corridors",
+      "the corridors"
+     ],
+     "answerText": "corridors",
+     "explanation": "Water coolers were installed in the school corridors.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "Plastic bottles in the bins fell to fewer than ______ a day. (number)",
+     "type": "short",
+     "accept": [
+      "fifty",
+      "50"
+     ],
+     "answerText": "fifty",
+     "explanation": "Plastic bottles in the bins fell to fewer than fifty daily.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "Other ______ contacted Noor to ask for advice.",
+     "type": "short",
+     "accept": [
+      "schools"
+     ],
+     "answerText": "schools",
+     "explanation": "Other schools contacted Noor to ask for advice.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Today, Noor is studying environmental ______ at university.",
+     "type": "short",
+     "accept": [
+      "science"
+     ],
+     "answerText": "science",
+     "explanation": "Noor now studies environmental science at university, the last paragraph says.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "The world today is more connected than ever before. We can talk to a friend on another continent in seconds, buy products that were made far away and watch news from every country. Because of this, we do not only belong to our family, school and country. We are also global citizens, and this means that we have responsibilities towards people everywhere. In my opinion, every young person should accept this role.\nA global citizen is a person who understands that the problems of the world, such as climate change, poverty and war, affect all of us. For example, when a country burns a lot of coal, the carbon dioxide spreads around the planet. Similarly, a disease that starts in one place can travel to others in a few days. For this reason, nobody can say that these problems belong to someone else.\nSo, what does a global citizen do? First, he or she respects other cultures and religions. We live in a global community, and every community has its own traditions, food and language. Learning about them helps us to avoid prejudice and to make friends from different countries.\nSecond, a global citizen takes care of the environment. Small actions, such as saving water and energy or recycling paper, protect the planet for all of its inhabitants. Third, he or she helps other people. Many young people volunteer for charities, give clothes and food to families in need, or collect money for victims of floods and earthquakes.\nFourth, global citizens use technology responsibly. They share true information and avoid fake news. They also treat others politely online, because cyber bullying hurts people in every country.\nSome people argue that we should only care about our own country, because we have enough problems at home. I partly agree, as every country must solve its own problems first. However, the world's problems are connected, and we are stronger when we work together. Oman, for instance, has always been open to other nations, and its sailors and traders connected it to Africa, India and China many centuries ago.\nFinally, global citizens are curious. They read about other countries, learn foreign languages and ask questions about the news. In this way, they understand that people everywhere want the same things: a safe home, a good education and a healthy future for their children. This understanding makes the world a more peaceful place for everybody to live in.\nTo conclude, being a global citizen means thinking about the whole world and acting locally. Every young person can start today with a simple, kind action.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "What do we call people who have responsibilities towards people everywhere?",
+     "type": "short",
+     "accept": [
+      "global citizens",
+      "global citizen"
+     ],
+     "answerText": "global citizens",
+     "explanation": "People with duties towards everyone are called global citizens.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "What spreads around the planet when a country burns coal?",
+     "type": "short",
+     "accept": [
+      "carbon dioxide"
+     ],
+     "answerText": "carbon dioxide",
+     "explanation": "Burning coal releases carbon dioxide that spreads around the planet.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "What does learning about other cultures help us avoid?",
+     "type": "short",
+     "accept": [
+      "prejudice"
+     ],
+     "answerText": "prejudice",
+     "explanation": "Learning about other cultures helps us avoid prejudice.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "What do young people give to families in need? (List one)",
+     "type": "short",
+     "accept": [
+      "clothes",
+      "food",
+      "clothes and food"
+     ],
+     "answerText": "clothes",
+     "explanation": "Young volunteers give clothes and food to families in need.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What hurts people in every country?",
+     "type": "short",
+     "accept": [
+      "cyber bullying"
+     ],
+     "answerText": "cyber bullying",
+     "explanation": "Cyber bullying hurts people in every country, the writer says.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "Which places did the sailors and traders connect Oman to? (List one)",
+     "type": "short",
+     "accept": [
+      "Africa",
+      "India",
+      "China"
+     ],
+     "answerText": "Africa",
+     "explanation": "Omani sailors and traders connected the country to Africa, India and China.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "A global citizen thinks that world problems do not affect his or her country.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "World problems affect everyone.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "Saving water and energy is an example of taking care of the environment.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Saving water and energy protects the planet.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "The writer completely disagrees with those who care only about their own country.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The writer partly agrees with them.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer thinks every young person can start being a global citizen today.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The last paragraph invites every young person to start today.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The bar chart compares the number of plastic items that Grade 10 and Grade 11 students throw away every week.\n\nBottles are the biggest source of plastic waste for both grades, with 300 items for Grade 10 and 250 for Grade 11. Food boxes come second. Grade 11 uses more of them, at 240 items, than Grade 10, at 200. Grade 10 students throw away more bags (120 compared with 100) and more straws (80 compared with 50). In contrast, Grade 11 students use more pens, at 90 compared with 60.\n\nIn total, Grade 10 produces 760 plastic items a week, while Grade 11 produces 730.\n\nIn conclusion, the chart shows that bottles and food boxes are the main problem in both grades, so the school should reduce them first.",
+   "img": "img/g10-s1-test6-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Plastic waste in a school (items per week). Grade 10: Bottles 300, Bags 120, Food boxes 200, Straws 80, Pens 60; Grade 11: Bottles 250, Bags 100, Food boxes 240, Straws 50, Pens 90"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. Your school is organising a New Media week, and a journalist from a local newspaper has agreed to be a guest speaker.",
+    "Task: Write a formal email to the journalist inviting him/her to give a talk at your school.",
+    "You can include the following details.",
+    "- What the talk will be about.",
+    "- When and where it will take place.",
+    "- Who the audience will be.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Ms. Huda,\n\nI am writing on behalf of the English Club of Abdullah bin Omar School to invite you to give a talk during our New Media Week.\n\nWe would like you to talk about how journalists check their sources and how students can recognise fake news. We suggest Wednesday the 14th at ten o'clock in the school hall. The audience will be about one hundred Grade 10 students and their teachers, and there will be time for questions at the end. We can also provide a laptop and a projector if you would like to show slides.\n\nWe would be very grateful if you could accept our invitation. Thank you for your time, and I look forward to your reply.\n\nYours sincerely,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Formal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

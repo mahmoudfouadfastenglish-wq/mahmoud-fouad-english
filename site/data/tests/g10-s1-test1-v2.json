@@ -1,0 +1,796 @@
+{
+ "id": "g10-s1-test1-v2",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 1 (new recordings)",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 1 (تسجيلات جديدة)",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between Dana and Omar. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Dana and Omar are making a website for their ______.",
+     "options": [
+      "school library",
+      "computer club",
+      "science club"
+     ],
+     "answer": 1,
+     "answerText": "computer club",
+     "explanation": "Dana opens the talk by asking about the website for their computer club.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "The website must be ready by ______.",
+     "options": [
+      "15 December",
+      "10 December",
+      "25 December"
+     ],
+     "answer": 0,
+     "answerText": "15 December",
+     "explanation": "Omar gives the fifteenth of December as the day the website must be finished.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "The website will have ______ pages.",
+     "options": [
+      "three",
+      "six",
+      "four"
+     ],
+     "answer": 2,
+     "answerText": "four",
+     "explanation": "Dana counts the pages and says the site will have four pages in total.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "Dana will write the text for the ______ page.",
+     "options": [
+      "projects",
+      "home",
+      "photos"
+     ],
+     "answer": 0,
+     "answerText": "projects",
+     "explanation": "Dana offers to write the text for the projects page of the site.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "Omar's cousin will make a short ______.",
+     "options": [
+      "song",
+      "poster",
+      "video"
+     ],
+     "answer": 2,
+     "answerText": "video",
+     "explanation": "Omar says his cousin has offered to make a short video for them.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "The students choose ______ as the main colour.",
+     "options": [
+      "green",
+      "blue",
+      "red"
+     ],
+     "answer": 1,
+     "answerText": "blue",
+     "explanation": "Both students agree that blue is the best main colour for the website.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "The students will test the website on ______.",
+     "options": [
+      "Monday",
+      "Wednesday",
+      "Tuesday"
+     ],
+     "answer": 2,
+     "answerText": "Tuesday",
+     "explanation": "Omar suggests they test the website on Tuesday after school finishes.",
+     "type": "mcq",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test1-l1-v2.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about staying safe online.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "Task Two: Listen. For each item, indicate whether the statement is True or False.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "How many characters should a strong password have at least?",
+     "type": "short",
+     "accept": [
+      "12",
+      "twelve",
+      "twelve characters",
+      "12 characters"
+     ],
+     "answerText": "twelve",
+     "explanation": "A strong password needs at least twelve characters.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "What percentage of teenagers regretted something they posted?",
+     "type": "short",
+     "accept": [
+      "60",
+      "60%",
+      "sixty",
+      "sixty percent",
+      "60 percent"
+     ],
+     "answerText": "sixty percent",
+     "explanation": "The talk gives sixty percent as the number of teenagers who regretted posting.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "Who should you tell if a stranger asks for personal information?",
+     "type": "short",
+     "accept": [
+      "an adult",
+      "adult",
+      "a grown-up",
+      "parents"
+     ],
+     "answerText": "an adult",
+     "explanation": "The speaker advises blocking the stranger and telling an adult immediately.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "What do fake websites really want from you?",
+     "type": "short",
+     "accept": [
+      "bank details",
+      "your bank details",
+      "your bank information"
+     ],
+     "answerText": "your bank details",
+     "explanation": "Fake websites want your bank details.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "stem": "Hackers can guess a simple password very quickly.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Hackers can guess simple passwords in a few seconds.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "A post disappears forever when you delete it.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "A post can stay online for years after deleting.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "About one in three teenagers has received a message from a stranger.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "About one in three teenagers got such messages.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "A real company may ask for your password by email.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "A real company never asks for your password by email.",
+     "type": "tf",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test1-l2-v2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Many countries now invest in (16) ______ energy because oil and gas will (17) ______ one day. A young engineer from Oman designed a small wind (18) ______ for houses. It is very (19) ______ because it uses the wind and does not pollute the air. Families can (20) ______ their own electricity and sell the extra to the national grid, so they pay lower bills. This invention shows that clean energy is no longer only for big companies. Every home can be part of the solution to climate change.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "dangerous",
+      "stressful",
+      "reluctant",
+      "renewable"
+     ],
+     "answer": 3,
+     "answerText": "renewable",
+     "explanation": "Wind and sun are sources that never end, which is what renewable means.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "run out",
+      "hang up",
+      "log out",
+      "click on"
+     ],
+     "answer": 0,
+     "answerText": "run out",
+     "explanation": "Oil and gas are limited supplies, so they will run out one day.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "panel",
+      "dam",
+      "steam",
+      "turbine"
+     ],
+     "answer": 3,
+     "answerText": "turbine",
+     "explanation": "A wind turbine is the machine that turns wind into electricity for houses.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "harmful",
+      "eco-friendly",
+      "excessive",
+      "expensive"
+     ],
+     "answer": 1,
+     "answerText": "eco-friendly",
+     "explanation": "Using wind without polluting the air makes the design eco-friendly.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "delete",
+      "summarise",
+      "generate",
+      "download"
+     ],
+     "answer": 2,
+     "answerText": "generate",
+     "explanation": "Families generate their own electricity, meaning they produce it at home.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  Did you (21) ______ (watch / watched) the video about climate change yesterday?\nSpeaker B:  Yes, I did. It was (22) ______ (most / more) interesting than the one we saw last week.\nSpeaker A:  Me too. Many forests (23) ______ (was / were) destroyed last year because of fires, and this makes global warming worse.\nSpeaker B:  True. Solar power is (24) ______ (as not / not as) expensive as it was ten years ago, so more families can use it.\nSpeaker A:  I hope it will help. Temperatures are rising (25) ______ (because / so) we burn too much fuel.\nSpeaker B:  Then we should all use less energy at home.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "watch",
+      "watched"
+     ],
+     "answer": 0,
+     "answerText": "watch",
+     "explanation": "After did the base verb follows, so the question uses watch.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "most",
+      "more"
+     ],
+     "answer": 1,
+     "answerText": "more",
+     "explanation": "Long adjectives take more for the comparative, so more interesting than fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "answerText": "were",
+     "explanation": "Forests is plural, so the past passive needs were destroyed.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "as not",
+      "not as"
+     ],
+     "answer": 1,
+     "answerText": "not as",
+     "explanation": "The comparison not as expensive as shows one thing costs less than another.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "because",
+      "so"
+     ],
+     "answer": 0,
+     "answerText": "because",
+     "explanation": "Because introduces the reason: burning too much fuel causes temperatures to rise.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "My Week Without a Phone\nLast spring, I checked my phone about two hundred times a day. I picked it up when I woke up, during meals, in lessons and even in the bathroom. My mother often said that I was glued to the screen, but I did not listen. I thought that a phone was only a tool, and that I could stop whenever I wanted.\nEverything changed in April, when my teacher, Mr. Saeed, gave our class a project called Digital Detox. He asked us to live for one week without social media and to write a diary about our feelings. At first I laughed, because I was sure that it would be easy. I deleted four apps on Sunday evening, and I gave my phone to my father after dinner.\nMonday was terrible. I felt bored and nervous, and my hand kept going to my pocket to look for the phone. At school, I could not stop thinking about the messages that I might be missing. By Wednesday, however, I started to notice new things. I finished my homework in one hour instead of three, because nothing interrupted me, and I could concentrate on the lessons much better than before.\nOn Thursday, my cousin Hamad came to visit us. In the past, we both sat on the sofa with our phones and hardly spoke. This time, we played football in the garden with my brother, and we talked for hours. I realised that I had not laughed so much for a long time.\nThe hardest moment came on Friday evening. My best friend, Salma, had a birthday party, and I could not see the photos or send her a message. I called her on the home phone instead. She was surprised, but she said that it was the nicest gift because it was a real conversation.\nOn Sunday, the week finished, and I took back my phone. I found three hundred messages, but only five of them were important. I decided to keep my phone away from my bed at night, and now I check it about fifty times a day. I also sleep much better.\nMr. Saeed asked us to read our diaries to the class. Many students had learned the same lesson: technology is useful, but we must control it, and it must not control us.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Before the project, the writer checked the phone about ______ times a day.",
+     "options": [
+      "fifty",
+      "three hundred",
+      "two hundred"
+     ],
+     "answer": 2,
+     "answerText": "two hundred",
+     "explanation": "The first paragraph states she checked her phone about two hundred times daily.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "The class project was called ______.",
+     "options": [
+      "Screen Week",
+      "Phone Free",
+      "Digital Detox"
+     ],
+     "answer": 2,
+     "answerText": "Digital Detox",
+     "explanation": "The teacher's project is named Digital Detox in the second paragraph.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "The writer gave the phone to ______.",
+     "options": [
+      "father",
+      "mother",
+      "teacher"
+     ],
+     "answer": 0,
+     "answerText": "father",
+     "explanation": "She hands her phone to her father after dinner on Sunday evening.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "By Wednesday, she finished her homework in ______.",
+     "options": [
+      "two hours",
+      "one hour",
+      "three hours"
+     ],
+     "answer": 1,
+     "answerText": "one hour",
+     "explanation": "By Wednesday she finished homework in one hour instead of three.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "On Thursday, the writer and the writer's cousin played ______.",
+     "options": [
+      "cards",
+      "video games",
+      "football"
+     ],
+     "answer": 2,
+     "answerText": "football",
+     "explanation": "With Hamad she played football in the garden instead of sitting with phones.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "After the week, ______ of the messages were important.",
+     "options": [
+      "five",
+      "fifty",
+      "three hundred"
+     ],
+     "answer": 0,
+     "answerText": "five",
+     "explanation": "Only five of the many messages waiting for her were important.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "Mr. Saeed asked the class to live for one week without social ______.",
+     "type": "short",
+     "accept": [
+      "media"
+     ],
+     "answerText": "media",
+     "explanation": "The project asked students to live a week without social media.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "On Monday, the writer felt bored and ______.",
+     "type": "short",
+     "accept": [
+      "nervous"
+     ],
+     "answerText": "nervous",
+     "explanation": "Monday left her feeling bored and nervous, as her diary records.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "The writer called a friend, Salma, on the ______ phone.",
+     "type": "short",
+     "accept": [
+      "home"
+     ],
+     "answerText": "home",
+     "explanation": "She phoned Salma on the home phone instead of sending a message.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Now the writer keeps the phone away from the ______ at night.",
+     "type": "short",
+     "accept": [
+      "bed"
+     ],
+     "answerText": "bed",
+     "explanation": "She now keeps her phone away from her bed at night to sleep.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Climate change is one of the biggest problems of our time. Scientists agree that the Earth has become warmer by more than one degree Celsius in the last hundred and fifty years, mainly because people burn fossil fuels such as coal, oil and gas. These fuels release carbon dioxide, a greenhouse gas that traps heat in the atmosphere. As a result, ice caps are melting, sea levels are rising, and droughts and floods are becoming more common.\nSome people believe that individuals can solve the problem. I agree that our daily habits matter. For example, we can switch off the lights when we leave a room, turn down the air conditioning and walk instead of driving. We can also avoid single-use plastic by using reusable bottles and bags. If millions of people reduce their carbon footprint, the effect will be significant.\nHowever, I believe that individuals cannot do the job alone. Governments have much more power to make big changes. They can build solar and wind farms, give money to companies that develop clean technology, and make laws that limit pollution. In 2015, almost two hundred governments signed the Paris Agreement, in which they promised to keep global warming at a safe level. A single person cannot make such a promise.\nAnother reason why governments are important is education. Schools, which are controlled by governments, can teach young people about the environment. When students learn about the causes and consequences of climate change, they become more responsible adults.\nOn the other hand, governments often work slowly, and some of them worry that clean energy is too expensive. This is why people should also act. When citizens ask for change, for instance by voting and supporting green projects, governments listen.\nIn my opinion, the best solution is a partnership. Individuals should change their habits, and governments should create the rules and the technology that make a green life easier. Therefore, nobody can say that this problem belongs to someone else.\nThere are also examples of success. Many cities now have electric buses, and some countries produce a large part of their electricity from the sun and the wind. These changes started because governments made plans and because citizens supported them. They show that progress is possible when both sides work together.\nTo conclude, climate change is a global threat, and we need to fight it together. The future of the planet depends on the actions we take today.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "What gas traps heat in the atmosphere?",
+     "type": "short",
+     "accept": [
+      "carbon dioxide",
+      "(a) greenhouse gas",
+      "greenhouse gas"
+     ],
+     "answerText": "carbon dioxide",
+     "explanation": "Carbon dioxide is the greenhouse gas that traps heat, says the first paragraph.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "What can we use instead of single-use plastic?",
+     "type": "short",
+     "accept": [
+      "reusable bottles",
+      "reusable bags",
+      "reusable bottles and bags",
+      "reusable ones"
+     ],
+     "answerText": "reusable bottles and bags",
+     "explanation": "Reusable bottles and bags replace single-use plastic, according to paragraph two.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "Which agreement did governments sign in 2015?",
+     "type": "short",
+     "accept": [
+      "Paris Agreement",
+      "the Paris Agreement"
+     ],
+     "answerText": "the Paris Agreement",
+     "explanation": "Almost two hundred governments signed the Paris Agreement in 2015.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "What can governments build to produce clean energy?",
+     "type": "short",
+     "accept": [
+      "solar and wind farms",
+      "solar farms",
+      "wind farms"
+     ],
+     "answerText": "solar and wind farms",
+     "explanation": "Governments can build solar and wind farms for clean electricity.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "Who controls schools, according to the writer?",
+     "type": "short",
+     "accept": [
+      "governments",
+      "the governments",
+      "government"
+     ],
+     "answerText": "governments",
+     "explanation": "The fourth paragraph says schools are controlled by governments.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "What do governments do when citizens ask for change?",
+     "type": "short",
+     "accept": [
+      "listen",
+      "they listen",
+      "governments listen"
+     ],
+     "answerText": "they listen",
+     "explanation": "When citizens ask for change, governments listen, the fifth paragraph explains.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The writer believes that individual habits do not matter.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Our daily habits matter.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "The writer thinks that individuals can solve the problem alone.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The writer insists individuals cannot do the job alone.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "The writer says governments sometimes work slowly.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The text admits governments often work slowly.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer suggests a partnership between individuals and governments.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The writer calls a partnership between people and governments best.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The bar chart compares the percentage of men and women who use five social media platforms in 2026.\n\nYouTube is the most popular platform for both groups, with 85% of men and 75% of women using it. Women use Instagram, TikTok and Snapchat more than men. For example, 65% of women use Instagram, whereas only 45% of men do. TikTok is used by 60% of women and 40% of men, and Snapchat shows a similar difference, at 45% for women and 25% for men. In contrast, Facebook is more popular among men, at 50%, compared with 35% for women.\n\nThe biggest difference is on Snapchat, where the gap is 20 percentage points.\n\nIn conclusion, the chart shows that women prefer image and video platforms, while men use Facebook more.",
+   "img": "img/g10-s1-test1-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Social media platforms used by men and women in 2026 (%). Men: YouTube 85, Instagram 45, TikTok 40, Snapchat 25, Facebook 50; Women: YouTube 75, Instagram 65, TikTok 60, Snapchat 45, Facebook 35"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. Your class has studied climate change and wants to organise a Switch-Off Week at school.",
+    "Task: Write a formal email to your headmaster asking for permission to organise a Switch-Off Week.",
+    "You can include the following details.",
+    "- Why you want to organise the week.",
+    "- What the students will do.",
+    "- How you will tell other students about it.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Mr. Anwar,\n\nI am writing on behalf of Grade 10 to ask for your permission to organise a Switch-Off Week at our school.\n\nWe have been studying climate change this term, and we have learnt that burning fossil fuels to make electricity is one of the main causes of global warming. We would like to show that every student can reduce the energy used by the school. During the week, students will switch off the lights and the air conditioning when they leave a classroom, and a group of volunteers will check the rooms every break. We will also make posters and share short videos on the school blog to tell the other students about the week.\n\nI would be very grateful if you could consider our request. Thank you for your time and support.\n\nYours sincerely,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Formal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

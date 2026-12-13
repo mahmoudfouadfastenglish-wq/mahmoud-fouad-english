@@ -1,0 +1,720 @@
+{
+ "id": "g5-s1-test4",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 4",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 4",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test4-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Dialogue 1",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Dialogue 1 is about a greengrocer's shop with fruit and vegetables outside, so picture D is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-l1-a.png",
+      "img/g5-s1-test4-l1-b.png",
+      "img/g5-s1-test4-l1-c.png",
+      "img/g5-s1-test4-l1-d.png",
+      "img/g5-s1-test4-l1-e.png",
+      "img/g5-s1-test4-l1-f.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Dialogue 2",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Dialogue 2 is about a pharmacy with a green cross sign, so picture A is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-l1-a.png",
+      "img/g5-s1-test4-l1-b.png",
+      "img/g5-s1-test4-l1-c.png",
+      "img/g5-s1-test4-l1-d.png",
+      "img/g5-s1-test4-l1-e.png",
+      "img/g5-s1-test4-l1-f.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Dialogue 3",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Dialogue 3 is about a boy putting coins into a money box, so picture F is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-l1-a.png",
+      "img/g5-s1-test4-l1-b.png",
+      "img/g5-s1-test4-l1-c.png",
+      "img/g5-s1-test4-l1-d.png",
+      "img/g5-s1-test4-l1-e.png",
+      "img/g5-s1-test4-l1-f.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Dialogue 4",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Dialogue 4 is about a girl carrying a wallet and a purse in a shop, so picture C is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-l1-a.png",
+      "img/g5-s1-test4-l1-b.png",
+      "img/g5-s1-test4-l1-c.png",
+      "img/g5-s1-test4-l1-d.png",
+      "img/g5-s1-test4-l1-e.png",
+      "img/g5-s1-test4-l1-f.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Dialogue 5",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Dialogue 5 is about a butcher's shop where a man is cutting meat, so picture E is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-l1-a.png",
+      "img/g5-s1-test4-l1-b.png",
+      "img/g5-s1-test4-l1-c.png",
+      "img/g5-s1-test4-l1-d.png",
+      "img/g5-s1-test4-l1-e.png",
+      "img/g5-s1-test4-l1-f.png"
+     ],
+     "num": 5
+    }
+   ],
+   "pictures": [
+    "img/g5-s1-test4-l1-a.png",
+    "img/g5-s1-test4-l1-b.png",
+    "img/g5-s1-test4-l1-c.png",
+    "img/g5-s1-test4-l1-d.png",
+    "img/g5-s1-test4-l1-e.png",
+    "img/g5-s1-test4-l1-f.png"
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Maha and her father. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test4-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "Maha wants to buy a ____ for her grandma.",
+     "options": [
+      "scarf",
+      "wallet",
+      "toy"
+     ],
+     "answer": 0,
+     "answerText": "scarf",
+     "explanation": "Maha wants to buy a scarf for her grandma from the gift shop.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "The gift shop is next to the ____.",
+     "options": [
+      "pharmacy",
+      "bank",
+      "school"
+     ],
+     "answer": 0,
+     "answerText": "pharmacy",
+     "explanation": "The gift shop is next to the pharmacy.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Maha has ____ rials in her money box.",
+     "options": [
+      "six",
+      "eight",
+      "ten"
+     ],
+     "answer": 1,
+     "answerText": "eight",
+     "explanation": "Maha says she has eight rials in her money box.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "She wants to save some money for her school ____.",
+     "options": [
+      "bag",
+      "book",
+      "trip"
+     ],
+     "answer": 2,
+     "answerText": "trip",
+     "explanation": "She wants to save some money for her school trip.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Grandma's party starts at ____ o'clock.",
+     "options": [
+      "four",
+      "five",
+      "six"
+     ],
+     "answer": 1,
+     "answerText": "five",
+     "explanation": "Grandma's party starts at five o'clock.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "img": "img/g5-s1-test4-vcb-1.png",
+     "options": [
+      "wallet",
+      "jeweller's",
+      "fishmonger's",
+      "purse",
+      "kiosk",
+      "pharmacy"
+     ],
+     "answer": 0,
+     "answerText": "wallet",
+     "explanation": "The picture shows a wallet, so the word is wallet.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "img": "img/g5-s1-test4-vcb-2.png",
+     "options": [
+      "wallet",
+      "jeweller's",
+      "fishmonger's",
+      "purse",
+      "kiosk",
+      "pharmacy"
+     ],
+     "answer": 3,
+     "answerText": "purse",
+     "explanation": "The picture shows a purse, so the word is purse.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "img": "img/g5-s1-test4-vcb-3.png",
+     "options": [
+      "wallet",
+      "jeweller's",
+      "fishmonger's",
+      "purse",
+      "kiosk",
+      "pharmacy"
+     ],
+     "answer": 5,
+     "answerText": "pharmacy",
+     "explanation": "The picture shows a pharmacy sign with a green cross, so the word is pharmacy.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "img": "img/g5-s1-test4-vcb-4.png",
+     "options": [
+      "wallet",
+      "jeweller's",
+      "fishmonger's",
+      "purse",
+      "kiosk",
+      "pharmacy"
+     ],
+     "answer": 4,
+     "answerText": "kiosk",
+     "explanation": "The picture shows a kiosk selling newspapers and drinks, so the word is kiosk.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "img": "img/g5-s1-test4-vcb-5.png",
+     "options": [
+      "wallet",
+      "jeweller's",
+      "fishmonger's",
+      "purse",
+      "kiosk",
+      "pharmacy"
+     ],
+     "answer": 1,
+     "answerText": "jeweller's",
+     "explanation": "The picture shows a jeweller's window with rings and necklaces, so the word is jeweller's.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "It's the man ____ we saw earlier.",
+     "options": [
+      "where",
+      "who"
+     ],
+     "answer": 1,
+     "answerText": "who",
+     "explanation": "We use who for a person, so who is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "We're in the shop ____ my brother works.",
+     "options": [
+      "who",
+      "where"
+     ],
+     "answer": 1,
+     "answerText": "where",
+     "explanation": "We use where for a place, so where is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "I ____ to get some pocket money.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "answer": 0,
+     "answerText": "have",
+     "explanation": "With I we use have.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "You ____ have to wear a uniform on Friday.",
+     "options": [
+      "don't",
+      "doesn't"
+     ],
+     "answer": 0,
+     "answerText": "don't",
+     "explanation": "With you we use don't.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "She ____ to buy a present for her mum.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "answer": 1,
+     "answerText": "has",
+     "explanation": "With she we use has.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test4-rdg1-a.png",
+    "img/g5-s1-test4-rdg1-b.png",
+    "img/g5-s1-test4-rdg1-c.png",
+    "img/g5-s1-test4-rdg1-d.png",
+    "img/g5-s1-test4-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Lina needed new shoes for school. In the shoe shop, she tried on a red pair, and they fit perfectly.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text is about a girl buying red shoes in a shoe shop, so it matches picture E.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-rdg1-a.png",
+      "img/g5-s1-test4-rdg1-b.png",
+      "img/g5-s1-test4-rdg1-c.png",
+      "img/g5-s1-test4-rdg1-d.png",
+      "img/g5-s1-test4-rdg1-e.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Yousuf opened his money box on Sunday. He counted twenty coins and decided to save them for a bicycle.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text is about a boy counting coins from his money box, so it matches picture D.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-rdg1-a.png",
+      "img/g5-s1-test4-rdg1-b.png",
+      "img/g5-s1-test4-rdg1-c.png",
+      "img/g5-s1-test4-rdg1-d.png",
+      "img/g5-s1-test4-rdg1-e.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Every morning, Mr Said goes to the fishmonger's. The fish is fresh, and he buys two big ones for lunch.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text is about a man buying fish at the fishmonger's, so it matches picture B.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-rdg1-a.png",
+      "img/g5-s1-test4-rdg1-b.png",
+      "img/g5-s1-test4-rdg1-c.png",
+      "img/g5-s1-test4-rdg1-d.png",
+      "img/g5-s1-test4-rdg1-e.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Mariam looked at the price of a sports shirt. It was ten rials, which was too expensive for her.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text is about a girl looking at the price of a sports shirt, so it matches picture C.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-rdg1-a.png",
+      "img/g5-s1-test4-rdg1-b.png",
+      "img/g5-s1-test4-rdg1-c.png",
+      "img/g5-s1-test4-rdg1-d.png",
+      "img/g5-s1-test4-rdg1-e.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Hassan broke his phone screen. At the phone shop, the seller fixed it and gave him a new cover.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text is about a boy at a phone shop buying a new cover, so it matches picture A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test4-rdg1-a.png",
+      "img/g5-s1-test4-rdg1-b.png",
+      "img/g5-s1-test4-rdg1-c.png",
+      "img/g5-s1-test4-rdg1-d.png",
+      "img/g5-s1-test4-rdg1-e.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "",
+   "passage": "On Saturday, Fahad and his mother went to the market. The market was very busy and noisy that morning. Fahad had five rials from his pocket money. First, they went to the greengrocer's, where his mother bought tomatoes, bananas and some onions. Then they visited a toy shop. Fahad saw a small blue robot for four rials. \"I can buy it!\" he said. But his mother said, \"Do you want it, or do you want to save your money for the school trip?\" Fahad thought for a minute. At last, he put the robot back on the shelf. \"I will save my money,\" he said. His mother smiled and bought him an ice cream. They went home happy.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Fahad had ten rials from his pocket money.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Fahad had five rials from his pocket money.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "His mother bought tomatoes at the greengrocer's.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "His mother bought tomatoes at the greengrocer's.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "The robot cost four rials.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The small blue robot cost four rials.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Fahad bought the robot.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Fahad put the robot back on the shelf and saved his money.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "His mother bought him a sandwich.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "His mother bought him an ice cream.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe your favourite shop",
+    "Use these questions to plan your writing:",
+    "its name and where it is",
+    "what it sells",
+    "what it looks like",
+    "why you like it"
+   ],
+   "type": "writing",
+   "model": "My favourite shop is the toy shop near my house. It is a big shop with a red door. It sells robots, dolls, cars and puzzles. The shop has bright lights, and the seller is very friendly. I like it because I can see many different toys. I go there with my mum every month. You can also buy small gifts and pencils there. I save my pocket money and spend it on a new toy every month. My younger brother loves the robots, and he always asks me to take him there.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: It is your friend Peter's birthday next Saturday. You want to buy him a present.",
+    "Task: Write an email to Peter. Say what you will buy, where you will buy it and how much money you have to spend."
+   ],
+   "type": "writing",
+   "model": "Hi Peter,\nHappy birthday for next Saturday! I have a present for you. I will buy a football from the sports shop near my school. It costs six rials. I have to save my pocket money this week because I only have four rials now. I hope you like it. Then I will ask my mum to help me wrap it in blue paper. We will come to your party at five o'clock with my brother. I know you love football, so I think you will be very happy.\nSee you soon,\nZayed",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

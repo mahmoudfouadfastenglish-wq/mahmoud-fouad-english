@@ -1,0 +1,635 @@
+{
+ "id": "g7-s1-test2",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 2",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 2",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "audio": "audio/g7-s1-test2-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "What job does Fahad want to do?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Fahad says he wants to be an animator and make cartoon films on a computer, so the animator picture is correct.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test2-l1-q1-a.png",
+      "img/g7-s1-test2-l1-q1-b.png",
+      "img/g7-s1-test2-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What does a hedgehog have on its back?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Aya says a hedgehog has sharp spines on its back.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test2-l1-q2-a.png",
+      "img/g7-s1-test2-l1-q2-b.png",
+      "img/g7-s1-test2-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "How is Layla going to travel to Nizwa?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Layla says they are going to take the bus to Nizwa at seven o'clock.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test2-l1-q3-b.png",
+      "img/g7-s1-test2-l1-q3-a.png",
+      "img/g7-s1-test2-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Where will the class go after lunch?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Mr. Hamdan says the class will go to the ice rink after lunch.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test2-l1-q4-b.png",
+      "img/g7-s1-test2-l1-q4-a.png",
+      "img/g7-s1-test2-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What did Saif forget to pack?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Saif forgot his charger, so he will buy a new one.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test2-l1-q5-a.png",
+      "img/g7-s1-test2-l1-q5-b.png",
+      "img/g7-s1-test2-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Dana and Hamad. Listen, and for each item, shade in the bubble to show whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "audio": "audio/g7-s1-test2-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "Hamad went to the safari park with his uncle.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Hamad says he visited the safari park yesterday with his uncle.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "They saw the giraffes first.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Hamad says they saw the giraffes first.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "The lions were roaring loudly.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The lions were sleeping.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Hamad bought a poster of a tiger.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Hamad bought a small poster of a tiger for his room.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "The safari park is closed on Sundays.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Hamad says the park is closed on Mondays.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Last summer, Tariq (1) ______ a holiday in Turkey with his family. They took a (2) ______ from Muscat to Istanbul. Tariq (3) ______ afraid of flying, but he soon felt better. In Istanbul, they visited a big (4) ______ where they saw old paintings. \"If we (5) ______ early tomorrow, we will see the famous market,\" his father said. Tariq loves (6) ______ new places. He is going to (7) ______ his teacher a story next week. He (8) ______ wait to go back to Turkey (9) ______ year. (10) ______ the end of the trip, he was sad.",
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "has",
+      "have",
+      "had"
+     ],
+     "answer": 2,
+     "answerText": "had",
+     "explanation": "The sentence is about last summer, so we need the past simple had.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "fly",
+      "flights",
+      "flight"
+     ],
+     "answer": 2,
+     "answerText": "flight",
+     "explanation": "After a we need a singular noun, so flight is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "are",
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "answerText": "was",
+     "explanation": "The sentence is in the past and Tariq is one person, so we use was.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "airport",
+      "station",
+      "gallery"
+     ],
+     "answer": 2,
+     "answerText": "gallery",
+     "explanation": "They saw old paintings in a big gallery, so gallery is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "leave",
+      "left",
+      "leaves"
+     ],
+     "answer": 0,
+     "answerText": "leave",
+     "explanation": "In a first conditional sentence the if-clause uses the present simple, so leave is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "visited",
+      "visit",
+      "visiting"
+     ],
+     "answer": 2,
+     "answerText": "visiting",
+     "explanation": "After loves we use the -ing form, so visiting is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "gives",
+      "give",
+      "giving"
+     ],
+     "answer": 1,
+     "answerText": "give",
+     "explanation": "After is going to we use the base form, so give is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "doesn't",
+      "can't",
+      "isn't"
+     ],
+     "answer": 1,
+     "answerText": "can't",
+     "explanation": "Can't wait means he is very excited to go back, so can't is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "every",
+      "last",
+      "next"
+     ],
+     "answer": 2,
+     "answerText": "next",
+     "explanation": "The sentence talks about the future, so next year is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "At",
+      "In",
+      "On"
+     ],
+     "answer": 0,
+     "answerText": "At",
+     "explanation": "We say at the end of the trip, so At is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. She should visit the zoo's information desk. A guide will tell her about the lions and show her where the baby animals live."
+    },
+    {
+     "id": "B",
+     "text": "B. He should make a list. A passport, a toothbrush and a charger are important, and he needs light clothes because it's hot."
+    },
+    {
+     "id": "C",
+     "text": "C. She can speak to a costume designer and a sound editor at the theatre. They are happy to answer questions after the show."
+    },
+    {
+     "id": "D",
+     "text": "D. They could go to the 3D cinema in the city centre. It has a bowling alley next door, so they can do both."
+    },
+    {
+     "id": "E",
+     "text": "E. She is going to take part in a school concert next week. Her friends say she has a great voice and she is very excited."
+    },
+    {
+     "id": "F",
+     "text": "F. He wants to be a vet. His cousin works in an animal clinic, so he often helps there at the weekend."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Mona loves animals and wants to know more about them. She is going to the zoo on Friday and she has a notebook ready.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A tells Mona to ask at the information desk, where a guide will tell her about the lions.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Ahmed's family is flying to Cairo next month. He hasn't packed anything yet and he does not know what to take with him.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B tells Ahmed to make a list with a passport, a toothbrush and a charger.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Yusra enjoys acting and she has been in two school plays. She would like to find out about different jobs in the theatre.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says Yusra can speak to a costume designer and a sound editor at the theatre.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Sultan and his friends want to watch a film, and then play some games. They don't know where to go on Saturday afternoon.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Text D suggests the 3D cinema with a bowling alley next door.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Hind has been a member of the drama club since September. She likes singing and now she wants to be on stage.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Text E says Hind is going to take part in a school concert because she has a great voice.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "The Train to Salalah",
+   "passage": "Last summer, Salma and her younger brother, Adam, travelled to Salalah to visit their grandparents. They left Muscat on a Thursday morning. Their father took them to the bus station at six o'clock, and he waited with them until the bus arrived. The journey was long, so Salma brought a book and Adam brought his tablet. After three hours, the bus stopped at a small restaurant. The children had some bread and warm milk there. Then they went back to the bus and slept for a while. At two o'clock in the afternoon, the weather changed. It began to rain, and Adam shouted, \"Look, the mountains are green!\" Salma had never seen rain in summer before. She took many photos with her phone. The bus arrived in Salalah at seven o'clock in the evening. Their grandfather was waiting outside with a big umbrella, and their grandmother was making dinner at home. They ate fish and rice, and then they talked about the journey. Before bed, Salma wrote a message to her father. She told him that the trip was wonderful and that she could not wait to explore the beach the next morning. The following week, the children visited a farm and saw many camels near the sea.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Who took the children to the bus station?",
+     "type": "short",
+     "accept": [
+      "their father",
+      "father"
+     ],
+     "answerText": "their father",
+     "explanation": "Their father took them to the bus station at six o'clock.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What did Adam bring on the bus?",
+     "type": "short",
+     "accept": [
+      "his tablet",
+      "a tablet"
+     ],
+     "answerText": "his tablet",
+     "explanation": "Salma brought a book and Adam brought his tablet.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What did the children have at the restaurant?",
+     "type": "short",
+     "accept": [
+      "bread and warm milk",
+      "bread and milk"
+     ],
+     "answerText": "bread and warm milk",
+     "explanation": "At the restaurant the children had some bread and warm milk.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What was their grandfather holding in Salalah?",
+     "type": "short",
+     "accept": [
+      "an umbrella",
+      "a big umbrella"
+     ],
+     "answerText": "a big umbrella",
+     "explanation": "Their grandfather was waiting outside with a big umbrella.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What animals did the children see near the sea?",
+     "type": "short",
+     "accept": [
+      "camels"
+     ],
+     "answerText": "camels",
+     "explanation": "The following week the children visited a farm and saw many camels near the sea.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Wadi Shab, Oman:",
+    "beautiful valley / blue water / big rocks",
+    "visitors / take / small boat",
+    "walk / one hour / narrow path",
+    "swimming / cool pools / hot weather",
+    "hidden cave / waterfall / inside",
+    "best time / winter / early morning",
+    "good for / families / adventure"
+   ],
+   "type": "writing",
+   "model": "Wadi Shab is a beautiful valley in Oman. It has clear blue water and big rocks on both sides. Visitors take a small boat to cross the water, and then they walk along a narrow path for about one hour. In hot weather, many people enjoy swimming in the cool pools. Inside the valley, there is a hidden cave with a waterfall, and it is a wonderful place to see. The best time to visit is in the winter and in the early morning, because it is not too hot. I think Wadi Shab is good for families who love adventure, and everybody should visit it at least once in their life. Remember to bring water, a hat and good shoes, because the path is long and the sun can be strong. It is a day that you will never forget, and many people go back every year with their friends and families.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: You are going to go on a holiday next month with your family.",
+    "Task: Write an email to your friend telling him/her where you are going to go, how you will travel, what you are going to pack and how you feel about the holiday. Write at least 80 words."
+   ],
+   "type": "writing",
+   "model": "Dear Majid,\n\nHow are you? I am writing to tell you about my holiday. Next month, my family and I are going to visit Salalah. We will travel by plane, because it is quicker than the bus, and the flight takes about one hour and a half. I have already started to pack my suitcase. I am going to take light clothes, a raincoat, my passport, a camera and my charger. My sister is going to pack her pillow! I feel very excited because I have never seen the beach in summer. My parents say that we will stay in a small hotel near the sea, and we will visit the old market and the museum. I am also looking forward to eating fresh fish and visiting my cousins. Would you like to come with us next year? Please write back soon.\n\nBest wishes,\nSaid",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  }
+ ]
+}

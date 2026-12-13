@@ -1,0 +1,855 @@
+{
+ "id": "g12-s1-test10",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 - Semester 1 - Test 10",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار ١٠",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between two students, Shatha and Omar, about a language course in England. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test10-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "When does the course start?",
+     "type": "mcq",
+     "options": [
+      "30 July",
+      "5 June",
+      "5 July"
+     ],
+     "answer": 2,
+     "answerText": "5 July",
+     "explanation": "'I start on the fifth of July and finish on the thirtieth.'",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "How much is the course?",
+     "type": "mcq",
+     "options": [
+      "220 pounds",
+      "400 pounds",
+      "480 pounds"
+     ],
+     "answer": 2,
+     "answerText": "480 pounds",
+     "explanation": "'The course is four hundred and eighty pounds.'",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "What is included in the price?",
+     "type": "mcq",
+     "options": [
+      "the lessons and the family",
+      "the flight",
+      "the clubs and the flight"
+     ],
+     "answer": 0,
+     "answerText": "the lessons and the family",
+     "explanation": "'that includes the lessons and the family I will stay with.'",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "How long does it take to walk to the school?",
+     "type": "mcq",
+     "options": [
+      "eight minutes",
+      "twenty minutes",
+      "half an hour"
+     ],
+     "answer": 1,
+     "answerText": "twenty minutes",
+     "explanation": "'It is twenty minutes on foot.'",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "What time must students be home?",
+     "type": "mcq",
+     "options": [
+      "before nine at night",
+      "before midnight",
+      "before eleven at night"
+     ],
+     "answer": 2,
+     "answerText": "before eleven at night",
+     "explanation": "'they ask students not to come home after eleven at night.'",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Which club is on Wednesday?",
+     "type": "mcq",
+     "options": [
+      "photography",
+      "football",
+      "cooking"
+     ],
+     "answer": 0,
+     "answerText": "photography",
+     "explanation": "'photography on Wednesday.'",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "What does the test at the end decide?",
+     "type": "mcq",
+     "options": [
+      "the group",
+      "nothing",
+      "the price"
+     ],
+     "answer": 1,
+     "answerText": "nothing",
+     "explanation": "'there is another test, but it does not decide anything.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a young man called Juma and a garden on a roof. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test10-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "How many bags of soil did Juma carry?",
+     "type": "short",
+     "accept": [
+      "twelve",
+      "12",
+      "twelve bags"
+     ],
+     "answerText": "twelve",
+     "explanation": "'He carried twelve bags of soil up four floors.'",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "Which floor does Juma live on?",
+     "type": "short",
+     "accept": [
+      "the top floor",
+      "top floor",
+      "the fourth floor"
+     ],
+     "answerText": "the top floor",
+     "explanation": "'Juma lives in a block of flats in Muscat, on the top floor.'",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "Where did the water run?",
+     "type": "short",
+     "accept": [
+      "into the street",
+      "it ran into the street"
+     ],
+     "answerText": "into the street",
+     "explanation": "'the water ran off the roof into the street.'",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "Who asked for help with mint?",
+     "type": "short",
+     "accept": [
+      "an old woman",
+      "old woman",
+      "a neighbour"
+     ],
+     "answerText": "an old woman",
+     "explanation": "'an old woman on the first floor, asked him to help her grow mint.'",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "What did he build around the pots?",
+     "type": "mcq",
+     "options": [
+      "a glass roof",
+      "a fence of cloth",
+      "a low wall of wood"
+     ],
+     "answer": 2,
+     "answerText": "a low wall of wood",
+     "explanation": "'He built a low wall of wood around the pots.'",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "What did he give the neighbours?",
+     "type": "mcq",
+     "options": [
+      "the first tomatoes",
+      "mint",
+      "peppers"
+     ],
+     "answer": 0,
+     "answerText": "the first tomatoes",
+     "explanation": "'He gave the first tomatoes to the neighbours.'",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "How many families have small gardens now?",
+     "type": "mcq",
+     "options": [
+      "three",
+      "six",
+      "twelve"
+     ],
+     "answer": 1,
+     "answerText": "six",
+     "explanation": "'now six families in the building have small gardens.'",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Why has his electricity bill fallen?",
+     "type": "mcq",
+     "options": [
+      "He uses less water.",
+      "The flat is smaller.",
+      "The roof is cooler."
+     ],
+     "answer": 2,
+     "answerText": "The roof is cooler.",
+     "explanation": "'the roof is cooler in summer because of the plants.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Salim: Not only (16) ______ late, but he also forgot the tickets for the match.\nHuda: I wish I (17) ______ more time to finish the project before Friday.\nSalim: The more you practise, (18) ______ you become.\nHuda: The teacher made me (19) ______ the form again, and there (20) ______ a few problems with the new system. The form was very long and the office was closed at four.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "did he arrive",
+      "he arrived"
+     ],
+     "answer": 0,
+     "answerText": "did he arrive",
+     "explanation": "After not only at the start of a sentence, the question order is used: not only did he arrive late.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "had",
+      "have"
+     ],
+     "answer": 0,
+     "answerText": "had",
+     "explanation": "I wish about the past takes the past perfect: I wish I had more time.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "the better",
+      "better"
+     ],
+     "answer": 0,
+     "answerText": "the better",
+     "explanation": "The + comparative, the + comparative: the more you practise, the better you become.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "fill",
+      "to fill"
+     ],
+     "answer": 0,
+     "answerText": "fill",
+     "explanation": "The verb make takes the bare infinitive: she made me fill the form.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "were",
+      "was"
+     ],
+     "answer": 0,
+     "answerText": "were",
+     "explanation": "There were agrees with the plural noun a few problems.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "We did not (21) ______ so many visitors on Friday. The teacher does not (22) ______ students to use a dictionary in the test. The street was too (23) ______ for us to hear each other. The school will (24) ______ old clothes for the families who need them. The children will bring the boxes to the office on Monday morning, and we hope to fill two rooms with clothes. Her English has (25) ______ a lot since she started the evening course. The teacher will check the list on Tuesday, and the boxes stay in the hall until Friday.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "expect",
+      "allow",
+      "collect"
+     ],
+     "answer": 0,
+     "answerText": "expect",
+     "explanation": "We did not think so many visitors would come, so we did not expect them.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "allow",
+      "expect",
+      "improve"
+     ],
+     "answer": 0,
+     "answerText": "allow",
+     "explanation": "The teacher does not allow students to use a dictionary: he does not permit it.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "noisy",
+      "quiet",
+      "narrow"
+     ],
+     "answer": 0,
+     "answerText": "noisy",
+     "explanation": "If we could not hear each other, the street was too noisy.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "collect",
+      "expect",
+      "allow"
+     ],
+     "answer": 0,
+     "answerText": "collect",
+     "explanation": "The school will collect (gather) old clothes for the families.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "improved",
+      "expected",
+      "collected"
+     ],
+     "answer": 0,
+     "answerText": "improved",
+     "explanation": "Her English has got better, so it has improved.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "The pharmacy is open all day on Friday.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The pharmacy closes for part of Friday afternoon.",
+     "star": false,
+     "passage": "The pharmacy closes for two hours on Friday afternoon. If you need anything that day, try to visit in the morning or after it opens again. On the other days, the normal opening hours are shown on the sign outside."
+    },
+    {
+     "n": 27,
+     "stem": "His driving teacher had worked as a taxi driver.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "He drove a taxi for ten years before he started teaching.",
+     "star": false,
+     "passage": "My driving teacher used to drive a taxi. He did that job for ten years before he started teaching. He stays calm even when I make a mistake, and he often tells me about things he learned from driving around the city."
+    },
+    {
+     "n": 28,
+     "stem": "Both directions are open on the new bridge.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Only one direction can use the bridge at a time.",
+     "star": false,
+     "passage": "The new bridge is open, but only one direction can use it at a time while work continues. Northbound drivers should take the old road between seven and nine in the morning. The work is expected to finish next month."
+    },
+    {
+     "n": 29,
+     "stem": "The Sunday test marks count in the final report.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The marks do not appear in the final report.",
+     "star": false,
+     "passage": "Sunday's test covers the last three units and takes forty minutes. It is for practice, so the marks will not appear in the final report. Bring a pencil and a ruler. The teacher will go through every answer on Monday."
+    },
+    {
+     "n": 30,
+     "stem": "Mountain honey has a stronger taste.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Mountain honey tastes stronger than honey from the coast.",
+     "star": false,
+     "passage": "Honey from the mountains has a stronger taste than honey from the coast. The bees there visit different flowers. Each autumn, we buy two jars from a mountain beekeeper. We save one for guests and keep the other for winter."
+    },
+    {
+     "n": 31,
+     "stem": "She buys cloth twice a year.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Mrs Salma buys cloth in spring and autumn.",
+     "star": false,
+     "passage": "Mrs Salma makes clothes in the market. She buys cloth from a supplier in India twice a year, in spring and autumn. She says the cloth she gets from the north of India is the most comfortable in hot weather."
+    },
+    {
+     "n": 32,
+     "stem": "The match was moved earlier.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The match now starts at six instead of seven.",
+     "star": false,
+     "passage": "Friday's football match will begin at six rather than seven. The club wants the match to finish before the road gets busy. The gates will open at five, and tickets bought for the original time are still valid for the match."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email and choose the correct option."
+   ],
+   "passage": "From: admissions@buraimi-university.edu.om\nTo: noor.alkharusi@mail.om\nSubject: Scholarship interview - 14 October\n\nDear Noor,\n\nThank you for your application for the science scholarship. We have read your papers and your teacher's letter, and we would like to invite you to an interview.\n\nThe interview will be on Tuesday, 14 October at half past ten in the morning, in the main building, Room 3. Please arrive twenty minutes early and bring your identity card, your school certificate and this letter. The interview will last about twenty-five minutes, and two teachers will ask you questions about your studies and about the project you described in your application.\n\nYou will also have a short written task of thirty minutes. It is not a test of English grammar; we ask you to read a short article and write what you think about it. You may use a dictionary.\n\nThe scholarship pays the fees for four years and gives a small monthly amount for books. There are six places this year, and thirty-one students have been invited to interview. We will write to everyone before the end of October.\n\nIf you cannot come on that day, please telephone the office before 10 October.\n\nThe university is in Buraimi, about two hours by car from Muscat, and there is a bus from the main station every morning at seven. The main building is the white one behind the gate, and Room 3 is on the ground floor, next to the library. If you arrive early, you can wait in the small hall by the door, where there are chairs and water.\n\nYou do not need to prepare anything special for the written task. The teachers want to see how you think, not how many difficult words you know, so read the article slowly and write your opinion in clear sentences. Bring a pen; paper is given to you in the room. Mobile phones must be switched off during the interview and the written task.\n\nThe results of the interviews will be sent by e-mail, and the successful students will start in the second week of January. If you have a question before the interview, you can write to this address; please put your name and your number in the subject of your message.\n\nYours sincerely,\nDr Aisha Al Harthy\nAdmissions Office",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "Why is the university writing to Noor?",
+     "type": "mcq",
+     "options": [
+      "to offer her a place",
+      "to ask for more money",
+      "to invite her to an interview"
+     ],
+     "answer": 2,
+     "answerText": "to invite her to an interview",
+     "explanation": "'we would like to invite you to an interview.'",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "When is the interview?",
+     "type": "mcq",
+     "options": [
+      "14 October at 10.00",
+      "14 October at 10.30",
+      "4 October at 10.30"
+     ],
+     "answer": 1,
+     "answerText": "14 October at 10.30",
+     "explanation": "'Tuesday, 14 October at half past ten in the morning.'",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "When should she arrive?",
+     "type": "mcq",
+     "options": [
+      "ten minutes early",
+      "at half past ten",
+      "twenty minutes early"
+     ],
+     "answer": 2,
+     "answerText": "twenty minutes early",
+     "explanation": "'Please arrive twenty minutes early.'",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "How many teachers will ask questions?",
+     "type": "mcq",
+     "options": [
+      "two",
+      "three",
+      "one"
+     ],
+     "answer": 0,
+     "answerText": "two",
+     "explanation": "'two teachers will ask you questions.'",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "How long is the written task?",
+     "type": "mcq",
+     "options": [
+      "twenty-five minutes",
+      "thirty minutes",
+      "an hour"
+     ],
+     "answer": 1,
+     "answerText": "thirty minutes",
+     "explanation": "'a short written task of thirty minutes.'",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "What may she use during the task?",
+     "type": "mcq",
+     "options": [
+      "her telephone",
+      "her notes",
+      "a dictionary"
+     ],
+     "answer": 2,
+     "answerText": "a dictionary",
+     "explanation": "'You may use a dictionary.'",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "How many places are there?",
+     "type": "mcq",
+     "options": [
+      "six",
+      "thirty-one",
+      "four"
+     ],
+     "answer": 0,
+     "answerText": "six",
+     "explanation": "'There are six places this year.'",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "What must she do if she cannot come?",
+     "type": "mcq",
+     "options": [
+      "write a letter in November",
+      "telephone before 10 October",
+      "send a friend"
+     ],
+     "answer": 1,
+     "answerText": "telephone before 10 October",
+     "explanation": "'please telephone the office before 10 October.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text and answer the questions. Part One: write a short answer. Part Two: choose the correct option."
+   ],
+   "passage": "Beekeeping is an old skill in Oman, and honey from the mountains of the north is still sold in small shops and at the side of the road. A strong group of bees can make twenty kilos of honey in a good year, but the work is not simple. The beekeeper must move the boxes to different places during the year, because the bees need flowers, and flowers appear in different places at different times.\n\nIn the past, beekeepers kept bees in hollow trunks of palm trees. Today most use wooden boxes with frames inside, which are easier to move and to open. The bees are calm in the early morning, so the beekeeper works before the heat, wearing a veil and gloves. Smoke from a small fire makes the bees quiet.\n\nBees do more than make honey. They carry pollen from one flower to another, and this helps fruit trees and vegetables. Farmers near a beekeeper often find that their trees give more fruit. In recent years some beekeepers have lost groups of bees after very hot summers, and the government now gives advice about shade and about water for the bees.\n\nHoney from the mountains is darker and thicker than the honey from the coast, and the taste changes with the flowers of the season. In the spring the bees visit the small trees of the wadis, and in the summer they work on the farms near the villages. Beekeepers say that honey from the mountains is the best, but it is also the most difficult to collect, because the boxes must be carried up a steep path.\n\nA beekeeper checks each box every two weeks in the busy season. He looks for the queen, for signs of disease and for the small beetle that can destroy a whole group. If a group becomes too large, he divides it into two boxes, which is how the number of boxes grows from year to year. Most beekeepers sell the honey at the door of the house or in the Friday market, and some now sell it through a telephone number that customers can call.\n\nThe government has started a course for young beekeepers in the mountains of the north, and it teaches them how to keep the boxes cool in summer and how to store the honey in glass, not plastic. Visitors to the mountains can buy a small jar to take home.",
+   "passageTitle": "Beekeeping in Oman",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "How much honey can a strong group make?",
+     "type": "short",
+     "accept": [
+      "twenty kilos",
+      "20 kilos",
+      "twenty kilograms"
+     ],
+     "answerText": "twenty kilos",
+     "explanation": "'A strong group of bees can make twenty kilos of honey.'",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "Where did beekeepers keep bees in the past?",
+     "type": "short",
+     "accept": [
+      "in palm trunks",
+      "hollow trunks",
+      "in hollow trunks"
+     ],
+     "answerText": "in palm trunks",
+     "explanation": "'beekeepers kept bees in hollow trunks of palm trees.'",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "What makes the bees quiet?",
+     "type": "short",
+     "accept": [
+      "smoke",
+      "smoke from a fire",
+      "a small fire"
+     ],
+     "answerText": "smoke",
+     "explanation": "'Smoke from a small fire makes the bees quiet.'",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "When do beekeepers work?",
+     "type": "short",
+     "accept": [
+      "early morning",
+      "in the early morning",
+      "before the heat"
+     ],
+     "answerText": "early morning",
+     "explanation": "'The bees are calm in the early morning, so the beekeeper works before the heat.'",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "What do bees carry between flowers?",
+     "type": "short",
+     "accept": [
+      "pollen",
+      "pollen from one flower"
+     ],
+     "answerText": "pollen",
+     "explanation": "'They carry pollen from one flower to another.'",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "What do farmers near beekeepers find?",
+     "type": "short",
+     "accept": [
+      "more fruit",
+      "fruit",
+      "more fruit on their trees"
+     ],
+     "answerText": "more fruit",
+     "explanation": "'Farmers near a beekeeper often find that their trees give more fruit.'",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "Why does the beekeeper move the boxes?",
+     "type": "mcq",
+     "options": [
+      "The boxes are heavy.",
+      "The honey must be cold.",
+      "The bees need flowers."
+     ],
+     "answer": 2,
+     "answerText": "The bees need flowers.",
+     "explanation": "'the bees need flowers, and flowers appear in different places at different times.'",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "What do most beekeepers use today?",
+     "type": "mcq",
+     "options": [
+      "wooden boxes with frames",
+      "palm trunks",
+      "clay pots"
+     ],
+     "answer": 0,
+     "answerText": "wooden boxes with frames",
+     "explanation": "'Today most use wooden boxes with frames inside.'",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "What do beekeepers wear?",
+     "type": "mcq",
+     "options": [
+      "a long coat",
+      "a veil and gloves",
+      "a hat only"
+     ],
+     "answer": 1,
+     "answerText": "a veil and gloves",
+     "explanation": "'wearing a veil and gloves.'",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "What has happened after very hot summers?",
+     "type": "mcq",
+     "options": [
+      "the honey became better",
+      "the flowers disappeared",
+      "some beekeepers lost bees"
+     ],
+     "answer": 2,
+     "answerText": "some beekeepers lost bees",
+     "explanation": "'some beekeepers have lost groups of bees after very hot summers.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'The internet has made people less patient.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I agree that the internet has made people less patient. First, everything now arrives at once. A letter used to take a week, and nobody complained; today a message that is not answered in ten minutes makes people angry. Second, we are used to choosing. If a film is slow, we stop it; if a page takes four seconds to open, we leave it. Young people find it hard to sit through a long lesson or a long book. Third, shopping has changed: we expect a parcel in two days and we telephone the company if it is late. However, the internet has also given us useful patience with information: we search, we compare, we wait for a good answer. In my opinion, we are not less patient, but we are patient about different things.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about a day when you had to say sorry.",
+    "Include details such as:",
+    "•  What you had done",
+    "•  Who you said sorry to",
+    "•  How you felt before and during the apology",
+    "•  What happened afterwards",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "Last year I said something unkind to my friend Salim in front of other students. He had forgotten our football shoes, and I told him he was useless. Everyone laughed, and Salim said nothing. He did not speak to me for three days. At first I was angry with him, but on the third evening my sister asked me how I would feel if someone had said that about me. I knew she was right. The next morning I waited for Salim at the school gate and apologised in front of the same students who had laughed. It was harder than any examination. Salim looked at me for a moment and then shook my hand. We played that afternoon, and he brought the shoes.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}

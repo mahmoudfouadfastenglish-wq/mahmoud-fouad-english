@@ -1,0 +1,633 @@
+{
+ "id": "g7-s1-test1",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 1",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 1",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "audio": "audio/g7-s1-test1-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Where does Salim's family go on Fridays?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Salim says his family goes to the aquarium in Muscat every Friday, so the aquarium picture is correct.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test1-l1-q1-a.png",
+      "img/g7-s1-test1-l1-q1-b.png",
+      "img/g7-s1-test1-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What does Huda's dad do?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Huda says her dad is a camera operator who carries a heavy camera on his shoulder.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test1-l1-q2-a.png",
+      "img/g7-s1-test1-l1-q2-b.png",
+      "img/g7-s1-test1-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Which animal did Khalid read about?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Khalid read about the camel, which has one or two humps.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test1-l1-q3-a.png",
+      "img/g7-s1-test1-l1-q3-b.png",
+      "img/g7-s1-test1-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What is Mona going to take for the rain?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Mona says she is going to take an umbrella for the rain.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test1-l1-q4-a.png",
+      "img/g7-s1-test1-l1-q4-b.png",
+      "img/g7-s1-test1-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What time does Yusuf's train leave?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Yusuf says his train leaves at half past four tomorrow.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test1-l1-q5-a.png",
+      "img/g7-s1-test1-l1-q5-b.png",
+      "img/g7-s1-test1-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Sara and Ali. Listen, and for each item, shade in the bubble to show whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "audio": "audio/g7-s1-test1-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "Ali went to the theme park with his cousins.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Ali says he went to the theme park on Saturday with his cousins.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "The clown had a blue nose.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The clown had a red nose.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "The stunt performer jumped into an air bag.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "A stunt performer jumped from a high wall into a big airbag.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "There was a puppet show at the park.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Ali says there was no puppet show; there was a magician at the end.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Sara wants to go to the park next month.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Sara says she really wants to go to the park next month.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Sami (1) ______ as a ranger in a wildlife park near Nizwa. He looks after (2) ______ like foxes and oryx. This week, he is (3) ______ to the mountains to count them. The park is high, so it (4) ______ snow in winter. On long walks he carries a (5) ______ of water. Next year he hopes to work in Jordan, a (6) ______ in Asia. We start at six if the weather (7) ______ good. His passport is in his (8) ______, and his (9) ______ is round his neck. He can't wait for his next (10) ______ !",
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "work",
+      "working",
+      "works"
+     ],
+     "answer": 2,
+     "answerText": "works",
+     "explanation": "Sami is one person and this is his regular job, so we use the present simple with -s: works.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "plants",
+      "animals",
+      "shops"
+     ],
+     "answer": 1,
+     "answerText": "animals",
+     "explanation": "Foxes and Arabian oryx are animals, so animals is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "going",
+      "go",
+      "went"
+     ],
+     "answer": 0,
+     "answerText": "going",
+     "explanation": "After is we need the -ing form to talk about a plan: he is going to the mountains.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "has",
+      "did",
+      "might"
+     ],
+     "answer": 2,
+     "answerText": "might",
+     "explanation": "Might shows that something is possible, so might is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "map",
+      "ticket",
+      "bottle"
+     ],
+     "answer": 2,
+     "answerText": "bottle",
+     "explanation": "On a long walk a ranger carries a bottle of water, so bottle is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "town",
+      "country",
+      "continent"
+     ],
+     "answer": 1,
+     "answerText": "country",
+     "explanation": "Jordan is a country in Asia, so country is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "are",
+      "will be",
+      "is"
+     ],
+     "answer": 2,
+     "answerText": "is",
+     "explanation": "In a first conditional sentence the if-clause uses the present simple, so is is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "suitcase",
+      "umbrella",
+      "pillow"
+     ],
+     "answer": 0,
+     "answerText": "suitcase",
+     "explanation": "A passport is kept in a suitcase, so suitcase is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "tongue",
+      "camera",
+      "horn"
+     ],
+     "answer": 1,
+     "answerText": "camera",
+     "explanation": "A camera hangs round your neck, so camera is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "adventure",
+      "adventures",
+      "adventurous"
+     ],
+     "answer": 0,
+     "answerText": "adventure",
+     "explanation": "After his next we need a singular noun, so adventure is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. She wants to be an animator one day. She is going to join the art club and make a short film about a cat."
+    },
+    {
+     "id": "B",
+     "text": "B. He is planning to be a comedian. He has already told jokes at two school shows this year."
+    },
+    {
+     "id": "C",
+     "text": "C. She is going to be a vet. Her aunt has a clinic, so she will visit it this weekend to learn more."
+    },
+    {
+     "id": "D",
+     "text": "D. They should check the programme. One film begins at six o'clock and the other begins at seven."
+    },
+    {
+     "id": "E",
+     "text": "E. They are going to the aquarium. They will see sharks and turtles, and then they will have lunch there."
+    },
+    {
+     "id": "F",
+     "text": "F. They are going to take the bus to the zoo. They want to see the camels, the lions and the birds."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Hamda loves animals and wants to work with them when she grows up. She reads a lot about pets and wild animals.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says Hamda is going to be a vet and will visit her aunt's clinic.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Zayed and his brothers are going to the cinema tonight, but they don't know which film starts first and which one is shorter.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Text D says to check the programme: one film starts at six and the other at seven.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Noor is good at drawing. She likes making cartoon characters and she has a new computer at home.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says Noor wants to be an animator and make a short film.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Rashid enjoys telling jokes. His classmates say he is very funny, and he wants to stand on a stage and make people laugh.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says Rashid is planning to be a comedian.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Maryam and her friend have a day off tomorrow. They want to visit a place with sea animals and then have lunch together.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Text E says they are going to the aquarium to see sharks and turtles and then have lunch.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "A Day at the Zoo",
+   "passage": "Last Friday, my class went on a trip to the Muscat Zoo. We left school at eight o'clock in the morning because the bus ride took one hour. Our teacher, Mr. Salem, gave each student a small map and a pencil. When we arrived, we first walked to the camel area. There were three big camels and one baby camel. The baby was drinking milk from its mother. Next, we saw the lions. They were sleeping under a tree, so we were very quiet. After that, we went to the bird house. A guide told us that some birds can fly very high, but penguins cannot fly at all. They swim instead. At twelve o'clock, we had lunch near a small lake. I ate chicken sandwiches and my friend Omar shared his dates with me. In the afternoon, we watched a show with sea lions. The animals played with a red ball and the audience clapped loudly. Then we visited the gift shop, and I bought a small turtle toy for my sister. We left the zoo at four o'clock. On the bus, everybody was tired, but we were happy. It was the best school trip of the year, and I hope we can go again next semester.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "Who gave each student a map?",
+     "type": "short",
+     "accept": [
+      "Mr. Salem",
+      "the teacher"
+     ],
+     "answerText": "Mr. Salem",
+     "explanation": "Their teacher, Mr. Salem, gave each student a small map and a pencil.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What did the baby camel drink?",
+     "type": "short",
+     "accept": [
+      "milk"
+     ],
+     "answerText": "milk",
+     "explanation": "The baby camel was drinking milk from its mother.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What were the lions doing?",
+     "type": "short",
+     "accept": [
+      "sleeping"
+     ],
+     "answerText": "sleeping",
+     "explanation": "The lions were sleeping under a tree, so the class stayed very quiet.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What did Omar share with the writer?",
+     "type": "short",
+     "accept": [
+      "dates"
+     ],
+     "answerText": "dates",
+     "explanation": "Omar shared his dates with the writer at lunch.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What did the writer buy for his/her sister?",
+     "type": "short",
+     "accept": [
+      "a small turtle toy",
+      "a turtle toy"
+     ],
+     "answerText": "a small turtle toy",
+     "explanation": "The writer bought a small turtle toy for his sister at the gift shop.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Sultan Qaboos Grand Mosque, Muscat:",
+    "large mosque / white stone / tall minarets",
+    "visitors / morning / free",
+    "inside / big carpet / beautiful lights",
+    "gardens / outside / quiet",
+    "tourists / take photos / respect rules",
+    "near / Muscat city centre",
+    "good for / families / learning about Oman"
+   ],
+   "type": "writing",
+   "model": "The Sultan Qaboos Grand Mosque is a large and famous mosque in Muscat, Oman. It is built from white stone and it has tall minarets that you can see from far away. Visitors can go inside in the morning, and it is free. Inside, there is a very big carpet and beautiful lights on the ceiling. Outside, there are quiet gardens where people can sit and relax. Many tourists take photos, but they must respect the rules of the mosque. It is near Muscat city centre, so it is easy to get there by car or by bus. I think it is a good place for families, because you can learn a lot about Oman and its history there. Many visitors say that it is quiet and peaceful, and the guides are friendly and explain the history to everyone. Everyone who visits Muscat should see this wonderful mosque at least once.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: You have just returned from a trip with your class to a zoo, a museum or a theme park.",
+    "Task: Write an email to your friend telling him/her where you went, what you saw, what you ate or bought, how you felt and why you liked the trip. Write at least 80 words."
+   ],
+   "type": "writing",
+   "model": "Dear Hamad,\n\nHow are you? I am writing to tell you about my school trip to the Muscat Zoo last Friday. It was a fantastic day! We left school at eight o'clock and we arrived two hours later. First, we saw three big camels and a baby camel, and then we watched the lions, which were sleeping under a tree. At lunch, I ate chicken sandwiches near a small lake. In the afternoon, we watched a show with sea lions, and they played with a red ball. I also bought a small turtle toy for my sister in the gift shop. I felt very happy and excited because I love animals. On the bus back to school, we sang songs and talked about the animals that we liked best. I liked the trip because I learned a lot and spent the whole day with my friends. Would you like to come with us next time?\n\nBest wishes,\nYousef",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  }
+ ]
+}

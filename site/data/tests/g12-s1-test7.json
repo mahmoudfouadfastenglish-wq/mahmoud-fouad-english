@@ -1,0 +1,855 @@
+{
+ "id": "g12-s1-test7",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 - Semester 1 - Test 7",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار ٧",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between two friends, Salim and Badr, about a charity run. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test7-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "What has Badr not done yet?",
+     "type": "mcq",
+     "options": [
+      "paid for a shirt",
+      "started training",
+      "registered for the race"
+     ],
+     "answer": 2,
+     "answerText": "registered for the race",
+     "explanation": "'I have not registered yet.'",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "How much does registration cost?",
+     "type": "mcq",
+     "options": [
+      "eight rials",
+      "twenty rials",
+      "twelve rials"
+     ],
+     "answer": 2,
+     "answerText": "twelve rials",
+     "explanation": "'The website asks for twelve rials.'",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "Why is the price higher than last year?",
+     "type": "mcq",
+     "options": [
+      "The race has a new route.",
+      "The shirts are better.",
+      "The race is longer."
+     ],
+     "answer": 0,
+     "answerText": "The race has a new route.",
+     "explanation": "'They moved the race to the beach road, so there are more people to look after.'",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "Which hospital receives the money?",
+     "type": "mcq",
+     "options": [
+      "the children's hospital",
+      "the eye hospital",
+      "the new hospital in Sohar"
+     ],
+     "answer": 0,
+     "answerText": "the children's hospital",
+     "explanation": "'The money goes to the children's hospital this year.'",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "Which race will Salim run?",
+     "type": "mcq",
+     "options": [
+      "the ten-kilometre race",
+      "both races",
+      "the five-kilometre race"
+     ],
+     "answer": 2,
+     "answerText": "the five-kilometre race",
+     "explanation": "'I will do the short one.'",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Where are the shirts collected?",
+     "type": "mcq",
+     "options": [
+      "a sports shop",
+      "the beach road",
+      "the hospital"
+     ],
+     "answer": 0,
+     "answerText": "a sports shop",
+     "explanation": "'At the sports shop in the city centre.'",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "What happened last year?",
+     "type": "mcq",
+     "options": [
+      "The race started late.",
+      "Small shirts ran out.",
+      "The website closed early."
+     ],
+     "answer": 1,
+     "answerText": "Small shirts ran out.",
+     "explanation": "'last year they ran out of small sizes.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a student called Reem and a photography competition. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test7-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "Who gave Reem the camera?",
+     "type": "short",
+     "accept": [
+      "her uncle",
+      "uncle",
+      "her uncle gave it"
+     ],
+     "answerText": "her uncle",
+     "explanation": "'Her uncle gave her an old camera.'",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "How many evenings did Reem walk around town before she saw the man?",
+     "type": "short",
+     "accept": [
+      "three evenings",
+      "three"
+     ],
+     "answerText": "three evenings",
+     "explanation": "'Reem walked around the town for three evenings without taking a single photograph, and on the fourth evening she saw the old man.'",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "How many photographs did she take of them?",
+     "type": "short",
+     "accept": [
+      "eleven",
+      "11",
+      "eleven photographs"
+     ],
+     "answerText": "eleven",
+     "explanation": "'Reem took eleven photographs of them.'",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "What prize did she win?",
+     "type": "short",
+     "accept": [
+      "second prize",
+      "2nd prize",
+      "the second prize"
+     ],
+     "answerText": "second prize",
+     "explanation": "'Reem's photograph had won second prize.'",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "What was the old man repairing?",
+     "type": "mcq",
+     "options": [
+      "a boat",
+      "a door",
+      "a fishing net"
+     ],
+     "answer": 2,
+     "answerText": "a fishing net",
+     "explanation": "'she saw an old man repairing a fishing net.'",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Who was helping the old man?",
+     "type": "mcq",
+     "options": [
+      "his granddaughter",
+      "his son",
+      "a neighbour"
+     ],
+     "answer": 0,
+     "answerText": "his granddaughter",
+     "explanation": "'his granddaughter was handing him the rope.'",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "How much money was the prize?",
+     "type": "mcq",
+     "options": [
+      "fifty rials",
+      "one hundred rials",
+      "two hundred rials"
+     ],
+     "answer": 1,
+     "answerText": "one hundred rials",
+     "explanation": "'a cheque for one hundred rials.'",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "What does Reem do before school now?",
+     "type": "mcq",
+     "options": [
+      "reads the newspaper",
+      "teaches the club",
+      "takes a photograph"
+     ],
+     "answer": 2,
+     "answerText": "takes a photograph",
+     "explanation": "'she takes at least one photograph before school.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Huda: Neither of the boys (16) ______ ready for the journey this morning.\nSalim: I know. I suggested (17) ______ the trip until Monday, because the road is still wet.\nHuda: Good idea. And this is the house (18) ______ I was born, by the way.\nSalim: Really? The letter about the trip (19) ______ yesterday morning, so everybody knows.\nHuda: You (20) ______ have told me about the change earlier!",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 0,
+     "answerText": "was",
+     "explanation": "Neither of + plural noun takes a singular verb: neither of the boys was ready.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "leaving",
+      "to leave"
+     ],
+     "answer": 0,
+     "answerText": "leaving",
+     "explanation": "The verb suggest is followed by the -ing form: she suggested leaving the meeting.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "where",
+      "which"
+     ],
+     "answer": 0,
+     "answerText": "where",
+     "explanation": "The relative adverb where replaces in which for a place: the house where I was born.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "was sent",
+      "sent"
+     ],
+     "answer": 0,
+     "answerText": "was sent",
+     "explanation": "The letter did not send anything; it was sent, so the passive is needed.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "should",
+      "may"
+     ],
+     "answer": 0,
+     "answerText": "should",
+     "explanation": "Should + have + past participle expresses criticism of a past action: you should have told me.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "My neighbour is very (21) ______: he gives vegetables from his garden to everyone in the street. Last August the farmers began to (22) ______ the dates, and the police stopped the cars and (23) ______ the drivers to go more slowly near the farms. When I received an invitation to the village wedding, I wrote a short (24) ______ the same evening. The fruit was heavy this year and the boxes were full. The path to the farm is so (25) ______ that two people cannot walk side by side.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "generous",
+      "careful",
+      "famous"
+     ],
+     "answer": 0,
+     "answerText": "generous",
+     "explanation": "A person who gives things to everyone is generous.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "harvest",
+      "plant",
+      "water"
+     ],
+     "answer": 0,
+     "answerText": "harvest",
+     "explanation": "Farmers harvest dates when the fruit is ready at the end of August.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "warned",
+      "invited",
+      "allowed"
+     ],
+     "answer": 0,
+     "answerText": "warned",
+     "explanation": "The police warned the drivers to go more slowly.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "reply",
+      "record",
+      "request"
+     ],
+     "answer": 0,
+     "answerText": "reply",
+     "explanation": "An answer to an invitation is a reply.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "narrow",
+      "smooth",
+      "clean"
+     ],
+     "answer": 0,
+     "answerText": "narrow",
+     "explanation": "If two people cannot walk side by side, the path is narrow.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "The garden belongs to the science department of a school.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The school's science department owns the garden.",
+     "star": false,
+     "passage": "The garden behind the science rooms belongs to the school's science department. Grade Ten students work in it every Tuesday afternoon. Please do not pick the vegetables, because the students weigh and record them as part of their class project."
+    },
+    {
+     "n": 27,
+     "stem": "The first bus on Friday leaves at six.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The first Friday bus leaves at nine.",
+     "star": false,
+     "passage": "On Fridays, the first bus leaves at nine rather than six. The usual weekday timetable still applies from Sunday to Thursday. Passengers can buy their tickets at the station before boarding, but the ticket office does not open until half past eight on Fridays."
+    },
+    {
+     "n": 28,
+     "stem": "Amina wants to join the army.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Amina wants to become a pilot.",
+     "star": false,
+     "passage": "Everybody thinks I want to join the army like my brother, but I would rather become a pilot. The training college told me that mathematics matters more than any other subject, so I am spending extra time on it this year."
+    },
+    {
+     "n": 29,
+     "stem": "Some pots are still made by hand in the souq.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "A few men still make pots by hand.",
+     "star": false,
+     "passage": "The old souq has changed, but a few men still make pots by hand near the well. They get clay from the hill and leave the pots to dry in the sun, using the same methods their fathers taught them."
+    },
+    {
+     "n": 30,
+     "stem": "Water comes to the street twice a week.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Water is delivered on Sunday and Wednesday.",
+     "star": false,
+     "passage": "Water is delivered to our street twice a week, on Sunday and Wednesday. Please fill your tanks between six in the morning and noon. If you see water running from a broken pipe, report it to the council straight away."
+    },
+    {
+     "n": 31,
+     "stem": "The mathematics teacher comes to school by car.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Mr Hamid comes to school by bicycle.",
+     "star": false,
+     "passage": "Some students think our mathematics teacher drives to school, but Mr Hamid comes by bicycle every day. He cycles in both summer and winter and has been doing so for six years. He leaves his bicycle beside the library each morning."
+    },
+    {
+     "n": 32,
+     "stem": "All three matches were finished.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The third match stopped after twenty minutes.",
+     "star": false,
+     "passage": "The first two matches of the football competition were completed. The referee stopped the third match after twenty minutes because of heavy rain. That match will be played again next month, and both teams will be told the new date."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email and choose the correct option."
+   ],
+   "passage": "From: training@alsafa-centre.om\nTo: m.alhinai@mail.om\nSubject: Your enrolment - evening computer course\n\nDear Mr Al Hinai,\n\nThank you for your application to the evening computer course at Al Safa Centre. I am pleased to confirm your place in Group B.\n\nThe course begins on Sunday, 4 October and runs for ten weeks. Lessons are on Sunday and Wednesday from five to seven in the evening in Room 12, which is on the first floor. Please arrive fifteen minutes before the first lesson to collect your card and your book.\n\nYou will learn to use spreadsheets and to prepare simple presentations. There is no examination, but you must attend at least eight of the ten weeks to receive the certificate. If you miss a lesson, you can watch the recording on our website.\n\nThe fee is forty rials, and it includes the book. Please pay at the office before the first lesson, or send the money by bank transfer. Students who work for a government department may ask their employer to pay half of the fee; we need a letter from the employer for that.\n\nIf you have any questions, please telephone the office between nine and one.\n\nYours sincerely,\nSamira Al Zadjali\nAl Safa Centre The centre is in the same building as the public library, so students can use the library in the morning before the lessons. There are twelve computers in Room 12, and each student has his own computer during the lesson. The teacher is Ms Amina, who has taught computer skills for fifteen years and speaks both Arabic and English. She puts the notes for each lesson on the website after the class, so students who miss a lesson can read them before the next one.\n\nGovernment employees pay half the fee, but they need a letter from their employer to show that they work for the government. Please bring this letter to the office with your payment, or send a photograph of it by e-mail. If you have any questions about the course, you can call the office between nine and one on any working day, or write to the same e-mail address. We look forward to seeing you on the first Sunday of October.",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "Which group is Mr Al Hinai in?",
+     "type": "mcq",
+     "options": [
+      "Group B",
+      "Group A",
+      "Group C"
+     ],
+     "answer": 0,
+     "answerText": "Group B",
+     "explanation": "'I am pleased to confirm your place in Group B.'",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "When does the course begin?",
+     "type": "mcq",
+     "options": [
+      "Wednesday, 4 October",
+      "Sunday, 4 October",
+      "Sunday, 10 October"
+     ],
+     "answer": 1,
+     "answerText": "Sunday, 4 October",
+     "explanation": "'The course begins on Sunday, 4 October.'",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "How long does the course last?",
+     "type": "mcq",
+     "options": [
+      "eight weeks",
+      "twelve weeks",
+      "ten weeks"
+     ],
+     "answer": 2,
+     "answerText": "ten weeks",
+     "explanation": "'runs for ten weeks.'",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "Where is Room 12?",
+     "type": "mcq",
+     "options": [
+      "on the first floor",
+      "on the ground floor",
+      "next to the office"
+     ],
+     "answer": 0,
+     "answerText": "on the first floor",
+     "explanation": "'Room 12, which is on the first floor.'",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "What must students do to receive a certificate?",
+     "type": "mcq",
+     "options": [
+      "pass an examination",
+      "attend eight weeks",
+      "pay for the book"
+     ],
+     "answer": 1,
+     "answerText": "attend eight weeks",
+     "explanation": "'you must attend at least eight of the ten weeks.'",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "What can a student do after missing a lesson?",
+     "type": "mcq",
+     "options": [
+      "ask for the fee back",
+      "join another group",
+      "watch the recording"
+     ],
+     "answer": 2,
+     "answerText": "watch the recording",
+     "explanation": "'you can watch the recording on our website.'",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "What does the fee include?",
+     "type": "mcq",
+     "options": [
+      "the book",
+      "the card only",
+      "a computer"
+     ],
+     "answer": 0,
+     "answerText": "the book",
+     "explanation": "'The fee is forty rials, and it includes the book.'",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "What do government employees need for half the fee?",
+     "type": "mcq",
+     "options": [
+      "a copy of the book",
+      "a letter from the employer",
+      "a bank card"
+     ],
+     "answer": 1,
+     "answerText": "a letter from the employer",
+     "explanation": "'we need a letter from the employer for that.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text and answer the questions. Part One: write a short answer. Part Two: choose the correct option."
+   ],
+   "passage": "The date palm has fed families in Oman for thousands of years, and it is still the most common tree in the north of the country. A palm needs a lot of sun and a little water, and it can live for more than a hundred years. Farmers say a good palm gives fruit for sixty or seventy years, and that every part of the tree can be used.\n\nThe fruit is the most valuable part. Dates are eaten fresh in the summer, and the rest are dried and stored for the winter. In the old days, dried dates and camel milk were the main food of travellers. The leaves are cut and dried to make roofs, baskets and mats, and the wood of an old trunk is used for doors and simple furniture. Even the stones of the fruit are ground and given to animals.\n\nLooking after a palm is hard work. The farmer must climb the tree twice a year to cut the old leaves and to help the fruit, and the climb is dangerous without a rope. In the hot months the trees need water every few days, which is why most palm farms are near a falaj or a well. Today some farms use machines to lift the workers, but many farmers still climb in the old way.\n\n\nWater is the biggest problem. A palm needs water every week in the hot months, and most palm farms are near a falaj or a well, because the trees cannot wait for rain. Some farms now use small machines to lift the workers to the top of the tree, which is safer than a rope, but the work is still slow and it must be done by hand.\n\nFamilies often own several palms, and they share the work of the harvest. In the past, the dates were dried on the roof of the house for two weeks, and then kept in bags for the family. Today many farmers sell part of the crop in the market, and some send boxes of good dates to other countries. The palm is also important in the history of the country: old forts were built near palm farms, and the shape of the palm is used on many Omani coins and stamps. A young palm takes about five years before it gives fruit, so a farmer plants for his children as much as for himself.",
+   "passageTitle": "The Date Palm",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "How long can a palm live?",
+     "type": "short",
+     "accept": [
+      "a hundred years",
+      "more than a hundred years",
+      "over a hundred years"
+     ],
+     "answerText": "a hundred years",
+     "explanation": "'it can live for more than a hundred years.'",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "How long does a good palm give fruit?",
+     "type": "short",
+     "accept": [
+      "sixty or seventy",
+      "sixty or seventy years"
+     ],
+     "answerText": "sixty or seventy",
+     "explanation": "'a good palm gives fruit for sixty or seventy years.'",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "What is made from the dried leaves?",
+     "type": "short",
+     "accept": [
+      "roofs and baskets",
+      "roofs",
+      "baskets"
+     ],
+     "answerText": "roofs and baskets",
+     "explanation": "'The leaves are cut and dried to make roofs, baskets and mats.'",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "What is given to animals?",
+     "type": "short",
+     "accept": [
+      "the stones",
+      "stones",
+      "the fruit stones"
+     ],
+     "answerText": "the stones",
+     "explanation": "'Even the stones of the fruit are ground and given to animals.'",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "How often must the farmer climb the tree?",
+     "type": "short",
+     "accept": [
+      "twice a year",
+      "two times a year",
+      "2 times a year"
+     ],
+     "answerText": "twice a year",
+     "explanation": "'The farmer must climb the tree twice a year.'",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "What does the farmer need for a safe climb?",
+     "type": "short",
+     "accept": [
+      "a rope",
+      "rope",
+      "a strong rope"
+     ],
+     "answerText": "a rope",
+     "explanation": "'the climb is dangerous without a rope.'",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "When are dates eaten fresh?",
+     "type": "mcq",
+     "options": [
+      "in the winter",
+      "in the spring",
+      "in the summer"
+     ],
+     "answer": 2,
+     "answerText": "in the summer",
+     "explanation": "'Dates are eaten fresh in the summer.'",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "What food did travellers take in the past?",
+     "type": "mcq",
+     "options": [
+      "dried dates and camel milk",
+      "bread and honey",
+      "fish and rice"
+     ],
+     "answer": 0,
+     "answerText": "dried dates and camel milk",
+     "explanation": "'dried dates and camel milk were the main food of travellers.'",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "Why are palm farms near a falaj?",
+     "type": "mcq",
+     "options": [
+      "The land is cheaper there.",
+      "The trees need water often.",
+      "The fruit ripens faster."
+     ],
+     "answer": 1,
+     "answerText": "The trees need water often.",
+     "explanation": "'the trees need water every few days, which is why most palm farms are near a falaj.'",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "What do some farms use today?",
+     "type": "mcq",
+     "options": [
+      "new kinds of palms",
+      "more ropes",
+      "machines to lift workers"
+     ],
+     "answer": 2,
+     "answerText": "machines to lift workers",
+     "explanation": "'some farms use machines to lift the workers.'",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'Volunteering should be part of every school year.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I believe that volunteering should be part of every school year. First, it teaches students about the world outside the classroom. A student who spends two hours a week in a hospital or an old people's home learns to speak to strangers and to listen, and these skills are not in any book. Second, it makes young people useful. Many organisations need help with simple tasks, such as carrying boxes or reading to children, and students have the time and the energy. Third, volunteering looks good when a student applies for a place at university or for a job. Of course, some parents worry that it takes time from study. In my opinion, two hours a week is enough, and the lessons are worth more than the hours lost.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about an evening when the electricity went off.",
+    "Include details such as:",
+    "•  Where you were and what you were doing",
+    "•  Who was with you",
+    "•  What you did in the dark",
+    "•  How the evening ended",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "Last summer the electricity went off in our house at about eight in the evening. My mother was cooking rice, my sister was studying for a test, and I was watching a match with my father. For a minute nobody moved. Then my father found a torch, and my mother put the rice in a pot with a lid and said it would finish cooking by itself. My sister was angry because her computer had stopped, and she had not saved her work. I remembered that our neighbour had a small generator, so I walked to his house in the dark and asked him for help. He brought two lamps and a long wire, and we all sat in one room and talked. When the light came back, nobody wanted to go back to what he was doing.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}

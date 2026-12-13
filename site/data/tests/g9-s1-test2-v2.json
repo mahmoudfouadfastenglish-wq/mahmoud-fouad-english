@@ -1,0 +1,646 @@
+{
+ "id": "g9-s1-test2-v2",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 2 (new recordings)",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 2 (تسجيلات جديدة)",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Where is Dana at the moment?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Dana is waiting at the bus stop because the bus is late.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test2-l1-q1-a.png",
+      "img/g9-s1-test2-l1-q1-b.png",
+      "img/g9-s1-test2-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What does Yusuf usually have for breakfast?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Yusuf says he usually has bread with cheese and a glass of milk.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test2-l1-q2-a.png",
+      "img/g9-s1-test2-l1-q2-b.png",
+      "img/g9-s1-test2-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What will the weather be like this afternoon?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The forecast says it will rain this afternoon, while other weather is for other days.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test2-l1-q3-a.png",
+      "img/g9-s1-test2-l1-q3-b.png",
+      "img/g9-s1-test2-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "How much is a student ticket?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Students pay only three rials.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test2-l1-q4-a.png",
+      "img/g9-s1-test2-l1-q4-b.png",
+      "img/g9-s1-test2-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What does Aisha want to be?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Aisha dreams of flying planes, so she wants to be a pilot, which is B.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test2-l1-q5-a.png",
+      "img/g9-s1-test2-l1-q5-b.png",
+      "img/g9-s1-test2-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test2-l1-v2.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear an interview with Reem, a fifteen-year-old swimmer.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "When does Reem usually swim in the morning?",
+     "options": [
+      "after school",
+      "at five",
+      "at nine"
+     ],
+     "answer": 1,
+     "answerText": "at five",
+     "explanation": "Reem says she usually gets up at five and swims for two hours before school.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "What does her coach say is important?",
+     "options": [
+      "patience",
+      "speed",
+      "strength"
+     ],
+     "answer": 0,
+     "answerText": "patience",
+     "explanation": "Her coach says patience is more important than speed.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "When does Reem meet her friends?",
+     "options": [
+      "after training",
+      "on Fridays",
+      "on Mondays"
+     ],
+     "answer": 1,
+     "answerText": "on Fridays",
+     "explanation": "Reem says they meet on Fridays.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Where does she do her homework?",
+     "options": [
+      "at the pool",
+      "in a cafe",
+      "on the bus"
+     ],
+     "answer": 2,
+     "answerText": "on the bus",
+     "explanation": "Reem says she does her homework on the bus.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What is her biggest dream?",
+     "options": [
+      "to become a coach",
+      "to study abroad",
+      "to swim in Olympics"
+     ],
+     "answer": 2,
+     "answerText": "to swim in Olympics",
+     "explanation": "Reem says she wants to swim for Oman at the Olympic Games, so that is her dream.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-test2-l2-v2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "slightly",
+      "absolutely",
+      "extremely",
+      "rarely"
+     ],
+     "answer": 2,
+     "answerText": "extremely",
+     "explanation": "Extremely is an adverb that goes before an adjective like hot to make it stronger.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "excite",
+      "excited",
+      "exciting",
+      "excitement"
+     ],
+     "answer": 1,
+     "answerText": "excited",
+     "explanation": "After very, a feeling adjective is needed, and excited describes how a person feels.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "practising",
+      "practise",
+      "practised",
+      "practises"
+     ],
+     "answer": 0,
+     "answerText": "practising",
+     "explanation": "At the moment shows an action happening now, so the present continuous is practising is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "are training",
+      "train",
+      "trained",
+      "trains"
+     ],
+     "answer": 1,
+     "answerText": "train",
+     "explanation": "Every day shows a habit, so the present simple train is needed with we.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "meet",
+      "am meeting",
+      "meets",
+      "met"
+     ],
+     "answer": 0,
+     "answerText": "meet",
+     "explanation": "A general fact uses the present simple, so meet completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "clever",
+      "serious",
+      "calm",
+      "funny"
+     ],
+     "answer": 3,
+     "answerText": "funny",
+     "explanation": "He tells jokes and makes people laugh, which shows he is funny.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "interested",
+      "keen",
+      "afraid",
+      "good"
+     ],
+     "answer": 2,
+     "answerText": "afraid",
+     "explanation": "The fixed phrase is afraid of, which fits being scared of the dark.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "use",
+      "usually",
+      "used",
+      "using"
+     ],
+     "answer": 1,
+     "answerText": "usually",
+     "explanation": "An adverb of frequency goes before the main verb, so usually eat is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "eaten",
+      "eat",
+      "ate",
+      "eating"
+     ],
+     "answer": 3,
+     "answerText": "eating",
+     "explanation": "Today's change needs the present continuous, so the form eating follows are.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "am going to send",
+      "send",
+      "sent",
+      "sending"
+     ],
+     "answer": 0,
+     "answerText": "am going to send",
+     "explanation": "A plan for tomorrow uses am going to plus a base verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Dear Mona, I'm having a great time at camp! The weather is (11) ______ hot, but we swim every afternoon. I'm (12) ______ about the match tomorrow. Our team is (13) ______ now, and we (14) ______ every day. I (15) ______ my cousin Salim here, and he's really (16) ______. He is always telling jokes. I'm (17) ______ of the night walk, because it is dark. We (18) ______ eat at seven, but today we are (19) ______ later. I (20) ______ you a postcard tomorrow. Love, Hind\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Majid loves painting. He is twelve and has no paint at home, so he wants somewhere that provides materials. He is free on Sunday afternoons, and would like to show his work.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Majid paints, needs materials and is free Sunday afternoons, and Art Workshop gives free materials and a show.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Zainab cannot swim, and she wants to learn before the summer holidays. She is available on Saturday mornings. She also needs a place that lends equipment, because she has no towel or goggles.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Zainab wants to learn swimming on Saturday mornings, and Swimming Lessons includes a towel and goggles.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Hassan is fourteen and loves strategy games. He wants a club with experienced players on Monday nights. He is good at maths, but he does not own any equipment, and he enjoys competitions.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Hassan likes strategy games on Monday evenings, and Chess Club provides boards and takes part in competitions.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Amna wants to do something useful for the environment each month. She is free on Friday afternoons, and she needs transport from school. She also hopes to enjoy some food with other helpers.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Amna wants to help the environment on Friday afternoons, and Volunteer Day offers transport and a barbecue.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Film Night\nJoin us every Thursday evening at the youth centre for a free film night. We show a different film each week and provide popcorn and juice. The film starts at seven and finishes at nine. After the film, we usually discuss the story. Everybody over thirteen is welcome, and no tickets are needed."
+    },
+    {
+     "id": "B",
+     "text": "B.  Swimming Lessons\nDo you want to learn to swim? Our teachers give small group lessons at the city pool on Saturday mornings from eight to nine. The course lasts ten weeks and costs thirty rials, including a towel and goggles. Beginners are welcome. Please bring a certificate from your doctor on the first day."
+    },
+    {
+     "id": "C",
+     "text": "C.  Art Workshop\nExpress yourself with colours! Every Sunday afternoon, a local artist teaches painting techniques in the library. All materials are free, and you can take your picture home. The workshop is suitable for ages ten to sixteen. At the end of the month, we show the best paintings in the town hall."
+    },
+    {
+     "id": "D",
+     "text": "D.  Chess Club\nChess helps your brain! Our club meets on Monday evenings in the school hall. Beginners play with experienced members, who give friendly advice. We have boards and clocks for everyone, so you do not need to bring anything. Every spring, the club takes part in a national competition, and last year we won."
+    },
+    {
+     "id": "E",
+     "text": "E.  Volunteer Day\nDo you want to help your town? On the first Friday of every month, students clean the beach and plant trees. We give gloves, bags and water to every volunteer. Transport leaves from the school gate at three. Afterwards, all the helpers enjoy a barbecue with music and games in the park."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "Where does the writer's cousin Hamdan live?",
+     "type": "short",
+     "accept": [
+      "Canada",
+      "in Canada"
+     ],
+     "answerText": "in Canada",
+     "explanation": "The writer's cousin Hamdan lives in Canada.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "How did a girl in the class learn to draw?",
+     "type": "short",
+     "accept": [
+      "watching free lessons",
+      "by watching free lessons",
+      "free online lessons",
+      "she watched free lessons"
+     ],
+     "answerText": "by watching free lessons",
+     "explanation": "A girl in the class learned to draw by watching free lessons.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "Who reads old posts before they give a job?",
+     "type": "short",
+     "accept": [
+      "employers",
+      "some employers"
+     ],
+     "answerText": "employers",
+     "explanation": "Some employers even read old posts before giving a job.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "How many hours on social media can make students feel stressed?",
+     "type": "short",
+     "accept": [
+      "more than four",
+      "more than four hours",
+      "more than 4 hours",
+      "over four hours"
+     ],
+     "answerText": "more than four hours",
+     "explanation": "More than four hours a day can make students feel stressed.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What should you never share?",
+     "type": "short",
+     "accept": [
+      "private information",
+      "your address",
+      "address",
+      "your address or timetable"
+     ],
+     "answerText": "private information",
+     "explanation": "Never share private information online.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "When should you switch off your phone?",
+     "type": "short",
+     "accept": [
+      "one hour before bed",
+      "an hour before bed",
+      "1 hour before bed"
+     ],
+     "answerText": "one hour before bed",
+     "explanation": "The advice is to switch off your phone one hour before bed.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Should Teenagers Share Their Lives Online?",
+   "passage": "Every day, millions of teenagers post photos, videos and thoughts on social media. Some adults think this is dangerous and silly, but others say it is a normal part of modern life. In my opinion, sharing can be positive, but only when we are careful.\nThere are several advantages. First, social media helps young people to stay in touch with friends and relatives who live far away. My cousin Hamdan lives in Canada, and we talk on video every Sunday. Second, many teenagers find new interests online. A girl in my class learned to draw by watching free lessons, and now she is quite good at it. Finally, online groups can give support to shy students, who may feel more confident when they type than when they speak.\nHowever, there are also serious risks. When you post something, thousands of strangers can see it, and you can never completely delete it. Some employers even read old posts before they give a job to a young person. In addition, many teenagers compare themselves with the perfect lives of other users and feel unhappy. Experts say that students who spend more than four hours a day on social media are more likely to feel stressed.\nSo how can we use these websites safely? First, never share private information, such as your address or your school timetable. Second, think before you post: would you be happy if your teacher read it? Third, limit your time. A good rule is to switch off your phone one hour before bed.\nTo sum up, I do not think that teenagers should stop sharing their lives completely. Social media is a useful tool when we control it, and a problem when it controls us.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'Everyone around me was laughing and talking, but I felt strangely alone.'",
+    "- Where were you, and why did you feel alone?",
+    "- What happened next?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Everyone around me was laughing and talking, but I felt strangely alone. It was my first day at the summer camp, and I did not know anybody. I was sitting under a big tree, looking at my phone, because I was too shy to speak.\n\nSuddenly, a boy with a football sat next to me. His name was Nasser, and he asked me to play. I was nervous, but I said yes. We were playing when a group of other boys joined us.\n\nIn the evening, we sat around the fire and told stories. I laughed a lot, and I forgot that I had felt alone. The next morning, Nasser woke me up early, and we went swimming together. That day was the start of a wonderful friendship.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Tariq (subject: Culture Day). Write a reply of at least 100 words.",
+    "Email: Hi! My school is holding a Culture Day next week, and every student must talk about a family tradition. I'm not sure which one to choose! What traditions does your family have? Which one is your favourite? Could you also suggest some food I can bring to share? Thanks! Tariq",
+    "In your reply, you must:",
+    "- say hello and thank him",
+    "- describe two traditions in your family",
+    "- say which one is your favourite and why",
+    "- suggest some food",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Tariq,\n\nThanks for your message. Culture Day sounds fantastic!\n\nMy family has many traditions. Every Friday, we have lunch at my grandparents' house, and all my cousins come too. We also drink Omani coffee with dates when guests visit us.\n\nMy favourite tradition is the Friday lunch. I really like it because everybody sits together and talks for hours. I'm also very close to my grandfather, who always tells us stories about the old days.\n\nFor your Culture Day, you could bring halwa, which is a traditional sweet. How about making some small cakes with dates as well? Everyone will love them.\n\nGood luck, and write back soon!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

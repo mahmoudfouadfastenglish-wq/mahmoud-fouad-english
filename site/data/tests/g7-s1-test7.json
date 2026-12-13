@@ -1,0 +1,642 @@
+{
+ "id": "g7-s1-test7",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 7",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 7",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer."
+   ],
+   "audio": "audio/g7-s1-test7-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Where did the first speaker go for their birthday?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The speaker says the family went bowling for the birthday. The answer is B, the bowling alley.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test7-l1-q1-a.png",
+      "img/g7-s1-test7-l1-q1-b.png",
+      "img/g7-s1-test7-l1-q1-c.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Which animal did the second speaker choose for the project?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The animal starts as a caterpillar and comes out with big coloured wings, so it is a butterfly. The answer is C (the butterfly).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test7-l1-q2-a.png",
+      "img/g7-s1-test7-l1-q2-c.png",
+      "img/g7-s1-test7-l1-q2-b.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "What did the third speaker leave at home?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The speaker forgot the white cable for the phone, so the answer is B (the charger).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test7-l1-q3-a.png",
+      "img/g7-s1-test7-l1-q3-b.png",
+      "img/g7-s1-test7-l1-q3-c.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "Where is the fourth speaker's class going next month?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "They are going to a dark building with a round roof where the planets are shown, which is a planetarium. The answer is B (the planetarium).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test7-l1-q4-b.png",
+      "img/g7-s1-test7-l1-q4-a.png",
+      "img/g7-s1-test7-l1-q4-c.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "What was the weather like in the mountains for the fifth speaker?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The speaker describes orange leaves falling and cool air, which is autumn. The answer is B (the autumn picture).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test7-l1-q5-a.png",
+      "img/g7-s1-test7-l1-q5-b.png",
+      "img/g7-s1-test7-l1-q5-c.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Huda and her teacher. Listen, and for each item, shade in the bubble to show whether the sentence is True or False."
+   ],
+   "audio": "audio/g7-s1-test7-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Three students from one class can enter the competition.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The teacher says: \"Three, and they must work in pairs or alone.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Students must write about water or plants.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The teacher says: \"You must choose a question about water or about plants\". The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "Students can copy information from a book.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The teacher says: \"You cannot just copy information from a book.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "The work must be given before the twenty-fifth of November.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The teacher says: \"Before the twenty-fifth of November.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "The students will miss two days of lessons.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The teacher says: \"Only one afternoon.\" The sentence is false.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "My uncle is a fisherman, and I go with him. We usually (1) ______ at four. Last Friday the sea was (2) ______ than in summer. He has worked on the water (3) ______ twenty years, and he says a good fisherman must be (4) ______. We pulled the nets in, and there were more (5) ______ than we could carry. We saw a big ship (6) ______ near the harbour. \"If the wind gets stronger, we (7) ______ go home early,\" he said. He said I (8) ______ return. My aunt (9) ______ waiting for us. I would like to (10) ______ a fisherman one day.",
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "leaves",
+      "leaving",
+      "leave"
+     ],
+     "answer": 2,
+     "answerText": "leave",
+     "explanation": "After \"we\" we use the base form in the present simple: \"we usually leave\".",
+     "star": false
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "roughest",
+      "rough",
+      "rougher"
+     ],
+     "answer": 2,
+     "answerText": "rougher",
+     "explanation": "We compare the sea on Friday with the summer, so we use the comparative \"rougher\".",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "since",
+      "during",
+      "for"
+     ],
+     "answer": 2,
+     "answerText": "for",
+     "explanation": "With a period of time we use \"for\": \"for twenty years\".",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "careful",
+      "carefully",
+      "care"
+     ],
+     "answer": 0,
+     "answerText": "careful",
+     "explanation": "After \"be\" we need an adjective: \"must be careful\".",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "fish",
+      "fishes",
+      "fishing"
+     ],
+     "answer": 0,
+     "answerText": "fish",
+     "explanation": "\"Fish\" is the plural we need here: \"more fish than we could carry\".",
+     "star": false
+    },
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "waited",
+      "waits",
+      "waiting"
+     ],
+     "answer": 2,
+     "answerText": "waiting",
+     "explanation": "After \"saw\" we can use the -ing form for an action in progress: \"a big ship waiting near the harbour\".",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "will",
+      "would",
+      "were"
+     ],
+     "answer": 0,
+     "answerText": "will",
+     "explanation": "In the first conditional we use \"will\": \"If the wind gets stronger, we will go home early\".",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "must",
+      "could",
+      "shouldn't"
+     ],
+     "answer": 1,
+     "answerText": "could",
+     "explanation": "\"could\" shows that it is possible: \"you could come again next week\".",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "were",
+      "is",
+      "was"
+     ],
+     "answer": 2,
+     "answerText": "was",
+     "explanation": "\"My aunt\" is singular and the story is in the past, so \"was\" is correct.",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "be",
+      "being",
+      "been"
+     ],
+     "answer": 0,
+     "answerText": "be",
+     "explanation": "After \"would like to\" we use the base form: \"to be a fisherman\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. He should take the number 12 bus from the station. It stops outside the hospital, and the journey takes about fifteen minutes."
+    },
+    {
+     "id": "B",
+     "text": "B. She could join the school reading club. They meet on Sundays in the library and choose a different book every month."
+    },
+    {
+     "id": "C",
+     "text": "C. They can buy their tickets online. Children under twelve pay nothing, and there are family tickets for two adults and three children."
+    },
+    {
+     "id": "D",
+     "text": "D. You should speak to the school nurse. She will check your eyes and tell you if you need to sit nearer the board."
+    },
+    {
+     "id": "E",
+     "text": "E. He ought to take his bicycle to the shop near the mosque. The man there repairs wheels in one day and it is not expensive."
+    },
+    {
+     "id": "F",
+     "text": "F. She needs to bring her passport and two photographs to the office. The card will be ready in ten days."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Said's bicycle has a flat wheel and he needs it for school on Monday. The tyre went flat on his way home.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Said needs a wheel repaired quickly, which is text E.",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Maha cannot see the writing on the board clearly and her head hurts in class. It is harder to read from the back row.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Maha needs her eyes checked by the nurse, which is text D.",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Mr Ali is taking his family of five to the water park and wants to save money. He wants to buy the tickets before Saturday.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The family needs cheap tickets, which is text C.",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "Amna wants to read more books this year and would like other people to help her choose. She enjoys talking about stories with friends.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Amna should join the reading club, which is text B.",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "Yousuf has a doctor's appointment at the hospital and he has no car. His appointment is early in the morning.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Yousuf needs a bus to the hospital, which is text A.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "The library on wheels",
+   "passage": "When I moved to a mountain village, I found there was no library. Instead, a small blue bus brings books to the children every two weeks. The bus is called the mobile library, and it has about one thousand books inside. Two shelves are for stories, one shelf is for books about science, and a small box at the back holds books in English. The driver, Mr Salim, has worked on the bus for eight years. He stops in each village for three hours, and children come with their families to choose two books each. They can keep the books for a month. On my first visit, I chose a story about a horse and read it in the shade before taking it home. The village teachers say that reading has improved since the bus started coming, and more children now finish their homework. The bus also carries paper and pencils for the small school in each village. If they are late, they pay nothing, but they cannot take a new book until the old one comes back. Last year the bus travelled forty thousand kilometres. When the bus came back, I ran down the road with my finished book. Mr Salim smiled. He said that was the best part of his job.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "How often does the bus visit each village?",
+     "type": "short",
+     "accept": [
+      "every two weeks",
+      "two weeks",
+      "every 2 weeks"
+     ],
+     "answerText": "every two weeks",
+     "explanation": "The text says the bus brings books \"every two weeks\".",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "How many books are inside the bus?",
+     "type": "short",
+     "accept": [
+      "about one thousand",
+      "one thousand",
+      "1000",
+      "about 1000",
+      "a thousand"
+     ],
+     "answerText": "about one thousand",
+     "explanation": "The text says it has \"about one thousand books inside\".",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "How long has Mr Salim worked on the bus?",
+     "type": "short",
+     "accept": [
+      "eight years",
+      "8 years",
+      "for eight years"
+     ],
+     "answerText": "eight years",
+     "explanation": "The text says he \"has worked on the bus for eight years\".",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "How many books can each child choose?",
+     "type": "short",
+     "accept": [
+      "two",
+      "2",
+      "two books",
+      "2 books"
+     ],
+     "answerText": "two",
+     "explanation": "The text says children \"choose two books each\".",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "How far did the bus travel last year?",
+     "type": "short",
+     "accept": [
+      "forty thousand kilometres",
+      "40,000 kilometres",
+      "forty thousand kilometers",
+      "40000 kilometres",
+      "40 thousand kilometres"
+     ],
+     "answerText": "forty thousand kilometres",
+     "explanation": "The text says: \"Last year the bus travelled forty thousand kilometres.\"",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Al Baleed Park, Salalah:",
+    "old city / near the sea / in the south of Oman",
+    "visitors / walk / between old stones and trees",
+    "museum / inside the park / old objects from the ships",
+    "good time / after four o'clock / not hot",
+    "families / bring food / sit on the grass",
+    "people say / quiet / beautiful place"
+   ],
+   "type": "writing",
+   "model": "Al Baleed Park is an old city near the sea in the south of Oman, not far from Salalah. Visitors walk slowly between the old stones and the tall trees, and they can read about the history of the city on small signs. Inside the park there is a museum with old objects from the ships that came to this coast hundreds of years ago. The good time to go is after four o'clock, when the sun is not hot and the light is soft. Families bring food and sit on the grass, and children play near the water. Many people say it is a quiet and beautiful place, and I agree with them.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Your English-speaking friend Sam wants to know about a person you admire. Write an email to Sam. Say who the person is, what they do, why you admire them and what you have learned from them."
+   ],
+   "type": "writing",
+   "model": "Hi Sam,\n\nYou asked me about someone I admire. The person I admire most is my aunt Fatma, my mother's older sister. She is a nurse at the hospital in our town, and she works four days a week. In the evening she still finds time to help my cousins with their homework. I admire her because she is kind and patient. Once, during a busy night, she sat with a patient who had no visitors and talked to him until he felt better. She has taught me that listening to someone can make a real difference. Is there someone you admire?\n\nWrite back soon,\nAli",
+   "teacherNote": "Mark on the SAH five-level rating scale: task fulfilment, organisation, grammar and vocabulary, and spelling. The response should be an email of at least 80 words.",
+   "items": []
+  }
+ ]
+}

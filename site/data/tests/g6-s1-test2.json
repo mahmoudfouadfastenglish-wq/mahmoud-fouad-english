@@ -1,0 +1,694 @@
+{
+ "id": "g6-s1-test2",
+ "grade": 6,
+ "semester": 1,
+ "title": "Grade 6 - Semester 1 - Practice Test 2",
+ "titleAr": "الصف السادس - الفصل الأول - اختبار تدريبي 2",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match each dialogue with the correct picture (A–F). There is ONE extra picture. For each dialogue, shade in the bubble under the correct picture."
+   ],
+   "audio": "audio/g6-s1-test2-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Dialogue 1: which picture matches?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Ali is going cycling along the beach road with his cousins, so picture A is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-l1-pic-a.png",
+      "img/g6-s1-test2-l1-pic-b.png",
+      "img/g6-s1-test2-l1-pic-c.png",
+      "img/g6-s1-test2-l1-pic-d.png",
+      "img/g6-s1-test2-l1-pic-e.png",
+      "img/g6-s1-test2-l1-pic-f.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Dialogue 2: which picture matches?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Hana and her class are playing volleyball in the garden, so picture E is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-l1-pic-a.png",
+      "img/g6-s1-test2-l1-pic-b.png",
+      "img/g6-s1-test2-l1-pic-c.png",
+      "img/g6-s1-test2-l1-pic-d.png",
+      "img/g6-s1-test2-l1-pic-e.png",
+      "img/g6-s1-test2-l1-pic-f.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Dialogue 3: which picture matches?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Majid is typing a password on the computer, so picture D is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-l1-pic-a.png",
+      "img/g6-s1-test2-l1-pic-b.png",
+      "img/g6-s1-test2-l1-pic-c.png",
+      "img/g6-s1-test2-l1-pic-d.png",
+      "img/g6-s1-test2-l1-pic-e.png",
+      "img/g6-s1-test2-l1-pic-f.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Dialogue 4: which picture matches?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The nurse is asking the way to the hospital, so picture E is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-l1-pic-a.png",
+      "img/g6-s1-test2-l1-pic-b.png",
+      "img/g6-s1-test2-l1-pic-c.png",
+      "img/g6-s1-test2-l1-pic-d.png",
+      "img/g6-s1-test2-l1-pic-f.png",
+      "img/g6-s1-test2-l1-pic-e.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Dialogue 5: which picture matches?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Rana is writing in her diary about her day, so picture C is the match.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-l1-pic-a.png",
+      "img/g6-s1-test2-l1-pic-c.png",
+      "img/g6-s1-test2-l1-pic-b.png",
+      "img/g6-s1-test2-l1-pic-d.png",
+      "img/g6-s1-test2-l1-pic-e.png",
+      "img/g6-s1-test2-l1-pic-f.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear an interview with a young inventor. Listen, and shade in the bubble next to the correct option."
+   ],
+   "audio": "audio/g6-s1-test2-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "What does Salma's app help children to do?",
+     "options": [
+      "Learn new words.",
+      "Remember their homework.",
+      "Play music."
+     ],
+     "answer": 1,
+     "answerText": "Remember their homework.",
+     "explanation": "Salma's app helps children to remember their homework.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "When does the app send a message?",
+     "options": [
+      "In the morning.",
+      "At lunchtime.",
+      "In the evening."
+     ],
+     "answer": 2,
+     "answerText": "In the evening.",
+     "explanation": "The app sends a message in the evening.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Who showed Salma some videos?",
+     "options": [
+      "Her teacher.",
+      "Her friend.",
+      "Her uncle."
+     ],
+     "answer": 2,
+     "answerText": "Her uncle.",
+     "explanation": "Her uncle showed her some videos online.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "How long did she practise?",
+     "options": [
+      "Six weeks.",
+      "Six months.",
+      "Six years."
+     ],
+     "answer": 1,
+     "answerText": "Six months.",
+     "explanation": "She practised every weekend for six months.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What will her next app have?",
+     "options": [
+      "Bright pictures, funny voice.",
+      "A long game list.",
+      "A quiet clock."
+     ],
+     "answer": 0,
+     "answerText": "Bright pictures, funny voice.",
+     "explanation": "Her next app will have bright pictures and a funny voice.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    11,
+    15
+   ],
+   "intro": [
+    "Look at the five pictures. For each word, shade in the bubble under the picture that shows it. On paper you write the word."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "Which picture shows: speaker?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Picture A shows a speaker, so the word is speaker.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-vcb-a.png",
+      "img/g6-s1-test2-vcb-b.png",
+      "img/g6-s1-test2-vcb-c.png",
+      "img/g6-s1-test2-vcb-d.png",
+      "img/g6-s1-test2-vcb-e.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "Which picture shows: headphones?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Picture B shows a pair of headphones, so the word is headphones.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-vcb-a.png",
+      "img/g6-s1-test2-vcb-b.png",
+      "img/g6-s1-test2-vcb-c.png",
+      "img/g6-s1-test2-vcb-d.png",
+      "img/g6-s1-test2-vcb-e.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "Which picture shows: stadium?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Picture C shows a stadium, so the word is stadium.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-vcb-a.png",
+      "img/g6-s1-test2-vcb-b.png",
+      "img/g6-s1-test2-vcb-c.png",
+      "img/g6-s1-test2-vcb-d.png",
+      "img/g6-s1-test2-vcb-e.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "Which picture shows: palace?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Picture D shows a palace, so the word is palace.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-vcb-a.png",
+      "img/g6-s1-test2-vcb-b.png",
+      "img/g6-s1-test2-vcb-c.png",
+      "img/g6-s1-test2-vcb-d.png",
+      "img/g6-s1-test2-vcb-e.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "Which picture shows: puzzle?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Picture E shows a jigsaw puzzle, so the word is puzzle.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g6-s1-test2-vcb-a.png",
+      "img/g6-s1-test2-vcb-b.png",
+      "img/g6-s1-test2-vcb-c.png",
+      "img/g6-s1-test2-vcb-d.png",
+      "img/g6-s1-test2-vcb-e.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "Read the sentences. For each gap, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "stem": "Hamad ______ like doing puzzles. He prefers video games.",
+     "options": [
+      "don't",
+      "doesn't"
+     ],
+     "answer": 1,
+     "answerText": "doesn't",
+     "explanation": "Hamad is one person, so the negative is doesn't.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "Nora is ______ a photo of the sunset at the moment.",
+     "options": [
+      "taking",
+      "takes"
+     ],
+     "answer": 0,
+     "answerText": "taking",
+     "explanation": "At the moment shows the action is happening now, so we use is taking.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "When we were young, we ______ go to bed early.",
+     "options": [
+      "have to",
+      "had to"
+     ],
+     "answer": 1,
+     "answerText": "had to",
+     "explanation": "When we were young is in the past, so we use had to.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "My sister draws ______ than me.",
+     "options": [
+      "carefuller",
+      "more carefully"
+     ],
+     "answer": 1,
+     "answerText": "more carefully",
+     "explanation": "Carefully is an adverb, so the comparative is more carefully.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "That is the man ______ fixed my laptop.",
+     "options": [
+      "who",
+      "where"
+     ],
+     "answer": 0,
+     "answerText": "who",
+     "explanation": "We use who for a person, so who is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "Read the three short texts (A–C). Match each statement with the correct text. For each statement, shade in the bubble under the correct option."
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. Last summer, I went to a big sports centre with my cousin. There were two swimming pools, a hockey field and a gym. We played table tennis for two hours and drank cold juice in the cafe. I was tired, but it was the best day of my holiday."
+    },
+    {
+     "id": "B",
+     "text": "B. My grandfather lives in a small apartment building near the harbour. His flat is on the third floor, so he takes the lift every day. From his window, I can see ships, fishermen and many birds. I visit him every Friday and we have tea together."
+    },
+    {
+     "id": "C",
+     "text": "C. My school is next to a huge factory that makes bottles. In the morning, we can hear the loud machines. Yesterday our teacher took us inside the building, and we watched workers filling the bottles. It was noisy, but I learned a lot about how things are made."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "This person went there on holiday.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says it was the best day of the person's holiday.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "This person goes upstairs without using the stairs.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says the person takes the lift to the third floor every day.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "This place makes things in large numbers.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says the factory makes bottles in large numbers.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "This person played a sport indoors.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says they played table tennis for two hours.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "This person visits someone every week.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says the person visits him every Friday.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    26,
+    30
+   ],
+   "intro": [
+    "Read the text. For each statement, shade in the bubble to show whether it is True or False."
+   ],
+   "passageTitle": "Our class trip to the old fort",
+   "passage": "On Wednesday, class 6B visited the old fort in Nizwa. The teachers organised two buses, and the trip took one hour. When the buses arrived, it was very hot, so everybody put on a hat. A guide met the children at the entrance and told them about the history of the fort. It has a big round tower and a long dark corridor. Some pupils were afraid, but Hanan held her friend's hand. In the middle of the tour, it began to rain, which is unusual in summer. They stood under the roof and waited ten minutes. After that, the sun came out again. At lunchtime, the class ate sandwiches in a nearby garden. Then the pupils bought small gifts from a shop. They arrived at school at three o'clock and told their parents about the day.",
+   "items": [
+    {
+     "n": 26,
+     "stem": "The journey to the fort took two hours.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The trip took one hour.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "The guide met the children at the entrance.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "A guide met the children at the entrance.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Hanan held her friend's hand at the fort.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Hanan held her friend's hand.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "It rained while the class was having lunch.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "It began to rain in the middle of the tour, not at lunchtime.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "The pupils arrived back at school at three o'clock.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "They arrived at school at three o'clock.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Look at the three pictures. Write a story of at least 50 words. Use ALL the words in the box.",
+    "Words: laptop, printer, project, fix, smile"
+   ],
+   "type": "writing",
+   "img": "img/g6-s1-test2-w1.png",
+   "model": "Last Sunday, Maha wanted to print her school project. She turned on her laptop, but the printer did not work. Maha was worried because she had to give the project to her teacher the next day. Her father heard the problem and came to help. He fixed the printer carefully with a small tool. After ten minutes, it started to work. Maha printed her project and smiled. She thanked her father and went to bed happily.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 50 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 50 words.",
+    "You watched a video or used a website last week. Write a short review of it for your class blog. Say what it is, what you can learn or do with it, and what is good and bad about it. Say if you would tell your friends to use it."
+   ],
+   "type": "writing",
+   "model": "Last week I watched a video about space on a children's website. It shows planets, stars and rockets with beautiful pictures. You can learn many new facts, and the speaker talks clearly, so it is easy to understand. The good thing is that it is free and short. The bad thing is that there are too many adverts at the start. I enjoyed it very much and watched it twice. I would tell my friends to watch it, because it is interesting and helps you with science.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 50 words.",
+   "items": []
+  }
+ ]
+}

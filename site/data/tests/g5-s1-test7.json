@@ -1,0 +1,720 @@
+{
+ "id": "g5-s1-test7",
+ "grade": 5,
+ "semester": 1,
+ "title": "Grade 5 - Semester 1 - Practice Test 7",
+ "titleAr": "الصف الخامس - الفصل الأول - اختبار تدريبي 7",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 90,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short dialogues. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option. You will hear each dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test7-l1.mp3",
+   "pictures": [
+    "img/g5-s1-test7-l1-a.png",
+    "img/g5-s1-test7-l1-b.png",
+    "img/g5-s1-test7-l1-c.png",
+    "img/g5-s1-test7-l1-d.png",
+    "img/g5-s1-test7-l1-e.png",
+    "img/g5-s1-test7-l1-f.png"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Dialogue 1",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "In dialogue 1 the speakers talk about a girl posting a letter in a red postbox. So the answer is A.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-l1-a.png",
+      "img/g5-s1-test7-l1-b.png",
+      "img/g5-s1-test7-l1-c.png",
+      "img/g5-s1-test7-l1-d.png",
+      "img/g5-s1-test7-l1-e.png",
+      "img/g5-s1-test7-l1-f.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Dialogue 2",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "In dialogue 2 the speakers talk about a boy sending an email on a tablet. So the answer is C.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-l1-a.png",
+      "img/g5-s1-test7-l1-b.png",
+      "img/g5-s1-test7-l1-c.png",
+      "img/g5-s1-test7-l1-d.png",
+      "img/g5-s1-test7-l1-e.png",
+      "img/g5-s1-test7-l1-f.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "Dialogue 3",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "In dialogue 3 the speakers talk about a girl making a sandwich in a kitchen. So the answer is F.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-l1-a.png",
+      "img/g5-s1-test7-l1-b.png",
+      "img/g5-s1-test7-l1-c.png",
+      "img/g5-s1-test7-l1-d.png",
+      "img/g5-s1-test7-l1-e.png",
+      "img/g5-s1-test7-l1-f.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "Dialogue 4",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "In dialogue 4 the speakers talk about a boy winning a running race at school with a medal. So the answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-l1-a.png",
+      "img/g5-s1-test7-l1-b.png",
+      "img/g5-s1-test7-l1-c.png",
+      "img/g5-s1-test7-l1-d.png",
+      "img/g5-s1-test7-l1-e.png",
+      "img/g5-s1-test7-l1-f.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "Dialogue 5",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "In dialogue 5 the speakers talk about an old telephone on a table. So the answer is D.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-l1-a.png",
+      "img/g5-s1-test7-l1-b.png",
+      "img/g5-s1-test7-l1-c.png",
+      "img/g5-s1-test7-l1-d.png",
+      "img/g5-s1-test7-l1-e.png",
+      "img/g5-s1-test7-l1-f.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Miss Amal and Yousuf. Listen, and for each item, shade in the bubble next to the correct option. You will hear the dialogue twice."
+   ],
+   "audio": "audio/g5-s1-test7-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Yousuf was not in class yesterday because he ____.",
+     "type": "mcq",
+     "options": [
+      "was on a trip",
+      "had a bad cold",
+      "went to the library"
+     ],
+     "answer": 1,
+     "answerText": "had a bad cold",
+     "explanation": "Yousuf says: \"I had a bad cold, and my father took me to the doctor.\" The answer is had a bad cold.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Library day is ____.",
+     "type": "mcq",
+     "options": [
+      "tomorrow",
+      "next week",
+      "on Friday"
+     ],
+     "answer": 0,
+     "answerText": "tomorrow",
+     "explanation": "Miss Amal says: \"Tomorrow is our library day, and I want you to help me.\" The answer is tomorrow.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "They will start at ____.",
+     "type": "mcq",
+     "options": [
+      "eight o'clock",
+      "nine o'clock",
+      "ten o'clock"
+     ],
+     "answer": 1,
+     "answerText": "nine o'clock",
+     "explanation": "Miss Amal says: \"At nine o'clock, after the first lesson.\" The answer is nine o'clock.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "There are ____ new books.",
+     "type": "mcq",
+     "options": [
+      "eighteen",
+      "twenty",
+      "twenty-eight"
+     ],
+     "answer": 2,
+     "answerText": "twenty-eight",
+     "explanation": "Miss Amal says: \"Twenty-eight. They are stories about animals and about life in the sea.\" The answer is twenty-eight.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "Yousuf must bring the book back in ____.",
+     "type": "mcq",
+     "options": [
+      "one week",
+      "two days",
+      "one month"
+     ],
+     "answer": 0,
+     "answerText": "one week",
+     "explanation": "Miss Amal says: \"you must bring it back in one week.\" The answer is one week.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the pictures with the words. For each picture, shade in the bubble under the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "mobile phone",
+      "CD player",
+      "keyboard",
+      "moustache",
+      "curly hair",
+      "computer mouse"
+     ],
+     "answer": 5,
+     "answerText": "computer mouse",
+     "explanation": "The picture shows a computer mouse with a cable. The word is 'computer mouse'.",
+     "star": false,
+     "img": "img/g5-s1-test7-vcb-a.png"
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "mobile phone",
+      "CD player",
+      "keyboard",
+      "moustache",
+      "curly hair",
+      "computer mouse"
+     ],
+     "answer": 0,
+     "answerText": "mobile phone",
+     "explanation": "The picture shows a mobile phone on a table. The word is 'mobile phone'.",
+     "star": false,
+     "img": "img/g5-s1-test7-vcb-b.png"
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "mobile phone",
+      "CD player",
+      "keyboard",
+      "moustache",
+      "curly hair",
+      "computer mouse"
+     ],
+     "answer": 1,
+     "answerText": "CD player",
+     "explanation": "The picture shows a CD player with earphones. The word is 'CD player'.",
+     "star": false,
+     "img": "img/g5-s1-test7-vcb-c.png"
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "mobile phone",
+      "CD player",
+      "keyboard",
+      "moustache",
+      "curly hair",
+      "computer mouse"
+     ],
+     "answer": 4,
+     "answerText": "curly hair",
+     "explanation": "The picture shows a girl with long curly hair. The word is 'curly hair'.",
+     "star": false,
+     "img": "img/g5-s1-test7-vcb-d.png"
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "mobile phone",
+      "CD player",
+      "keyboard",
+      "moustache",
+      "curly hair",
+      "computer mouse"
+     ],
+     "answer": 3,
+     "answerText": "moustache",
+     "explanation": "The picture shows a man with a big moustache. The word is 'moustache'.",
+     "star": false,
+     "img": "img/g5-s1-test7-vcb-e.png"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "This is the ____ book in the library.",
+     "type": "mcq",
+     "options": [
+      "older",
+      "oldest"
+     ],
+     "answer": 1,
+     "answerText": "oldest",
+     "explanation": "We compare more than two things, so we use the superlative: oldest. The answer is oldest.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "____ you see the doctor yesterday?",
+     "type": "mcq",
+     "options": [
+      "Do",
+      "Did"
+     ],
+     "answer": 1,
+     "answerText": "Did",
+     "explanation": "The sentence is about yesterday, so we use \"Did\" for the past simple question. The answer is Did.",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "Next week we ____ visit our grandmother in Nizwa.",
+     "type": "mcq",
+     "options": [
+      "are going to",
+      "went to"
+     ],
+     "answer": 0,
+     "answerText": "are going to",
+     "explanation": "\"Next week\" is the future, so we use \"are going to\". The answer is are going to.",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "The bag ____ is on the chair belongs to me.",
+     "type": "mcq",
+     "options": [
+      "which",
+      "who"
+     ],
+     "answer": 0,
+     "answerText": "which",
+     "explanation": "We use \"which\" for a thing. The answer is which.",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "You ____ eat in the classroom. It is not allowed.",
+     "type": "mcq",
+     "options": [
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": 0,
+     "answerText": "mustn't",
+     "explanation": "\"mustn't\" means it is not allowed. The answer is mustn't.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the texts with the pictures. For each text, shade in the bubble under the correct option."
+   ],
+   "pictures": [
+    "img/g5-s1-test7-rdg1-a.png",
+    "img/g5-s1-test7-rdg1-b.png",
+    "img/g5-s1-test7-rdg1-c.png",
+    "img/g5-s1-test7-rdg1-d.png",
+    "img/g5-s1-test7-rdg1-e.png"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Our team won the game on Thursday. We clapped as the captain held up the big silver cup.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The text matches picture C: a boy holding up a trophy.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-rdg1-a.png",
+      "img/g5-s1-test7-rdg1-b.png",
+      "img/g5-s1-test7-rdg1-c.png",
+      "img/g5-s1-test7-rdg1-d.png",
+      "img/g5-s1-test7-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "My brother's phone needed a new cover. We went to a shop and chose a blue one.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The text matches picture A: a boy choosing a blue phone cover at a shop.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-rdg1-a.png",
+      "img/g5-s1-test7-rdg1-b.png",
+      "img/g5-s1-test7-rdg1-c.png",
+      "img/g5-s1-test7-rdg1-d.png",
+      "img/g5-s1-test7-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Salma visited the museum with her class. She bought a postcard with a photo of an old fort.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The text matches picture E: a girl holding a postcard showing a fort.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-rdg1-a.png",
+      "img/g5-s1-test7-rdg1-b.png",
+      "img/g5-s1-test7-rdg1-c.png",
+      "img/g5-s1-test7-rdg1-d.png",
+      "img/g5-s1-test7-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "Nasser wants to be a scientist. He reads a blog about space every night on his laptop.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The text matches picture B: a boy reading a science blog on a laptop.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-rdg1-a.png",
+      "img/g5-s1-test7-rdg1-b.png",
+      "img/g5-s1-test7-rdg1-c.png",
+      "img/g5-s1-test7-rdg1-d.png",
+      "img/g5-s1-test7-rdg1-e.png"
+     ]
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "My grandfather never writes emails. He writes letters to his old friend with a pen and a bottle of ink.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The text matches picture D: a man writing with an old pen.",
+     "star": false,
+     "imgOptions": [
+      "img/g5-s1-test7-rdg1-a.png",
+      "img/g5-s1-test7-rdg1-b.png",
+      "img/g5-s1-test7-rdg1-c.png",
+      "img/g5-s1-test7-rdg1-d.png",
+      "img/g5-s1-test7-rdg1-e.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option."
+   ],
+   "passageTitle": "The bird in the classroom",
+   "passage": "On Monday morning, a small bird flew into our classroom through the open window. The children were surprised. Some of them laughed. The bird sat on top of the cupboard. Miss Huda asked the children to be quiet, and she opened the other window too. The bird stayed on the cupboard for ten minutes, then flew down to the floor. It looked tired and afraid. Ali put some water in a small dish and left it on the table. The bird drank the water, looked at the window and flew out into the playground. The children clapped quietly. Miss Huda said that we should help birds that come inside, but we should never try to catch them.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "The bird came into the classroom through the door.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The bird flew in through the open window.",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "Miss Huda told the children to be quiet.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Miss Huda asked the children to be quiet.",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "The bird sat on the cupboard for ten minutes.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The bird stayed on the cupboard for ten minutes.",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "Ali gave the bird some bread.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Ali gave the bird water, not bread.",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "Miss Huda said children should catch birds.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Miss Huda said children should never try to catch birds that come inside.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a descriptive text of at least 40 words on the following topic:",
+    "Describe your favourite food",
+    "Use these questions to plan your writing:",
+    "what the food is",
+    "what it looks and tastes like",
+    "when you eat it",
+    "why you like it"
+   ],
+   "type": "writing",
+   "model": "My favourite food is rice with chicken and a little lemon. It is white and yellow, and it smells of spices. My mother cooks it on Fridays, and the whole house smells wonderful. We eat it together on a big dish in the sitting room. It tastes hot and a little sour, and I like to put some salad next to it. I like this food because my mother makes it with her hands and because we all eat together. My grandmother cooks it too, but my mother's food is the best.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 40 words.",
+    "Situation: Your grandmother lives in Nizwa. She asked you about your last visit to her house.",
+    "Task: Write an email to your grandmother. Say who came with you, what you did at her house and what you liked best."
+   ],
+   "type": "writing",
+   "model": "Dear Grandmother,\n\nI hope you are well. I want to tell you about our visit to your house last Friday.\n\nMy mother and my two brothers came with me. We arrived at eleven o'clock and helped my uncle in the garden. After lunch, we sat with you in the big room, and you told us a story about your childhood.\n\nI liked the dates and the coffee best. Thank you for the lovely day.\n\nLove,\nSalma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale. At least 40 words.",
+   "items": []
+  }
+ ]
+}

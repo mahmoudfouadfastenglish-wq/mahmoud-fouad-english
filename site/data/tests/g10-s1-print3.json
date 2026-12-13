@@ -1,0 +1,789 @@
+{
+ "id": "g10-s1-print3",
+ "grade": 10,
+ "semester": 1,
+ "title": "Mock Exams G.10 Sem.1 - Mock 3",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 3",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between Laila and Ibrahim. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "The students can choose the Sumerians, the Greeks or the ______.",
+     "options": [
+      "Romans",
+      "Egyptians",
+      "Persians"
+     ],
+     "answer": 0,
+     "answerText": "Romans",
+     "explanation": "Mr. Salem said they can choose the Sumerians, the Greeks or the Romans.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "The Sumerians lived in a region called ______.",
+     "options": [
+      "Mesopotamia",
+      "Arabia",
+      "Anatolia"
+     ],
+     "answer": 0,
+     "answerText": "Mesopotamia",
+     "explanation": "The Sumerians lived in Mesopotamia.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "The presentation must last ______ minutes.",
+     "options": [
+      "six",
+      "ten",
+      "sixteen"
+     ],
+     "answer": 1,
+     "answerText": "ten",
+     "explanation": "The presentation should be ten minutes long.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "The students must use at least ______ slides.",
+     "options": [
+      "six",
+      "ten",
+      "sixteen"
+     ],
+     "answer": 0,
+     "answerText": "six",
+     "explanation": "They must use at least six slides.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "Sumerian writing is called ______.",
+     "options": [
+      "hieroglyphs",
+      "cuneiform",
+      "alphabet"
+     ],
+     "answer": 1,
+     "answerText": "cuneiform",
+     "explanation": "The writing is called cuneiform.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "The students will present next ______.",
+     "options": [
+      "Monday",
+      "Wednesday",
+      "Thursday"
+     ],
+     "answer": 1,
+     "answerText": "Wednesday",
+     "explanation": "They present next Wednesday, in the second lesson.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "Ibrahim will come to Laila's house at ______ o'clock tomorrow.",
+     "options": [
+      "two",
+      "four",
+      "six"
+     ],
+     "answer": 1,
+     "answerText": "four",
+     "explanation": "Ibrahim says he will come at four o'clock.",
+     "type": "mcq",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-print3-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about heat waves.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "Task Two: Listen. For each item, indicate whether the statement is True or False.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "In which year did a terrible heat wave hit Europe?",
+     "type": "short",
+     "accept": [
+      "2003"
+     ],
+     "answerText": "2003",
+     "explanation": "The speaker says that in 2003 a terrible heat wave hit Europe.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "What are the first signs of heat illness? (List one)",
+     "type": "short",
+     "accept": [
+      "headache",
+      "dizziness",
+      "fast heartbeat",
+      "a very fast heartbeat"
+     ],
+     "answerText": "headache",
+     "explanation": "The first signs are headache, dizziness and a very fast heartbeat.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "Between which hours should people avoid going outside?",
+     "type": "short",
+     "accept": [
+      "eleven and three",
+      "11 and 3",
+      "between eleven and three",
+      "eleven in the morning and three in the afternoon",
+      "11 a.m. and 3 p.m."
+     ],
+     "answerText": "11 a.m. and 3 p.m.",
+     "explanation": "Avoid going outside between eleven in the morning and three in the afternoon.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "How hot can a parked car become in twenty minutes?",
+     "type": "short",
+     "accept": [
+      "60",
+      "sixty",
+      "sixty degrees",
+      "60 degrees"
+     ],
+     "answerText": "sixty degrees",
+     "explanation": "The temperature inside can reach sixty degrees in only twenty minutes.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "stem": "Heat waves are becoming less common.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. They are becoming more common because of climate change.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Older people who live alone were at special risk in 2003.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. Many who died were older people who lived alone.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "You should drink water only when you feel thirsty.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. The speaker says to drink plenty of water, even when you do not feel thirsty.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Governments can plant trees in cities to help.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. Governments can also help by planting trees in cities.",
+     "type": "tf",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-print3-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Many countries now invest in (16) ______ energy because oil and coal will not last forever. A solar (17) ______ changes sunlight into electricity, and wind turbines use the power of moving air. Some power stations use the heat inside the Earth, which is called (18) ______ energy. Other plants burn plant material to produce (19) ______ , a fuel for cars and buses. The main (20) ______ of these sources is that they are clean, so they do not harm the environment or increase global warming.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "stressful",
+      "dangerous",
+      "expensive",
+      "renewable"
+     ],
+     "answer": 3,
+     "answerText": "renewable",
+     "explanation": "Renewable energy comes from sources that do not run out.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "space",
+      "panel",
+      "steam",
+      "coal"
+     ],
+     "answer": 1,
+     "answerText": "panel",
+     "explanation": "A solar panel converts sunlight into electricity.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "kinetic",
+      "hydroelectric",
+      "geothermal",
+      "potential"
+     ],
+     "answer": 2,
+     "answerText": "geothermal",
+     "explanation": "Geothermal energy uses heat from inside the Earth.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "biofuel",
+      "oilfield",
+      "megawatt",
+      "capacity"
+     ],
+     "answer": 0,
+     "answerText": "biofuel",
+     "explanation": "Biofuel is a fuel that is made from living things or their waste.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "presentation",
+      "disadvantage",
+      "request",
+      "advantage"
+     ],
+     "answer": 3,
+     "answerText": "advantage",
+     "explanation": "An advantage is a good point of something.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  Why don't we (21) ______ (start / starting) our own YouTube channel about science?\nSpeaker B:  I think that's a great idea. Last month, I (22) ______ (do / did) make a short video, and my friends liked it.\nSpeaker A:  Really? Your video is (23) ______ (better than / more good than) mine. My first one was not as (24) ______ (more interesting / interesting) as yours.\nSpeaker B:  Don't worry. We can learn together, (25) ______ (but / and) we will practise every weekend.\nSpeaker A:  Perfect. Let's choose a name for the channel tomorrow.\nSpeaker B:  Good plan. I will bring a long list of ideas to school.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "start",
+      "starting"
+     ],
+     "answer": 0,
+     "answerText": "start",
+     "explanation": "After 'Why don't we' we use the base verb: start.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "do",
+      "did"
+     ],
+     "answer": 1,
+     "answerText": "did",
+     "explanation": "'Did' + base verb makes the past: I did make.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "better than",
+      "more good than"
+     ],
+     "answer": 0,
+     "answerText": "better than",
+     "explanation": "The comparative of 'good' is 'better'.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "more interesting",
+      "interesting"
+     ],
+     "answer": 1,
+     "answerText": "interesting",
+     "explanation": "'not as ... as' needs the base adjective: not as interesting as.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "but",
+      "and"
+     ],
+     "answer": 1,
+     "answerText": "and",
+     "explanation": "'And' adds information.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Tim Berners-Lee: The Man Who Gave Us the Web\nTim Berners-Lee was born in London in 1955. His parents were mathematicians who worked on some of the first commercial computers, so he grew up in a house where numbers, machines and ideas were part of daily life. As a boy, he built a small computer from old parts, and he loved train sets and electronics.\nHe studied physics at Oxford University and graduated in 1976. After that, he worked for several companies as a software engineer. In 1980, he spent six months at CERN, the European research centre for physics in Switzerland, where thousands of scientists from many countries worked. He noticed that they had great difficulty finding and sharing information, because every computer stored its documents in a different way.\nIn 1989, Tim wrote a proposal for a system that linked documents using hyperlinks, so that a user could click on a word and move to another page. His manager described the idea as vague but exciting and allowed him to continue. In 1990, Tim wrote the first web browser and the first web server, and in 1991, the first website was made public. It explained what the World Wide Web was and how to use it.\nA very important decision came in 1993. CERN announced that the technology of the web would be free for everybody, and nobody would have to pay to use it. Tim has always said that he did not want to become rich from the web, because he believed that it should belong to all humanity. In 1994, he founded the World Wide Web Consortium, a group that creates the standards that make websites work in the same way everywhere.\nToday, more than five billion people use the Internet. They read the news, watch videos, study online, publish blogs and talk to friends in other countries. In 2004, Tim was knighted by Queen Elizabeth II for his services to the global development of the Internet.\nTim is also worried about some problems of the modern web, such as fake news and the misuse of personal data. He encourages governments and companies to protect users and to keep the web open and safe.\nTim Berners-Lee's story shows that a simple idea, combined with generosity, can change the world. Every time we click on a link, we use his invention.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Tim Berners-Lee was born in ______.",
+     "options": [
+      "1955",
+      "1976",
+      "1989"
+     ],
+     "answer": 0,
+     "answerText": "1955",
+     "explanation": "Paragraph 1: born in London in 1955.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "Tim studied physics at ______ University.",
+     "options": [
+      "Oxford",
+      "Cambridge",
+      "London"
+     ],
+     "answer": 0,
+     "answerText": "Oxford",
+     "explanation": "Paragraph 2: Oxford University.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "In 1980, he spent six months at ______.",
+     "options": [
+      "CERN",
+      "MIT",
+      "a bank"
+     ],
+     "answer": 0,
+     "answerText": "CERN",
+     "explanation": "Paragraph 2: six months at CERN.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "The first website was made public in ______.",
+     "options": [
+      "1989",
+      "1990",
+      "1991"
+     ],
+     "answer": 2,
+     "answerText": "1991",
+     "explanation": "Paragraph 3: in 1991.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "CERN made the technology of the web free in ______.",
+     "options": [
+      "1991",
+      "1993",
+      "1994"
+     ],
+     "answer": 1,
+     "answerText": "1993",
+     "explanation": "Paragraph 4: a decision in 1993.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "Tim founded the World Wide Web Consortium in ______.",
+     "options": [
+      "1993",
+      "1994",
+      "2004"
+     ],
+     "answer": 1,
+     "answerText": "1994",
+     "explanation": "Paragraph 4: in 1994.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "Tim's parents worked on some of the first commercial ______.",
+     "type": "short",
+     "accept": [
+      "computers"
+     ],
+     "answerText": "computers",
+     "explanation": "Paragraph 1: the first commercial computers.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "Tim wrote a proposal in ______. (year)",
+     "type": "short",
+     "accept": [
+      "1989"
+     ],
+     "answerText": "1989",
+     "explanation": "Paragraph 3: in 1989, Tim wrote a proposal.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "More than ______ billion people use the Internet today. (number)",
+     "type": "short",
+     "accept": [
+      "five",
+      "5"
+     ],
+     "answerText": "five",
+     "explanation": "Paragraph 5: more than five billion.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Tim was ______ in 2004.",
+     "type": "short",
+     "accept": [
+      "knighted"
+     ],
+     "answerText": "knighted",
+     "explanation": "Paragraph 5: in 2004, Tim was knighted.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Many ancient peoples built great civilisations, but three of them are often described as the foundation of the modern world: the Sumerians, the Greeks and the Romans. In my opinion, all three gave us valuable gifts, and I would like to compare their achievements.\nThe Sumerians lived in Mesopotamia more than five thousand years ago. They invented writing, which they used to record laws, trade and stories on clay tablets. They also built the first cities, and they probably used the wheel earlier than most other peoples. Without writing, we would not know about the history of any civilisation.\nThe Greeks lived in a land of small city states. In the city of Athens, about two thousand five hundred years ago, they developed democracy, a system in which citizens vote to take decisions. The Greeks also made great progress in mathematics, medicine and philosophy, and they started the Olympic Games in 776 BC. Many of the words that we use in science, such as biology and geography, come from Greek, so we still speak a little of their language every day.\nThe Romans built an empire that covered the whole Mediterranean region. They constructed roads, bridges and aqueducts, which carried water to cities, and some of these buildings are still standing today. They also developed a system of laws, and many modern legal systems are based on it. The language of Rome, Latin, became the origin of Italian, French and Spanish.\nWhich of them gave the world the most? Some people say the Romans, because their roads and laws organised large societies. Others prefer the Greeks, because democracy and science changed the way people think. My own choice is the Sumerians. Writing was the first step for all other achievements, since without it, laws, books and schools could not exist.\nHowever, I admit that it is difficult to compare, because each people lived in a different place and in a different period. The three civilisations learned from each other, and each one used the discoveries of the previous peoples. The Greeks, for example, borrowed ideas from the Egyptians and the Mesopotamians, and the Romans borrowed many ideas from the Greeks.\nTo conclude, we should respect all ancient civilisations and learn from them. Their cities, laws, books and ideas are still part of our daily life, so understanding what they achieved helps us to understand our own world and to be proud of the common heritage of humanity.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "Where did the Sumerians live?",
+     "type": "short",
+     "accept": [
+      "Mesopotamia",
+      "in Mesopotamia"
+     ],
+     "answerText": "Mesopotamia",
+     "explanation": "Paragraph 2: in Mesopotamia.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "What did the Sumerians use to record laws and stories?",
+     "type": "short",
+     "accept": [
+      "clay tablets",
+      "tablets"
+     ],
+     "answerText": "clay tablets",
+     "explanation": "Paragraph 2: on clay tablets.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "In which Greek city did democracy develop?",
+     "type": "short",
+     "accept": [
+      "Athens",
+      "the city of Athens"
+     ],
+     "answerText": "Athens",
+     "explanation": "Paragraph 3: in the city of Athens.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "When did the Greeks start the Olympic Games?",
+     "type": "short",
+     "accept": [
+      "776 BC",
+      "776"
+     ],
+     "answerText": "776 BC",
+     "explanation": "Paragraph 3: in 776 BC.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What did Roman aqueducts carry to cities?",
+     "type": "short",
+     "accept": [
+      "water"
+     ],
+     "answerText": "water",
+     "explanation": "Paragraph 4: aqueducts carried water to cities.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "Which civilisation does the writer choose as the most important?",
+     "type": "short",
+     "accept": [
+      "the Sumerians",
+      "Sumerians",
+      "the Sumerian civilisation"
+     ],
+     "answerText": "the Sumerians",
+     "explanation": "Paragraph 5: my own choice is the Sumerians.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The Sumerians lived more than five thousand years ago.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. Paragraph 2.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "The Romans started the Olympic Games.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. Paragraph 3: the Greeks started them.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "Latin became the origin of Italian, French and Spanish.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "True. Paragraph 4.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer says that the three civilisations learned nothing from each other.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "False. Paragraph 6: they learned from each other.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The pie chart shows the types of renewable energy that one country used in 2026.\n\nSolar power is the largest type, and it represents 40% of the total. Wind power comes second with 30%, which is almost one third. Hydropower provides 15%, so it is smaller than wind by half. Geothermal energy makes up 10%, and biofuel is the smallest source, with only 5%.\n\nIt is clear that solar and wind power together provide 70% of the renewable energy, which means that most of the energy in this country comes from the sun and the air.\n\nIn conclusion, the chart shows that this country depends mainly on solar and wind energy, while geothermal energy and biofuel are used much less.",
+   "img": "img/g10-s1-print3-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Types of renewable energy used in one country in 2026 (%). Renewable: Solar 40, Wind 30, Hydropower 15, Geothermal 10, Biofuel 5"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. Your English-speaking friend Jo has asked you whether social media is good or bad for teenagers.",
+    "Task: Write an informal email to Jo about the advantages and disadvantages of social media.",
+    "You can include the following details.",
+    "- Two advantages of social media.",
+    "- Two disadvantages of social media.",
+    "- Your advice for using it well.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Jo,\n\nThanks for your message! You asked me about social media, so here is what I think.\n\nIn my opinion, it has both good and bad sides. The first advantage is that I can stay in touch with my cousins who live abroad, and the second is that I can learn new things from videos, for example how to cook or how to code. On the other hand, there are some disadvantages. I sometimes spend too much screen time and forget my homework, and I have also seen fake news that many people believed. My advice is to set a time limit for each app and to check the source of a story before you share it.\n\nWhat do you think? Write soon!\n\nBest wishes,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Informal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

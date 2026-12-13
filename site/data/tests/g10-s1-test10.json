@@ -1,0 +1,787 @@
+{
+ "id": "g10-s1-test10",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 10",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 10",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between Hessa and Majid. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "The volunteers clean the beach on ______.",
+     "options": [
+      "Saturdays",
+      "Fridays",
+      "Sundays"
+     ],
+     "answer": 0,
+     "answerText": "Saturdays",
+     "explanation": "Hessa says the volunteers clean the beach on Saturdays.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "Last Saturday, the volunteers collected more than ______ bags of rubbish.",
+     "options": [
+      "twenty",
+      "two thousand",
+      "two hundred"
+     ],
+     "answer": 2,
+     "answerText": "two hundred",
+     "explanation": "Last Saturday they collected more than two hundred bags of rubbish.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "The fishing nets are dangerous for ______.",
+     "options": [
+      "birds",
+      "turtles",
+      "tourists"
+     ],
+     "answer": 1,
+     "answerText": "turtles",
+     "explanation": "Fishing nets are dangerous for turtles, Hessa explains.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "The volunteers start work at ______ in the morning.",
+     "options": [
+      "six",
+      "eight",
+      "seven"
+     ],
+     "answer": 2,
+     "answerText": "seven",
+     "explanation": "The volunteers start work at seven in the morning.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "Volunteers must be at least ______ years old.",
+     "options": [
+      "four",
+      "fourteen",
+      "forty"
+     ],
+     "answer": 1,
+     "answerText": "fourteen",
+     "explanation": "Volunteers must be at least fourteen years old to join.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Hessa's uncle will pick Majid up at ______.",
+     "options": [
+      "6:40",
+      "6:00",
+      "7:40"
+     ],
+     "answer": 0,
+     "answerText": "6:40",
+     "explanation": "Hessa's uncle will pick Majid up at six forty.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "Majid should take his phone to ______.",
+     "options": [
+      "take photos",
+      "make calls",
+      "listen to music"
+     ],
+     "answer": 0,
+     "answerText": "take photos",
+     "explanation": "Majid should take photos of the rubbish for the club page.",
+     "type": "mcq",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test10-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about biofuel and geothermal energy.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "Task Two: Listen. For each item, indicate whether the statement is True or False.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "What is ethanol made from? (List one)",
+     "type": "short",
+     "accept": [
+      "sugar cane",
+      "corn"
+     ],
+     "answerText": "sugar cane",
+     "explanation": "Ethanol is made from sugar cane or corn.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "Which country is a leader in biofuel?",
+     "type": "short",
+     "accept": [
+      "Brazil"
+     ],
+     "answerText": "Brazil",
+     "explanation": "Brazil is one of the leaders in biofuel production.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "In which country does hot water rise to the surface naturally? (country)",
+     "type": "short",
+     "accept": [
+      "Iceland",
+      "in Iceland"
+     ],
+     "answerText": "Iceland",
+     "explanation": "In Iceland hot water and steam rise naturally to the surface.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "How much of Iceland's electricity comes from geothermal power?",
+     "type": "short",
+     "accept": [
+      "a quarter",
+      "25%",
+      "one quarter",
+      "about a quarter"
+     ],
+     "answerText": "a quarter",
+     "explanation": "About a quarter of Iceland's electricity comes from geothermal power.",
+     "star": false
+    },
+    {
+     "n": 12,
+     "stem": "Biodiesel is made from vegetable oil.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Biodiesel is made from vegetable oil.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Biofuel crops need very little land.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Biofuel crops need a lot of land.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "Geothermal energy works day and night.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Geothermal energy works day and night.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Geothermal energy can be used everywhere.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "It works only where heat is near the surface.",
+     "type": "tf",
+     "star": false
+    }
+   ],
+   "audio": "audio/g10-s1-test10-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Wangari Maathai is a famous (16) ______ of the environment. She started a movement that planted millions of trees to stop the (17) ______ of the land. She understood that people have a (18) ______ to protect nature for future generations. Her work reduced poverty, because women earned money from the trees, and it also helped to (19) ______ the effects of global warming. In 2004, she received a great (20) ______ when she won the Nobel Peace Prize, and she became an example for young people everywhere.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "presenter",
+      "sailor",
+      "reporter",
+      "defender"
+     ],
+     "answer": 3,
+     "answerText": "defender",
+     "explanation": "Wangari Maathai defended the environment and planted millions of trees.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "design",
+      "disaster",
+      "destruction",
+      "decade"
+     ],
+     "answer": 2,
+     "answerText": "destruction",
+     "explanation": "Destruction means the land is completely ruined and cannot be used.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "gender",
+      "responsibility",
+      "slogan",
+      "layout"
+     ],
+     "answer": 1,
+     "answerText": "responsibility",
+     "explanation": "A responsibility is a duty to protect nature for the future.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "convert",
+      "charge",
+      "install",
+      "reduce"
+     ],
+     "answer": 3,
+     "answerText": "reduce",
+     "explanation": "Her work reduced the effects of global warming, meaning made them smaller.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "request",
+      "revenge",
+      "achievement",
+      "surface"
+     ],
+     "answer": 2,
+     "answerText": "achievement",
+     "explanation": "Winning the Nobel Peace Prize was a great achievement for her.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  Wangari Maathai (21) ______ (born / was born) in Kenya in 1940.\nSpeaker B:  Yes. Where (22) ______ (did / does) she study biology, in Kenya or in the USA?\nSpeaker A:  In the USA. She was not as (23) ______ (famous / more famous) as a film star when she was young, (24) ______ (but / so) later she became a world leader in environmental work.\nSpeaker B:  Millions of trees (25) ______ (was planted / were planted) by the women of her movement.\nSpeaker A:  That is an amazing story. I will read her biography next week.\nSpeaker B:  Good idea. I will lend you my book tomorrow if you like.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "born",
+      "was born"
+     ],
+     "answer": 1,
+     "answerText": "was born",
+     "explanation": "A past passive is needed here, so was comes before the verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "did",
+      "does"
+     ],
+     "answer": 0,
+     "answerText": "did",
+     "explanation": "The question asks about the past, so did study is used.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "famous",
+      "more famous"
+     ],
+     "answer": 0,
+     "answerText": "famous",
+     "explanation": "The structure not as famous as takes the base adjective.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "but",
+      "so"
+     ],
+     "answer": 0,
+     "answerText": "but",
+     "explanation": "But contrasts her early life with her later success.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "was planted",
+      "were planted"
+     ],
+     "answer": 1,
+     "answerText": "were planted",
+     "explanation": "Trees is plural, so the past passive is were planted.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Wangari Maathai: The Woman Who Planted Millions of Trees\nWangari Maathai was born in 1940 in a small village in Kenya, in East Africa. She was a bright child who loved school, and her family decided to send her to study, although it was not common for girls at that time. In the 1960s, she travelled to the United States, where she studied biology and received her degrees in 1964 and 1966.\nAfter she returned to Kenya, she continued her studies at the University of Nairobi. In 1971, she completed her doctorate and became the first woman in East and Central Africa to receive this degree. Later, she became a professor and worked with students on research about animals.\nWhile travelling in the countryside, Wangari noticed a serious problem. Many forests had been cut down, and the rivers were drying up. Women had to walk long distances to find firewood and clean water, and the soil was becoming poor, so families could not grow enough food. She understood that the lack of trees was one of the causes.\nHer solution was simple. In 1977, she started the Green Belt Movement and asked women to plant trees. The women collected seeds, grew small plants and planted them in their villages. For each tree that survived, they received a small payment, so the project also helped their families to earn money.\nAt first, some men laughed, and the government did not support her. Wangari was arrested several times for protecting the forests, but she never stopped. She said that people could not live without a healthy environment. Gradually, thousands of women joined her, and the movement spread to other countries in Africa.\nIn 2004, Wangari Maathai won the Nobel Peace Prize. She was the first African woman to receive it. The committee said that she linked the protection of nature with peace and democracy. By that time, the movement had helped to plant more than fifty million trees.\nWangari died in 2011, but her work continues. Her life shows how one determined person can change a country, and it reminds us that planting a tree is an action against climate change, because trees absorb carbon dioxide.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Wangari Maathai was born in ______.",
+     "options": [
+      "1964",
+      "1977",
+      "1940"
+     ],
+     "answer": 2,
+     "answerText": "1940",
+     "explanation": "Wangari Maathai was born in Kenya in 1940.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "In the United States she studied ______.",
+     "options": [
+      "law",
+      "biology",
+      "art"
+     ],
+     "answer": 1,
+     "answerText": "biology",
+     "explanation": "She studied biology in the United States during the 1960s.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "She completed her doctorate in ______.",
+     "options": [
+      "1966",
+      "1977",
+      "1971"
+     ],
+     "answer": 2,
+     "answerText": "1971",
+     "explanation": "She completed her doctorate in 1971 at Nairobi.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "She started the Green Belt Movement in ______.",
+     "options": [
+      "1971",
+      "1977",
+      "2004"
+     ],
+     "answer": 1,
+     "answerText": "1977",
+     "explanation": "She started the Green Belt Movement in 1977.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "For each tree that survived, the women received a small ______.",
+     "options": [
+      "gift",
+      "book",
+      "payment"
+     ],
+     "answer": 2,
+     "answerText": "payment",
+     "explanation": "Women received a small payment for each tree that survived.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "In 2004, she won the Nobel ______ Prize.",
+     "options": [
+      "Peace",
+      "Science",
+      "Literature"
+     ],
+     "answer": 0,
+     "answerText": "Peace",
+     "explanation": "In 2004 she won the Nobel Peace Prize.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "Wangari became a ______ at the university.",
+     "type": "short",
+     "accept": [
+      "professor"
+     ],
+     "answerText": "professor",
+     "explanation": "She became a professor and worked with students on research.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "Women had to walk long distances to find firewood and clean ______.",
+     "type": "short",
+     "accept": [
+      "water"
+     ],
+     "answerText": "water",
+     "explanation": "Women walked long distances for firewood and clean water.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "The Green Belt Movement helped to plant more than ______ million trees. (number)",
+     "type": "short",
+     "accept": [
+      "fifty",
+      "50"
+     ],
+     "answerText": "fifty",
+     "explanation": "The movement planted more than fifty million trees.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Wangari died in ______. (year)",
+     "type": "short",
+     "accept": [
+      "2011"
+     ],
+     "answerText": "2011",
+     "explanation": "Wangari died in 2011, but her work continues.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Social media is a part of our daily life. Billions of people use apps such as YouTube, Instagram and TikTok to share photos, watch videos and talk to friends. Some people believe that social media is dangerous, while others think that it is very useful. In my opinion, it has both advantages and disadvantages, and we must learn to use it carefully.\nLet us begin with the advantages. First, social media helps us to stay in touch. A student can send a message to a cousin in another country and see his face in a video call. Second, it is a source of information. We can follow news organisations and scientists, and we can learn new skills from video lessons. Third, it gives young people a chance to share their talent. Many singers, cooks and artists became famous because of a video that they posted.\nNow let us consider the disadvantages. The first is wasted time. It is easy to spend hours scrolling through videos without noticing, and this leaves less time for study, sport and family. The second is that some information is false. Fake news can spread quickly because people share stories without checking them. The third is cyber bullying. Hurtful comments can make a person feel lonely and sad, and the victim may not tell anyone.\nThere is also the question of privacy. When you post a photo or your address, strangers can see it, and it is almost impossible to delete it completely. For this reason, young people should keep their personal information private and use strong passwords.\nHow can we solve these problems? Parents should talk with their children about the risks, and schools should teach students how to check sources. Users can decide how many hours per day they will spend online, and they can turn off notifications when they study. Finally, we should be kind in our comments and report bullying to an adult.\nAnother good habit is to balance online and real life. Spending time with friends and family face to face, playing sports and reading books give us experiences that no screen can offer. Students who keep this balance are usually happier, sleep better and get better marks at school, and they are also more able to enjoy social media without becoming addicted to it.\nIn conclusion, social media is like a car. It is useful when we drive carefully, but it can be dangerous when we do not follow the rules. If we use it wisely, it will connect us with the world and help us to learn.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "What can a student see in a video call?",
+     "type": "short",
+     "accept": [
+      "his cousin's face",
+      "a cousin's face",
+      "the face of a cousin",
+      "his face",
+      "face"
+     ],
+     "answerText": "a cousin's face",
+     "explanation": "A video call lets a student see a cousin's face.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "Who can we follow to get information? (List one)",
+     "type": "short",
+     "accept": [
+      "news organisations",
+      "scientists"
+     ],
+     "answerText": "news organisations",
+     "explanation": "Following news organisations and scientists brings reliable information.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "What can young people share on social media?",
+     "type": "short",
+     "accept": [
+      "their talent",
+      "talent"
+     ],
+     "answerText": "their talent",
+     "explanation": "Social media lets young people share their talent with others.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "What is the first disadvantage?",
+     "type": "short",
+     "accept": [
+      "wasted time",
+      "wasting time"
+     ],
+     "answerText": "wasted time",
+     "explanation": "The first disadvantage is wasted time spent scrolling.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What should young people use to protect their accounts?",
+     "type": "short",
+     "accept": [
+      "strong passwords",
+      "passwords"
+     ],
+     "answerText": "strong passwords",
+     "explanation": "Young people should use strong passwords to protect their accounts.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "What is social media compared to in the conclusion?",
+     "type": "short",
+     "accept": [
+      "a car",
+      "car"
+     ],
+     "answerText": "a car",
+     "explanation": "The writer compares social media to a car that needs care.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "The writer thinks social media is completely dangerous.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The writer sees both advantages and disadvantages.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "Fake news can spread quickly.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Fake news spreads quickly when people share unchecked stories.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "It is easy to delete a photo completely from the Internet.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Deleting a photo is almost impossible.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "The writer says we should report bullying to an adult.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The writer advises reporting bullying to an adult.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The line graph shows the number of social media users in one country between 2018 and 2026.\n\nThe number increased in every period. In 2018, there were 2 million users. It rose to 3 million in 2020 and to 4.5 million in 2022. The fastest growth happened between 2020 and 2022, when the number went up by 1.5 million. After that, the growth became slower: the figure reached 6 million in 2024 and 7 million in 2026, which is the highest point on the graph.\n\nOverall, the number of users grew by 5 million over the eight years, and it is now three and a half times bigger than in 2018.\n\nIn conclusion, the graph shows that social media is becoming more and more popular in this country.",
+   "img": "img/g10-s1-test10-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Number of social media users in one country (millions). Users: 2018 2, 2020 3, 2022 4.5, 2024 6, 2026 7"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. You are a member of the school Eco Club, and you have found a beach that is very dirty. Plastic waste is harming the sea and making pollution and climate problems worse.",
+    "Task: Write a formal email to the manager of the municipality asking for help to clean the beach.",
+    "You can include the following details.",
+    "- Which beach you are writing about and what the problem is.",
+    "- Why it is important to clean it.",
+    "- How the students can help.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Sir or Madam,\n\nI am writing on behalf of the Eco Club of our school to ask for your help to clean the public beach near our town.\n\nDuring a recent visit, we found a large amount of plastic bottles, bags and fishing nets on the sand. This rubbish is dangerous for sea animals such as turtles, and it makes the beach unpleasant for families and tourists. We believe that a clean beach is important for the health of our community and for the environment. Our members would be happy to join a clean-up day, and we could bring about forty volunteers. We would be grateful if the municipality could provide bags, gloves and a truck to take the rubbish away.\n\nThank you for your time. I look forward to your reply.\n\nYours faithfully,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Formal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

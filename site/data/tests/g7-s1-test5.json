@@ -1,0 +1,634 @@
+{
+ "id": "g7-s1-test5",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 5",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 5",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "audio": "audio/g7-s1-test5-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "What does Nasser's uncle do?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Nasser says his uncle moves small figures with strings on a stage, so he is a puppeteer.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test5-l1-q1-a.png",
+      "img/g7-s1-test5-l1-q1-b.png",
+      "img/g7-s1-test5-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Which animal is Muna talking about?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Muna describes an insect with colourful wings and two long antennae that drinks from flowers, so that picture is correct.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test5-l1-q2-a.png",
+      "img/g7-s1-test5-l1-q2-b.png",
+      "img/g7-s1-test5-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What time does the bus leave?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Mr. Khalfan says the bus leaves at quarter to nine.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test5-l1-q3-a.png",
+      "img/g7-s1-test5-l1-q3-b.png",
+      "img/g7-s1-test5-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Where is Huda's family going on Sunday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Huda says her father has chosen the bowling alley for Sunday.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test5-l1-q4-a.png",
+      "img/g7-s1-test5-l1-q4-b.png",
+      "img/g7-s1-test5-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What is Jasim not going to take on the trip?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Jasim says he is not going to take his guidebook.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test5-l1-q5-a.png",
+      "img/g7-s1-test5-l1-q5-b.png",
+      "img/g7-s1-test5-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Maryam and Rashid. Listen, and for each item, shade in the bubble to show whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "audio": "audio/g7-s1-test5-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "stem": "Rashid's class is going to Nizwa by train.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Rashid says his class is going to Nizwa by train next Tuesday.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "The train leaves at half past nine.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Rashid says the train leaves at half past eight.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "The teacher says the students must take a camera.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "His teacher says they must take a camera and a small bag with water.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "The students are going to eat at a restaurant.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "They are going to eat sandwiches in the fort garden.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Rashid will show his photos to Maryam on Wednesday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Rashid says he will show his photos on Wednesday.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Last Friday, Hessa went to the science museum. She (1) ______ there at nine. They watched a short film about (2) ______ . She wants to be a camera (3) ______ . Her friend gave her juice, because Hessa (4) ______ her water bottle at home. The teacher said, \"If you finish the worksheet, you (5) ______ get a prize.\" Hessa (6) ______ proud. On the way home, the bus (7) ______ at a busy station. Hessa (8) ______ stand in the queue. Her mother was very (9) ______ to listen. She said, \"I am glad (10) ______ you had a great day.\"",
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "arriving",
+      "arrive",
+      "arrived"
+     ],
+     "answer": 2,
+     "answerText": "arrived",
+     "explanation": "Last Friday shows the past, so we use the past simple arrived.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "spacing",
+      "space",
+      "spaces"
+     ],
+     "answer": 1,
+     "answerText": "space",
+     "explanation": "After about we need a noun, so space is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "operator",
+      "operating",
+      "operate"
+     ],
+     "answer": 0,
+     "answerText": "operator",
+     "explanation": "The job is a camera operator, so operator is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "forget",
+      "forgetting",
+      "forgot"
+     ],
+     "answer": 2,
+     "answerText": "forgot",
+     "explanation": "The sentence is about the past, so we use forgot.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "can't",
+      "would",
+      "will"
+     ],
+     "answer": 2,
+     "answerText": "will",
+     "explanation": "In a first conditional sentence the result clause uses will, so will is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "feeling",
+      "feels",
+      "felt"
+     ],
+     "answer": 2,
+     "answerText": "felt",
+     "explanation": "The story is in the past, so felt is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "stopping",
+      "stopped",
+      "stop"
+     ],
+     "answer": 1,
+     "answerText": "stopped",
+     "explanation": "The sentence is in the past, so stopped is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "had to",
+      "has to",
+      "have to"
+     ],
+     "answer": 0,
+     "answerText": "had to",
+     "explanation": "The story is in the past, so had to shows that it was necessary.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "happily",
+      "happiness",
+      "happy"
+     ],
+     "answer": 2,
+     "answerText": "happy",
+     "explanation": "After was we need an adjective, so happy is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "that",
+      "who",
+      "what"
+     ],
+     "answer": 0,
+     "answerText": "that",
+     "explanation": "After I am glad we use that to join the clause, so that is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. She should join the school concert next month. A music teacher will help her choose a song and give her a small stage."
+    },
+    {
+     "id": "B",
+     "text": "B. They can ask the ticket seller. She will say that each row has twenty seats, and the show starts at five o'clock."
+    },
+    {
+     "id": "C",
+     "text": "C. She could visit the science museum on Friday. A guide will show her the insect room, and she can use a microscope for free."
+    },
+    {
+     "id": "D",
+     "text": "D. They should pack light clothes, medicine and sunglasses, and they need to check the baggage rules for the flight."
+    },
+    {
+     "id": "E",
+     "text": "E. He can ask the headteacher for a room. Many students would like to join him, and his friend is happy to make a poster."
+    },
+    {
+     "id": "F",
+     "text": "F. He is going to be a clown. His uncle will teach him tricks next summer at the circus tent."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Dana has been learning the piano for two years. She enjoys practising and she wants to play for an audience.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Text A says Dana should join the school concert and will get a small stage.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Salim and his father are going to buy tickets for the circus. They don't know how many people can sit in each row.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Text B says the ticket seller explains that each row has twenty seats.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Aisha loves insects and spiders. She has read about their antennae and legs, and she would like to see them under a microscope.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Text C says Aisha could visit the science museum and use a microscope in the insect room.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Zayan's family is going on holiday by plane next week. They have booked the tickets, but they haven't packed their cases yet and they are worried.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Text D says to pack light clothes, medicine and sunglasses and to check the baggage rules.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Mahmoud wants to start a club about movies. He likes sound editors and camera operators, and he has many ideas.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Text E says Mahmoud can ask the headteacher for a room and his friend will make a poster.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "The Science Museum",
+   "passage": "Last Wednesday, Reem's class visited the science museum in Muscat. They left school at nine o'clock and travelled by bus. The ride took forty minutes, and everybody sang songs on the way. When they arrived, a guide named Mrs. Latifa met them at the main door. She gave each student a badge with their name on it. First, they went to the space room. There was a big model of the moon, and the students could sit inside a small rocket. Next, they walked to the animal room. It had skeletons of whales and a huge model of a dinosaur, and Reem took photos of every one. At twelve o'clock, they ate lunch in the garden, and a small bird sat on their table. After lunch, Mrs. Latifa showed them how a volcano works. She mixed red liquid in a glass tube, and it went up like real lava. All the students shouted and clapped. In the gift shop, Reem bought a notebook with a picture of a planet on it. She wanted it for her brother, who loves space. They returned to school at three o'clock, and the teacher asked them to write about the trip. Reem wrote, \"I learned a lot, and I want to go again with my family.\"",
+   "items": [
+    {
+     "n": 26,
+     "stem": "How long was the bus ride?",
+     "type": "short",
+     "accept": [
+      "forty minutes",
+      "40 minutes"
+     ],
+     "answerText": "forty minutes",
+     "explanation": "The bus ride took forty minutes.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What did the guide give each student?",
+     "type": "short",
+     "accept": [
+      "a badge"
+     ],
+     "answerText": "a badge",
+     "explanation": "Mrs. Latifa gave each student a badge with their name on it.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What was in the animal room?",
+     "type": "short",
+     "accept": [
+      "skeletons",
+      "whale skeletons",
+      "a dinosaur model"
+     ],
+     "answerText": "whale skeletons",
+     "explanation": "The animal room had skeletons of whales and a huge model of a dinosaur.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What colour was the liquid in the volcano show?",
+     "type": "short",
+     "accept": [
+      "red"
+     ],
+     "answerText": "red",
+     "explanation": "She mixed red liquid in a glass tube for the volcano show.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What did Reem buy in the gift shop?",
+     "type": "short",
+     "accept": [
+      "a notebook"
+     ],
+     "answerText": "a notebook",
+     "explanation": "Reem bought a notebook with a picture of a planet on it.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Muttrah Souq, Muscat:",
+    "old market / Muscat / near the sea",
+    "visitors / walk / narrow streets",
+    "shops / sell / silver / spices",
+    "good smell / frankincense / coffee",
+    "traditional clothes / buy / gifts",
+    "best time / evening / cool weather",
+    "good for / families / tourists"
+   ],
+   "type": "writing",
+   "model": "Muttrah Souq is an old market in Muscat, and it is near the sea. Visitors walk through the narrow streets and look at the colourful shops. The shops sell silver, spices, bags and many other beautiful things. There is a good smell of frankincense and fresh coffee everywhere, and many people take photos there. People also buy traditional clothes and small gifts for their families and friends back home. The best time to go is in the evening, because the weather is cool and the shops stay open late. I think it is a good place for families and for tourists, because they can learn about the old life in Oman and enjoy its beautiful culture together. Everyone should visit it at least once.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: You have just seen a film at the cinema with a friend.",
+    "Task: Write an email to another friend telling him/her what film you saw, where and when you saw it, what happened in it and why you liked it. Write at least 80 words."
+   ],
+   "type": "writing",
+   "model": "Dear Faisal,\n\nHow are you? I am writing to tell you about a film I saw yesterday. My friend Ali and I went to the cinema in the city centre in the afternoon. The film was about a boy and a very clever robot. First, the robot helped the boy to find his lost dog, and then they travelled to space together. There was exciting music and funny moments, and everybody in the cinema laughed a lot. I felt very happy because the story was fun. I liked the film because the robot was kind and brave, and it never left its friend. Would you like to see it with us next weekend? Please write back soon.\n\nBest wishes,\nHamza",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  }
+ ]
+}

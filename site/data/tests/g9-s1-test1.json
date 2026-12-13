@@ -1,0 +1,642 @@
+{
+ "id": "g9-s1-test1",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 1",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 1",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short texts. Listen, and for each question, shade in the bubble next to the correct picture.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What does the boy want to buy for his sister's birthday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'She wants to know the time when she runs, so I'll buy a smartwatch.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test1-l1-q1-a.png",
+      "img/g9-s1-test1-l1-q1-b.png",
+      "img/g9-s1-test1-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Where are the two friends going to study?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'The bus leaves from the station at four, so let's go straight to the library first and study.' They are going to study at the library.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test1-l1-q2-a.png",
+      "img/g9-s1-test1-l1-q2-b.png",
+      "img/g9-s1-test1-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What is the weather going to be like tomorrow?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'It was windy today, but tomorrow it will be sunny all day.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test1-l1-q3-a.png",
+      "img/g9-s1-test1-l1-q3-b.png",
+      "img/g9-s1-test1-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What time does the film start?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'It starts at a quarter to six now.' A quarter to six is 5:45, so the answer is A.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test1-l1-q4-a.png",
+      "img/g9-s1-test1-l1-q4-b.png",
+      "img/g9-s1-test1-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Which sport does the girl play on Saturdays?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'On Saturdays, I play tennis with my cousin at the club.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test1-l1-q5-a.png",
+      "img/g9-s1-test1-l1-q5-b.png",
+      "img/g9-s1-test1-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test1-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear an interview with a student about his robot club. Listen and for each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "How did Khalid first become interested in robots?",
+     "options": [
+      "A book",
+      "A birthday gift",
+      "A competition"
+     ],
+     "answer": 1,
+     "answerText": "A birthday gift",
+     "explanation": "Script: 'my uncle gave me a small kit for my birthday.' He got a kit as a gift.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "When does the club meet?",
+     "options": [
+      "on Wednesdays",
+      "on Mondays",
+      "on Fridays"
+     ],
+     "answer": 0,
+     "answerText": "on Wednesdays",
+     "explanation": "Script: 'we met in the science lab every Wednesday.' The club meets on Wednesdays.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "What did the club make last month?",
+     "options": [
+      "a robot car",
+      "a book-carrying robot",
+      "a lab-cleaning robot"
+     ],
+     "answer": 1,
+     "answerText": "a book-carrying robot",
+     "explanation": "Script: 'Last month, we made a robot that carries books from the library to the classrooms.' The club made a robot that carries books.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "How did the club get money?",
+     "options": [
+      "by winning prizes",
+      "by asking parents",
+      "by selling cakes"
+     ],
+     "answer": 2,
+     "answerText": "by selling cakes",
+     "explanation": "Script: 'We sold cakes at school, and a local company also gave us some parts.'",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What does Khalid want to do in the future?",
+     "options": [
+      "be an engineer",
+      "be a scientist",
+      "be a teacher"
+     ],
+     "answer": 0,
+     "answerText": "be an engineer",
+     "explanation": "Script: 'In the future, I would like to become an engineer.'",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-test1-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "am sitting",
+      "sit",
+      "sat",
+      "sits"
+     ],
+     "answer": 0,
+     "answerText": "am sitting",
+     "explanation": "Right now shows an action happening at this moment, so the present continuous am sitting is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "friendly",
+      "rude",
+      "lazy",
+      "noisy"
+     ],
+     "answer": 0,
+     "answerText": "friendly",
+     "explanation": "She made friends quickly, which shows she is a friendly person.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "in",
+      "at",
+      "with",
+      "of"
+     ],
+     "answer": 1,
+     "answerText": "at",
+     "explanation": "The fixed phrase is good at plus a noun, so at completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "two",
+      "second",
+      "double",
+      "twice"
+     ],
+     "answer": 3,
+     "answerText": "twice",
+     "explanation": "Twice a week is the correct time phrase for how often something happens.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "are having",
+      "had",
+      "have",
+      "having"
+     ],
+     "answer": 2,
+     "answerText": "have",
+     "explanation": "Every morning shows a habit, so the present simple have is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "best",
+      "better",
+      "good",
+      "the best"
+     ],
+     "answer": 1,
+     "answerText": "better",
+     "explanation": "Than shows a comparison, and the comparative of good is better.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "interested",
+      "keen",
+      "bored",
+      "excited"
+     ],
+     "answer": 0,
+     "answerText": "interested",
+     "explanation": "The word in follows the adjective interested, so interested in is the phrase.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "washes",
+      "made",
+      "makes",
+      "is making"
+     ],
+     "answer": 3,
+     "answerText": "is making",
+     "explanation": "At the moment shows an action happening now, so the present continuous is making is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "go to",
+      "going to",
+      "am going to",
+      "will to"
+     ],
+     "answer": 2,
+     "answerText": "am going to",
+     "explanation": "A plan for the future uses am going to plus a base verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "am believing",
+      "believe",
+      "believes",
+      "believing"
+     ],
+     "answer": 1,
+     "answerText": "believe",
+     "explanation": "Believe is a stative verb, so it takes the present simple, not the continuous.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Hi Lina! Right now I (11) ______ in the school library. The students here are very (12) ______, so I made friends quickly. I'm good (13) ______ sports, and I play football with my friends (14) ______ a week. We (15) ______ English every morning. My brother is (16) ______ at chess than me. I'm (17) ______ in joining the drama club. My best friend (18) ______ a poster for it now, so I (19) ______ help him. I (20) ______ you will like it too!\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Hessa is sixteen and very shy. She loves acting in school plays, but she wants to feel braver in front of an audience. She is free on Sunday evenings and wants to prepare a show.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Hessa is shy, loves acting and is free on Sunday evenings, so Drama Stars fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Faisal likes technology and puzzles. He has no experience, but wants to learn about robots. He has no laptop at home, so he needs a place that provides one. He is free only on Saturdays.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Faisal wants robots, needs a laptop and is free Saturdays, and Robot Lab provides laptops on Saturdays.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Noor wants to learn how to make healthy meals, but she cannot cook yet. She is free on Wednesday afternoons, and she would like to give her family some food to taste after each lesson.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Noor wants healthy cooking on Wednesday afternoons, and Young Chefs Club sends food home after lessons.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Ali is fifteen and enjoys writing poems. He wants advice from other writers, and he hopes to see his work in print. He cannot pay anything, because he has no pocket money at all.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Ali writes poems for free advice and print, and Junior Writers is free and uses the school magazine.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Young Chefs Club\nLearn to cook simple, healthy meals in our friendly kitchen! Lessons are on Wednesday afternoons from four to six, and every student takes home a box of food. We provide all the ingredients and aprons. The course costs fifteen rials. Beginners are very welcome, and parents can taste the dishes on the last day."
+    },
+    {
+     "id": "B",
+     "text": "B.  Drama Stars\nAre you confident on stage? Our drama group practises every Sunday evening and prepares a play for the end of the term. You must be at least twelve, and you must learn your words at home. We have costumes for everyone. Shy students are welcome too, because our teachers help you to feel brave."
+    },
+    {
+     "id": "C",
+     "text": "C.  Robot Lab\nBuild and programme your own robot in our weekend workshop! You will work in teams of three and use laptops, which we provide. No experience is needed, but you should enjoy solving problems. The workshop is on Saturday mornings for six weeks. At the end, the teams compete in a robot race."
+    },
+    {
+     "id": "D",
+     "text": "D.  Hiking Club\nDo you love the outdoors? Our club walks in the mountains every second Friday, leaving the school car park at six in the morning. The walks are suitable for fit students aged fourteen and over. Bring a hat, a water bottle and strong shoes. We stop for a picnic lunch and take photos."
+    },
+    {
+     "id": "E",
+     "text": "E.  Junior Writers\nDo you enjoy stories and poems? Our writing club meets in the library every Tuesday after school. Members read their work aloud, give each other advice and choose the best pieces for our school magazine. You only need a notebook and a pen. The club is free, and new members can join at any time."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "Which club did the writer join last year?",
+     "type": "short",
+     "accept": [
+      "robotics club",
+      "the robotics club",
+      "school robotics club"
+     ],
+     "answerText": "the robotics club",
+     "explanation": "The writer joined the school robotics club last year.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "Who was the captain at first?",
+     "type": "short",
+     "accept": [
+      "Rashid"
+     ],
+     "answerText": "Rashid",
+     "explanation": "The captain at first was Rashid.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "Why did the robot stop at the first competition?",
+     "type": "short",
+     "accept": [
+      "batteries",
+      "nobody had checked the batteries",
+      "nobody checked the batteries",
+      "the batteries were not checked"
+     ],
+     "answerText": "nobody checked the batteries",
+     "explanation": "The robot stopped because nobody had checked the batteries.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "How often did the team practise under Maha?",
+     "type": "short",
+     "accept": [
+      "three times a week",
+      "3 times a week"
+     ],
+     "answerText": "three times a week",
+     "explanation": "The team practised three times a week under Maha.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Where did the team finish in the regional competition?",
+     "type": "short",
+     "accept": [
+      "second",
+      "in second place",
+      "second place"
+     ],
+     "answerText": "second",
+     "explanation": "The team finished second in the regional competition.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What should future leaders learn first?",
+     "type": "short",
+     "accept": [
+      "help, listen and share",
+      "to help, listen and share",
+      "how to help, listen and share"
+     ],
+     "answerText": "help, listen and share",
+     "explanation": "Future leaders should learn first how to help, listen and share.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Leader or Team Player?",
+   "passage": "Many teenagers dream of being the leader of a team, whether it is a football team, a school club or a class project. Leaders make decisions, give orders and receive most of the praise. However, I believe that being a good team player is just as important, and sometimes more important.\nFirst, every team needs members who listen. When I joined the school robotics club last year, our captain, Rashid, had many ideas, but he never listened to anybody. At our first competition, the robot stopped after two minutes, because nobody had checked the batteries. Rashid was angry, and the team was unhappy.\nA month later, a quiet girl called Maha became the new captain. She was not the loudest student, but she was friendly and fair. She asked everyone for their opinion and gave each member a job. We practised three times a week, and we finished second in the regional competition.\nSome people say that leaders are born, not made, and that only confident people can lead. I disagree. Maha was shy at the beginning and often stayed silent. She became a good leader because she was a good team player first. She understood the problems of the others, so she could solve them.\nOf course, a team without a leader can become confused. Someone has to make the final decision when members disagree. Nevertheless, a leader who does not respect the team will soon lose it.\nIn my opinion, the best leaders are also the best team players. If you want to lead one day, learn first how to help, listen and share. These skills are useful in school, in sport and in every job.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'I was sitting on the school bus when I noticed a boy I had never seen before.'",
+    "- Who was the boy, and why did he look different?",
+    "- What happened next?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "I was sitting on the school bus when I noticed a boy I had never seen before. He was sitting alone near the window, and he looked extremely nervous.\n\nA few minutes later, he dropped his bag, and all his books fell on the floor. Some students laughed, but I stood up and helped him. His name was Karim, and he had just moved from Salalah. He was shy and did not know anyone at the new school.\n\nWhen we arrived, I took him to the classroom and introduced him to my friends. He was really pleased. After that day, we sat together every morning, and we talked about football and music. Now Karim is one of my best friends, and he is not shy any more.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Sara (subject: Profile booklet). Write a reply of at least 100 words.",
+    "Email: Hi! Our class is making a profile booklet for the new students. Each person has to write a short text about themselves, and I am not sure what to include. What are you like? What do you usually do at the weekend? Could you also give me some ideas for the cover? Write soon! Sara",
+    "In your reply, you must:",
+    "- say thanks",
+    "- describe your personality and give an example",
+    "- tell Sara about your weekend hobby",
+    "- suggest two ideas for the cover",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Sara,\n\nThanks for your email. The booklet sounds like a great idea!\n\nI think I am quite a sociable person. I enjoy meeting people, and I am always ready to help. For example, last week I showed a new student around our school because he was afraid of getting lost.\n\nAt the weekend, I usually play football with my cousins in the morning. In the afternoon, I'm often interested in watching films or reading. I'm very keen on adventure stories.\n\nFor the cover, you could draw the school building with all our faces in the windows. Why don't we also use bright colours and the words 'Welcome to our class'?\n\nWrite back soon!\nYour friend",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

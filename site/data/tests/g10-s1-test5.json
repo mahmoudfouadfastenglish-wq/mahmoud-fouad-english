@@ -1,0 +1,795 @@
+{
+ "id": "g10-s1-test5",
+ "grade": 10,
+ "semester": 1,
+ "title": "Practice Test 5",
+ "titleAr": "الصف العاشر - الفصل الأول - اختبار شامل 5",
+ "groupEn": "Semester 1 · Mock exams",
+ "groupAr": "الفصل 1 · اختبارات شاملة",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "intro": [
+    "You are going to hear a conversation between two students about a science fair project. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice.  (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What do the boys decide to build?",
+     "explanation": "Faisal suggests a model house that uses solar energy.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "a wind turbine",
+      "an electric car",
+      "a solar-powered model house"
+     ],
+     "answer": 2,
+     "answerText": "a solar-powered model house"
+    },
+    {
+     "n": 2,
+     "stem": "Who will give them the solar panel?",
+     "explanation": "Faisal's uncle sells panels and can give them one.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "Faisal's uncle",
+      "Faisal's father",
+      "their teacher"
+     ],
+     "answer": 0,
+     "answerText": "Faisal's uncle"
+    },
+    {
+     "n": 3,
+     "stem": "How much will the battery and lamps cost altogether?",
+     "explanation": "Eight plus four makes twelve rials.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "twelve rials",
+      "eight rials",
+      "four rials"
+     ],
+     "answer": 0,
+     "answerText": "twelve rials"
+    },
+    {
+     "n": 4,
+     "stem": "Where will they build the model?",
+     "explanation": "Faisal's father said they could use the garage.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "in the school lab",
+      "in the garden",
+      "in the garage"
+     ],
+     "answer": 2,
+     "answerText": "in the garage"
+    },
+    {
+     "n": 5,
+     "stem": "What will they use for the house?",
+     "explanation": "A shoe box is too small, so Faisal will bring a big cardboard box.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "a shoe box",
+      "a large cardboard box",
+      "a plastic bottle"
+     ],
+     "answer": 1,
+     "answerText": "a large cardboard box"
+    },
+    {
+     "n": 6,
+     "stem": "Why will the house be white?",
+     "explanation": "White reflects the sunlight and stays cool.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "It looks beautiful",
+      "The paint is cheap",
+      "It reflects the sunlight"
+     ],
+     "answer": 2,
+     "answerText": "It reflects the sunlight"
+    },
+    {
+     "n": 7,
+     "stem": "What will the best projects get?",
+     "explanation": "The best projects will get a prize on the last day.",
+     "star": false,
+     "type": "mcq",
+     "options": [
+      "a prize",
+      "a trip",
+      "extra homework"
+     ],
+     "answer": 0,
+     "answerText": "a prize"
+    }
+   ],
+   "audio": "audio/g10-s1-test5-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "intro": [
+    "You are going to hear a talk about the history of frankincense in Oman.",
+    "Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "stem": "Which tree does frankincense come from? (two words)",
+     "explanation": "The speaker says it comes from a tree called Boswellia sacra.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "Boswellia sacra",
+      "the Boswellia sacra"
+     ],
+     "answerText": "Boswellia sacra"
+    },
+    {
+     "n": 9,
+     "stem": "How do farmers collect frankincense? (List one way)",
+     "explanation": "Farmers make small cuts in the bark.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "make small cuts",
+      "cutting the bark",
+      "small cuts",
+      "make cuts"
+     ],
+     "answerText": "make small cuts"
+    },
+    {
+     "n": 10,
+     "stem": "How long did the journey on the Frankincense Trail take? (time)",
+     "explanation": "The journey took nearly two months.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "nearly two months",
+      "two months",
+      "about two months"
+     ],
+     "answerText": "nearly two months"
+    },
+    {
+     "n": 11,
+     "stem": "Which port was important on the trail? (name)",
+     "explanation": "The speaker names Khor Rori.",
+     "star": false,
+     "type": "short",
+     "accept": [
+      "Khor Rori"
+     ],
+     "answerText": "Khor Rori"
+    },
+    {
+     "divider": "Task Two: Listen again. For each item, shade in the bubble next to True or False."
+    },
+    {
+     "n": 12,
+     "stem": "Frankincense trees grow in the hills of Dhofar.",
+     "explanation": "True. The trees grow in Dhofar in the south.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True"
+    },
+    {
+     "n": 13,
+     "stem": "Frankincense was never worth more than gold.",
+     "explanation": "False. Sometimes it was worth more than gold.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False"
+    },
+    {
+     "n": 14,
+     "stem": "Merchants carried frankincense on ships across the desert.",
+     "explanation": "False. They carried it on camels.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False"
+    },
+    {
+     "n": 15,
+     "stem": "The Land of Frankincense became a World Heritage Site in 2000.",
+     "explanation": "True. The United Nations declared it in 2000.",
+     "star": false,
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True"
+    }
+   ],
+   "audio": "audio/g10-s1-test5-l2.mp3"
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 16-20) (5 marks)",
+   "marks": 5,
+   "range": [
+    16,
+    20
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "An (16) ______ is a scientist who studies the past by digging up old objects. In Oman, experts found pottery and tools at an (17) ______ site that is more than four thousand years old. These objects show that the people of that (18) ______ were skilled farmers and traders. The Sumerians, for example, invented writing, and this was a great (19) ______ for humanity. Today, we should (20) ______ the work of our ancestors and protect the old buildings and sites in our country.",
+   "items": [
+    {
+     "n": 16,
+     "stem": "Gap (16)",
+     "options": [
+      "sailor",
+      "biography",
+      "reporter",
+      "archaeologist"
+     ],
+     "answer": 3,
+     "answerText": "archaeologist",
+     "explanation": "An archaeologist digs up old objects to study the past.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 17,
+     "stem": "Gap (17)",
+     "options": [
+      "archaeological",
+      "gender",
+      "interactive",
+      "excessive"
+     ],
+     "answer": 0,
+     "answerText": "archaeological",
+     "explanation": "An archaeological site is a place where old objects are found.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 18,
+     "stem": "Gap (18)",
+     "options": [
+      "brand",
+      "slogan",
+      "button",
+      "society"
+     ],
+     "answer": 3,
+     "answerText": "society",
+     "explanation": "A society is a group of people who share a culture.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 19,
+     "stem": "Gap (19)",
+     "options": [
+      "layout",
+      "revenge",
+      "achievement",
+      "suggestion"
+     ],
+     "answer": 2,
+     "answerText": "achievement",
+     "explanation": "Inventing writing was a great achievement for humanity.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 20,
+     "stem": "Gap (20)",
+     "options": [
+      "release",
+      "respect",
+      "regulate",
+      "scroll"
+     ],
+     "answer": 1,
+     "answerText": "respect",
+     "explanation": "We should respect our ancestors and protect the old sites.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 21-25) (5 marks)",
+   "marks": 5,
+   "range": [
+    21,
+    25
+   ],
+   "intro": [
+    "For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Speaker A:  Where (21) ______ (were / was) these pots found?\nSpeaker B:  They (22) ______ (was / were) found in a village near Nizwa by a team of archaeologists.\nSpeaker A:  They look very old. (23) ______ (Would / Will) you like to see the museum next week?\nSpeaker B:  Yes, I would. The museum is not as (24) ______ (more crowded / crowded) as the market on Fridays.\nSpeaker A:  That's true, and it is quieter, too. The old coins are very interesting, (25) ______ (and / but) the guide's explanations are very useful.\nSpeaker B:  Great! I'm looking forward to it, because I have never been to a museum with a real guide.\n",
+   "items": [
+    {
+     "n": 21,
+     "stem": "Gap (21)",
+     "options": [
+      "were",
+      "was"
+     ],
+     "answer": 0,
+     "answerText": "were",
+     "explanation": "Pots is plural, so the past passive question uses were found.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Gap (22)",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "answerText": "were",
+     "explanation": "They is plural, so the answer takes were found.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Gap (23)",
+     "options": [
+      "Would",
+      "Will"
+     ],
+     "answer": 0,
+     "answerText": "Would",
+     "explanation": "Would you like to is the polite way to invite someone.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Gap (24)",
+     "options": [
+      "more crowded",
+      "crowded"
+     ],
+     "answer": 1,
+     "answerText": "crowded",
+     "explanation": "The structure not as crowded as takes the base adjective.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Gap (25)",
+     "options": [
+      "and",
+      "but"
+     ],
+     "answer": 0,
+     "answerText": "and",
+     "explanation": "And adds the useful information about the guide's explanations.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 26-35) (10 marks)",
+   "marks": 10,
+   "range": [
+    26,
+    35
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "The Story That Was Not True\nMy name is Sara, and last year I learned an important lesson about the Internet. I was fifteen, and I loved sharing news with my friends in our class group chat. I did not read the articles carefully. I looked at the headline, and if it was interesting, I pressed the share button in a few seconds.\nOne Sunday evening, I saw a post with a shocking headline: School exams will be cancelled for all students this year. The post had a picture of a minister, and thousands of people had already shared it. I was so excited that I sent it to my class group straight away and wrote, Great news!\nBy Monday morning, almost everybody in the school had heard the story. My friends were happy, and some of them even stopped studying. During the first lesson, our teacher, Mrs. Amal, came into the room and looked serious. She asked who had started the rumour. I felt my face turn red, and I raised my hand slowly.\nMrs. Amal did not shout. She asked me to open the post on the screen, and together we looked at it carefully. The website had a strange name, there was no date and no writer's name, and the picture was from a different event. Then she showed us the official page of the ministry, which said nothing about cancelling exams.\nI felt ashamed because I had misled my friends. Mrs. Amal said that fake news spreads quickly because people share stories without checking them, and she taught us three simple questions: Who wrote it? Where does it come from? Do other websites say the same? That afternoon, I sent a message to the group to say sorry and to explain what had happened.\nSince then, I have changed my habits. Before I share anything, I wait for ten minutes and check at least two reliable websites. I also told my younger brother about the problem, because he uses social media every day. Some friends laughed at first, but now many of them do the same.\nThat story was not true, but the lesson I learned from it was very real: a few seconds of checking can stop a big mistake.",
+   "items": [
+    {
+     "divider": "Task One: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 26,
+     "stem": "Last year, Sara was ______ years old.",
+     "options": [
+      "fourteen",
+      "sixteen",
+      "fifteen"
+     ],
+     "answer": 2,
+     "answerText": "fifteen",
+     "explanation": "Sara says she was fifteen years old last year.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 27,
+     "stem": "The post said that school ______ would be cancelled.",
+     "options": [
+      "lessons",
+      "trips",
+      "exams"
+     ],
+     "answer": 2,
+     "answerText": "exams",
+     "explanation": "The post claimed that school exams would be cancelled.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 28,
+     "stem": "Sara sent the post to her ______.",
+     "options": [
+      "family",
+      "teacher",
+      "class group"
+     ],
+     "answer": 2,
+     "answerText": "class group",
+     "explanation": "Sara shared the post with her class group chat.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 29,
+     "stem": "The teacher who spoke to the class was ______.",
+     "options": [
+      "Mrs. Amal",
+      "Mrs. Salma",
+      "Mrs. Aisha"
+     ],
+     "answer": 0,
+     "answerText": "Mrs. Amal",
+     "explanation": "Mrs. Amal is the teacher who asked about the rumour.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 30,
+     "stem": "The picture in the post was from ______.",
+     "options": [
+      "the school",
+      "a different event",
+      "the ministry"
+     ],
+     "answer": 1,
+     "answerText": "a different event",
+     "explanation": "The picture came from a different event, the class discovered.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 31,
+     "stem": "Before sharing, Sara now waits ______ minutes.",
+     "options": [
+      "five",
+      "twenty",
+      "ten"
+     ],
+     "answer": 2,
+     "answerText": "ten",
+     "explanation": "Sara now waits ten minutes before sharing anything online.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "divider": "Task Two: For each item, complete the gap with no more than TWO WORDS or a NUMBER."
+    },
+    {
+     "n": 32,
+     "stem": "By Monday morning, almost everybody in the ______ had heard the story.",
+     "type": "short",
+     "accept": [
+      "school"
+     ],
+     "answerText": "school",
+     "explanation": "By Monday morning almost everybody in the school knew the story.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 33,
+     "stem": "The website had no date and no ______ name.",
+     "type": "short",
+     "accept": [
+      "writer's",
+      "writer",
+      "writers"
+     ],
+     "answerText": "writer's",
+     "explanation": "The website had no date and no writer's name.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 34,
+     "stem": "Mrs. Amal taught the class three simple ______.",
+     "type": "short",
+     "accept": [
+      "questions"
+     ],
+     "answerText": "questions",
+     "explanation": "Mrs. Amal taught the class three simple checking questions.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 35,
+     "stem": "Sara now checks at least two reliable ______ before she shares.",
+     "type": "short",
+     "accept": [
+      "websites",
+      "web sites"
+     ],
+     "answerText": "websites",
+     "explanation": "She checks at least two reliable websites before she shares.",
+     "star": false,
+     "num": 10
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 36-45) (10 marks)",
+   "marks": 10,
+   "range": [
+    36,
+    45
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Every year, millions of tonnes of plastic enter the world's oceans. Plastic is cheap, light and strong, so we use it for bottles, bags, toys and packaging. However, these qualities are also the reason why plastic is a serious problem for the environment. In my opinion, plastic pollution is the most serious danger to the oceans, and in this essay I will explain why and evaluate some solutions.\nThe first cause is single-use plastic. We use a plastic bag or a straw for a few minutes, but it stays in nature for hundreds of years. The second cause is poor waste management. In some places, people throw rubbish into streets and rivers, and the rain carries it to the sea. In addition, the amount of plastic that is recycled is still small in most countries.\nThe consequences are serious. Marine animals such as turtles, fish and birds often eat plastic because they think that it is food, and many of them die. Large pieces of plastic break into tiny parts, called microplastics, which enter the food chain and may finally reach our plates. Plastic waste also makes beaches dirty and reduces the number of tourists who visit them.\nFortunately, there are many solutions. Governments can ban plastic bags and straws, as some countries have already done, and they can ask companies to use recycled materials. Companies can design packaging that is easy to recycle. Finally, individuals can help a lot. For example, they can carry reusable bags and bottles, separate their rubbish and join beach clean-up days.\nSome people argue that plastic is cheap and that alternatives such as paper or cloth cost more. This is true in the short term. However, the cost of cleaning the environment and of treating sick animals and people is much higher. Therefore, reducing plastic is a wise investment.\nPlastic is also dangerous for human health, because chemicals from it can enter water and food. Many scientists are now studying how big this risk is, and they ask people to use less plastic every day.\nIn Oman, schools and volunteer groups organise campaigns every year to clean beaches and teach young people about the sea. These activities are very useful, because students who learn good habits when they are young will keep them for life.\nTo conclude, I believe that banning single-use plastic is the best solution. Plastic pollution is a global problem, but it can be solved if governments, companies and individuals act together. We should remember that there is no planet B.",
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 36,
+     "stem": "Which plastic items stay in nature for hundreds of years? (List one)",
+     "type": "short",
+     "accept": [
+      "bags",
+      "straws",
+      "a plastic bag",
+      "plastic bags"
+     ],
+     "answerText": "bags",
+     "explanation": "A plastic bag can stay in nature for hundreds of years.",
+     "star": false,
+     "num": 11
+    },
+    {
+     "n": 37,
+     "stem": "Where does the rain carry rubbish?",
+     "type": "short",
+     "accept": [
+      "sea",
+      "the sea",
+      "to the sea"
+     ],
+     "answerText": "to the sea",
+     "explanation": "Rain carries the rubbish from streets and rivers to the sea.",
+     "star": false,
+     "num": 12
+    },
+    {
+     "n": 38,
+     "stem": "What are tiny parts of plastic called?",
+     "type": "short",
+     "accept": [
+      "microplastics"
+     ],
+     "answerText": "microplastics",
+     "explanation": "Tiny pieces of plastic are called microplastics in the text.",
+     "star": false,
+     "num": 13
+    },
+    {
+     "n": 39,
+     "stem": "Which animals eat plastic? (List one)",
+     "type": "short",
+     "accept": [
+      "turtles",
+      "fish",
+      "birds"
+     ],
+     "answerText": "turtles",
+     "explanation": "Turtles, fish and birds eat plastic because they think it is food.",
+     "star": false,
+     "num": 14
+    },
+    {
+     "n": 40,
+     "stem": "What can governments ban?",
+     "type": "short",
+     "accept": [
+      "plastic bags and straws",
+      "plastic bags",
+      "straws",
+      "bags and straws"
+     ],
+     "answerText": "plastic bags and straws",
+     "explanation": "Governments can ban plastic bags and straws, the text suggests.",
+     "star": false,
+     "num": 15
+    },
+    {
+     "n": 41,
+     "stem": "Who organise beach campaigns in Oman?",
+     "type": "short",
+     "accept": [
+      "schools and volunteer groups",
+      "schools",
+      "volunteer groups"
+     ],
+     "answerText": "schools and volunteer groups",
+     "explanation": "Schools and volunteer groups organise beach clean-up campaigns in Oman.",
+     "star": false,
+     "num": 16
+    },
+    {
+     "divider": "Task Two: For each item, indicate whether the statement is True or False."
+    },
+    {
+     "n": 42,
+     "stem": "Plastic is expensive and heavy.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Plastic is cheap, light and strong.",
+     "type": "tf",
+     "star": false,
+     "num": 17
+    },
+    {
+     "n": 43,
+     "stem": "Microplastics can enter the food chain.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Microplastics enter the food chain.",
+     "type": "tf",
+     "star": false,
+     "num": 18
+    },
+    {
+     "n": 44,
+     "stem": "The writer thinks that alternatives to plastic always cost less.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Alternatives cost more at first.",
+     "type": "tf",
+     "star": false,
+     "num": 19
+    },
+    {
+     "n": 45,
+     "stem": "Students who learn good habits when they are young will keep them for life.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Good habits learned young last for life.",
+     "type": "tf",
+     "star": false,
+     "num": 20
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the chart below. Write at least 100 words.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The line graph shows the average daily screen time of boys and girls from 2010 to 2025.\n\nBoth lines rise over the fifteen years. In 2010, boys spent 3 hours a day on screens, and girls spent 3.5 hours. By 2015, the figures were 4 hours for boys and 5 hours for girls. The largest increase for both groups took place between 2015 and 2020, when boys reached 6 hours and girls reached 7 hours. In 2025, boys spent 7 hours and girls spent 8.5 hours, which are the highest figures on the graph.\n\nGirls spent more time than boys in every year, and the gap grew from 0.5 hours in 2010 to 1.5 hours in 2025.\n\nIn conclusion, the graph shows that screen time has more than doubled for both groups, and girls spend more time than boys.",
+   "img": "img/g10-s1-test5-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (relevant information and details; organisation; range of grammar and vocabulary; accuracy). 5 marks. Chart data: Average daily screen time of teenagers (hours). Boys: 2010 3, 2015 4, 2020 6, 2025 7; Girls: 2010 3.5, 2015 5, 2020 7, 2025 8.5"
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: Imagine you are Salim/Salma. You visited an ancient fort, part of Oman's heritage, with your class last week. Your friend Alex lives in another country.",
+    "Task: Write an informal email to Alex telling him/her about the visit.",
+    "You can include the following details.",
+    "- Where you went and how you travelled.",
+    "- What you saw.",
+    "- What you liked most.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Alex,\n\nHow are you? I hope everything is fine. I want to tell you about a great trip that I had last week.\n\nOur class went to Nizwa Fort by school bus. The journey took about an hour, and we sang songs on the way. In the fort, we saw the huge round tower, old weapons and rooms where people lived hundreds of years ago. A guide told us how the fort was built and how the soldiers protected the city. What I liked most was climbing to the top of the tower, because we could see all the palm trees and the mountains. I took lots of photos, and I'll send them to you soon.\n\nWrite back and tell me about your news!\n\nBest wishes,\nSalim / Salma",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message to the reader and purpose; organisation; range of grammar and vocabulary; accuracy). 10 marks. Informal email: greeting and closing required (deduct 1 mark from the content score if either is missing). Ignore addresses."
+  }
+ ]
+}

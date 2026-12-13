@@ -1,0 +1,636 @@
+{
+ "id": "g8-s1-test1",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 1",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 1",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What was the weather like in the morning?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "A strong wind blew in the morning, so the windy picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test1-l1-q1-a.png",
+      "img/g8-s1-test1-l1-q1-b.png",
+      "img/g8-s1-test1-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What did the girl buy?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The girl says they bought a new schoolbag for her, so the schoolbag picture B fits.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test1-l1-q2-a.png",
+      "img/g8-s1-test1-l1-q2-b.png",
+      "img/g8-s1-test1-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What did the girl wake up early to see?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "She woke up early to watch the sunrise, so picture A shows what she did.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test1-l1-q3-a.png",
+      "img/g8-s1-test1-l1-q3-b.png",
+      "img/g8-s1-test1-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What does the boy do with his pocket money?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The boy puts five rials in a box every week to save his pocket money, so picture C.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test1-l1-q4-a.png",
+      "img/g8-s1-test1-l1-q4-b.png",
+      "img/g8-s1-test1-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "How did the boy feel after ten minutes?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "He says he felt very excited after ten minutes, so the excited face in picture B fits.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test1-l1-q5-a.png",
+      "img/g8-s1-test1-l1-q5-b.png",
+      "img/g8-s1-test1-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g8-s1-test1-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Saif and Huda. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Saif did a survey about recycling.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Saif says he did a survey about recycling at school.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "Most students recycle plastic bottles.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Most students recycle paper, and only a few recycle plastic bottles.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "Saif will make a poster.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Saif says he is going to make a poster of the results.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Huda can come on Thursday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Huda says she cannot come on Thursday.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Huda will bring pens and magazines on Friday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Huda says she will bring coloured pens and old magazines on Friday.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g8-s1-test1-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "has",
+      "have",
+      "had"
+     ],
+     "answer": 2,
+     "answerText": "had",
+     "explanation": "Last year shows a finished past time, so the past simple form had is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "cyclone",
+      "discount",
+      "helmet"
+     ],
+     "answer": 0,
+     "answerText": "cyclone",
+     "explanation": "A dangerous sea needs a big storm, and a storm with strong winds is a cyclone.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "flood",
+      "mountains",
+      "queue"
+     ],
+     "answer": 1,
+     "answerText": "mountains",
+     "explanation": "They wanted the beach but went somewhere else, and the text says they drove to the mountains.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "bargain",
+      "tornado",
+      "campsite"
+     ],
+     "answer": 2,
+     "answerText": "campsite",
+     "explanation": "They stayed near a bay in a small place for camping, which is called a campsite.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "had",
+      "was",
+      "did"
+     ],
+     "answer": 0,
+     "answerText": "had",
+     "explanation": "Never tried before needs the past perfect, so the helper verb had completes it.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "queue",
+      "card",
+      "tide"
+     ],
+     "answer": 1,
+     "answerText": "card",
+     "explanation": "People pay for food with a card, so card is the word that fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "cliff",
+      "tide",
+      "receipt"
+     ],
+     "answer": 2,
+     "answerText": "receipt",
+     "explanation": "After paying, you keep the paper that proves it, which is a receipt.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "myself",
+      "me",
+      "mine"
+     ],
+     "answer": 0,
+     "answerText": "myself",
+     "explanation": "The subject is I, so the reflexive pronoun myself completes proud of myself.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "waste",
+      "protect",
+      "burn"
+     ],
+     "answer": 1,
+     "answerText": "protect",
+     "explanation": "Decided to needs a base verb, and protect the planet makes sense.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "did",
+      "will",
+      "would"
+     ],
+     "answer": 2,
+     "answerText": "would",
+     "explanation": "If I had enough money is a second conditional, so the result needs would.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last year, my family (1) ______ a strange holiday. We wanted to go to the beach, but the sea was dangerous because a big (2) ______ was coming. We drove to the (3) ______ , where we stayed in a (4) ______ near a bay. I (5) ______ never tried abseiling before, but the instructor was kind. In the evening, I paid for the food with my (6) ______ and kept the (7) ______ . I felt proud of (8) ______ , and I decided to (9) ______ the planet. If I had enough money, I (10) ______ go again. It was a holiday I will never forget."
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Hamad found a very old coin in the garden, and he wanted to know how much it was worth and where it came from.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Hamad found an old coin, and text C says he took it to the museum next day.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Last night, there was a very heavy storm, and many streets in our small town were full of dirty water.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "The storm filled streets with water, and text D says rescue teams helped families before the water rose.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Fatma bought a pair of blue shoes online last week, but they were too big for her when they finally arrived.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "Fatma's shoes were too big, and text F says she sent them back for a smaller size.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Our class is planning to plant fifty trees near the school next month, and we need some help from adults.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The class plans to plant trees, and text A says the headteacher promised tools while parents promised food.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "My brother wants to become an inventor one day, and he is always making strange things in the garage.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The brother wants to be an inventor, and text B has him building a workshop.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. The headteacher promised to give us all the tools, and some parents said that they would bring water and food."
+    },
+    {
+     "id": "B",
+     "text": "B. If he had enough money one day, he would build a big workshop and start a small company with his friends and cousins."
+    },
+    {
+     "id": "C",
+     "text": "C. The next day, he took it to the museum, and an expert told him that it was one thousand years old and very special."
+    },
+    {
+     "id": "D",
+     "text": "D. The rescue teams arrived very quickly in big trucks, and they helped some families to leave their houses before the water rose."
+    },
+    {
+     "id": "E",
+     "text": "E. A small bakery opened in our street last week, and it sells fresh bread, cakes and sweet cookies every morning."
+    },
+    {
+     "id": "F",
+     "text": "F. She sent them back with the receipt and a polite note, and the shop agreed to exchange them for a smaller size."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "What was Majid doing when he saw the phone?",
+     "type": "short",
+     "accept": [
+      "Walking home (from school)",
+      "Walking home from school"
+     ],
+     "answerText": "Walking home (from school)",
+     "explanation": "Majid was walking home from school when he saw the phone.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What was on the screen?",
+     "type": "short",
+     "accept": [
+      "A (smiling) girl's photo",
+      "A photo of a girl",
+      "A smiling girl's photo"
+     ],
+     "answerText": "A (smiling) girl's photo",
+     "explanation": "The screen showed a smiling girl.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Where did he take the phone?",
+     "type": "short",
+     "accept": [
+      "(To) the police station",
+      "the police station",
+      "To the police station"
+     ],
+     "answerText": "(To) the police station",
+     "explanation": "Majid decided to take the phone to the police station near the market.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "How much money did the woman give him?",
+     "type": "short",
+     "accept": [
+      "Twenty rials",
+      "20 rials"
+     ],
+     "answerText": "Twenty rials",
+     "explanation": "The mother gave Majid twenty rials.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What did the girl bring to Majid's school?",
+     "type": "short",
+     "accept": [
+      "A box of chocolates",
+      "Chocolates"
+     ],
+     "answerText": "A box of chocolates",
+     "explanation": "The girl came to school with a box of chocolates, so that is it.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "The lost phone",
+   "passage": "Majid was walking home from school on a hot afternoon when he saw something shiny on the pavement. It was a new phone. He looked around, but nobody was near him. He picked it up and saw that the screen was not broken. There was a photo of a smiling girl on the screen, and a message that said, 'Please call Mum'.\nMajid did not know what to do. At first, he thought about keeping the phone because his own phone was old and slow. Then he remembered what his father always said: an honest person returns what he finds. So he decided to take the phone to the police station near the market.\nAt the police station, a friendly officer thanked him and wrote down his name. Ten minutes later, a woman ran in. She was the girl's mother, and she was crying. She said that her daughter had lost the phone on the way to the bus stop. She hugged Majid and gave him twenty rials, but he said that he did not want any money.\nThe next morning, the girl came to his school with a box of chocolates. She said that her family would never forget his kindness. Majid felt proud, and he shared the chocolates with all his friends.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The diagrams show the results of a survey about recycling at school. One hundred students aged 13 and 14 answered the questions.\n\nThe bar chart shows that recycling is important for most students. Eighty per cent of the students said yes, while twelve per cent said no and only eight per cent did not know.\n\nThe donut chart shows what the students recycle most. Paper is the most popular item, with forty per cent. Thirty per cent of the students recycle plastic bottles and twenty per cent recycle glass. Metal cans are the least popular, at only ten per cent.\n\nIn conclusion, nearly all of the students believe that recycling is important, and paper and plastic are the things they recycle most. I think the school should put more recycling bins in the yard so that everybody can help to protect our environment.",
+   "img": "img/g8-s1-test1-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Writing 1 data: Yes 80%, No 12%, Don't know 8%; Paper 40%, Plastic bottles 30%, Glass 20%, Metal cans 10%. Survey of 100 students."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Samia/Sami. Write an email to your friend Farah/Fahad telling her/him about your last holiday.",
+    "Describe",
+    "• where you went.",
+    "• what you did.",
+    "• how you felt.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Farah,\n\nHow are you? I am writing to tell you about my last holiday. Last summer, my family and I went to Salalah. We stayed in a small hotel near the beach for five days.\n\nDuring the day, we swam in the sea and visited the market, where I bought a small gift for my mother. In the evening, we sat around a fire and watched the stars. One day, I also tried sandboarding for the first time, and it was amazing!\n\nI felt very happy and relaxed because the weather was perfect. I was a little scared when I tried sandboarding, but the instructor was kind and helped me. I hope we can go there together next year.\n\nWrite back soon.\n\nBest wishes,\nSamia",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks."
+  }
+ ],
+ "pageBreaks": true,
+ "inlineGaps": true
+}

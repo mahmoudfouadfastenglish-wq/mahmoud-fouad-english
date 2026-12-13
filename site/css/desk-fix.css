@@ -1,0 +1,28 @@
+/* Desktop layout fixes, 12 Dec 2026. Phone layout (<=520px) is untouched. */
+
+/* 1) Home: the two action buttons get the same width instead of 254px vs 466px */
+@media (min-width:1024px){
+  body:has(#app>.grades) #app a.btn.gold{display:block!important;width:560px!important;max-width:100%!important;margin:0 auto!important;box-sizing:border-box!important;text-align:center!important}
+  /* 2) Home: the grade number is the identity mark, so it stops shrinking on desktop */
+  body:has(#app>.grades) #app>.grades>.gcard .n{font-size:clamp(40px,3.2vw,52px)!important;line-height:1.1!important}
+}
+
+/* 3) Banner: never wider or taller than the desktop size, at any width above the phone,
+      so at ~980px it no longer eats half the screen and outgrows the laptop */
+@media (min-width:521px){
+  body #app>.hero.hero-img{width:fit-content!important;max-width:min(820px,calc(100% - 28px))!important;margin:14px auto 0!important;padding:10px!important}
+  #app>.hero.hero-img img.cover{width:auto!important;max-width:min(760px,100%)!important;height:auto!important;max-height:min(38vh,340px)!important;display:block!important;margin:0 auto!important}
+  #app>.hero.hero-img p{margin:10px 12px 6px!important}
+}
+
+/* 4) Grade page: two columns from 760px instead of waiting for 1024px */
+@media (min-width:760px) and (max-width:1023px){
+  body:has(#app>a.card.gcard) #app{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+  body:has(#app>a.card.gcard) #app>h1,body:has(#app>a.card.gcard) #app>h2,body:has(#app>a.card.gcard) #app>p{grid-column:1/-1}
+  body:has(#app>a.card.gcard) #app>a.card{margin:0!important}
+}
+
+/* 5) "Start here" page: keep the step card readable instead of stretching it edge to edge */
+@media (min-width:521px){
+  body:has(#app>.step) .wrap#app{max-width:820px!important}
+}

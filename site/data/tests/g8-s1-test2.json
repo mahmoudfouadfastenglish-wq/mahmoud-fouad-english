@@ -1,0 +1,635 @@
+{
+ "id": "g8-s1-test2",
+ "grade": 8,
+ "semester": 1,
+ "title": "Grade 8 - Semester 1 - Practice Test 2",
+ "titleAr": "الصف الثامن - الفصل الأول - اختبار تدريبي 2",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What did the boy's cousin do last weekend?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The boy says his cousin went rock climbing for the first time, so picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test2-l1-q1-a.png",
+      "img/g8-s1-test2-l1-q1-b.png",
+      "img/g8-s1-test2-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "How does the grandmother pay at the market?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The grandmother never uses a card or phone and says cash is easier, so picture B shows cash.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test2-l1-q2-a.png",
+      "img/g8-s1-test2-l1-q2-b.png",
+      "img/g8-s1-test2-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What was the weather like during the summer?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The summer was very hot with no rain for three months, so picture A fits.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test2-l1-q3-a.png",
+      "img/g8-s1-test2-l1-q3-b.png",
+      "img/g8-s1-test2-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Where would the friend like to go?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The friend would rather go into space to see the Earth, so picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test2-l1-q4-a.png",
+      "img/g8-s1-test2-l1-q4-b.png",
+      "img/g8-s1-test2-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What did the shop assistant give the girl?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The assistant gave the girl a refund, which means her money back, so picture B fits.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g8-s1-test2-l1-q5-a.png",
+      "img/g8-s1-test2-l1-q5-b.png",
+      "img/g8-s1-test2-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g8-s1-test2-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Nasser and Layla. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
+    "The dialogue is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Nasser has joined a clean-up before.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Nasser says he has never taken part in a clean-up before.",
+     "type": "tf",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "The eco-club will bring the gloves.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Layla says the eco-club will bring gloves.",
+     "type": "tf",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "The bus leaves at eight o'clock.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The bus leaves at seven from the school gate, not at eight.",
+     "type": "tf",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "Nasser's brother can join the clean-up.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Layla says Nasser cannot bring his brother.",
+     "type": "tf",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "Layla tells Nasser to bring water.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Layla reminds Nasser not to forget a bottle of water.",
+     "type": "tf",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g8-s1-test2-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "went",
+      "going",
+      "go"
+     ],
+     "answer": 0,
+     "answerText": "went",
+     "explanation": "Last year shows a finished past time, so the past simple went is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "receipt",
+      "campsite",
+      "queue"
+     ],
+     "answer": 1,
+     "answerText": "campsite",
+     "explanation": "The school group went to a place with a campsite in the north, so campsite fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "bargain",
+      "receipt",
+      "scenery"
+     ],
+     "answer": 2,
+     "answerText": "scenery",
+     "explanation": "The weather was perfect and the view was beautiful, and scenery means the view.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "caving",
+      "exchanging",
+      "queue"
+     ],
+     "answer": 0,
+     "answerText": "caving",
+     "explanation": "Went caving is a common phrase for the sport of exploring caves.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "shopping",
+      "sandboarding",
+      "paying"
+     ],
+     "answer": 1,
+     "answerText": "sandboarding",
+     "explanation": "Tried sandboarding on the sand fits, because sandboarding is done on sand.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "receipt",
+      "soil",
+      "helmet"
+     ],
+     "answer": 2,
+     "answerText": "helmet",
+     "explanation": "For safety, an instructor tells you to wear a helmet to protect your head.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "himself",
+      "myself",
+      "him"
+     ],
+     "answer": 0,
+     "answerText": "himself",
+     "explanation": "The subject is one boy, so the reflexive pronoun himself completes cut himself.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "has",
+      "had",
+      "have"
+     ],
+     "answer": 1,
+     "answerText": "had",
+     "explanation": "Had already eaten before it got dark needs the past perfect, so had is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "going",
+      "went",
+      "go"
+     ],
+     "answer": 2,
+     "answerText": "go",
+     "explanation": "Wanted to needs a base verb, so go completes the phrase.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "would",
+      "did",
+      "will"
+     ],
+     "answer": 0,
+     "answerText": "would",
+     "explanation": "If we had more time is a second conditional, so the result needs would.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Last year, we (1) ______ to a (2) ______ in the north of the country with our school. The weather was perfect, and the (3) ______ was beautiful. Some students went (4) ______ , and others tried (5) ______ on the sand. Our instructor told us to wear a (6) ______ for safety. One boy cut (7) ______ on a rock, but it was not serious. We (8) ______ already eaten dinner when it started to get dark. Everybody felt happy and tired, and nobody wanted to (9) ______ home. If we had more time, we (10) ______ stay longer. It was a wonderful trip."
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Mona wants to buy a present for her mother, but she really does not know which one to choose.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Mona cannot choose a present, and text C says her sister suggested a scarf.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "The new sports centre opened last month in our town, and it has a swimming pool, a gym and a climbing wall.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 5,
+     "answerText": "F",
+     "explanation": "The sports centre has a pool and gym, and text F says many students go there after school.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Last week there was a power cut in our whole street, and it lasted for almost three hours in the evening.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "There was a long power cut, and text A says the family used candles and board games.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Our English teacher asked us what we would do if we had one wish, and each student gave a different answer.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The class talked about one wish, and text E says the speaker would ask for good health.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 25,
+     "stem": "Ahmed bought a second-hand bicycle from a kind neighbour, and it looked almost new when he picked it up.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Ahmed bought a second-hand bicycle, and text D says he cleaned it and painted it blue.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. We lit some candles and played board games, and my father told us stories about his own childhood in the village."
+    },
+    {
+     "id": "B",
+     "text": "B. Our school library will be closed on Thursday because the workers are going to put in new shelves and new computers for students."
+    },
+    {
+     "id": "C",
+     "text": "C. Her older sister suggested a scarf, because it is not expensive and her mother always says that she loves bright colours."
+    },
+    {
+     "id": "D",
+     "text": "D. He cleaned it carefully, changed the old tyres and painted it blue, and now he rides it to school every single morning."
+    },
+    {
+     "id": "E",
+     "text": "E. I said that I would ask for good health for all my family, and my friend wanted to travel the whole world."
+    },
+    {
+     "id": "F",
+     "text": "F. Many students go there every day after school, and the manager says that the number of members has doubled since the opening."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 26,
+     "stem": "How old was Reem going to be?",
+     "type": "short",
+     "accept": [
+      "Sixteen",
+      "16"
+     ],
+     "answerText": "Sixteen",
+     "explanation": "Reem was going to be sixteen on Friday.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "Who did Hamad go to the shopping centre with?",
+     "type": "short",
+     "accept": [
+      "(With) his father",
+      "his father",
+      "With his father"
+     ],
+     "answerText": "(With) his father",
+     "explanation": "Hamad went to the shopping centre with his father.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "How long did they wait at the bakery?",
+     "type": "short",
+     "accept": [
+      "Fifteen minutes",
+      "15 minutes"
+     ],
+     "answerText": "Fifteen minutes",
+     "explanation": "They waited for fifteen minutes at the bakery.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "How much money did Hamad's father add?",
+     "type": "short",
+     "accept": [
+      "Twenty rials",
+      "20 rials"
+     ],
+     "answerText": "Twenty rials",
+     "explanation": "His father gave him twenty rials to add.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "What could Reem do with the receipt?",
+     "type": "short",
+     "accept": [
+      "Exchange the watch",
+      "Exchange it"
+     ],
+     "answerText": "Exchange the watch",
+     "explanation": "The receipt was given in case Reem wanted to exchange the watch.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "The surprise party",
+   "passage": "Hamad's sister, Reem, was going to be sixteen on Friday. The whole family wanted to give her a surprise party, but it was difficult to keep it secret. Reem was clever and always asked questions. Their mother told her that the family was going to have a quiet dinner at home.\nOn Thursday afternoon, Hamad went to the shopping centre with his father. They wanted to buy a cake, some balloons and a present. At the bakery, there was a long queue, so they waited for fifteen minutes. The shop assistant showed them a chocolate cake with sixteen small candles, and Hamad's father paid with his bank card. Then they bought blue and silver balloons on sale in the next shop.\nFor the present, Hamad had saved sixty rials. He chose a beautiful watch, but it was too expensive, so his father gave him twenty rials to add. The shop assistant put the watch in a small box and gave Hamad the receipt in case Reem wanted to exchange it.\nOn Friday evening, Reem came home from school and opened the door. All her friends and cousins shouted, 'Happy birthday!' She was so surprised that she could not speak. Then she started to laugh and said that it was the best birthday ever.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a text including all the information in the diagrams below. Write at least 80 words.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The diagrams show the results of a survey about shopping online. One hundred and fifty students aged 13 and 14 answered the questions.\n\nAccording to the bar chart, most students like shopping online. Sixty per cent said yes, thirty per cent said no and ten per cent were not sure.\n\nThe donut chart shows what the students buy online. Clothes are the most popular choice, at forty per cent. Thirty per cent of the students buy games and twenty per cent buy books. Trainers are the least popular item, with only ten per cent.\n\nTo sum up, the majority of the students enjoy shopping online, and clothes and games are the things they buy most often. In my opinion, students should ask their parents before they buy anything and keep the receipt in case there is a problem.",
+   "img": "img/g8-s1-test2-writing1-chart.png",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Writing 1 data: Yes 60%, No 30%, Don't know 10%; Clothes 40%, Games 30%, Books 20%, Trainers 10%. Survey of 150 students."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "Situation: Imagine that you are Sami/Samia. Write an email to your friend Fahad/Farah telling her/him about a problem with something you bought online.",
+    "Describe",
+    "• what you bought.",
+    "• what the problem was.",
+    "• what you did about it.",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Fahad,\n\nHow are you? I want to tell you about a problem I had last week. I bought a pair of blue trainers from an online shop because there was a big discount. When they arrived, they were too small for me, and one of them was dirty.\n\nI was very disappointed, but I did not throw them away. I kept the receipt and the box. First, I phoned the shop, and the assistant was polite. Then I sent the trainers back by post, and the shop agreed to exchange them for a larger pair. The new trainers arrived three days later, and they fitted perfectly.\n\nNow I always check the size before I buy anything online. Have you ever had a problem like this?\n\nBest wishes,\nSami",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks."
+  }
+ ],
+ "pageBreaks": true,
+ "inlineGaps": true
+}

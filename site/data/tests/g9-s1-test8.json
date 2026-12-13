@@ -1,0 +1,642 @@
+{
+ "id": "g9-s1-test8",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 8",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 8",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short texts. Listen, and for each question, shade in the bubble next to the correct picture.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What does the boy want to be?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'My dream job is to be a pilot.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test8-l1-q1-a.png",
+      "img/g9-s1-test8-l1-q1-b.png",
+      "img/g9-s1-test8-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What does the speaker think will NOT change?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'I don't think children will study at home.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test8-l1-q2-a.png",
+      "img/g9-s1-test8-l1-q2-b.png",
+      "img/g9-s1-test8-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What was the prize for the winners?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'they won the first prize: a trip to a university science camp.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test8-l1-q3-a.png",
+      "img/g9-s1-test8-l1-q3-b.png",
+      "img/g9-s1-test8-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What must the student do by Sunday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'I have until Sunday to decide' (about choosing subjects).",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test8-l1-q4-a.png",
+      "img/g9-s1-test8-l1-q4-b.png",
+      "img/g9-s1-test8-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "Why is the mall closing early tonight?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'because tonight we prepare for National Day.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test8-l1-q5-a.png",
+      "img/g9-s1-test8-l1-q5-b.png",
+      "img/g9-s1-test8-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test8-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear an interview with a career adviser called Mr. Rashid about jobs of the future. Listen and for each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "Why will health jobs grow?",
+     "options": [
+      "people live longer",
+      "hospitals are bigger",
+      "nurses earn more"
+     ],
+     "answer": 0,
+     "answerText": "people live longer",
+     "explanation": "Script: 'because people are living longer'.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 7,
+     "stem": "Which new job does Mr. Rashid connect to Oman?",
+     "options": [
+      "app designer",
+      "solar power engineer",
+      "robot engineer"
+     ],
+     "answer": 1,
+     "answerText": "solar power engineer",
+     "explanation": "Script: 'here in Oman, green energy is growing fast, so we will need solar power engineers.'",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 8,
+     "stem": "What kind of jobs will machines do?",
+     "options": [
+      "creative jobs",
+      "simple repeated jobs",
+      "caring jobs"
+     ],
+     "answer": 1,
+     "answerText": "simple repeated jobs",
+     "explanation": "Script: 'Machines will do simple, repeated jobs.'",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 9,
+     "stem": "What is the most important skill, according to Mr. Rashid?",
+     "options": [
+      "English",
+      "technology",
+      "learning how to learn"
+     ],
+     "answer": 2,
+     "answerText": "learning how to learn",
+     "explanation": "Script: 'Third, and most important, learn HOW to learn.'",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 10,
+     "stem": "What did Mr. Rashid want to be at fifteen?",
+     "options": [
+      "a footballer",
+      "an engineer",
+      "a teacher"
+     ],
+     "answer": 0,
+     "answerText": "a footballer",
+     "explanation": "Script: 'A footballer!'",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test8-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "please",
+      "pleased",
+      "pleasing",
+      "pleasure"
+     ],
+     "answer": 1,
+     "answerText": "pleased",
+     "explanation": "A feeling adjective is needed, and pleased describes how a person feels.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "biggest",
+      "bigger",
+      "big",
+      "more big"
+     ],
+     "answer": 1,
+     "answerText": "bigger",
+     "explanation": "Than shows a comparison, so the comparative bigger is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "more",
+      "very",
+      "as",
+      "so"
+     ],
+     "answer": 2,
+     "answerText": "as",
+     "explanation": "The pattern as kind as yours shows equality, so as completes the phrase.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "left",
+      "leave",
+      "leaving",
+      "was leaving"
+     ],
+     "answer": 0,
+     "answerText": "left",
+     "explanation": "A finished past action uses the past simple, so left is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "send",
+      "sent",
+      "sending",
+      "have sent"
+     ],
+     "answer": 1,
+     "answerText": "sent",
+     "explanation": "The sentence tells of a finished action in the past, so sent is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "study",
+      "studied",
+      "am studying",
+      "studies"
+     ],
+     "answer": 2,
+     "answerText": "am studying",
+     "explanation": "At the moment shows an action happening now, so the present continuous am studying fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "better",
+      "good",
+      "best",
+      "well"
+     ],
+     "answer": 0,
+     "answerText": "better",
+     "explanation": "Than shows a comparison, and the comparative of good is better.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "helps",
+      "helped",
+      "will help",
+      "help"
+     ],
+     "answer": 0,
+     "answerText": "helps",
+     "explanation": "The if clause of a first conditional uses the present simple, so helps is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "did",
+      "doing",
+      "done",
+      "do"
+     ],
+     "answer": 3,
+     "answerText": "do",
+     "explanation": "After will, we use the base verb, so do completes will do better.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "will do",
+      "do",
+      "are doing",
+      "did"
+     ],
+     "answer": 3,
+     "answerText": "did",
+     "explanation": "Last weekend shows a finished past time, so the past simple did is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Dear Aliya, I was very (11) ______ to hear about your new school. My school is (12) ______ than yours, but my teachers are (13) ______ kind as yours. Yesterday I (14) ______ my phone at home, so I (15) ______ you an email instead. At the moment, I (16) ______ for my science test. My friend Dana is (17) ______ at science than me. If she (18) ______ me, I will (19) ______ better. Tell me what you (20) ______ last weekend. Rawan\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Nawal likes writing and wants to see her articles in print. She is free on Wednesday afternoons and enjoys meeting people. She would also like to learn how to design pages on a computer.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Nawal writes, wants print, is free Wednesday afternoons and likes page design, so School Newspaper fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Yasir wants to improve his French by talking to people from other countries. He is free during break on Thursdays and does not want any forms. He hopes to play games.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Yasir wants to practise French on Thursday break without forms, and Language Corner needs no registration.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Fahd is shy and wants to become a better speaker. He is available on Monday lunchtimes, and he enjoys working in a team. He hopes to compete against students from other schools.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Fahd is shy, free Monday lunchtimes, likes teamwork and wants to compete, so Debate Club fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Suhaila plays the violin and has no instrument at school. She is free on Tuesday afternoons. She would love to play in front of an audience at a special event and is always punctual.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Suhaila plays the violin, is free Tuesdays and can borrow instruments for the concert, so Music Group fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Debate Club\nDo you like giving your opinion? Join our debate club and practise speaking in public. Members prepare arguments in teams and compete against other schools. We meet on Mondays at one o'clock in room twelve. You will become more confident and learn to listen carefully. A trophy is awarded each year."
+    },
+    {
+     "id": "B",
+     "text": "B.  School Newspaper\nAre you good at writing? Our school newspaper needs new reporters! You will interview students and teachers, take photographs and design pages on a computer. Meetings take place on Wednesdays after school. Each issue is printed and distributed free of charge at the main entrance, and the best articles also appear on our website."
+    },
+    {
+     "id": "C",
+     "text": "C.  Language Corner\nDo you want to speak Spanish or French with real native speakers? Come to our language corner every Thursday during break. Volunteer students from other countries help you practise simple conversations. There are games, songs and free biscuits for everybody who comes along. You do not need to register, and nobody needs to pay anything."
+    },
+    {
+     "id": "D",
+     "text": "D.  Music Group\nCan you play an instrument or sing? Our music group rehearses on Tuesday afternoons in the hall. We perform at the end-of-term concert and at national day. Instruments can be borrowed from the school for free. Members must attend every rehearsal and arrive on time, because the concert dates are close."
+    },
+    {
+     "id": "E",
+     "text": "E.  Chess Corner\nThink before you move! Our chess corner is open every day at lunchtime in the library. Beginners are welcome, and older students offer free lessons. A tournament takes place in March, and the winner receives a medal. All pieces and boards are provided by the school, so you bring nothing."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "Where does Majid study?",
+     "type": "short",
+     "accept": [
+      "Germany",
+      "in Germany"
+     ],
+     "answerText": "in Germany",
+     "explanation": "Majid studies in Germany.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "When does Majid call his family?",
+     "type": "short",
+     "accept": [
+      "Fridays",
+      "every Friday",
+      "on Friday"
+     ],
+     "answerText": "every Friday",
+     "explanation": "Majid calls his family every Friday.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "What can we read in a person's face?",
+     "type": "short",
+     "accept": [
+      "expressions",
+      "their expressions",
+      "feelings"
+     ],
+     "answerText": "their expressions",
+     "explanation": "We can read a person's expressions in their face.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "What do long conversations build?",
+     "type": "short",
+     "accept": [
+      "trust"
+     ],
+     "answerText": "trust",
+     "explanation": "Long conversations help to build trust.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "What can sound rude online?",
+     "type": "short",
+     "accept": [
+      "a joke",
+      "jokes"
+     ],
+     "answerText": "a joke",
+     "explanation": "A joke may sound rude online.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "Which students learn less?",
+     "type": "short",
+     "accept": [
+      "students who check their phones",
+      "those who check their phones",
+      "students checking phones",
+      "students using phones",
+      "those checking phones"
+     ],
+     "answerText": "those checking phones",
+     "explanation": "Students who check their phones during lessons learn less.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Is It Better to Talk Face to Face or Online?",
+   "passage": "Today, teenagers communicate in many ways. They send messages, make video calls and share pictures, often without meeting in person. This is convenient, but some experts worry that we are forgetting how to talk face to face. Which kind of communication is better?\nOnline communication has clear advantages. It is fast, and it is usually free. Families who live in different countries can talk every day, and friends can share news in seconds. My cousin Majid, who studies in Germany, calls us every Friday, and we feel that he is still close. Online tools also help shy people, who may find it easier to type than to speak.\nHowever, talking in person has several benefits. When we see someone's face, we can read their expressions and understand their feelings. A smile or a worried look says more than any emoji. Moreover, long conversations over a meal help to build trust, which is the foundation of real friendship. Some studies show that students who spend time with friends in person are happier than those who only chat online.\nOnline messages can also cause misunderstandings. A joke may sound rude without the right tone of voice, and an angry message can hurt someone for a long time. In addition, constant notifications make it hard to concentrate. Many teachers say that students who check their phones during lessons learn less.\nIn my opinion, we need both. Online communication is excellent for distance, but nothing replaces a real conversation. The best advice is to switch off your phone from time to time and talk to the people sitting next to you.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'The message arrived at exactly midnight, and I could not stop reading it.'",
+    "- Who sent the message and what did it say?",
+    "- What did you do?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The message arrived at exactly midnight, and I could not stop reading it. It was from my old friend Hamza, who had moved to another country two years before. He wrote that he was coming back to Oman for the summer, and he wanted to see me.\n\nI was so happy that I jumped out of bed and woke my brother. We spent an hour planning a welcome party. I called our old classmates, and everybody promised to come.\n\nOn the day, I waited at the airport with a big sign. When Hamza came out, he looked taller, but his smile was exactly the same. We hugged for a long time. That summer was the best of my life, because real friends never change.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Reema (subject: Making friends). Write a reply of at least 100 words.",
+    "Email: Hi! I've just started at a new school, and I don't know anybody yet. I'm quite shy, and it's hard for me to speak to new people. How did you make friends in your class? What advice can you give me? Also, which activities can I join? Thanks! Reema",
+    "In your reply, you must:",
+    "- thank her for the email",
+    "- say how you made friends",
+    "- give her some advice",
+    "- suggest activities she can join",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Reema,\n\nThanks for your email. Don't worry, I am sure you will find friends soon!\n\nWhen I started at my school, I was nervous too. I made friends by sitting with different students at lunch and asking them about their hobbies. Then I found a girl who also loved drawing, and we became close.\n\nMy advice is to smile and be curious. Ask questions, listen carefully and don't be afraid of silence. Everyone feels shy sometimes.\n\nYou could join the school newspaper, the music group or the chess club. Clubs are a good way to meet people who share your interests.\n\nGood luck, and tell me how it goes!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "id": "g11-s1-test5",
+ "grade": 11,
+ "semester": 1,
+ "title": "Grade 11 Semester 1 - Practice Test 5",
+ "titleAr": "الصف الحادي عشر - الفصل الأول - اختبار تدريبي 5",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 150,
+ "totalMarks": 60,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "LISTENING 1",
+   "header": "LISTENING 1 (Items 1-7) (7 marks)",
+   "marks": 7,
+   "range": [
+    1,
+    7
+   ],
+   "audio": "audio/g11-s1-test5-l1.mp3",
+   "intro": [
+    "You are going to hear a conversation between two friends, Hilal and Salma, who are planning a surprise birthday party. Listen, and for each item, shade in the bubble next to the correct option.",
+    "The conversation is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "Rashid's birthday is on ____________.",
+     "options": [
+      "Thursday",
+      "Friday",
+      "Sunday"
+     ],
+     "answer": 1,
+     "answerText": "Friday",
+     "explanation": "Hilal says Rashid's birthday falls on Friday next week.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "The party will be in ____________.",
+     "options": [
+      "the school garden",
+      "Hilal's house",
+      "a cafe's back room"
+     ],
+     "answer": 2,
+     "answerText": "a cafe's back room",
+     "explanation": "Hilal's uncle offered the cafe's back room for the party.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "There will be ____ people at the party.",
+     "options": [
+      "twelve",
+      "fourteen",
+      "twenty"
+     ],
+     "answer": 1,
+     "answerText": "fourteen",
+     "explanation": "The two friends count fourteen people at the party.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "Hilal will bring Rashid at ____________.",
+     "options": [
+      "five o'clock",
+      "half past five",
+      "four thirty"
+     ],
+     "answer": 1,
+     "answerText": "half past five",
+     "explanation": "Hilal will bring Rashid to the party at half past five.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "The cake will have the words ____________.",
+     "options": [
+      "Happy Birthday Rashid",
+      "Happy Birthday Captain",
+      "Happy Birthday Friend"
+     ],
+     "answer": 1,
+     "answerText": "Happy Birthday Captain",
+     "explanation": "The cake will say Happy Birthday Captain because he loves boats.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Hilal will bring the ____ for the music.",
+     "options": [
+      "speaker",
+      "phone",
+      "radio"
+     ],
+     "answer": 0,
+     "answerText": "speaker",
+     "explanation": "Hilal asks Salma to bring her small speaker for music.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Salma will buy the balloons on ____________.",
+     "options": [
+      "Thursday evening",
+      "Friday morning",
+      "Wednesday"
+     ],
+     "answer": 0,
+     "answerText": "Thursday evening",
+     "explanation": "Salma will buy the balloons on Thursday evening.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "LISTENING 2",
+   "header": "LISTENING 2 (Items 8-15) (8 marks)",
+   "marks": 8,
+   "range": [
+    8,
+    15
+   ],
+   "audio": "audio/g11-s1-test5-l2.mp3",
+   "intro": [
+    "You are going to hear a talk about teenagers and sleep.",
+    "Part One: Listen and for each item, write a short answer (not more than FOUR words or a number).",
+    "Part Two: Listen again. For each item, shade in the bubble next to the correct option.",
+    "The talk is played twice."
+   ],
+   "items": [
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "How many hours of sleep do teenagers need every night? (range)",
+     "type": "short",
+     "accept": [
+      "between eight and ten hours",
+      "eight to ten hours",
+      "8-10 hours",
+      "8 to 10 hours",
+      "between 8 and 10 hours",
+      "eight and ten hours"
+     ],
+     "answerText": "between eight and ten hours",
+     "explanation": "Teenagers need between eight and ten hours of sleep nightly.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "In the invented study, what percentage of students sleep more than eight hours? (number)",
+     "type": "short",
+     "accept": [
+      "fifteen percent",
+      "15%",
+      "15 percent",
+      "15",
+      "fifteen",
+      "only fifteen percent"
+     ],
+     "answerText": "15%",
+     "explanation": "Only fifteen percent sleep more than eight hours, the study found.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "What does the brain stop making because of blue light?",
+     "type": "short",
+     "accept": [
+      "melatonin",
+      "the melatonin",
+      "melatonine"
+     ],
+     "answerText": "melatonin",
+     "explanation": "Blue light makes the brain stop making melatonin.",
+     "star": false
+    },
+    {
+     "n": 11,
+     "num": 11,
+     "stem": "How long can you lie in bed without melatonin? (time)",
+     "type": "short",
+     "accept": [
+      "an hour",
+      "one hour",
+      "1 hour",
+      "for an hour"
+     ],
+     "answerText": "an hour",
+     "explanation": "Without melatonin you can lie awake in bed for an hour.",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 12,
+     "num": 12,
+     "stem": "Doctors advise teenagers to stop using screens ____________ before bed.",
+     "options": [
+      "one hour",
+      "two hours",
+      "ten minutes"
+     ],
+     "answer": 0,
+     "answerText": "one hour",
+     "explanation": "Doctors advise stopping screens one hour before bed.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 13,
+     "stem": "Doctors advise teenagers not to drink tea or coffee after ____________.",
+     "options": [
+      "four in the afternoon",
+      "eight in the evening",
+      "midnight"
+     ],
+     "answer": 0,
+     "answerText": "four in the afternoon",
+     "explanation": "Tea, coffee and energy drinks are not advised after four.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 14,
+     "stem": "The best temperature for sleep is about ____________.",
+     "options": [
+      "sixteen degrees",
+      "eighteen degrees",
+      "twenty-two degrees"
+     ],
+     "answer": 1,
+     "answerText": "eighteen degrees",
+     "explanation": "The best temperature for sleeping is about eighteen degrees.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 15,
+     "stem": "In the invented school, exam results improved by ____ after the late start.",
+     "options": [
+      "twenty percent",
+      "ten percent",
+      "twelve percent"
+     ],
+     "answer": 2,
+     "answerText": "twelve percent",
+     "explanation": "Exam results improved by twelve percent after the later start.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "GRAMMAR",
+   "header": "GRAMMAR (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read the dialogue. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "A: What happened, Maryam? You look tired.\nB: I (1) ______ a strange dream last night.\nA: What (2) ______ about?\nB: I was walking in a forest (3) ______ I heard a song.\nA: Nice, not scary!\nB: But (4) ______ I was listening, a big bird took my bag!\nA: Oh no! What did you do?\nB: I (5) ______ after it, but I woke up!",
+   "items": [
+    {
+     "n": 16,
+     "num": 1,
+     "stem": "",
+     "options": [
+      "had",
+      "have"
+     ],
+     "answer": 0,
+     "answerText": "had",
+     "explanation": "Last night needs the past simple had for the dream.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 2,
+     "stem": "",
+     "options": [
+      "was it",
+      "it was"
+     ],
+     "answer": 0,
+     "answerText": "was it",
+     "explanation": "The question form puts was before the subject it.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 3,
+     "stem": "",
+     "options": [
+      "while",
+      "when"
+     ],
+     "answer": 1,
+     "answerText": "when",
+     "explanation": "When introduces the short action that interrupts the longer one.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 4,
+     "stem": "",
+     "options": [
+      "during",
+      "while"
+     ],
+     "answer": 1,
+     "answerText": "while",
+     "explanation": "While introduces the longer continuous action in the past.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 5,
+     "stem": "",
+     "options": [
+      "run",
+      "ran"
+     ],
+     "answer": 1,
+     "answerText": "ran",
+     "explanation": "The story continues in the past simple, so ran fits.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "VOCABULARY",
+   "header": "VOCABULARY (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "When Adam joined our school, he was (6) ______ and never spoke to anyone. Then he joined the art club. There he met friendly and (7) ______ students; they always helped him with his ideas. Slowly, Adam became more (8) ______ and started talking in class. He was a (9) ______ boy: he always said sorry for any mistake. Now he has many (10) ______ friends, and his paintings are on the school wall. Everyone in our class is proud of him.",
+   "items": [
+    {
+     "n": 21,
+     "num": 6,
+     "stem": "",
+     "options": [
+      "shy",
+      "lazy",
+      "rude"
+     ],
+     "answer": 0,
+     "answerText": "shy",
+     "explanation": "Adam was shy because he never spoke to anyone.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 7,
+     "stem": "",
+     "options": [
+      "selfish",
+      "helpful",
+      "angry"
+     ],
+     "answer": 1,
+     "answerText": "helpful",
+     "explanation": "The art club students were helpful and always assisted him.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 8,
+     "stem": "",
+     "options": [
+      "confident",
+      "afraid",
+      "quiet"
+     ],
+     "answer": 0,
+     "answerText": "confident",
+     "explanation": "He became more confident and started talking in class.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 9,
+     "stem": "",
+     "options": [
+      "polite",
+      "jealous",
+      "noisy"
+     ],
+     "answer": 0,
+     "answerText": "polite",
+     "explanation": "He was polite, so he always said sorry to other people.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 10,
+     "stem": "",
+     "options": [
+      "close",
+      "strange",
+      "empty"
+     ],
+     "answer": 0,
+     "answerText": "close",
+     "explanation": "Close friends are the people he trusts and enjoys.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "READING 1",
+   "header": "READING 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Read each text. Then shade in the bubble next to True or False.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "From: Coach Nasser\nBasketball training moves from the sports hall to the outdoor court this week because of the exams in the hall. Same days: Tuesday and Thursday, 4 p.m. Bring water bottles; the weather is getting hot."
+    },
+    {
+     "id": "B",
+     "text": "SCHOOL NOTICE BOARD\nThe photography club is holding its annual exhibition in the school library from 10 to 14 April. All photos were taken by students. Entrance is free. Vote for your favourite photo - the winner gets a new camera!"
+    },
+    {
+     "id": "C",
+     "text": "Hi Grandma,\nThank you for the beautiful scarf you made for me. The blue colour is my favourite, and it is so warm! I wore it to school yesterday and my friends loved it. I will call you on Friday evening.\nLove, Aisha"
+    },
+    {
+     "id": "D",
+     "text": "AL-SAFA RESTAURANT\nSpecial family offer every Wednesday evening: two main dishes + free drinks for children under 12 years old. Open daily 12:00-23:00, except Monday. Bookings: 99887766. Find us next to the Grand Mosque, Seeb. Please come a little early."
+    },
+    {
+     "id": "E",
+     "text": "Dear passengers, bus number 14 to the airport will leave from gate 3, not gate 5, this week because of road works. The bus leaves every 30 minutes from 6 a.m. to 10 p.m. The journey takes 45 minutes."
+    }
+   ],
+   "items": [
+    {
+     "n": 26,
+     "num": 1,
+     "stem": "Basketball training is moving because the hall is being repaired.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Training moves because of exams in the hall.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 2,
+     "stem": "Visitors must pay to enter the photography exhibition.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Entrance to the photography exhibition is free.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 3,
+     "stem": "Aisha's grandmother made the scarf herself.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Aisha thanks her grandmother for making the scarf.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 4,
+     "stem": "The restaurant is closed on Wednesdays.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The restaurant closes on Monday, not Wednesday.",
+     "type": "tf",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 5,
+     "stem": "Bus 14 to the airport leaves every half hour.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The bus leaves every thirty minutes.",
+     "type": "tf",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "READING 2",
+   "header": "READING 2 (Items 6-12) (7 marks)",
+   "marks": 7,
+   "range": [
+    6,
+    12
+   ],
+   "intro": [
+    "Read the text. Then for each item, shade in the bubble next to the correct option.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "Should Teenagers Have Part-Time Jobs?\nIn many countries, teenagers work in shops, cafes and restaurants at the weekend. Some people believe this is an excellent idea; others say school should be a teenager's only job.\nThose who support part-time work give strong reasons. First, a job teaches responsibility. A young person who must arrive on time every Saturday learns discipline that no classroom can teach. Second, teenagers who earn their own money understand its value. They think twice before spending it, and many save for their future studies. Third, a job builds confidence. Serving customers and solving small problems makes young people more independent. In an invented survey of four hundred working students, eighty percent said their job helped them become more organised.\nHowever, the other side also has serious arguments. School days are long, and homework takes hours. A teenager who works ten hours at the weekend has little time to rest. Tired students cannot concentrate in class, and their marks can fall. Teachers in the survey noticed that students with long working hours often arrive late and sleep in lessons. There is also the question of safety: not every workplace protects young workers properly. Finally, some teenagers spend everything they earn on games and clothes, so they learn nothing about saving at all.\nMost experts suggest a middle road. A small job of four to six hours a week can teach valuable lessons without harming schoolwork. The key is balance: school first, then work, then rest. Parents should check the workplace and the hours before they agree.\nSome schools also offer short work-experience weeks, which let students try a job safely and then go back to their lessons.\nMany families try this plan and find that everyone is happier: the teenager learns, earns, and still has energy for school. A part-time job can be a gift or a burden. The difference is not the job itself, but how much time it takes from a teenager's real work: learning.",
+   "items": [
+    {
+     "n": 31,
+     "num": 6,
+     "stem": "The text discusses ____________.",
+     "options": [
+      "finding good jobs",
+      "the part-time job debate",
+      "the best shops"
+     ],
+     "answer": 1,
+     "answerText": "the part-time job debate",
+     "explanation": "The text presents both sides of the part-time work debate.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 32,
+     "num": 7,
+     "stem": "The second paragraph is mainly about ____________.",
+     "options": [
+      "the disadvantages of jobs",
+      "the benefits of jobs",
+      "how to save money"
+     ],
+     "answer": 1,
+     "answerText": "the benefits of jobs",
+     "explanation": "The second paragraph lists the benefits of having a job.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 33,
+     "num": 8,
+     "stem": "In the invented survey, eighty percent of working students said their job made them more ____.",
+     "options": [
+      "organised",
+      "tired",
+      "confident with customers"
+     ],
+     "answer": 0,
+     "answerText": "organised",
+     "explanation": "Eighty percent said the job made them more organised.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 34,
+     "num": 9,
+     "stem": "One problem of weekend work is that students may ____________.",
+     "options": [
+      "earn too little",
+      "have no rest time",
+      "lose their friends"
+     ],
+     "answer": 1,
+     "answerText": "have no rest time",
+     "explanation": "Weekend work can leave students with no time to rest.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 35,
+     "num": 10,
+     "stem": "The word 'they' in 'so they learn nothing about saving at all' refers to ____________.",
+     "options": [
+      "some teenagers",
+      "the parents",
+      "the experts"
+     ],
+     "answer": 0,
+     "answerText": "some teenagers",
+     "explanation": "They refers to the teenagers who spend all their earnings.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 36,
+     "num": 11,
+     "stem": "Experts say teenagers should work no more than ____ a week.",
+     "options": [
+      "ten hours",
+      "eight hours",
+      "six hours"
+     ],
+     "answer": 2,
+     "answerText": "six hours",
+     "explanation": "Experts suggest four to six hours a week, so six is the limit.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 37,
+     "num": 12,
+     "stem": "The writer believes that ____________.",
+     "options": [
+      "all teenagers should work",
+      "no teenager should work",
+      "jobs must allow study"
+     ],
+     "answer": 2,
+     "answerText": "jobs must allow study",
+     "explanation": "The writer wants work that leaves time for study.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "READING 3",
+   "header": "READING 3 (Items 13-20) (8 marks)",
+   "marks": 8,
+   "range": [
+    13,
+    20
+   ],
+   "intro": [
+    "Read the text. Then complete the tasks.",
+    "(Characters, places, numbers and studies in the texts are invented for practice.)"
+   ],
+   "passage": "The New Goalkeeper\nWhen Khalifa's father got a new job in Salalah, the whole family moved there in the middle of the school year. Khalifa was fifteen, and leaving his friends in Muscat was the hardest thing he had ever done. On his first morning at the new school, he sat alone at break, watching the other boys play football.\nAfter two weeks, the school's football coach, Mr. Nasser, noticed him. 'You watch every day,' he said. 'Why don't you play?' Khalifa explained that he was a goalkeeper, but the team already had one, a tall boy named Marwan who had played for three years. Mr. Nasser smiled. 'A good team always needs two goalkeepers. Training is on Sunday.'\nKhalifa trained hard for two months without playing a single match. Some afternoons he wanted to stop, but he remembered his grandfather's words: 'The one who waits well, plays well.' Then, one Thursday in April, ten minutes before the big match against Al-Noor School, Marwan fell in the warm-up and hurt his wrist. The coach looked at Khalifa. 'Today, the goal is yours.'\nKhalifa was terrified. In the first half, Al-Noor's best player kicked a fast ball to the top corner, and Khalifa jumped and pushed it over the bar. The crowd shouted his name. In the last minute, with the score 1-0 for his school, he caught a difficult ball low to his left. When the whistle blew, the whole team ran to him and lifted him on their shoulders.\nThe next day, a photo of the save appeared on the school page with the words 'Our new hero'. Marwan, whose wrist healed in three weeks, became Khalifa's best friend and trained with him every afternoon. 'He taught me something important,' Marwan says. 'Waiting is not losing. It is preparing.'\nAt the end of the year, the team won the city championship, and Khalifa's father said the move to Salalah was the best thing that had ever happened to the family. Khalifa still calls his old friends in Muscat every single week, but now he tells them happily about his new adventures. His mother also bakes a cake for every home match.",
+   "items": [
+    {
+     "divider": "Task One: Answer the questions with a short answer (not more than FOUR words)."
+    },
+    {
+     "n": 38,
+     "num": 13,
+     "stem": "Why did Khalifa's family move to Salalah?",
+     "type": "short",
+     "accept": [
+      "his father's new job",
+      "his father got a new job",
+      "because of his father's new job",
+      "a new job"
+     ],
+     "answerText": "his father's new job",
+     "explanation": "Khalifa's family moved because his father got a new job.",
+     "star": false
+    },
+    {
+     "n": 39,
+     "num": 14,
+     "stem": "Who was the team's first goalkeeper?",
+     "type": "short",
+     "accept": [
+      "Marwan",
+      "Marwan was",
+      "a tall boy named Marwan"
+     ],
+     "answerText": "Marwan",
+     "explanation": "Marwan was the team's goalkeeper before Khalifa joined.",
+     "star": false
+    },
+    {
+     "n": 40,
+     "num": 15,
+     "stem": "What did Marwan hurt in the warm-up?",
+     "type": "short",
+     "accept": [
+      "his wrist",
+      "wrist",
+      "the wrist"
+     ],
+     "answerText": "his wrist",
+     "explanation": "Marwan fell in the warm-up and hurt his wrist.",
+     "star": false
+    },
+    {
+     "n": 41,
+     "num": 16,
+     "stem": "What did the team win at the end of the year?",
+     "type": "short",
+     "accept": [
+      "the city championship",
+      "city championship",
+      "the championship"
+     ],
+     "answerText": "the city championship",
+     "explanation": "At the end of the year the team won the city championship.",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, shade in the bubble next to the correct option."
+    },
+    {
+     "n": 42,
+     "num": 17,
+     "stem": "For the first two weeks at his new school, Khalifa ____________.",
+     "options": [
+      "played for the team",
+      "watched football alone",
+      "made many friends"
+     ],
+     "answer": 1,
+     "answerText": "watched football alone",
+     "explanation": "He sat alone at break and watched the others play.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 43,
+     "num": 18,
+     "stem": "Khalifa kept training because he remembered ____________.",
+     "options": [
+      "his father's advice",
+      "his grandfather's words",
+      "the coach's promise"
+     ],
+     "answer": 1,
+     "answerText": "his grandfather's words",
+     "explanation": "He remembered his grandfather's words about waiting well.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 44,
+     "num": 19,
+     "stem": "Khalifa's first match ended with the score ____________.",
+     "options": [
+      "1-0 for his school",
+      "1-0 for Al-Noor",
+      "0-0"
+     ],
+     "answer": 0,
+     "answerText": "1-0 for his school",
+     "explanation": "His school won the match one goal to nil.",
+     "type": "mcq",
+     "star": false
+    },
+    {
+     "n": 45,
+     "num": 20,
+     "stem": "Marwan says Khalifa taught him that ____________.",
+     "options": [
+      "winning is everything",
+      "waiting is preparing",
+      "goalkeeping is easy"
+     ],
+     "answer": 1,
+     "answerText": "waiting is preparing",
+     "explanation": "Marwan says waiting is not losing but really preparing.",
+     "type": "mcq",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "WRITING 1",
+   "header": "WRITING 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write an informative text of at least 85 words on the following topic:",
+    "\"A friend I can always depend on\"",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "A friend I can always depend on is my classmate Zahra. We have known each other since Grade 4, and she has never let me down. Zahra is honest; she always tells me the truth, even when it is difficult. She is also very helpful. Last year, when I was ill for two weeks, she visited me every day, brought me the lessons, and explained everything patiently. When I have a problem, she listens carefully and gives me good advice. We sometimes disagree, of course, but we always talk and solve things quickly. A true friend like Zahra makes life easier and happier, and I try to be the same kind of friend to her. Last month she gave me her notebook before the exam and stayed with me after school to practise the difficult questions. I am grateful to have her, and I hope our friendship will stay strong for many years.",
+   "teacherNote": "Mark on the SAH writing levels. Look for: topic covered with relevant details, clear topic sentence, linking words, correct spelling and punctuation."
+  },
+  {
+   "id": "writing2",
+   "title": "WRITING 2",
+   "header": "WRITING 2 (10 marks)",
+   "marks": 10,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Situation: You are Amal/Ahmed. Your friend Nasser/Nasra has just moved to a new school and feels lonely. He/She writes to ask you for advice.",
+    "Task: Write an email to your friend. Tell him/her two ways to make new friends at school, and advise him/her to be patient and to stay positive.",
+    "Your writing should be clear and organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Dear Nasser,\nThank you for your email. I am sorry you feel lonely, but believe me, this feeling will not last long. Everyone finds a new school difficult in the first weeks.\nHere are two ways to make friends. First, join a school club, for example the football team or the art club. There you will meet people who like the same things as you, and friendship comes naturally. Second, offer to help others. When a classmate needs help with homework or carries heavy books, be the first to say 'Can I help you?' Kindness always opens doors.\nMy last advice: be patient and stay positive. Good friendships take time. Smile, be yourself, and soon you will have wonderful friends.\nWrite to me soon and tell me your news.\nYour friend,\nAhmed",
+   "teacherNote": "Mark on the SAH writing levels. Look for: email format (greeting, paragraphs, closing), both friendship tips plus patience/positivity advice covered, linking words, register."
+  }
+ ]
+}

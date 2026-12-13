@@ -1,0 +1,647 @@
+{
+ "id": "g9-s1-test5",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 5",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 5",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five short texts. Listen, and for each question, shade in the bubble next to the correct picture.",
+    "Each text is played twice."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What will the boy do after school today?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'I have a lot of homework, so I will stay at home.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test5-l1-q1-a.png",
+      "img/g9-s1-test5-l1-q1-b.png",
+      "img/g9-s1-test5-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "Where will the art club meet today?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'we will meet in the library instead, just for today.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test5-l1-q2-a.png",
+      "img/g9-s1-test5-l1-q2-b.png",
+      "img/g9-s1-test5-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "Where was the red scarf?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Script: 'the cleaner found it in the school hall.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test5-l1-q3-a.png",
+      "img/g9-s1-test5-l1-q3-b.png",
+      "img/g9-s1-test5-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "Where will the students go next Thursday?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Script: 'We are going to visit the Space Museum in Muscat.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test5-l1-q4-a.png",
+      "img/g9-s1-test5-l1-q4-b.png",
+      "img/g9-s1-test5-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What does the boy want?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Script: 'I only want a football.'",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test5-l1-q5-a.png",
+      "img/g9-s1-test5-l1-q5-b.png",
+      "img/g9-s1-test5-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test5-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear an interview with a student called Amina who won the school talent show. Listen and for each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "What was Amina's talent?",
+     "options": [
+      "dancing",
+      "singing",
+      "magic tricks"
+     ],
+     "answer": 1,
+     "answerText": "singing",
+     "explanation": "Script: 'I sang an English song.'",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 7,
+     "stem": "Who taught Amina to sing?",
+     "options": [
+      "her grandmother",
+      "a music teacher",
+      "her mother"
+     ],
+     "answer": 0,
+     "answerText": "her grandmother",
+     "explanation": "Script: 'My grandmother taught me.'",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 8,
+     "stem": "What helped Amina on stage?",
+     "options": [
+      "the judges clapping",
+      "her friend smiling",
+      "practising that morning"
+     ],
+     "answer": 1,
+     "answerText": "her friend smiling",
+     "explanation": "Script: 'I saw my best friend Noor smiling ... and I forgot about being afraid.'",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 9,
+     "stem": "What will Amina buy with the money?",
+     "options": [
+      "a gold cup",
+      "a book",
+      "a microphone"
+     ],
+     "answer": 2,
+     "answerText": "a microphone",
+     "explanation": "Script: 'I am going to buy a new microphone with the money.'",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 10,
+     "stem": "What do Amina's parents want?",
+     "options": [
+      "A TV career",
+      "School first",
+      "No more singing"
+     ],
+     "answer": 1,
+     "answerText": "School first",
+     "explanation": "Script: 'my parents want me to finish school first.'",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test5-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "opens",
+      "is going to open",
+      "opened",
+      "has opened"
+     ],
+     "answer": 1,
+     "answerText": "is going to open",
+     "explanation": "A plan with evidence uses is going to plus a base verb, so is going to open.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "will use",
+      "used",
+      "using",
+      "are using"
+     ],
+     "answer": 0,
+     "answerText": "will use",
+     "explanation": "A prediction about the future uses will plus a base verb, so will use fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "got",
+      "getting",
+      "gets",
+      "will get"
+     ],
+     "answer": 3,
+     "answerText": "will get",
+     "explanation": "A prediction with will needs will plus a base verb, so will get is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "most",
+      "much",
+      "more",
+      "very"
+     ],
+     "answer": 2,
+     "answerText": "more",
+     "explanation": "Than shows a comparison, so more completes more interesting than.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "watched",
+      "will watch",
+      "watching",
+      "watches"
+     ],
+     "answer": 1,
+     "answerText": "will watch",
+     "explanation": "The main clause of a first conditional uses will plus a base verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "will",
+      "would",
+      "did",
+      "is going to"
+     ],
+     "answer": 3,
+     "answerText": "is going to",
+     "explanation": "A planned intention uses is going to plus a base verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "did",
+      "will do",
+      "are doing",
+      "do"
+     ],
+     "answer": 1,
+     "answerText": "will do",
+     "explanation": "A prediction about the future uses will plus a base verb, so will do fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "will work",
+      "worked",
+      "works",
+      "is working"
+     ],
+     "answer": 2,
+     "answerText": "works",
+     "explanation": "The if clause of a first conditional uses the present simple, so works is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "am going to",
+      "was going",
+      "am going",
+      "go to"
+     ],
+     "answer": 0,
+     "answerText": "am going to",
+     "explanation": "A decision or plan uses am going to plus a base verb.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "more useful",
+      "usefuller",
+      "most useful",
+      "useful"
+     ],
+     "answer": 0,
+     "answerText": "more useful",
+     "explanation": "A longer adjective makes its comparative with more, so more useful follows is.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Next year my school (11) ______ a new computer room. Students (12) ______ laptops, and teachers (13) ______ interactive boards. Lessons will be (14) ______ interesting than now. If the Wi-Fi is fast, we (15) ______ videos in every class. My brother (16) ______ study robotics when he finishes school. He says that machines (17) ______ many jobs. If he (18) ______ hard, he will get into a good university. I (19) ______ buy him a robot kit. It is (20) ______ than any toy.\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Talal loves machines and wants to make something that moves. He is fourteen and free on Saturday mornings. He has no tools, so he needs a course that provides everything and lets him keep it.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Talal likes machines, is free Saturday mornings and wants to keep what he builds, so Robot Workshop fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Dalal's parents want to learn how to protect their children online. They are free on Wednesday, and their daughter would like to come too. They also want some printed information.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "Dalal's parents want online safety on Wednesday with a leaflet, so the Safe Online Seminar fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Rayan likes the newest inventions and wants to try virtual reality. He has no money, but he is a student, and he can visit on Friday afternoon. He would also like to meet inventors.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Rayan wants virtual reality on Friday, free for students, with inventors, so Tech Fair fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Mazin enjoys taking photographs and wants to improve them on his own laptop. He is free on Tuesday evenings, and he is looking for a course that gives him software for a long time.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Mazin likes photos, has his own laptop, is free Tuesday evenings and wants software, so Photo Editing Class.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Robot Workshop\nBuild your own robot! Every Saturday morning, engineers from the university teach students aged twelve to sixteen how to build and programme a simple robot. All parts are provided, and the robot can be taken home at the end of the course. The workshop lasts six weeks and costs twenty rials."
+    },
+    {
+     "id": "B",
+     "text": "B.  Coding Camp\nLearn to write computer programs in just one week! Our summer camp teaches beginners to make their own websites and games. Students work in pairs on laptops provided by the organisers. Lunch and a certificate are included. Places are limited, so please register before the end of June by email."
+    },
+    {
+     "id": "C",
+     "text": "C.  Tech Fair\nVisit our annual technology fair at the big exhibition centre! You can try virtual reality glasses, see 3D printers and talk to inventors from many countries. Entrance is free for students, but adults pay two rials. The fair is open from ten to six on Friday and Saturday this month."
+    },
+    {
+     "id": "D",
+     "text": "D.  Photo Editing Class\nMake your pictures look amazing! In this evening class, an expert shows you how to edit photos and videos on a computer. You need to bring your own laptop and a memory card. The class meets on Tuesdays at six, and every student receives a free software licence for one year."
+    },
+    {
+     "id": "E",
+     "text": "E.  Safe Online Seminar\nHow can you stay safe on the internet? A police officer visits our school on Wednesday to talk about passwords, strangers and fake messages. The seminar is for students and their parents, and it lasts one hour. After the talk, there is a question time and everybody gets a free leaflet."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "What might machines do by 2040?",
+     "type": "short",
+     "accept": [
+      "almost half of all jobs",
+      "half of all jobs",
+      "nearly half of all jobs",
+      "almost half"
+     ],
+     "answerText": "almost half the jobs",
+     "explanation": "Machines might do almost half of all jobs in some countries by 2040.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "What do robots carry in hospitals?",
+     "type": "short",
+     "accept": [
+      "medicine",
+      "medicine from room to room"
+     ],
+     "answerText": "medicine",
+     "explanation": "Robots in hospitals carry medicine from room to room.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "Where do robots bring food to tables?",
+     "type": "short",
+     "accept": [
+      "Japan",
+      "in Japan",
+      "in restaurants in Japan",
+      "restaurants in Japan"
+     ],
+     "answerText": "in Japan",
+     "explanation": "Robots bring food to tables in restaurants in Japan.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Which jobs need imagination and emotions?",
+     "type": "short",
+     "accept": [
+      "nurses, teachers and artists",
+      "nurses teachers artists",
+      "nurses",
+      "teachers",
+      "artists"
+     ],
+     "answerText": "nurses, teachers and artists",
+     "explanation": "Nurses, teachers and artists need imagination and emotions.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Who had not heard of an app developer ten years ago?",
+     "type": "short",
+     "accept": [
+      "nobody",
+      "no one"
+     ],
+     "answerText": "nobody",
+     "explanation": "Nobody had heard of an app developer ten years ago.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "How long should people keep learning?",
+     "type": "short",
+     "accept": [
+      "their whole life",
+      "for your whole life",
+      "for their whole life",
+      "whole life"
+     ],
+     "answerText": "their whole life",
+     "explanation": "People should keep learning for their whole life.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "Will Robots Take Our Jobs?",
+   "passage": "Many people are afraid that robots will take their jobs. In a recent report, experts said that machines might do almost half of all jobs in some countries by 2040. This sounds frightening, but history shows that technology also creates new work. The question is how we can prepare.\nRobots are already common in factories. They can lift heavy loads, work all night and never get tired. In hospitals, small machines carry medicine from room to room, and in restaurants in Japan robots bring food to tables. These machines save time and money, and they are very careful. However, they cannot understand feelings or tell a joke in a natural way.\nThat is why the jobs of the future will probably need human skills. Nurses, teachers and artists use imagination and emotions every day, and a robot cannot copy these easily. New jobs will also appear, such as robot engineers, data analysts and virtual reality designers. Ten years ago, nobody had heard of an app developer, but today it is a popular career.\nSo what should students do? First, learn how to use computers well, because every job will need digital skills. Second, practise working in teams, which machines cannot do. Third, keep learning for your whole life. A person who learns new things quickly will never be afraid of change.\nIn my opinion, robots will be our partners, not our enemies. If we educate ourselves, we will use the machines to make life easier and more exciting for everyone.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'The day the power went out, I discovered something about my family.'",
+    "- What was the day like before the power went out?",
+    "- What did your family do?",
+    "- What did you discover?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "The day the power went out, I discovered something about my family. It was a hot Saturday, and everybody was sitting alone with a phone or a laptop. Suddenly the lights went off, the Wi-Fi stopped, and the house became completely silent.\n\nAt first, we were all annoyed. Then my grandmother laughed and found some candles. We sat on the floor and she began to tell us a story about her childhood. My father brought a board game from the cupboard, and my little sister could not stop laughing.\n\nWhen the electricity came back, nobody wanted to touch their phones. I discovered that we had not talked together for months. From that day, we have a technology-free evening every week.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Jamal (subject: Smart gadgets for my room). Write a reply of at least 100 words.",
+    "Email: Hi! My parents promised that I can buy one gadget for my bedroom. I can't decide between a smart speaker and a desk lamp that changes colour. Which one do you think is better? Do you own any smart devices? What do you use them for? Thanks! Jamal",
+    "In your reply, you must:",
+    "- thank him for the email",
+    "- say which gadget is better and why",
+    "- say which devices you own",
+    "- say what you use them for",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Jamal,\n\nThanks for your email. It is exciting that you can buy a new gadget!\n\nIn my opinion, the smart speaker is better. It can play music, set an alarm and answer questions about your homework. A colourful lamp is nice, but you will probably get tired of it after a month.\n\nI own a smart watch and a small speaker. I use the watch to count my steps and to check messages during lessons. The speaker wakes me up every morning with my favourite song, and my mother uses it to set timers when she cooks.\n\nI hope you choose well. Tell me what you buy!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

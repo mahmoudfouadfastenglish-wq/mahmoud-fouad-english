@@ -1,0 +1,639 @@
+{
+ "id": "g7-s1-test8",
+ "grade": 7,
+ "semester": 1,
+ "title": "Grade 7 - Semester 1 - Practice Test 8",
+ "titleAr": "الصف السابع - الفصل الأول - اختبار تدريبي 8",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "pageBreaks": true,
+ "inlineGaps": true,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer."
+   ],
+   "audio": "audio/g7-s1-test8-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "num": 1,
+     "stem": "What time does the first lesson start?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "The speaker says the first lesson is at quarter to nine, not at eight o'clock. The answer is C, 8:45.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test8-l1-q1-a.png",
+      "img/g7-s1-test8-l1-q1-c.png",
+      "img/g7-s1-test8-l1-q1-b.png"
+     ]
+    },
+    {
+     "n": 2,
+     "num": 2,
+     "stem": "Which animal did the second speaker like best?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The animal is big and grey with two horns on its nose, which is a rhinoceros. The answer is B (the rhino).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test8-l1-q2-a.png",
+      "img/g7-s1-test8-l1-q2-b.png",
+      "img/g7-s1-test8-l1-q2-c.png"
+     ]
+    },
+    {
+     "n": 3,
+     "num": 3,
+     "stem": "What must the third speaker check before the trip?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The speaker needs the small book with a photo and the date, which is a passport. The answer is A (the passport).",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test8-l1-q3-a.png",
+      "img/g7-s1-test8-l1-q3-b.png",
+      "img/g7-s1-test8-l1-q3-c.png"
+     ]
+    },
+    {
+     "n": 4,
+     "num": 4,
+     "stem": "What did the fourth speaker forget to pack?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "He packed his toothbrush, his toothpaste and his pillow, but he forgot his charger. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test8-l1-q4-a.png",
+      "img/g7-s1-test8-l1-q4-b.png",
+      "img/g7-s1-test8-l1-q4-c.png"
+     ]
+    },
+    {
+     "n": 5,
+     "num": 5,
+     "stem": "What is the fifth speaker's job?",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The speaker draws pictures on a computer and makes them move to create cartoons, so the job is an animator. The answer is B.",
+     "star": false,
+     "imgOptions": [
+      "img/g7-s1-test8-l1-q5-a.png",
+      "img/g7-s1-test8-l1-q5-b.png",
+      "img/g7-s1-test8-l1-q5-c.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You are going to hear a dialogue between Nasser and his sister Amal. Listen, and for each item, shade in the bubble to show whether the sentence is True or False."
+   ],
+   "audio": "audio/g7-s1-test8-l2.mp3",
+   "items": [
+    {
+     "n": 6,
+     "num": 6,
+     "stem": "Amal needs the computer for two hours.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Amal says: \"I need it for one hour, Nasser.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "num": 7,
+     "stem": "Amal's homework is about the water in Oman.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Amal says: \"My homework is about the water in Oman\". The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 8,
+     "num": 8,
+     "stem": "Nasser's project is about the forts in the north.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Nasser says: \"My project is about the forts in the north.\" The sentence is true.",
+     "star": false
+    },
+    {
+     "n": 9,
+     "num": 9,
+     "stem": "Amal will help Nasser with his map at nine o'clock.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Amal says: \"I will help you at eight o'clock, after dinner.\" The sentence is false.",
+     "star": false
+    },
+    {
+     "n": 10,
+     "num": 10,
+     "stem": "They must print their work before Sunday.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Amal says: \"we must print everything before Sunday\". The sentence is true.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 1 – 10) (10 marks)",
+   "marks": 10,
+   "range": [
+    1,
+    10
+   ],
+   "intro": [
+    "Read the text. For each item, shade in the bubble next to the correct option."
+   ],
+   "passage": "Every year, my school holds a sports day, and this year it was (1) ______ than last year. In the morning, the headmaster (2) ______ a short speech. I did not win the long jump, because the boy next to me jumped (3) ______ than me. My friend Huda (4) ______ very fast and won the four hundred metres. The students (5) ______ her name when she finished. In the afternoon there (6) ______ a football match, and the teachers (7) ______ it from the side. \"You (8) ______ practise every week,\" my coach told me. We put the chairs (9) ______ the classroom. We enjoyed (10) ______.",
+   "items": [
+    {
+     "n": 11,
+     "num": 1,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "better",
+      "best",
+      "good"
+     ],
+     "answer": 0,
+     "answerText": "better",
+     "explanation": "We compare this year with last year, so we use the comparative \"better\".",
+     "star": false
+    },
+    {
+     "n": 12,
+     "num": 2,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "giving",
+      "gives",
+      "gave"
+     ],
+     "answer": 2,
+     "answerText": "gave",
+     "explanation": "The story is in the past, so the past simple \"gave\" is correct.",
+     "star": false
+    },
+    {
+     "n": 13,
+     "num": 3,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "highest",
+      "high",
+      "higher"
+     ],
+     "answer": 2,
+     "answerText": "higher",
+     "explanation": "We compare two jumpers, so we use the comparative \"higher\".",
+     "star": false
+    },
+    {
+     "n": 14,
+     "num": 4,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "runs",
+      "ran",
+      "running"
+     ],
+     "answer": 1,
+     "answerText": "ran",
+     "explanation": "The story is in the past, so we use \"ran\".",
+     "star": false
+    },
+    {
+     "n": 15,
+     "num": 5,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "shouted",
+      "shout",
+      "shouting"
+     ],
+     "answer": 0,
+     "answerText": "shouted",
+     "explanation": "The story is in the past, so we use the past simple \"shouted\".",
+     "star": false
+    },
+    {
+     "n": 16,
+     "num": 6,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "is",
+      "were",
+      "was"
+     ],
+     "answer": 2,
+     "answerText": "was",
+     "explanation": "\"A football match\" is singular and the story is in the past, so \"was\" is correct.",
+     "star": false
+    },
+    {
+     "n": 17,
+     "num": 7,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "watch",
+      "watched",
+      "watching"
+     ],
+     "answer": 1,
+     "answerText": "watched",
+     "explanation": "The story is in the past, so we use the past simple \"watched\".",
+     "star": false
+    },
+    {
+     "n": 18,
+     "num": 8,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "must",
+      "needn't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "answerText": "must",
+     "explanation": "\"must\" shows that something is necessary: \"You must practise every week\".",
+     "star": false
+    },
+    {
+     "n": 19,
+     "num": 9,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "onto",
+      "at",
+      "into"
+     ],
+     "answer": 2,
+     "answerText": "into",
+     "explanation": "We put things inside a room, so \"into\" is correct: \"put the chairs into the classroom\".",
+     "star": false
+    },
+    {
+     "n": 20,
+     "num": 10,
+     "stem": "",
+     "type": "mcq",
+     "options": [
+      "ours",
+      "us",
+      "ourselves"
+     ],
+     "answer": 2,
+     "answerText": "ourselves",
+     "explanation": "The subject is \"we\", so the reflexive form is \"ourselves\": \"we enjoyed ourselves\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 1 – 5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "Match the five texts on the left with the texts in the box. (There is one extra text in the box.)"
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A. You should go to the office on the first floor. The woman there will give you a form, and you must bring a photo of yourself."
+    },
+    {
+     "id": "B",
+     "text": "B. He could join the school football team. They train on Mondays and Wednesdays and play a match every month."
+    },
+    {
+     "id": "C",
+     "text": "C. She needs to book a table early. Friday evening is very busy, and the restaurant is often full after seven."
+    },
+    {
+     "id": "D",
+     "text": "D. They can borrow the tools from the science room. The teacher will show them how to use the microscope safely."
+    },
+    {
+     "id": "E",
+     "text": "E. You ought to take an umbrella and a light jacket. The weather changes quickly in the mountains in April."
+    },
+    {
+     "id": "F",
+     "text": "F. She should ask her father to take her to the clinic. The doctor there sees children in the evening, and it costs five rials."
+    }
+   ],
+   "items": [
+    {
+     "n": 21,
+     "num": 1,
+     "stem": "Salim wants to play in a team and he is free on Monday and Wednesday afternoons. He would prefer an outdoor sport.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Salim wants a team that trains on Monday and Wednesday, which is text B.",
+     "star": false
+    },
+    {
+     "n": 22,
+     "num": 2,
+     "stem": "Mona's family wants to eat out on Friday evening and there are six of them. They all want to sit together.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Mona's family needs a table for six on a busy evening, which is text C.",
+     "star": false
+    },
+    {
+     "n": 23,
+     "num": 3,
+     "stem": "Mr Rashid is taking students to the mountains in April and wants them to be ready for rain. The group will be walking outside.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 4,
+     "answerText": "E",
+     "explanation": "The students need rain clothes for the mountains, which is text E.",
+     "star": false
+    },
+    {
+     "n": 24,
+     "num": 4,
+     "stem": "Hessa and Ali must look at leaves under a microscope for their science project. They have never used this kind of equipment.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "They need the tools from the science room, which is text D.",
+     "star": false
+    },
+    {
+     "n": 25,
+     "num": 5,
+     "stem": "Khalid wants to join the school library and does not know what to do first.",
+     "type": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Khalid needs a form and a photo at the office, which is text A.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 6 – 10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "Read the text. Then complete the task. For each question, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "passageTitle": "The boy who fixed radios",
+   "passage": "When Hamza was nine, his grandfather gave him an old radio that did not work. Hamza opened the back with a small screwdriver and looked at the wires inside for a long time. He did not know what any of them did, so he drew them in a notebook and asked his neighbour, who worked in a shop, to explain. It took him three weeks to find the broken part, and one more week to find a new one. When the radio played music again, his mother called all the family to listen. After that, people in the street started to bring him things: a lamp, a fan, a small television. Hamza never asked for money, but people often gave him a few rials or some fruit. His father wanted him to become a doctor, but Hamza says he is happier with a screwdriver in his hand than with a book. He also teaches two younger boys from his street how to repair a lamp safely. They come to his house every Thursday. Now he is seventeen and he studies electricity at college. Last month he repaired thirty radios for a school project, and he gave every one of them to families who could not buy a new one.",
+   "items": [
+    {
+     "n": 26,
+     "num": 6,
+     "stem": "Who gave Hamza the radio?",
+     "type": "short",
+     "accept": [
+      "his grandfather",
+      "grandfather",
+      "his grandad",
+      "grandpa"
+     ],
+     "answerText": "his grandfather",
+     "explanation": "The text says: \"his grandfather gave him an old radio\".",
+     "star": false
+    },
+    {
+     "n": 27,
+     "num": 7,
+     "stem": "How long did it take him to find the broken part?",
+     "type": "short",
+     "accept": [
+      "three weeks",
+      "3 weeks"
+     ],
+     "answerText": "three weeks",
+     "explanation": "The text says: \"It took him three weeks to find the broken part\".",
+     "star": false
+    },
+    {
+     "n": 28,
+     "num": 8,
+     "stem": "Who explained the wires to Hamza?",
+     "type": "short",
+     "accept": [
+      "his neighbour",
+      "the neighbour",
+      "neighbour",
+      "neighbor",
+      "his neighbor"
+     ],
+     "answerText": "his neighbour",
+     "explanation": "The text says he asked \"his neighbour, who worked in a shop, to explain\".",
+     "star": false
+    },
+    {
+     "n": 29,
+     "num": 9,
+     "stem": "What does Hamza study at college?",
+     "type": "short",
+     "accept": [
+      "electricity",
+      "electricity at college"
+     ],
+     "answerText": "electricity",
+     "explanation": "The text says: \"he studies electricity at college\".",
+     "star": false
+    },
+    {
+     "n": 30,
+     "num": 10,
+     "stem": "How many radios did he repair last month?",
+     "type": "short",
+     "accept": [
+      "thirty",
+      "30",
+      "thirty radios",
+      "30 radios"
+     ],
+     "answerText": "thirty",
+     "explanation": "The text says: \"he repaired thirty radios for a school project\".",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a paragraph about the place below. Use ALL the information in the box.",
+    "Muttrah Fish Market, Muscat:",
+    "market / next to the harbour / old part of Muscat",
+    "morning / boats come back / fishermen sell fish",
+    "inside / clean building / cold rooms / big windows",
+    "people / buy fish / talk to fishermen / take photos",
+    "near the market / small cafes / Omani bread and tea",
+    "good for / visitors / see real life in Oman"
+   ],
+   "type": "writing",
+   "model": "Muttrah Fish Market is next to the harbour in the old part of Muscat. In the morning the small boats come back from the sea, and the fishermen bring their fish into the market. The building is clean and modern, with big windows and cold rooms that keep the fish fresh. People walk between the boxes, buy fish for their families and talk to the fishermen, and many visitors stop to take photos. Near the market there are small cafes where you can eat hot Omani bread and drink sweet tea. The market is good for visitors because they can see real life in Oman, not only the shops for tourists.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (all 7 points included; organisation; grammar and vocabulary; spelling). At least 80 words.",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Complete the following task. Write at least 80 words.",
+    "You helped organise an end-of-year school party. Write an email to your English-speaking friend Sam about it. Say when and where it took place, who came, what you did and what you would change next year."
+   ],
+   "type": "writing",
+   "model": "Hi Sam,\n\nI helped organise our end-of-year party last Thursday. It was in the school playground from five to eight. About one hundred and fifty students came with their teachers, and some parents helped with the food. I helped put lights between the trees and set up tables. We played games, and a group of students played music at the end. My favourite part was trying the food because every family brought something different. Next year I would start the preparations earlier and put more bins near the tables so that cleaning up would be easier.\n\nWrite back soon,\nAli",
+   "teacherNote": "Mark on the SAH five-level rating scale: task fulfilment, organisation, grammar and vocabulary, and spelling. The response should be an email of at least 80 words.",
+   "items": []
+  }
+ ]
+}

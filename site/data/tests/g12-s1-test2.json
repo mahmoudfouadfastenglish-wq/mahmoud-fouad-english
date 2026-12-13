@@ -1,0 +1,854 @@
+{
+ "id": "g12-s1-test2",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 Semester 1 - Practice Test 2",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار تدريبي 2",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between two friends, Huda and Khalid, about a cycling trip. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test2-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Khalid's bike will be ready on ____.",
+     "type": "mcq",
+     "options": [
+      "Friday",
+      "Sunday",
+      "Saturday"
+     ],
+     "answer": 2,
+     "answerText": "Saturday",
+     "explanation": "'the shop says it will not be ready until Saturday.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "Khalid will use ____ bike.",
+     "type": "mcq",
+     "options": [
+      "his brother's",
+      "a shop bike",
+      "Huda's brother's"
+     ],
+     "answer": 2,
+     "answerText": "Huda's brother's",
+     "explanation": "'You can take my brother's bike.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "The ride is ____ kilometres long.",
+     "type": "mcq",
+     "options": [
+      "fourteen",
+      "forty",
+      "sixty"
+     ],
+     "answer": 1,
+     "answerText": "forty",
+     "explanation": "'Forty kilometres.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "The group will start at ____.",
+     "type": "mcq",
+     "options": [
+      "six o'clock",
+      "a quarter to six",
+      "half past six"
+     ],
+     "answer": 0,
+     "answerText": "six o'clock",
+     "explanation": "'We start at the fort at six in the morning.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "Huda will bring ____ for everybody.",
+     "type": "mcq",
+     "options": [
+      "a repair kit and a pump",
+      "water and food",
+      "hats and bottles"
+     ],
+     "answer": 0,
+     "answerText": "a repair kit and a pump",
+     "explanation": "'I will bring a repair kit and a pump for everybody.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "The bus home last time cost ____ each.",
+     "type": "mcq",
+     "options": [
+      "four rials",
+      "fourteen rials",
+      "ten rials"
+     ],
+     "answer": 2,
+     "answerText": "ten rials",
+     "explanation": "'Last time we paid ten rials each for the bus home.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "This time the journey home costs ____ each.",
+     "type": "mcq",
+     "options": [
+      "ten rials",
+      "nothing",
+      "four rials"
+     ],
+     "answer": 2,
+     "answerText": "four rials",
+     "explanation": "'This time it is only four rials.' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a young man called Nasser and a wallet. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test2-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "What was lying on the pavement?",
+     "type": "short",
+     "accept": [
+      "a wallet",
+      "a brown wallet",
+      "wallet"
+     ],
+     "answerText": "a wallet",
+     "explanation": "The correct answer is \"a wallet\" (a brown wallet).",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "How much money was in the wallet?",
+     "type": "short",
+     "accept": [
+      "eighty rials",
+      "80 rials",
+      "eighty"
+     ],
+     "answerText": "eighty rials",
+     "explanation": "The correct answer is \"eighty rials\".",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "Where did Nasser take the wallet?",
+     "type": "short",
+     "accept": [
+      "a police station",
+      "the police station",
+      "police station"
+     ],
+     "answerText": "a police station",
+     "explanation": "The correct answer is \"a police station\".",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "How much did the taxi cost?",
+     "type": "short",
+     "accept": [
+      "six rials",
+      "6 rials"
+     ],
+     "answerText": "six rials",
+     "explanation": "The correct answer is \"six rials\".",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "Mr Hamdan offered Nasser ____.",
+     "type": "mcq",
+     "options": [
+      "twenty rials",
+      "a new wallet",
+      "a free meal"
+     ],
+     "answer": 0,
+     "answerText": "twenty rials",
+     "explanation": "'he tried to give Nasser twenty rials as a thank-you.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "Mr Hamdan works as a ____.",
+     "type": "mcq",
+     "options": [
+      "policeman",
+      "teacher",
+      "bus driver"
+     ],
+     "answer": 1,
+     "answerText": "teacher",
+     "explanation": "'he was a teacher in a school in the same village.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "Mr Hamdan's father found a wallet ____ years before.",
+     "type": "mcq",
+     "options": [
+      "four",
+      "fourteen",
+      "forty"
+     ],
+     "answer": 2,
+     "answerText": "forty",
+     "explanation": "'his own father had found a wallet in the same street forty years before.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Nasser and Mr Hamdan now meet ____.",
+     "type": "mcq",
+     "options": [
+      "every week",
+      "only at school",
+      "about once a month"
+     ],
+     "answer": 2,
+     "answerText": "about once a month",
+     "explanation": "'Nasser and Mr Hamdan still meet for coffee about once a month.' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Huda: (16) ______ you visit your uncle last Friday?\nSalim: Yes, I did. His walls (17) ______ painted white last summer, and the house looks new.\nHuda: While he was working in the garden, I (18) ______ for my test in the kitchen.\nSalim: When I was ten, I (19) ______ swim across the pool near his house.\nHuda: This box (20) ______ very light, so I can carry it to the car.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "Did",
+      "Do"
+     ],
+     "answer": 0,
+     "answerText": "Did",
+     "explanation": "Last Friday is a finished past time, so the past simple question uses did.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "were",
+      "was"
+     ],
+     "answer": 0,
+     "answerText": "were",
+     "explanation": "The subject walls is plural, so the passive takes were: the walls were painted.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "was studying",
+      "have studied"
+     ],
+     "answer": 0,
+     "answerText": "was studying",
+     "explanation": "The past continuous describes the longer action in progress when the other happened.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "could",
+      "must"
+     ],
+     "answer": 0,
+     "answerText": "could",
+     "explanation": "Could expresses ability in the past: when I was ten, I could swim.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "feels",
+      "is feeling"
+     ],
+     "answer": 0,
+     "answerText": "feels",
+     "explanation": "Stative verbs like feel are not usually used in the continuous form.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "The town decided to (21) ______ the old square and add a stage for the summer concerts. The students were (22) ______ about the idea of a school garden, and they made a plan in one afternoon. Some parents said the square was (23) ______ at night, because the lights are broken and nobody walks there. The committee has (24) ______ three thousand rials for the work. Next month they will (25) ______ the square to the public again. The work will begin in June and finish before the school year.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "repair",
+      "sell",
+      "close"
+     ],
+     "answer": 0,
+     "answerText": "repair",
+     "explanation": "They will mend the old square, so they will repair it.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "enthusiastic",
+      "angry",
+      "silent"
+     ],
+     "answer": 0,
+     "answerText": "enthusiastic",
+     "explanation": "They liked the idea and made a plan at once, so they were enthusiastic.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "dangerous",
+      "crowded",
+      "noisy"
+     ],
+     "answer": 0,
+     "answerText": "dangerous",
+     "explanation": "With broken lights and nobody there, the square was dangerous at night.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "collected",
+      "borrowed",
+      "reduced"
+     ],
+     "answer": 0,
+     "answerText": "collected",
+     "explanation": "The committee gathered the money, so it collected three thousand rials.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "open",
+      "lock",
+      "hire"
+     ],
+     "answer": 0,
+     "answerText": "open",
+     "explanation": "To let people use the square again is to open it to the public.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "The library will be closed for four days.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Thursday through Sunday is four days.",
+     "star": false,
+     "passage": "The library will close from Thursday to Sunday this week while builders repair the roof. Books that are due on any of those days may be returned on Monday morning. The study room next door will stay open throughout the week."
+    },
+    {
+     "n": 27,
+     "stem": "The writer made friends through a sports club.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "Three people from the writer's first game became close friends.",
+     "star": false,
+     "passage": "I joined a sports club because I wanted to play tennis after work. At first I did not know anybody there, but three people from my first game became close friends. We still meet at the club twice a week."
+    },
+    {
+     "n": 28,
+     "stem": "A student who cancels three weeks before the start gets all the money back.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The student receives half of the fee, not all of it.",
+     "star": false,
+     "passage": "If you cancel your place more than two weeks before the course starts, we can return half the fee. No refunds are available during the last three days before the course. Please write to the office rather than to your teacher."
+    },
+    {
+     "n": 29,
+     "stem": "The writer is going to stay at the hotel again.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The writer has booked another stay next year.",
+     "star": false,
+     "passage": "The staff at the hotel were kind, and our room was clean. Unfortunately, we could hear traffic from the road at night. We have booked another stay next year, but this time we have asked for a room at the back."
+    },
+    {
+     "n": 30,
+     "stem": "The writer is still afraid of one roundabout.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The roundabout near the market still worries the writer.",
+     "star": false,
+     "passage": "I passed my driving test on Tuesday, on my third attempt. I am happy driving to college now, but the roundabout near the market still worries me. I always take the longer route so I do not have to use it."
+    },
+    {
+     "n": 31,
+     "stem": "A student can change a subject in the fifth week.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "Changes are allowed only during the first two weeks.",
+     "star": false,
+     "passage": "Students may change a subject during the first two weeks of term. The office will not accept changes after the second week. If you want to move to a different level, you must also get permission from the head of department."
+    },
+    {
+     "n": 32,
+     "stem": "The lifeguards close the water in the evening.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The lifeguards ask everyone to get out of the water after five.",
+     "star": false,
+     "passage": "The pool gates stay open until six thirty, but after five the lifeguards ask everyone to get out of the water. The light is too poor for them to see the far end clearly. The same rule applies at weekends."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email. Then for each item, choose the correct option."
+   ],
+   "passage": "Dear Salma,\n\nThank you for your long email about your new job. I am sorry I have not written for two weeks, but my final exams finished only yesterday and I have been sleeping and eating for two days.\n\nThe exams were harder than I expected. The first paper, on statistics, had a question that nobody in my class could answer. We were told that we would be tested on the chapters we studied in the second half of the year, but this question came from a chapter in October. After the paper, five of us met in the garden and complained for an hour. The head of the department listened to us and promised to look at the marks carefully. In the end, the question was removed from the paper, and everybody's mark went up.\n\nBetween the papers I stayed with my aunt, whose house is ten minutes from the university. That saved me more than an hour of travel every day, and she cooked proper food, which helped me more than any book. My friends stayed in the student building and lived on sandwiches, and two of them were ill by the third day.\n\nNow the exams are over, I have a month before the results. I have applied for a summer job at a bookshop in the old part of the city. The manager told me that they need somebody who can speak English and Arabic and who can work on Saturdays. I have an interview next Wednesday, and I am more nervous about that than I was about the statistics paper.\n\nMy plan for the next two weeks is simple: I will read the books that I bought last year and never opened, and I will learn to make the bread that my mother makes. My father says I will not manage it, which makes me more determined.\n\nI have also bought a small book of recipes, and I read it every evening before I sleep. My sister says that the first bread will be hard, but I do not mind.\n\nWrite soon and tell me about your flat. Is it really on the fifth floor with no lift?\n\nYour friend,\nAmal",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "The writer has not written for two weeks because she has been ____.",
+     "type": "mcq",
+     "options": [
+      "on holiday",
+      "working in a bookshop",
+      "sleeping and eating"
+     ],
+     "answer": 2,
+     "answerText": "sleeping and eating",
+     "explanation": "'I have been sleeping and eating for two days.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "The difficult question came from ____.",
+     "type": "mcq",
+     "options": [
+      "an October chapter",
+      "the last chapter",
+      "the first chapter"
+     ],
+     "answer": 0,
+     "answerText": "an October chapter",
+     "explanation": "'this question came from a chapter in October.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "After the paper, the students ____.",
+     "type": "mcq",
+     "options": [
+      "left the university",
+      "complained for an hour",
+      "spoke to the head"
+     ],
+     "answer": 1,
+     "answerText": "complained for an hour",
+     "explanation": "'five of us met in the garden and complained for an hour.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "In the end the question was ____.",
+     "type": "mcq",
+     "options": [
+      "given again",
+      "removed from the paper",
+      "marked twice"
+     ],
+     "answer": 1,
+     "answerText": "removed from the paper",
+     "explanation": "'the question was removed from the paper.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "Staying with her aunt saved the writer ____ every day.",
+     "type": "mcq",
+     "options": [
+      "an hour of travel",
+      "the cost of books",
+      "two hours of study"
+     ],
+     "answer": 0,
+     "answerText": "an hour of travel",
+     "explanation": "'That saved me more than an hour of travel every day.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "Two of the writer's friends became ill because they ____.",
+     "type": "mcq",
+     "options": [
+      "ate only sandwiches",
+      "travelled too much",
+      "did not sleep"
+     ],
+     "answer": 0,
+     "answerText": "ate only sandwiches",
+     "explanation": "'lived on sandwiches, and two of them were ill by the third day.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "The bookshop wants somebody who can work on ____.",
+     "type": "mcq",
+     "options": [
+      "Friday mornings",
+      "every evening",
+      "Saturdays"
+     ],
+     "answer": 2,
+     "answerText": "Saturdays",
+     "explanation": "'who can work on Saturdays.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "Her father's opinion about the bread makes the writer ____.",
+     "type": "mcq",
+     "options": [
+      "angry",
+      "less interested",
+      "more determined"
+     ],
+     "answer": 2,
+     "answerText": "more determined",
+     "explanation": "'My father says I will not manage it, which makes me more determined.' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "The date palm in Oman\n\nFor hundreds of years the date palm has been the most important tree in Oman. It grows where almost nothing else will grow, in hot, salty ground, and it gives food, shade and building material to the families who look after it. A single tree can produce more than fifty kilos of dates in a good year, and the fruit can be eaten fresh, dried, or made into a thick syrup that is used instead of sugar.\n\nNothing from the tree is wasted. The trunk is used for the roofs of old houses, the leaves are woven into baskets and mats, and the dry branches are burned in the winter for cooking. In the past, the stones of the dates were ground and given to camels when there was no other food. Even the honey-like syrup has a second use: mixed with oil, it was once used to clean leather.\n\nThe work of the palm is organised by the seasons. In February and March the farmer climbs each tree to cut away the old leaves and to bring the male flowers down to the female trees, because the wind cannot be trusted to do it. In May the fruit begins to appear, and the family covers the bunches with paper bags to protect them from birds and insects. The harvest begins in August, and in some villages it is still a family event: the young men climb, the older men cut the bunches, and the women work in the house, cooking and drying.\n\nClimbing is dangerous work, and each year a number of farmers fall. In the last twenty years many villages have started to use small machines that lift a man up the trunk in a metal chair. The machines are safer, but they are expensive, and some older farmers say that a man who cannot climb will never understand his trees.\n\nAnother problem is water. The palm needs a lot of it, and the wells that feed the old plantations have become weaker. Some farmers have stopped growing dates and have sold their land for building. The government now gives money to farmers who keep their trees and who use water more carefully, and every year a festival is held in the interior to choose the best dates of the season. Visitors can buy boxes of dates at the festival and taste the fruit of every farm.",
+   "passageTitle": "Frankincense: The Golden Tree of Oman",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "How many kilos of dates can one tree give in a good year?",
+     "type": "short",
+     "accept": [
+      "more than fifty",
+      "fifty",
+      "50",
+      "over fifty"
+     ],
+     "answerText": "more than fifty",
+     "explanation": "The correct answer is \"more than fifty\" (kilos).",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "What are the leaves woven into?",
+     "type": "short",
+     "accept": [
+      "baskets and mats",
+      "baskets",
+      "mats"
+     ],
+     "answerText": "baskets and mats",
+     "explanation": "The correct answer is \"baskets and mats\".",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "In which month does the harvest begin?",
+     "type": "short",
+     "accept": [
+      "August",
+      "in August"
+     ],
+     "answerText": "August",
+     "explanation": "The correct answer is \"August\".",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "What do families cover the bunches with?",
+     "type": "short",
+     "accept": [
+      "paper bags",
+      "bags"
+     ],
+     "answerText": "paper bags",
+     "explanation": "The correct answer is \"paper bags\".",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "What lifts a man up the trunk today?",
+     "type": "short",
+     "accept": [
+      "small machines",
+      "machines",
+      "a metal chair"
+     ],
+     "answerText": "small machines",
+     "explanation": "The correct answer is \"small machines\".",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "Where is the festival for the best dates held?",
+     "type": "short",
+     "accept": [
+      "in the interior",
+      "the interior"
+     ],
+     "answerText": "in the interior",
+     "explanation": "The correct answer is \"in the interior\".",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "The dates can be made into a thick ____.",
+     "type": "mcq",
+     "options": [
+      "syrup",
+      "oil",
+      "flour"
+     ],
+     "answer": 0,
+     "answerText": "syrup",
+     "explanation": "'made into a thick syrup that is used instead of sugar.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "In the past, date stones were given to ____.",
+     "type": "mcq",
+     "options": [
+      "birds",
+      "camels",
+      "children"
+     ],
+     "answer": 1,
+     "answerText": "camels",
+     "explanation": "'the stones of the dates were ground and given to camels.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "The farmer brings the male flowers down because ____.",
+     "type": "mcq",
+     "options": [
+      "the fruit is ready",
+      "the wind cannot be trusted",
+      "the leaves are old"
+     ],
+     "answer": 1,
+     "answerText": "the wind cannot be trusted",
+     "explanation": "'because the wind cannot be trusted to do it.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "Some farmers have sold their land because ____.",
+     "type": "mcq",
+     "options": [
+      "dates are too cheap",
+      "the machines are unsafe",
+      "the wells have become weaker"
+     ],
+     "answer": 2,
+     "answerText": "the wells have become weaker",
+     "explanation": "'the wells that feed the old plantations have become weaker ... Some farmers have stopped growing dates and have sold their land.' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'Young people today spend too much time on their phones.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I agree that many young people spend too much time on their phones. First, phones take time away from sleep. Many teenagers look at videos late at night and then cannot concentrate at school. Second, phones can make people quiet. When friends meet, they often look at their screens instead of talking, so conversation becomes shorter and weaker. Third, some students do their homework with a phone next to them and answer messages every few minutes, so work takes twice as long. On the other hand, phones are useful. Students can look up a word, follow a lesson or call their parents. The problem is not the phone but the number of hours. In my view, young people should use their phones for a clear purpose and put them away after that.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about a journey that did not go as planned.",
+    "Include details such as:",
+    "•  Where you were going and why",
+    "•  What went wrong",
+    "•  Who helped you",
+    "•  How the journey ended",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "My cousin and I were travelling from Muscat to Salalah for a family wedding. We left early because the drive takes about ten hours. After two hours, near a small town, the car made a strange noise and stopped. We tried to start it again, but nothing happened. A farmer on his way to the market stopped and looked at the engine. He told us that a pipe was broken. He drove us to a garage in the next town and waited until the mechanic found the right part. We lost four hours, but we reached Salalah late at night, and the wedding was still going on. My uncle laughed when he saw us and said the best stories always begin with a broken car.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}

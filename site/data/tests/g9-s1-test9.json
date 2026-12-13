@@ -1,0 +1,646 @@
+{
+ "id": "g9-s1-test9",
+ "grade": 9,
+ "semester": 1,
+ "title": "Grade 9 Semester 1 - Practice Test 9",
+ "titleAr": "الصف التاسع - الفصل الأول - اختبار تدريبي 9",
+ "groupEn": "Semester 1 · Practice tests",
+ "groupAr": "الفصل 1 · اختبارات تدريبية",
+ "durationMin": 120,
+ "totalMarks": 40,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1-5) (5 marks)",
+   "marks": 5,
+   "range": [
+    1,
+    5
+   ],
+   "intro": [
+    "You will hear five short texts. For each question, shade in the bubble next to the correct picture A, B or C.",
+    "Each text is played twice. (People and places are invented.)"
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "What did Ghada make last week?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Ghada says she made her first game last week, so picture C is right.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test9-l1-q1-a.png",
+      "img/g9-s1-test9-l1-q1-b.png",
+      "img/g9-s1-test9-l1-q1-c.png"
+     ],
+     "num": 1
+    },
+    {
+     "n": 2,
+     "stem": "What should a student do if they lose a card?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "A student who loses a card should tell the driver.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test9-l1-q2-a.png",
+      "img/g9-s1-test9-l1-q2-b.png",
+      "img/g9-s1-test9-l1-q2-c.png"
+     ],
+     "num": 2
+    },
+    {
+     "n": 3,
+     "stem": "What time should students connect?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "The call starts at 5:20 and students connect ten minutes earlier, which is 5:10.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test9-l1-q3-a.png",
+      "img/g9-s1-test9-l1-q3-b.png",
+      "img/g9-s1-test9-l1-q3-c.png"
+     ],
+     "num": 3
+    },
+    {
+     "n": 4,
+     "stem": "What will appear in cities within twenty years?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Flying taxis will appear in cities within twenty years.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test9-l1-q4-a.png",
+      "img/g9-s1-test9-l1-q4-b.png",
+      "img/g9-s1-test9-l1-q4-c.png"
+     ],
+     "num": 4
+    },
+    {
+     "n": 5,
+     "stem": "What did the grandfather use to learn English?",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "The grandfather had no computer and used a radio and a dictionary.",
+     "type": "mcq",
+     "star": false,
+     "imgOptions": [
+      "img/g9-s1-test9-l1-q5-a.png",
+      "img/g9-s1-test9-l1-q5-b.png",
+      "img/g9-s1-test9-l1-q5-c.png"
+     ],
+     "num": 5
+    }
+   ],
+   "audio": "audio/g9-s1-test9-l1.mp3"
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 6-10) (5 marks)",
+   "marks": 5,
+   "range": [
+    6,
+    10
+   ],
+   "intro": [
+    "You will hear an interview with Dr Amna, a scientist who studies communication technology.",
+    "For each item, shade in the bubble next to the correct option.",
+    "The interview is played twice."
+   ],
+   "items": [
+    {
+     "n": 6,
+     "stem": "How long did letters take to arrive?",
+     "options": [
+      "two days",
+      "two weeks",
+      "two months"
+     ],
+     "answer": 1,
+     "answerText": "two weeks",
+     "explanation": "Letters took two weeks to arrive.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 7,
+     "stem": "What causes stress for young people?",
+     "options": [
+      "long messages",
+      "replying at once",
+      "slow internet"
+     ],
+     "answer": 1,
+     "answerText": "replying at once",
+     "explanation": "Young people must reply immediately, and this causes stress.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 8,
+     "stem": "What is Dr Amna working on?",
+     "options": [
+      "a translator",
+      "a game",
+      "a camera"
+     ],
+     "answer": 0,
+     "answerText": "a translator",
+     "explanation": "Dr Amna says she is working on a translation device.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 9,
+     "stem": "What is hardest for a machine to translate?",
+     "options": [
+      "numbers",
+      "names",
+      "humour"
+     ],
+     "answer": 2,
+     "answerText": "humour",
+     "explanation": "Dr Amna says the biggest problem for a translating machine is humour.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 10,
+     "stem": "What does she advise?",
+     "options": [
+      "more screens",
+      "less sleep",
+      "an hour offline"
+     ],
+     "answer": 2,
+     "answerText": "an hour offline",
+     "explanation": "She advises switching off your phone for an hour every day.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "audio": "audio/g9-s1-test9-l2.mp3"
+  },
+  {
+   "id": "grammarandvocabulary",
+   "title": "Grammar and Vocabulary",
+   "header": "Grammar and Vocabulary (Items 11-20) (10 marks)",
+   "marks": 10,
+   "range": [
+    11,
+    20
+   ],
+   "intro": [
+    "Read the text. For each gap (11-20), shade in the bubble next to the correct option."
+   ],
+   "items": [
+    {
+     "n": 11,
+     "stem": "",
+     "options": [
+      "will take",
+      "took",
+      "takes",
+      "are taking"
+     ],
+     "answer": 0,
+     "answerText": "will take",
+     "explanation": "A prediction about the future uses will plus a base verb, so will take fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 12,
+     "stem": "",
+     "options": [
+      "makes",
+      "made",
+      "will make",
+      "is making"
+     ],
+     "answer": 0,
+     "answerText": "makes",
+     "explanation": "The if clause of a first conditional uses the present simple, so makes is right.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 13,
+     "stem": "",
+     "options": [
+      "worked",
+      "works",
+      "is working",
+      "has worked"
+     ],
+     "answer": 3,
+     "answerText": "has worked",
+     "explanation": "For twenty years links the past to now, so the present perfect has worked is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 14,
+     "stem": "",
+     "options": [
+      "quick",
+      "quicker",
+      "more quick",
+      "quickly"
+     ],
+     "answer": 1,
+     "answerText": "quicker",
+     "explanation": "Than shows a comparison, so the comparative quicker is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    },
+    {
+     "n": 15,
+     "stem": "",
+     "options": [
+      "bad",
+      "worst",
+      "worse",
+      "badly"
+     ],
+     "answer": 2,
+     "answerText": "worse",
+     "explanation": "Worse is the comparative of bad, so worse at understanding jokes is correct.",
+     "type": "mcq",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 16,
+     "stem": "",
+     "options": [
+      "attends",
+      "attended",
+      "attending",
+      "attend"
+     ],
+     "answer": 1,
+     "answerText": "attended",
+     "explanation": "Last year shows a finished past time, so the past simple attended is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 17,
+     "stem": "",
+     "options": [
+      "speaks",
+      "spoke",
+      "speak",
+      "speaking"
+     ],
+     "answer": 0,
+     "answerText": "speaks",
+     "explanation": "A fact about a person uses the present simple, so speaks goes with the subject.",
+     "type": "mcq",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 18,
+     "stem": "",
+     "options": [
+      "clever",
+      "cleverest",
+      "more cleverer",
+      "cleverer"
+     ],
+     "answer": 3,
+     "answerText": "cleverer",
+     "explanation": "Than shows a comparison, so the comparative cleverer is needed.",
+     "type": "mcq",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 19,
+     "stem": "",
+     "options": [
+      "is going",
+      "going",
+      "is going to try",
+      "goes"
+     ],
+     "answer": 2,
+     "answerText": "is going to try",
+     "explanation": "A plan uses is going to plus a base verb, so is going to try fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 20,
+     "stem": "",
+     "options": [
+      "enjoyed",
+      "will enjoy",
+      "enjoys",
+      "enjoying"
+     ],
+     "answer": 1,
+     "answerText": "will enjoy",
+     "explanation": "A prediction uses will plus a base verb, so will enjoy completes the sentence.",
+     "type": "mcq",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passage": "Many people think that robots (11) ______ our jobs. If a robot (12) ______ a mistake, nobody will be angry. My uncle is a translator, and he (13) ______ with languages for twenty years. Apps are (14) ______ than he is, but they are (15) ______ at jokes. Last year he (16) ______ a conference in Spain and met a woman who (17) ______ five languages. She was (18) ______ than anyone. He (19) ______ to learn Chinese next year, and I think he (20) ______ it.\n"
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 21-24) (4 marks)",
+   "marks": 4,
+   "range": [
+    21,
+    24
+   ],
+   "intro": [
+    "Read the four descriptions and the five texts (A-E). For each person, choose the text that fits best. There is ONE extra text."
+   ],
+   "items": [
+    {
+     "n": 21,
+     "stem": "Wafa wants to practise English with young people abroad. She will write every week, and wants her teacher to guide her. She does not want to pay and can sign up in the library.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 2,
+     "answerText": "C",
+     "explanation": "Wafa wants weekly English writing, teacher checks and free sign-up at the library, so Online Pen Pals.",
+     "type": "mcq",
+     "star": false,
+     "num": 1
+    },
+    {
+     "n": 22,
+     "stem": "Ibrahim is fascinated by flying machines and wants to fly one himself. He is free on Thursday morning, and would like something to show his parents afterwards. He can bring a hat.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 1,
+     "answerText": "B",
+     "explanation": "Ibrahim loves flying machines and is free Thursday morning, and Drone Day gives a certificate.",
+     "type": "mcq",
+     "star": false,
+     "num": 2
+    },
+    {
+     "n": 23,
+     "stem": "Sumaya is fourteen and loves speaking into a microphone. She wants to learn recording and editing, and hopes that students will hear her work on the radio. She is free on Tuesdays.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 3,
+     "answerText": "D",
+     "explanation": "Sumaya is fourteen and wants microphone, editing and radio on Tuesdays, so Podcast Studio fits.",
+     "type": "mcq",
+     "star": false,
+     "num": 3
+    },
+    {
+     "n": 24,
+     "stem": "Mansoor speaks Arabic and wants to try new technology before other people. He is free on Monday at lunchtime, would like a small present for his help, and wants to read about the results.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answer": 0,
+     "answerText": "A",
+     "explanation": "Mansoor speaks Arabic, tests new technology Monday at noon, and gets a gift, so Translation App Test.",
+     "type": "mcq",
+     "star": false,
+     "num": 4
+    }
+   ],
+   "texts": [
+    {
+     "id": "A",
+     "text": "A.  Translation App Test\nHelp us test a new translation app! Volunteers speak Arabic into the app, and it translates into English, French or Spanish. The test takes thirty minutes and happens in the computer room on Monday at noon. Every volunteer receives a small gift, and the results will be published in our school magazine."
+    },
+    {
+     "id": "B",
+     "text": "B.  Drone Day\nHave you ever seen a drone fly? On Drone Day, an engineer shows how drones help farmers, doctors and firefighters. Students can fly a small drone themselves in the playground. The event is on Thursday morning, and every participant gets a certificate. Hats are recommended because the sun is strong."
+    },
+    {
+     "id": "C",
+     "text": "C.  Online Pen Pals\nWould you like a friend in another country? Our pen pal project connects you with students in Kenya, Canada and Malaysia. You send messages every week and practise English. Registration is free, and your teacher checks all messages before you send them. Sign up at the library before the end of the month."
+    },
+    {
+     "id": "D",
+     "text": "D.  Podcast Studio\nCreate your own podcast! In our new school studio, you will learn how to record, edit and publish audio on a computer. Professional microphones and software are provided. The club meets on Tuesdays at four, and the best episode will be played on the school radio. Members must be fourteen or older."
+    },
+    {
+     "id": "E",
+     "text": "E.  Safe Search Talk\nHow can you find reliable information on the internet? A librarian explains how to check websites, avoid fake news and write sources in your homework. The talk lasts forty-five minutes in the main hall on Sunday. Everyone gets a printed checklist. Teachers will attend too, so please arrive on time."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 25-30) (6 marks)",
+   "marks": 6,
+   "range": [
+    25,
+    30
+   ],
+   "intro": [
+    "Read the text. For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+   ],
+   "items": [
+    {
+     "n": 25,
+     "stem": "What do computer programs watch?",
+     "type": "short",
+     "accept": [
+      "how each student works",
+      "each student's work",
+      "student work",
+      "how students work"
+     ],
+     "answerText": "how each student works",
+     "explanation": "Computer programs watch how each student works.",
+     "star": false,
+     "num": 5
+    },
+    {
+     "n": 26,
+     "stem": "What topic is difficult for the boy?",
+     "type": "short",
+     "accept": [
+      "fractions"
+     ],
+     "answerText": "fractions",
+     "explanation": "The example boy finds fractions difficult.",
+     "star": false,
+     "num": 6
+    },
+    {
+     "n": 27,
+     "stem": "Where will students walk with virtual reality?",
+     "type": "short",
+     "accept": [
+      "inside the pyramids",
+      "in the pyramids",
+      "pyramids"
+     ],
+     "answerText": "inside the pyramids",
+     "explanation": "Students will walk inside the pyramids with virtual reality.",
+     "star": false,
+     "num": 7
+    },
+    {
+     "n": 28,
+     "stem": "Where may a history lesson take place?",
+     "type": "short",
+     "accept": [
+      "in an old Omani fort",
+      "an old Omani fort",
+      "in an Omani fort",
+      "Omani fort"
+     ],
+     "answerText": "in an Omani fort",
+     "explanation": "A history lesson may take place in an old Omani fort.",
+     "star": false,
+     "num": 8
+    },
+    {
+     "n": 29,
+     "stem": "Who may fall behind?",
+     "type": "short",
+     "accept": [
+      "families without computers",
+      "students without computers",
+      "poor students",
+      "students without internet"
+     ],
+     "answerText": "students without computers",
+     "explanation": "Not every family can afford computers, so those students may fall behind.",
+     "star": false,
+     "num": 9
+    },
+    {
+     "n": 30,
+     "stem": "Who says a lesson needs human warmth?",
+     "type": "short",
+     "accept": [
+      "Mrs Hanan",
+      "a teacher",
+      "Mrs Hanan, a teacher"
+     ],
+     "answerText": "Mrs Hanan",
+     "explanation": "Mrs Hanan believes a lesson needs human warmth.",
+     "star": false,
+     "num": 10
+    }
+   ],
+   "passageTitle": "How Will Technology Change Education?",
+   "passage": "Imagine a classroom in twenty years. There may be no textbooks, no blackboards and perhaps even no school building. Experts believe that technology will change the way we learn more in the next two decades than in the last two hundred years. But will these changes be positive?\nOne big change will be personal learning. Computer programs already watch how each student works, and they offer easier or harder exercises according to the student's level. A boy who finds fractions difficult can practise them for an extra hour, while another student moves on to a new topic. Teachers, in turn, will spend less time marking and more time helping individuals.\nVirtual reality is another exciting development. Instead of looking at a picture of the pyramids, students will walk inside them. A biology class will be able to travel through the human body, and a history lesson may take place in an old Omani fort. Studies show that students remember more when they experience things directly.\nThere are some dangers too. Not every family can afford computers and fast internet, so some students may fall behind. Moreover, children who spend all day on screens may lose the ability to concentrate or make friends. A teacher at my school, Mrs Hanan, says that a good lesson still needs human warmth and a smile.\nIn conclusion, technology will make learning faster, more personal and more exciting, but it will never replace real teachers. The best classroom of the future will mix clever machines with kind people, and students will benefit from both.\n"
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Write a story of at least 100 words. Begin with this sentence:",
+    "'When I opened the box, I could not believe my eyes.'",
+    "- What was in the box and who gave it to you?",
+    "- What did you do with it?",
+    "- How did the story end?",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "When I opened the box, I could not believe my eyes. Inside was a small robot with blue lights and two little arms. There was a note from my uncle in Germany: 'Happy birthday! He needs a name, and he needs you to teach him.'\n\nI called the robot Nuri, and I spent the whole afternoon reading the instructions. First, he only moved forward. By the evening, he could turn, say hello and even tell a joke. My little sister was laughing so much that she fell off the sofa.\n\nOver the next weeks, I taught Nuri to bring me a glass of water. My friends were all amazed. I wrote a long thank-you email to my uncle, and he promised to send a new gadget next year.",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. The story should begin with the given sentence, use past tenses and linkers, and end clearly."
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2 (5 marks)",
+   "marks": 5,
+   "range": null,
+   "intro": [
+    "Read the email from Majed (subject: Technology at school). Write a reply of at least 100 words.",
+    "Email: Hi! Our teacher asked us to give a talk on how technology helps us at school. I've decided to talk about tablets, but I am not sure that is the best idea. What kind of technology do you use at school? Does it help you learn? How do you think classrooms will change? Thanks! Majed",
+    "In your reply, you must:",
+    "- thank him for his email",
+    "- say what technology you use",
+    "- say whether it helps you learn",
+    "- say how classrooms will change",
+    "Your writing should be clear and well-organised."
+   ],
+   "items": [],
+   "type": "writing",
+   "model": "Hi Majed,\n\nThanks for your email. Tablets are a good idea for a talk, and I am happy to share my ideas!\n\nAt school, we use interactive boards, laptops in the computer room and an app for homework. My teacher also shows short videos in science lessons.\n\nYes, it helps me a lot. For example, videos make difficult topics easier, and the app tells me my mistakes at once. However, I still prefer to write short notes in a notebook.\n\nI think classrooms will change a lot. Students will probably use virtual reality to visit places, and robots may help teachers. But I hope there will always be real teachers.\n\nGood luck with your talk!\nBest wishes",
+   "teacherNote": "Mark on the SAH five-level Rating Scale (message and purpose; organisation; range of grammar and vocabulary; accuracy). 5 marks. Must cover all four notes. Check greeting and closing, paragraphs and style."
+  }
+ ]
+}

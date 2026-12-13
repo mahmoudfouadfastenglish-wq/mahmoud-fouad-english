@@ -1,0 +1,851 @@
+{
+ "id": "g12-s1-test3",
+ "grade": 12,
+ "semester": 1,
+ "title": "Grade 12 Semester 1 - Practice Test 3",
+ "titleAr": "الصف الثاني عشر - الفصل الأول - اختبار تدريبي 3",
+ "durationMin": 180,
+ "totalMarks": 70,
+ "sections": [
+  {
+   "id": "listening1",
+   "title": "Listening 1",
+   "header": "Listening 1 (Items 1 – 7)  (7 marks)",
+   "intro": [
+    "You are going to hear a conversation between a student called Nasser and his science teacher about a competition. Listen and choose the correct option. You will hear the conversation twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    1,
+    7
+   ],
+   "marks": 7,
+   "audio": "audio/g12-s1-test3-l1.mp3",
+   "items": [
+    {
+     "n": 1,
+     "stem": "The last day for sending the work is now ____.",
+     "type": "mcq",
+     "options": [
+      "the twentieth of March",
+      "the third of March",
+      "the tenth of March"
+     ],
+     "answer": 2,
+     "answerText": "the tenth of March",
+     "explanation": "'Everything must be sent by the tenth of March now.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 2,
+     "stem": "Nasser has ____ weeks to finish.",
+     "type": "mcq",
+     "options": [
+      "two",
+      "four",
+      "three"
+     ],
+     "answer": 2,
+     "answerText": "three",
+     "explanation": "'that gives us only three weeks.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 3,
+     "stem": "The materials will cost about ____.",
+     "type": "mcq",
+     "options": [
+      "fourteen rials",
+      "forty rials",
+      "fifteen rials"
+     ],
+     "answer": 1,
+     "answerText": "forty rials",
+     "explanation": "'About forty rials.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 4,
+     "stem": "Nasser's father will pay ____.",
+     "type": "mcq",
+     "options": [
+      "the whole cost",
+      "half of the cost",
+      "nothing"
+     ],
+     "answer": 1,
+     "answerText": "half of the cost",
+     "explanation": "'My father will pay half.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 5,
+     "stem": "The school needs the ____ for the money it pays.",
+     "type": "mcq",
+     "options": [
+      "model",
+      "notebook",
+      "receipts"
+     ],
+     "answer": 2,
+     "answerText": "receipts",
+     "explanation": "'The school can pay the rest, but I need the receipts.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 6,
+     "stem": "Nasser can use the laboratory until ____ on most days.",
+     "type": "mcq",
+     "options": [
+      "six o'clock",
+      "four o'clock",
+      "five o'clock"
+     ],
+     "answer": 0,
+     "answerText": "six o'clock",
+     "explanation": "'you can have it from four to six every day except Thursday.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 7,
+     "stem": "The teacher tells Nasser to keep a notebook because the judges will ask about ____.",
+     "type": "mcq",
+     "options": [
+      "his football",
+      "his numbers",
+      "his father"
+     ],
+     "answer": 1,
+     "answerText": "his numbers",
+     "explanation": "'they will want to see your numbers.' The answer is B.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "listening2",
+   "title": "Listening 2",
+   "header": "Listening 2 (Items 8 – 15)  (8 marks)",
+   "intro": [
+    "You are going to hear a story about a fisherman called Hamad and a storm. Listen and answer the questions. Part One: write a short answer. Part Two: choose the correct option. You will hear each part twice."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    8,
+    15
+   ],
+   "marks": 8,
+   "audio": "audio/g12-s1-test3-l2.mp3",
+   "items": [
+    {
+     "divider": "Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 8,
+     "stem": "How long has Hamad been a fisherman?",
+     "type": "short",
+     "accept": [
+      "twenty-five years",
+      "25 years"
+     ],
+     "answerText": "twenty-five years",
+     "explanation": "The correct answer is \"twenty-five years\".",
+     "star": false
+    },
+    {
+     "n": 9,
+     "stem": "What time did Hamad set off?",
+     "type": "short",
+     "accept": [
+      "four o'clock",
+      "4 o'clock",
+      "four"
+     ],
+     "answerText": "four o'clock",
+     "explanation": "The correct answer is \"four o'clock\".",
+     "star": false
+    },
+    {
+     "n": 10,
+     "stem": "How far from the coast were they?",
+     "type": "short",
+     "accept": [
+      "eight kilometres",
+      "8 kilometres",
+      "eight"
+     ],
+     "answerText": "eight kilometres",
+     "explanation": "The correct answer is \"eight kilometres\".",
+     "star": false
+    },
+    {
+     "n": 11,
+     "stem": "How long did they wait under the rock?",
+     "type": "short",
+     "accept": [
+      "nine hours",
+      "9 hours"
+     ],
+     "answerText": "nine hours",
+     "explanation": "The correct answer is \"nine hours\".",
+     "star": false
+    },
+    {
+     "divider": "Part Two: For each item, choose the correct option."
+    },
+    {
+     "n": 12,
+     "stem": "The boat could not start because there was water in the ____.",
+     "type": "mcq",
+     "options": [
+      "radio",
+      "tank",
+      "engine"
+     ],
+     "answer": 2,
+     "answerText": "engine",
+     "explanation": "'they found that the engine had water in it.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 13,
+     "stem": "The coast guard boat arrived at ____.",
+     "type": "mcq",
+     "options": [
+      "six in the evening",
+      "four o'clock",
+      "nine in the evening"
+     ],
+     "answer": 0,
+     "answerText": "six in the evening",
+     "explanation": "'a boat came for them at six in the evening.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 14,
+     "stem": "Hamad's brother said that a fisherman who is afraid should ____.",
+     "type": "mcq",
+     "options": [
+      "buy a radio",
+      "stay at home",
+      "work with the coast guard"
+     ],
+     "answer": 1,
+     "answerText": "stay at home",
+     "explanation": "'a fisherman who is afraid should stay at home.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 15,
+     "stem": "Hamad asked the reporter to write about ____.",
+     "type": "mcq",
+     "options": [
+      "his family",
+      "the boat",
+      "the coast guard"
+     ],
+     "answer": 2,
+     "answerText": "the coast guard",
+     "explanation": "'he asked the reporter to write about the coast guard.' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "header": "Grammar (Items 16 – 20)  (5 marks)",
+   "intro": [
+    "Read the dialogue. For each gap, choose the correct option."
+   ],
+   "passage": "Huda: Where (16) ______ you been since nine o'clock?\nSalim: At the hospital. My sister (17) ______ married last month, and she is not well.\nHuda: I am sorry. If we (18) ______ more time, we would have visited the fort with you.\nSalim: My uncle (19) ______ lived in Bahla all his life, so he knows every stone of it.\nHuda: I (20) ______ visit my grandmother tonight; I promised her.",
+   "passageTitle": null,
+   "range": [
+    16,
+    20
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 16,
+     "stem": "Choose the correct option.",
+     "options": [
+      "have",
+      "had"
+     ],
+     "answer": 0,
+     "answerText": "have",
+     "explanation": "The question with you in the present perfect takes have: where have you been?",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "stem": "Choose the correct option.",
+     "options": [
+      "got",
+      "gets"
+     ],
+     "answer": 0,
+     "answerText": "got",
+     "explanation": "Last month is a finished past time, so the past simple is used: she got married.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "stem": "Choose the correct option.",
+     "options": [
+      "had",
+      "have"
+     ],
+     "answer": 0,
+     "answerText": "had",
+     "explanation": "The third conditional uses had + past participle: if we had had more time.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "stem": "Choose the correct option.",
+     "options": [
+      "has",
+      "have"
+     ],
+     "answer": 0,
+     "answerText": "has",
+     "explanation": "My uncle is third person singular, so the present perfect takes has.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "stem": "Choose the correct option.",
+     "options": [
+      "am going to",
+      "am used to"
+     ],
+     "answer": 0,
+     "answerText": "am going to",
+     "explanation": "A plan or promise for the future uses be going to.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "header": "Vocabulary (Items 21 – 25)  (5 marks)",
+   "intro": [
+    "Read the text. For each gap, choose the correct option."
+   ],
+   "passage": "The baker has (21) ______ the same oven for thirty years, and he lights it at four every morning. The bakery is so (22) ______ that people come from other streets to buy bread. Ten years ago the baker (23) ______ a young man who now works with him every day. He (24) ______ that he will never change his recipe, and he uses only flour, water, salt and yeast, with no (25) ______ at all. People say it is the best bread in the town, and he never writes anything down.",
+   "passageTitle": null,
+   "range": [
+    21,
+    25
+   ],
+   "marks": 5,
+   "items": [
+    {
+     "n": 21,
+     "stem": "Choose the correct option.",
+     "options": [
+      "used",
+      "borrowed",
+      "invented"
+     ],
+     "answer": 0,
+     "answerText": "used",
+     "explanation": "He has worked with the same oven, so he has used it for thirty years.",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "stem": "Choose the correct option.",
+     "options": [
+      "popular",
+      "cheap",
+      "old"
+     ],
+     "answer": 0,
+     "answerText": "popular",
+     "explanation": "People come from other streets because the bakery is popular.",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "stem": "Choose the correct option.",
+     "options": [
+      "trained",
+      "refused",
+      "warned"
+     ],
+     "answer": 0,
+     "answerText": "trained",
+     "explanation": "He taught the young man the work, so he trained him.",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "stem": "Choose the correct option.",
+     "options": [
+      "insists",
+      "doubts",
+      "forgets"
+     ],
+     "answer": 0,
+     "answerText": "insists",
+     "explanation": "He says it strongly and will not change, so he insists.",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "stem": "Choose the correct option.",
+     "options": [
+      "chemicals",
+      "prices",
+      "colours"
+     ],
+     "answer": 0,
+     "answerText": "chemicals",
+     "explanation": "Flour, water, salt and yeast are natural; the text says there are no chemicals.",
+     "type": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "title": "Reading 1",
+   "header": "Reading 1 (Items 26 – 32)  (7 marks)",
+   "intro": [
+    "Read the seven short texts. After each text, decide whether the statement is TRUE or FALSE. Choose the correct option."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "range": [
+    26,
+    32
+   ],
+   "marks": 7,
+   "items": [
+    {
+     "n": 26,
+     "stem": "The children's class will start at ten on Fridays.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The Friday class moves from seven to ten.",
+     "star": false,
+     "passage": "Starting next week, the children's Friday class will move from seven o'clock to ten. The teacher and room will stay the same. The centre made this change because some parents could not bring their children to the earlier class before work."
+    },
+    {
+     "n": 27,
+     "stem": "The writer paid for a lesson on cameras.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The photographer refused the money.",
+     "star": false,
+     "passage": "A photographer showed me how to use my camera last week. I offered to pay him for the lesson, but he refused to take any money. He asked me to send him a photograph once I had learned to use the settings."
+    },
+    {
+     "n": 28,
+     "stem": "On Fridays tickets can be bought from the office.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The office is closed on Fridays.",
+     "star": false,
+     "passage": "You can buy concert tickets online at any time. The ticket office is open from nine until two, Sunday to Thursday. It is closed on Fridays. If you collect a ticket in person, bring the card you used to buy it."
+    },
+    {
+     "n": 29,
+     "stem": "The writer's grandfather was often stung by his bees.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The bees stung him hundreds of times.",
+     "star": false,
+     "passage": "My grandfather kept bees behind our house for fifty years. He liked to say that bees only sting people who are afraid of them. In fact, they stung him hundreds of times while he worked, and he never once complained."
+    },
+    {
+     "n": 30,
+     "stem": "The flat has no lift.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The building has no lift.",
+     "star": false,
+     "passage": "This quiet flat near the market has two rooms, a kitchen and a bathroom. It is on the third floor and the building has no lift. The rent is 180 rials a month, and we ask for one month in advance."
+    },
+    {
+     "n": 31,
+     "stem": "A student who misses three lessons because of illness can still get a certificate.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "answerText": "True",
+     "explanation": "The centre can make an exception if the student provides a doctor's note.",
+     "star": false,
+     "passage": "To earn a certificate, students may normally miss no more than two of the ten lessons. However, the centre can still award a certificate after three lessons are missed because of illness if the student gives the office a doctor's note."
+    },
+    {
+     "n": 32,
+     "stem": "The buses use the new road.",
+     "type": "tf",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "answerText": "False",
+     "explanation": "The buses still use the old road.",
+     "star": false,
+     "passage": "The road behind the centre is now open to private cars. The buses will keep using the old road until the council builds a safe place for them to stop. Until then, students should follow the same timetable as before."
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "title": "Reading 2",
+   "header": "Reading 2 (Items 33 – 40)  (8 marks)",
+   "intro": [
+    "Read the email. Then for each item, choose the correct option."
+   ],
+   "passage": "Dear Khalid,\n\nI am writing from the village, where I have been for ten days now. My father asked me to come and help my uncle with the harvest, and I agreed because I had nothing to do before the new term. I thought it would be a holiday. It is not.\n\nWe start at half past five, before the sun is up, and we stop at eleven when the heat becomes impossible. The first day I could not hold the basket for more than an hour, and my hands were covered in small cuts. My uncle laughed and gave me gloves, which he said were for people from the city. By the fourth day I could work until the end and carry two baskets at once.\n\nThe strangest thing is how quiet it is. In Muscat there is always a car or a machine or a telephone. Here the loudest sound in the afternoon is the wind in the trees, and for the first three nights I could not sleep because of it.\n\nMy uncle has a daughter who is studying medicine in Cairo. She telephones every evening at eight, and the whole family sits around the telephone to listen. Last night she told us that she has passed her first examination, and my uncle went out and bought sweets for everybody in the street. He did the same when his son finished school, and when the well was repaired, and when I arrived.\n\nI have two more weeks here. My father says I can come home earlier if I want to, but I have decided to stay until the end. I have learned more about my uncle in ten days than in twenty years, and I am not ready to go back to the noise yet.\n\nIn the morning I help my uncle in the shop, and in the afternoon I walk along the beach with my cousins. The village is quiet, and the people here are very kind to me.\n\nWrite and tell me what is happening in the city. Has the new shop opened?\n\nYour friend,\nYousuf",
+   "passageTitle": null,
+   "range": [
+    33,
+    40
+   ],
+   "marks": 8,
+   "items": [
+    {
+     "n": 33,
+     "stem": "The writer went to the village to ____.",
+     "type": "mcq",
+     "options": [
+      "have a holiday",
+      "help with the harvest",
+      "study for exams"
+     ],
+     "answer": 1,
+     "answerText": "help with the harvest",
+     "explanation": "'My father asked me to come and help my uncle with the harvest.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 34,
+     "stem": "They stop work at eleven because of the ____.",
+     "type": "mcq",
+     "options": [
+      "rain",
+      "bus",
+      "heat"
+     ],
+     "answer": 2,
+     "answerText": "heat",
+     "explanation": "'we stop at eleven when the heat becomes impossible.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 35,
+     "stem": "His uncle gave him gloves because he ____.",
+     "type": "mcq",
+     "options": [
+      "was from the city",
+      "had no money",
+      "had cut his hand badly"
+     ],
+     "answer": 0,
+     "answerText": "was from the city",
+     "explanation": "'he said were for people from the city.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 36,
+     "stem": "For the first three nights the writer could not sleep because of the ____.",
+     "type": "mcq",
+     "options": [
+      "noise",
+      "wind",
+      "heat"
+     ],
+     "answer": 1,
+     "answerText": "wind",
+     "explanation": "'the loudest sound in the afternoon is the wind ... for the first three nights I could not sleep because of it.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 37,
+     "stem": "The family telephones Cairo ____.",
+     "type": "mcq",
+     "options": [
+      "every morning",
+      "only at weekends",
+      "every evening at eight"
+     ],
+     "answer": 2,
+     "answerText": "every evening at eight",
+     "explanation": "'She telephones every evening at eight.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 38,
+     "stem": "The uncle bought sweets because his daughter ____.",
+     "type": "mcq",
+     "options": [
+      "passed her examination",
+      "was coming home",
+      "found a job"
+     ],
+     "answer": 0,
+     "answerText": "passed her examination",
+     "explanation": "'she has passed her first examination, and my uncle went out and bought sweets.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 39,
+     "stem": "The writer has decided to ____.",
+     "type": "mcq",
+     "options": [
+      "go home early",
+      "stay until the end",
+      "move to the village"
+     ],
+     "answer": 1,
+     "answerText": "stay until the end",
+     "explanation": "'I have decided to stay until the end.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 40,
+     "stem": "The writer asks about ____ in the city.",
+     "type": "mcq",
+     "options": [
+      "the new term",
+      "his father",
+      "a new shop"
+     ],
+     "answer": 2,
+     "answerText": "a new shop",
+     "explanation": "'Has the new shop opened?' The answer is C.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "title": "Reading 3",
+   "header": "Reading 3 (Items 41 – 50)  (10 marks)",
+   "intro": [
+    "Read the text. Then complete the tasks."
+   ],
+   "passage": "Omani halwa\n\nNo wedding, no Eid and no welcome for an important visitor in Oman is complete without halwa. The sweet, dark brown dish is made from sugar, water, ghee, saffron, cardamom and rose water, and it is cooked in a large copper pot called a mirjal for two to four hours. The cook must stir it without stopping, because the sugar burns very quickly and one moment of carelessness can ruin the whole pot.\n\nThe skill is in the timing rather than in the list of ingredients. The sugar and water are boiled first until the mixture becomes thick. Then the ghee is added slowly, a little at a time, and the cook watches the colour, which changes from pale gold to deep brown. Saffron gives the halwa its colour and its smell, and the cardamom and rose water are added at the very end, because their flavour disappears if they are cooked for too long. A good halwa is heavy but not sticky, and it should hold its shape when it is cut.\n\nIn the past every family made its own halwa at home, and recipes were passed from mother to daughter without being written down. Today most families buy it from a shop, and a few factories in Barka and Muscat produce thousands of kilos every week. Some of them now sell small packets that can be kept for months, and these are popular with travellers.\n\nA few cooks still work in the old way. In the market in Nizwa, one man has been making halwa in the same copper pot since 1979. He starts at four in the morning and finishes before midday, and he sells everything he makes by one o'clock. He has refused several offers from companies who wanted to buy his recipe, and he says that a machine can stir for a hundred years and still not know when the halwa is ready. His son now works with him, and the family hopes that the pot will stay in the same place for another generation. The halwa is made in a large pot over a fire, and a man must stir it for hours with a long wooden stick. Sugar, ghee, saffron, cardamom and rose water go into the pot, and the cook decides when it is ready by the smell and by the colour. A good halwa is dark and thick, and it is served in small pieces with coffee at weddings and at the end of Ramadan.",
+   "passageTitle": "Frankincense: The Golden Tree of Oman",
+   "range": [
+    41,
+    50
+   ],
+   "marks": 10,
+   "items": [
+    {
+     "divider": "Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER)."
+    },
+    {
+     "n": 41,
+     "stem": "What is the large copper pot called?",
+     "type": "short",
+     "accept": [
+      "a mirjal",
+      "mirjal"
+     ],
+     "answerText": "a mirjal",
+     "explanation": "The correct answer is \"a mirjal\".",
+     "star": false
+    },
+    {
+     "n": 42,
+     "stem": "How many hours does halwa take to cook?",
+     "type": "short",
+     "accept": [
+      "two to four",
+      "two to four hours"
+     ],
+     "answerText": "two to four",
+     "explanation": "The correct answer is \"two to four hours\".",
+     "star": false
+    },
+    {
+     "n": 43,
+     "stem": "Which spice is added at the very end?",
+     "type": "short",
+     "accept": [
+      "cardamom",
+      "cardamom and rose water"
+     ],
+     "answerText": "cardamom",
+     "explanation": "The correct answer is \"cardamom and rose water\".",
+     "star": false
+    },
+    {
+     "n": 44,
+     "stem": "In which towns are the big halwa factories?",
+     "type": "short",
+     "accept": [
+      "Barka and Muscat",
+      "Barka",
+      "Muscat"
+     ],
+     "answerText": "Barka and Muscat",
+     "explanation": "The correct answer is \"Barka and Muscat\".",
+     "star": false
+    },
+    {
+     "n": 45,
+     "stem": "In which year did the Nizwa cook start making halwa?",
+     "type": "short",
+     "accept": [
+      "1979",
+      "in 1979"
+     ],
+     "answerText": "1979",
+     "explanation": "The correct answer is \"1979\".",
+     "star": false
+    },
+    {
+     "n": 46,
+     "stem": "What time does the Nizwa cook finish?",
+     "type": "short",
+     "accept": [
+      "before midday",
+      "midday",
+      "at midday"
+     ],
+     "answerText": "before midday",
+     "explanation": "The correct answer is \"before midday\".",
+     "star": false
+    },
+    {
+     "divider": "Task Two: For each item, choose the correct option."
+    },
+    {
+     "n": 47,
+     "stem": "The cook must stir the halwa without stopping because the sugar ____.",
+     "type": "mcq",
+     "options": [
+      "burns quickly",
+      "becomes too sweet",
+      "changes colour"
+     ],
+     "answer": 0,
+     "answerText": "burns quickly",
+     "explanation": "'the sugar burns very quickly.' The answer is A.",
+     "star": false
+    },
+    {
+     "n": 48,
+     "stem": "The ghee is added ____.",
+     "type": "mcq",
+     "options": [
+      "all at once",
+      "a little at a time",
+      "before the water"
+     ],
+     "answer": 1,
+     "answerText": "a little at a time",
+     "explanation": "'the ghee is added slowly, a little at a time.' The answer is B.",
+     "star": false
+    },
+    {
+     "n": 49,
+     "stem": "A good halwa should ____ when it is cut.",
+     "type": "mcq",
+     "options": [
+      "stay soft",
+      "break easily",
+      "hold its shape"
+     ],
+     "answer": 2,
+     "answerText": "hold its shape",
+     "explanation": "'it should hold its shape when it is cut.' The answer is C.",
+     "star": false
+    },
+    {
+     "n": 50,
+     "stem": "The Nizwa cook refused to sell his recipe because he believes ____.",
+     "type": "mcq",
+     "options": [
+      "a machine cannot judge the halwa",
+      "the pot is too old",
+      "his son will not agree"
+     ],
+     "answer": 0,
+     "answerText": "a machine cannot judge the halwa",
+     "explanation": "'a machine can stir for a hundred years and still not know when the halwa is ready.' The answer is A.",
+     "star": false
+    }
+   ]
+  },
+  {
+   "id": "writing1",
+   "title": "Writing 1",
+   "header": "Writing 1  (10 marks)",
+   "intro": [
+    "Write at least 100 words on the following topic:",
+    "'It is better for young people to grow up in a village than in a big city.'",
+    "Do you agree or not? Give your reasons.",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "I believe it is better for young people to grow up in a village. First, a village is safer. Children can play outside with their cousins and neighbours, and parents do not worry about traffic or strangers. Second, everyone knows everyone, so a child grows up with many adults who watch him and help him. Third, life in a village is quieter, and young people learn to be patient and to enjoy simple things. However, a big city offers better schools, hospitals and libraries, and it gives young people more chances to find work. Some families move to the city for these reasons. In my opinion, a village is the best place for a childhood, and a city is a good place for a career.",
+   "type": "writing",
+   "items": []
+  },
+  {
+   "id": "writing2",
+   "title": "Writing 2",
+   "header": "Writing 2  (10 marks)",
+   "intro": [
+    "Complete the following task. Write at least 100 words.",
+    "Write a story about a day when you had to speak in front of many people.",
+    "Include details such as:",
+    "•  What the occasion was",
+    "•  How you prepared",
+    "•  What happened while you were speaking",
+    "•  How you felt afterwards",
+    "Your writing should be clear and well-organised."
+   ],
+   "passage": null,
+   "passageTitle": null,
+   "marks": 10,
+   "model": "Last year our school held a competition on the National Day, and my teacher asked me to speak for three minutes about my grandfather's village. I was terrified. For a week I practised in front of a mirror and then in front of my sister, who told me to speak more slowly. On the day, I stood on the stage, looked at two hundred faces and forgot my first sentence. My mouth was dry. Then I looked at my teacher, who smiled and nodded, and I remembered. I spoke about the old houses and the falaj, and people clapped. Afterwards my friends said I was calm, but my hands were still shaking. I felt proud, and I offered to speak again the next year.",
+   "type": "writing",
+   "items": []
+  }
+ ]
+}
