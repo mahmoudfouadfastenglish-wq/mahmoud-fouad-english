@@ -1,0 +1,21 @@
+# Ready-to-enable GitHub Action (free). It lives here, NOT in .github/workflows/,
+# because the Muse GitHub integration currently lacks the `workflows` permission
+# (editing pages.yml was rejected with 403 on 2026-12-13).
+# To enable: grant the integration workflows permission (or move this file by hand
+# in the GitHub web UI) to .github/workflows/seo-guard.yml — no other change needed.
+name: SEO regression guard
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * *" # daily, catches regressions even without a push
+  workflow_dispatch:
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for Pages deploy, then check the live site
+        run: |
+          sleep 90
+          python3 tools/check-portal-seo.py
