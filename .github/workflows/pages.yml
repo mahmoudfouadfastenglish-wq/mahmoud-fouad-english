@@ -560,6 +560,14 @@ jobs:
       - name: Portal desktop layout pass
         run: |
           for f in css/home.css css/dark.css; do cat desktop-pass.css >> "_site/$f"; done
+      - name: G6 listening final overlay (2026-12-13)
+        run: |
+          set -euo pipefail
+          cat raw-parts/z9-g6-listening-20261213.b64.00[1-9] > /tmp/g6final.b64
+          base64 -d /tmp/g6final.b64 > /tmp/g6final.zip
+          unzip -tq /tmp/g6final.zip
+          unzip -q -o /tmp/g6final.zip -d _site
+          python3 -c "import json;d=json.load(open('_site/data/tests/g6-s1-test1.json',encoding='utf-8'));print('G6 L1 stem:',d['sections'][0]['items'][0]['stem']);print('G6 L2 stem:',d['sections'][1]['items'][0]['stem'])"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
