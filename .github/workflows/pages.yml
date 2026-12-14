@@ -568,6 +568,74 @@ jobs:
           unzip -tq /tmp/g6final.zip
           unzip -q -o /tmp/g6final.zip -d _site
           python3 -c "import json;d=json.load(open('_site/data/tests/g6-s1-test1.json',encoding='utf-8'));print('G6 L1 stem:',d['sections'][0]['items'][0]['stem']);print('G6 L2 stem:',d['sections'][1]['items'][0]['stem'])"
+      - name: Add exam draft recovery and manual submit warning
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64, hashlib
+          path = Path('_site/js/test.js')
+          src = path.read_bytes()
+          expected = '4a5a4973c8453862a5d0774583049cfbe85345b6b6d78273d631ac6b2ba7a16c'
+          if hashlib.sha256(src).hexdigest() != expected:
+              raise SystemExit('Exam script differs from the verified baseline; no deployment.')
+          s = src.decode('utf-8')
+          additions = base64.b64decode(
+                  "LyogRHJhZnRzIGFyZSBsb2NhbCB0byB0aGlzIHRhYi4gRG8gbm90IHN0b3JlIG5hbWVzLCBjbGFzcyBvciBhdHRhY2htZW50cy4g"
+                  "Ki8KY29uc3QgZHJhZnRLZXk9KCk9PmBleGFtLWRyYWZ0LXYxOiR7RVhBTT8ndGltZWQnOidwcmFjdGljZSd9OiR7VC5pZH1gOwps"
+                  "ZXQgZHJhZnRBY2NlcHRlZD1mYWxzZTsKZnVuY3Rpb24gc2F2ZURyYWZ0KCl7CiBpZihkcmFmdEFjY2VwdGVkKXJldHVybjsKIHRy"
+                  "eXsKICBjb25zdCBhbnN3ZXJzPU9iamVjdC5jcmVhdGUobnVsbCksd3JpdGluZz1PYmplY3QuY3JlYXRlKG51bGwpOwogIGZvcihj"
+                  "b25zdCB7aX0gb2YgaXRlbXMoKSl7CiAgIGNvbnN0IHY9Z2V0QW5zKGkpOwogICBpZih2IT09bnVsbCYmdiE9PScnKWFuc3dlcnNb"
+                  "aS5uXT12OwogIH0KICBmb3IoY29uc3QgaW5wdXQgb2YgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgndGV4dGFyZWFbZGF0YS13"
+                  "XScpKXsKICAgaWYoaW5wdXQudmFsdWUudHJpbSgpKXdyaXRpbmdbaW5wdXQuZGF0YXNldC53XT1pbnB1dC52YWx1ZTsKICB9CiAg"
+                  "aWYoT2JqZWN0LmtleXMoYW5zd2VycykubGVuZ3RofHxPYmplY3Qua2V5cyh3cml0aW5nKS5sZW5ndGgpc2Vzc2lvblN0b3JhZ2Uu"
+                  "c2V0SXRlbShkcmFmdEtleSgpLEpTT04uc3RyaW5naWZ5KHthbnN3ZXJzLHdyaXRpbmd9KSk7CiAgZWxzZSBzZXNzaW9uU3RvcmFn"
+                  "ZS5yZW1vdmVJdGVtKGRyYWZ0S2V5KCkpOwogfWNhdGNoKGUpe30KfQpmdW5jdGlvbiBpbml0RHJhZnQoYXBwKXsKIGlmKCFTRU5E"
+                  "fHxxcy5nZXQoJ3BhcGVyJykpcmV0dXJuOwogdHJ5ewogIGNvbnN0IGRyYWZ0PUpTT04ucGFyc2Uoc2Vzc2lvblN0b3JhZ2UuZ2V0"
+                  "SXRlbShkcmFmdEtleSgpKXx8J251bGwnKTsKICBpZihkcmFmdCl7CiAgIGZvcihjb25zdCB7aX0gb2YgaXRlbXMoKSl7CiAgICBj"
+                  "b25zdCB2PWRyYWZ0LmFuc3dlcnM/LltpLm5dLHE9c2VsKGkpOwogICAgaWYoaS50eXBlPT09J3Nob3J0JyYmdHlwZW9mIHY9PT0n"
+                  "c3RyaW5nJylxLnF1ZXJ5U2VsZWN0b3IoJ2lucHV0JykudmFsdWU9djsKICAgIGVsc2UgaWYoTnVtYmVyLmlzSW50ZWdlcih2KSl7"
+                  "CiAgICAgY29uc3QgaW5wdXQ9Wy4uLnEucXVlcnlTZWxlY3RvckFsbCgnaW5wdXRbdHlwZT0icmFkaW8iXScpXS5maW5kKHg9Pk51"
+                  "bWJlcih4LnZhbHVlKT09PXYpOwogICAgIGlmKGlucHV0KWlucHV0LmNoZWNrZWQ9dHJ1ZTsKICAgIH0KICAgfQogICBmb3IoY29u"
+                  "c3QgaW5wdXQgb2YgYXBwLnF1ZXJ5U2VsZWN0b3JBbGwoJ3RleHRhcmVhW2RhdGEtd10nKSl7CiAgICBjb25zdCB2PWRyYWZ0Lndy"
+                  "aXRpbmc/LltpbnB1dC5kYXRhc2V0LnddOwogICAgaWYodHlwZW9mIHY9PT0nc3RyaW5nJylpbnB1dC52YWx1ZT12OwogICB9CiAg"
+                  "fQogfWNhdGNoKGUpe30KIGNvbnN0IHRyYWNrPWU9PntpZihlLnRhcmdldC5jbG9zZXN0KCdbZGF0YS1xXSx0ZXh0YXJlYVtkYXRh"
+                  "LXddJykpc2F2ZURyYWZ0KCl9OwogYXBwLmFkZEV2ZW50TGlzdGVuZXIoJ2lucHV0Jyx0cmFjayk7CiBhcHAuYWRkRXZlbnRMaXN0"
+                  "ZW5lcignY2hhbmdlJyx0cmFjayk7Cn0KZnVuY3Rpb24gZmluaXNoRHJhZnQoKXsKIGRyYWZ0QWNjZXB0ZWQ9dHJ1ZTsKIGRvY3Vt"
+                  "ZW50LmdldEVsZW1lbnRCeUlkKCdzdWJtaXRDb25maXJtJyk/LmNsb3NlKCk7CiB0cnl7c2Vzc2lvblN0b3JhZ2UucmVtb3ZlSXRl"
+                  "bShkcmFmdEtleSgpKX1jYXRjaChlKXt9Cn0KZnVuY3Rpb24gc3VibWl0QnlDbGljaygpewogaWYoIVNFTkR8fCFkb2N1bWVudC5n"
+                  "ZXRFbGVtZW50QnlJZCgnc24nKS52YWx1ZS50cmltKCl8fCFkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnc2MyJykudmFsdWUudHJp"
+                  "bSgpKXJldHVybiBzdWJtaXQoKTsKIGNvbnN0IHVuYW5zd2VyZWQ9aXRlbXMoKS5maWx0ZXIoKHtpfSk9Pntjb25zdCB2PWdldEFu"
+                  "cyhpKTtyZXR1cm4gdj09PW51bGx8fHY9PT0nJ30pLmxlbmd0aDsKIGlmKCF1bmFuc3dlcmVkKXJldHVybiBzdWJtaXQoKTsKIGxl"
+                  "dCBkPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzdWJtaXRDb25maXJtJyk7CiBpZighZCl7CiAgZD1kb2N1bWVudC5jcmVhdGVF"
+                  "bGVtZW50KCdkaWFsb2cnKTtkLmlkPSdzdWJtaXRDb25maXJtJzsKICBkLnNldEF0dHJpYnV0ZSgnYXJpYS1sYWJlbGxlZGJ5Jywn"
+                  "c3VibWl0Q29uZmlybVRpdGxlJyk7CiAgZC5zdHlsZS5jc3NUZXh0PSd3aWR0aDptaW4oOTB2dyw0MzBweCk7YmFja2dyb3VuZDoj"
+                  "MGMyMzQ2O2NvbG9yOiNmZmY7Ym9yZGVyOjJweCBzb2xpZCAjZThjNDZhO2JvcmRlci1yYWRpdXM6MTRweDtwYWRkaW5nOjE4cHg7"
+                  "dGV4dC1hbGlnbjpjZW50ZXInOwogIGQuaW5uZXJIVE1MPSc8aDIgaWQ9InN1Ym1pdENvbmZpcm1UaXRsZSIgc3R5bGU9Im1hcmdp"
+                  "bi10b3A6MCI+2YXYqtij2YPYryDZhdmGINin2YTYqtiz2YTZitmF2J88L2gyPjxwIGlkPSJzdWJtaXRDb25maXJtQXIiIGxhbmc9"
+                  "ImFyIiBkaXI9InJ0bCI+PC9wPjxwIGlkPSJzdWJtaXRDb25maXJtRW4iIGxhbmc9ImVuIiBkaXI9Imx0ciI+PC9wPjxmb3JtIG1l"
+                  "dGhvZD0iZGlhbG9nIj48YnV0dG9uIGNsYXNzPSJidG4iIHZhbHVlPSJiYWNrIiBhdXRvZm9jdXM+2LHYrNmR2LnZhtmKIMK3IEdv"
+                  "IGJhY2s8L2J1dHRvbj4gPGJ1dHRvbiBjbGFzcz0iYnRuIGdvbGQiIHZhbHVlPSJzZW5kIj7Yo9mK2YjZhyDYs9mE2ZHZhSDCtyBT"
+                  "dWJtaXQ8L2J1dHRvbj48L2Zvcm0+JzsKICBkLmFkZEV2ZW50TGlzdGVuZXIoJ2Nsb3NlJywoKT0+e2lmKGQucmV0dXJuVmFsdWU9"
+                  "PT0nc2VuZCcmJiFkcmFmdEFjY2VwdGVkJiYhZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3N1YicpLmNsYXNzTGlzdC5jb250YWlu"
+                  "cygnaGlkZScpKXN1Ym1pdCgpfSk7CiAgZG9jdW1lbnQuYm9keS5hcHBlbmRDaGlsZChkKTsKIH0KIGQucXVlcnlTZWxlY3Rvcign"
+                  "I3N1Ym1pdENvbmZpcm1BcicpLnRleHRDb250ZW50PWDZgdin2LbZhCAke3VuYW5zd2VyZWR9INiz2KTYp9mEINmF2YYg2LrZitix"
+                  "INil2KzYp9io2KkuINmF2KrYo9mD2K8g2KXZhtmDINi52KfZitiyINiq2LPZhNmR2YXYn2A7CiBkLnF1ZXJ5U2VsZWN0b3IoJyNz"
+                  "dWJtaXRDb25maXJtRW4nKS50ZXh0Q29udGVudD1gVW5hbnN3ZXJlZCBxdWVzdGlvbnM6ICR7dW5hbnN3ZXJlZH0uIEFyZSB5b3Ug"
+                  "c3VyZSB5b3Ugd2FudCB0byBzdWJtaXQ/YDsKIGQucmV0dXJuVmFsdWU9Jyc7ZC5zaG93TW9kYWwoKTsKfQo="
+          ).decode('utf-8')
+          for before, after in (
+              ('function submit(){', additions+'\nfunction submit(){'),
+              ("if(r&&r.ok&&r.token){try{localStorage.setItem('tok-'+T.id,r.token)}", "if(r&&r.ok&&r.token){finishDraft();try{localStorage.setItem('tok-'+T.id,r.token)}"),
+              ("document.getElementById('sub').onclick=submit;", "document.getElementById('sub').onclick=submitByClick;initDraft(app);"),
+          ):
+              if s.count(before) != 1:
+                  raise SystemExit('Could not apply the exam draft fix exactly once; no deployment.')
+              s = s.replace(before, after)
+          dst = s.encode('utf-8')
+          if hashlib.sha256(dst).hexdigest() != 'c67d2e04f82ed741c1ecbc3244c256ac5aefa126f4648b08f07acef3fe41a420':
+              raise SystemExit('Generated exam script did not match the tested file; no deployment.')
+          path.write_bytes(dst)
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
