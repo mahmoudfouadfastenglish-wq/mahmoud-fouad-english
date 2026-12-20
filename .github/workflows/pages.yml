@@ -206,21 +206,18 @@ jobs:
         continue-on-error: true
         run: |
           set +e
-          echo "=== chrome version"; google-chrome --version
           (cd _site && nohup python3 -m http.server 8788 >/tmp/srv.log 2>&1 &)
           sleep 3
-          echo "=== D: local page, audio service in-process, muted"
-          timeout -k 10 90 google-chrome --headless=new --no-sandbox --disable-gpu --mute-audio --disable-features=AudioServiceOutOfProcess,OnDeviceModel --disable-component-update --no-first-run --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/diag3.pdf "http://localhost:8788/test.html?id=g11-s1-test1&paper=1" > /tmp/diag3.log 2>&1
-          echo "D exit=$?"; ls -l /tmp/diag3.pdf 2>/dev/null || echo "D no file"
-          echo "=== E: public URL, same flags"
-          timeout -k 10 90 google-chrome --headless=new --no-sandbox --disable-gpu --mute-audio --disable-features=AudioServiceOutOfProcess,OnDeviceModel --disable-component-update --no-first-run --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/diag4.pdf "https://mahmoudfouadfastenglish-wq.github.io/mahmoud-fouad-english/test.html?id=g11-s1-test1&paper=1" > /tmp/diag4.log 2>&1
-          echo "E exit=$?"; ls -l /tmp/diag4.pdf 2>/dev/null || echo "E no file"
-          echo "=== F: minimal html from the same server"
-          printf '%s' '<html><body><h1>hello</h1></body></html>' > _site/_plain.html
-          timeout -k 10 60 google-chrome --headless=new --no-sandbox --disable-gpu --virtual-time-budget=5000 --no-pdf-header-footer --print-to-pdf=/tmp/diag5.pdf "http://localhost:8788/_plain.html" > /tmp/diag5.log 2>&1
-          echo "F exit=$?"; ls -l /tmp/diag5.pdf 2>/dev/null || echo "F no file"
-          echo "=== E log tail"; tail -12 /tmp/diag4.log
-          rm -f _site/_plain.html
+          echo "=== G: local page, no virtual-time-budget"
+          timeout -k 10 90 google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer --print-to-pdf=/tmp/diag6.pdf "http://localhost:8788/test.html?id=g11-s1-test1&paper=1" > /tmp/diag6.log 2>&1
+          echo "G exit=$?"; ls -l /tmp/diag6.pdf 2>/dev/null || echo "G no file"
+          echo "=== H: local page, virtual budget, no audio element wait (disable media)"
+          timeout -k 10 90 google-chrome --headless=new --no-sandbox --disable-gpu --mute-audio --autoplay-policy=user-gesture-required --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/diag7.pdf "http://localhost:8788/test.html?id=g11-s1-test1&paper=1" > /tmp/diag7.log 2>&1
+          echo "H exit=$?"; ls -l /tmp/diag7.pdf 2>/dev/null || echo "H no file"
+          echo "=== I: audio file alone from the same server"
+          timeout -k 10 30 google-chrome --headless=new --no-sandbox --disable-gpu --print-to-pdf=/tmp/diag8.pdf "http://localhost:8788/audio/g11-s1-test1-l1.mp3" > /tmp/diag8.log 2>&1
+          echo "I exit=$?"; ls -l /tmp/diag8.pdf 2>/dev/null || echo "I no file"
+          echo "=== G log tail"; tail -8 /tmp/diag6.log
       - name: Verdana and black bold print CSS
         run: |
           python3 - <<'PY'
