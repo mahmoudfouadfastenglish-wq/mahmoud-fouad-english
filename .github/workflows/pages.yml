@@ -331,7 +331,7 @@ jobs:
         run: |
           rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
       - name: Build Grade 8 exam PDFs
-        timeout-minutes: 5
+        timeout-minutes: 45
         continue-on-error: true
         run: |
           pip install -q pypdf
@@ -345,7 +345,7 @@ jobs:
           rm -rf _site/covers
           ls -l _site/pdfs | grep g8-s1
       - name: Build Grade 5 exam PDF
-        timeout-minutes: 5
+        timeout-minutes: 45
         continue-on-error: true
         run: |
           (cd _site && nohup python3 -m http.server 8775 >/dev/null 2>&1 &)
@@ -353,7 +353,7 @@ jobs:
           google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=_site/pdfs/g5-u4-test1.pdf "http://localhost:8775/test.html?id=g5-u4-test1&paper=1"
           ls -l _site/pdfs | grep g5-u4
       - name: Rebuild Grade 9 to 12 exam PDFs
-        timeout-minutes: 20
+        timeout-minutes: 45
         continue-on-error: true
         run: |
           (cd _site && nohup python3 -m http.server 8779 >/dev/null 2>&1 &)
@@ -642,8 +642,7 @@ jobs:
               raise SystemExit('Generated exam script did not match the tested file; no deployment.')
           path.write_bytes(dst)
           PY
-      - name: Apply corrected listening audio and tests
-        if: ${{ hashFiles('audio-fix.on') != '' }}
+      - name: Apply corrected listening audio and tests (final layer)
         run: |
           unzip -q -o site-audio-fix.zip -d _site
           unzip -q -o site-zz-tests-fix.zip -d _site
