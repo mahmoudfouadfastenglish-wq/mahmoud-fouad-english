@@ -7,6 +7,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 concurrency:
   group: pages
   cancel-in-progress: true
@@ -705,11 +706,19 @@ jobs:
           print('protected', done, 'of', len(files), 'pdfs')
           PY
 
+      - name: Delete the first pages artifact
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          id=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '.artifacts[] | select(.name=="github-pages") | .id' | head -1)
+          echo "artifact id: $id"
+          if [ -n "$id" ]; then gh api -X DELETE "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts/$id" && echo "deleted"; fi
+
       - name: Upload the site again with the new PDFs
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-          overwrite: true
 
       - id: deployment_pdfs
         uses: actions/deploy-pages@v4
