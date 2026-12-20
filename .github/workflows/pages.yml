@@ -338,8 +338,8 @@ jobs:
           (cd _site && nohup python3 -m http.server 8777 >/dev/null 2>&1 &)
           sleep 3
           for i in 1 2 3; do
-            google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/body$i.pdf "http://localhost:8777/test.html?id=g8-s1-test$i&paper=1"
-            google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=8000 --no-pdf-header-footer --print-to-pdf=/tmp/cover$i.pdf "http://localhost:8777/cover.html?id=g8-s1-test$i"
+            timeout 180 google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/body$i.pdf "http://localhost:8777/test.html?id=g8-s1-test$i&paper=1"
+            timeout 180 google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=8000 --no-pdf-header-footer --print-to-pdf=/tmp/cover$i.pdf "http://localhost:8777/cover.html?id=g8-s1-test$i"
             python3 -c "from pypdf import PdfWriter; w=PdfWriter(); w.append('/tmp/cover$i.pdf'); w.append('/tmp/body$i.pdf'); w.write('_site/pdfs/g8-s1-test$i.pdf')"
           done
           rm -rf _site/covers
@@ -350,7 +350,7 @@ jobs:
         run: |
           (cd _site && nohup python3 -m http.server 8775 >/dev/null 2>&1 &)
           sleep 3
-          google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=_site/pdfs/g5-u4-test1.pdf "http://localhost:8775/test.html?id=g5-u4-test1&paper=1"
+          timeout 180 google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=_site/pdfs/g5-u4-test1.pdf "http://localhost:8775/test.html?id=g5-u4-test1&paper=1"
           ls -l _site/pdfs | grep g5-u4
       - name: Rebuild Grade 9 to 12 exam PDFs
         timeout-minutes: 45
@@ -361,7 +361,7 @@ jobs:
           for f in _site/pdfs/g9-s1-*.pdf _site/pdfs/g10-s1-test1.pdf _site/pdfs/g10-s1-test2.pdf _site/pdfs/g10-s1-test3.pdf _site/pdfs/g10-s1-test4.pdf _site/pdfs/g10-s1-test5.pdf _site/pdfs/g10-s1-test6.pdf _site/pdfs/g10-s1-test7.pdf _site/pdfs/g10-s1-test8.pdf _site/pdfs/g11-s1-*.pdf _site/pdfs/g12-s1-*.pdf; do
             case "$f" in *g10-s1-test[1-8].pdf) ;; *) [ -f "$f" ] || continue;; esac
             i=$(basename "$f" .pdf)
-            google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/new_$i.pdf "http://localhost:8779/test.html?id=$i&paper=1" && [ $(stat -c %s /tmp/new_$i.pdf) -gt 20000 ] && cp /tmp/new_$i.pdf "$f"
+            timeout 180 google-chrome --headless --no-sandbox --disable-gpu --virtual-time-budget=15000 --no-pdf-header-footer --print-to-pdf=/tmp/new_$i.pdf "http://localhost:8779/test.html?id=$i&paper=1" && [ $(stat -c %s /tmp/new_$i.pdf) -gt 20000 ] && cp /tmp/new_$i.pdf "$f"
           done
           ls -l _site/pdfs | grep -E "g(9|10|11|12)-s1" | head -40
           fc-list | grep -ci verdana || true
