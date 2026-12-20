@@ -642,6 +642,12 @@ jobs:
               raise SystemExit('Generated exam script did not match the tested file; no deployment.')
           path.write_bytes(dst)
           PY
+      - name: Apply corrected listening audio and tests
+        if: ${{ hashFiles('audio-fix.on') != '' }}
+        run: |
+          unzip -q -o site-audio-fix.zip -d _site
+          unzip -q -o site-zz-tests-fix.zip -d _site
+          ls -l _site/audio | grep -E "g(5|6|11|12)-s1" | head -40
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
