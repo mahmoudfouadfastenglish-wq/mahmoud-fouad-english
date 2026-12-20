@@ -331,6 +331,8 @@ jobs:
         run: |
           rm -f "_site/pdfs/Mock Exams G.12 Answers.pdf"
       - name: Build Grade 8 exam PDFs
+        timeout-minutes: 5
+        continue-on-error: true
         run: |
           pip install -q pypdf
           (cd _site && nohup python3 -m http.server 8777 >/dev/null 2>&1 &)
