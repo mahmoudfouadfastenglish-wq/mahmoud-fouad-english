@@ -613,6 +613,24 @@ jobs:
           unzip -q -o site-audio-fix.zip -d _site
           unzip -q -o site-zz-tests-fix.zip -d _site
           ls -l _site/audio | grep -E "g(5|6|11|12)-s1" | head -40
+      - name: Result page fix (POST to the live exam service)
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          p = Path('_site/js/test.js')
+          s = p.read_text(encoding='utf-8')
+          old_api = 'AKfycbyElZHEQkinN-82TnnCz0NOXUEn88lfLtYg7B_h_wWBe-G9V_jY4caA7CK0Wp4D_aTj'
+          new_api = 'AKfycbwoTvOnsPUnAXXUSbSOqU4PtOD2_Zl3CJjJIcubQF0rKoXR_ohap383I1vPOVEtmzPKSA'
+          old_post = "async function post(o){if(o&&o.a==='result'){return await jsonp(API+'?a=result&token='+encodeURIComponent(o.token||''))}await fetch(API,{method:'POST',mode:'no-cors',body:JSON.stringify(o)});for(var i=0;i<8;i++){await new Promise(function(r){setTimeout(r,1500)});var d=await jsonp(API+'?cid='+encodeURIComponent(o.cid||''));if(d&&d.ok&&d.token)return d}throw new Error('not sent')}"
+          new_post = "async function post(o){var r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o),cache:'no-store'});if(!r||!r.ok)throw new Error('http');var d=await r.json();if(!d||typeof d!=='object')throw new Error('bad');return d}"
+          assert s.count(old_api) == 1, 'result fix: old endpoint appears %d times' % s.count(old_api)
+          assert s.count(old_post) == 1, 'result fix: post() differs from the expected source'
+          s = s.replace(old_api, new_api).replace(old_post, new_post)
+          assert new_api in s and new_post in s and old_post not in s
+          p.write_text(s, encoding='utf-8')
+          print('result fix applied; test.js sha256', hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
