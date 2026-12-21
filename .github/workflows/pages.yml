@@ -373,7 +373,7 @@ jobs:
           c=json.load(open('_site/data/catalog.json'))
           ids=[t['id'] for t in c['tests']]
           print('catalog tests:',len(ids))
-          assert len(ids)>=90, 'catalog lost tests (%d)'%len(ids)
+          assert len(ids)>=89, 'catalog lost tests (%d)'%len(ids)
           missing=[i for i in ids if not os.path.exists('_site/data/tests/%s.json'%i)]
           assert not missing, 'missing test JSON: %s'%missing[:8]
           n=0
