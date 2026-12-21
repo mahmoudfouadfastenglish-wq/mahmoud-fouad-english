@@ -623,7 +623,7 @@ jobs:
           old_api = 'AKfycbyElZHEQkinN-82TnnCz0NOXUEn88lfLtYg7B_h_wWBe-G9V_jY4caA7CK0Wp4D_aTj'
           new_api = 'AKfycbwoTvOnsPUnAXXUSbSOqU4PtOD2_Zl3CJjJIcubQF0rKoXR_ohap383I1vPOVEtmzPKSA'
           old_post = "async function post(o){if(o&&o.a==='result'){return await jsonp(API+'?a=result&token='+encodeURIComponent(o.token||''))}await fetch(API,{method:'POST',mode:'no-cors',body:JSON.stringify(o)});for(var i=0;i<8;i++){await new Promise(function(r){setTimeout(r,1500)});var d=await jsonp(API+'?cid='+encodeURIComponent(o.cid||''));if(d&&d.ok&&d.token)return d}throw new Error('not sent')}"
-          new_post = "async function post(o){var r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o),cache:'no-store'});if(!r||!r.ok)throw new Error('http');var d=await r.json();if(!d||typeof d!=='object')throw new Error('bad');return d}"
+          new_post = "async function post(o){var last=null;for(var a=0;a<2;a++){try{var r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o),cache:'no-store'});if(r&&r.ok){var d=await r.json();if(d&&typeof d==='object')return d;}last=new Error('http');}catch(e){last=e;}if(a===0)await new Promise(function(z){setTimeout(z,1200)});}throw last||new Error('fail')}"
           assert s.count(old_api) == 1, 'result fix: old endpoint appears %d times' % s.count(old_api)
           assert s.count(old_post) == 1, 'result fix: post() differs from the expected source'
           s = s.replace(old_api, new_api).replace(old_post, new_post)
