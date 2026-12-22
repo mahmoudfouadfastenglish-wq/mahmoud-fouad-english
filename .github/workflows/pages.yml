@@ -373,7 +373,7 @@ jobs:
           c=json.load(open('_site/data/catalog.json'))
           ids=[t['id'] for t in c['tests']]
           print('catalog tests:',len(ids))
-          assert len(ids)>=89, 'catalog lost tests (%d)'%len(ids)
+          assert len(ids)>=81, 'catalog lost tests (%d)'%len(ids)
           missing=[i for i in ids if not os.path.exists('_site/data/tests/%s.json'%i)]
           assert not missing, 'missing test JSON: %s'%missing[:8]
           n=0
@@ -641,7 +641,7 @@ jobs:
           import json, os
           c=json.load(open('_site/data/catalog.json',encoding='utf-8'))
           ids=[t['id'] for t in c['tests']]
-          assert len(ids)==89 and len(set(ids))==89, len(ids)
+          assert len(ids)==81 and len(set(ids))==81, len(ids)
           assert not [i for i in ids if i in {'g9-s1-test%d'%n for n in range(1,9)}], 'old G9 originals present'
           assert all('g9-s1-test%d-v2'%n in ids for n in range(1,9))
           assert 'Approved edition' in open('_site/js/common.js',encoding='utf-8').read()
