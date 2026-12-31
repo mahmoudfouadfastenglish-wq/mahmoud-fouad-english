@@ -648,6 +648,25 @@ jobs:
           assert os.path.exists('_site/404.html')
           print('platforms patch final:',len(ids),'tests')
           PY
+      - name: Apply Semester 2 diagnostic tests (2026-12-31)
+        run: |
+          set -euo pipefail
+          unzip -tq s2-diagnostic-20261231.zip
+          unzip -q -o s2-diagnostic-20261231.zip -d _site
+          python3 - <<'PY2'
+          import json, os
+          c = json.load(open('_site/data/catalog.json', encoding='utf-8'))
+          ids = [t['id'] for t in c['tests']]
+          assert len(ids) == len(set(ids)), 'duplicate test ids'
+          need = ['g%d-s2-diagnostic' % g for g in (5, 6, 7, 8, 10, 11, 12)]
+          missing = [i for i in need if i not in ids]
+          assert not missing, 'catalog missing %s' % missing
+          for i in need:
+              p = '_site/data/tests/%s.json' % i
+              assert os.path.exists(p), p
+              json.load(open(p, encoding='utf-8'))
+          print('semester 2 diagnostic tests in catalog:', len([t for t in c['tests'] if t.get('sem') == 2]))
+          PY2
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
