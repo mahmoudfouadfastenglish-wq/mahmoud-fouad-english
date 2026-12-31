@@ -667,6 +667,27 @@ jobs:
               json.load(open(p, encoding='utf-8'))
           print('semester 2 diagnostic tests in catalog:', len([t for t in c['tests'] if t.get('sem') == 2]))
           PY2
+          python3 - <<'PY3'
+          # Copy fixes for tests that have no teacher-marked part (all-multiple-choice tests).
+          p = '_site/js/test.js'
+          s = open(p, encoding='utf-8').read()
+          def rep(old, new, label):
+              global s
+              n = s.count(old)
+              print(label, 'matches:', n)
+              if n == 1:
+                  s = s.replace(old, new)
+          rep(":insBlock(['__short'])}`;",
+              ":(T.sections.some(x=>x.items.some(i=>i.type==='short'))?insBlock(['__short']):'')}`;",
+              'short note')
+          rep("<p>You will see your objective score at once. The questions with a short written answer are marked by your teacher, not by the page. Your teacher marks these answers${wr.length?' and your writing':''} (${manualMax()} marks in all) and sends you the marks and feedback. You will get a receipt code. Save it.</p>",
+              "<p>${manualMax()?'You will see your objective score at once. The questions with a short written answer are marked by your teacher, not by the page. Your teacher marks these answers'+(wr.length?' and your writing':'')+' ('+manualMax()+' marks in all) and sends you the marks and feedback.':'All the questions on this page are marked automatically as soon as you press Submit.'} You will get a receipt code. Save it.</p>",
+              'collect card')
+          rep("if(r.status!=='reviewed')return `<p><b>${esc(r.name)}</b>: objective score",
+              "const autoOnly=!wr.length&&!manualItems().length;if(r.status!=='reviewed'&&!autoOnly)return `<p><b>${esc(r.name)}</b>: objective score",
+              'result page')
+          open(p, 'w', encoding='utf-8').write(s)
+          PY3
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
